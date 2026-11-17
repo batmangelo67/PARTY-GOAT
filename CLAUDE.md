@@ -13,7 +13,7 @@ Ask before adding any dependency.
 
 ## Commands
 - `npm run dev` / `build` / `typecheck` / `test`
-- `npm run validate:packs` validates every builtin pack against the zod schema (create this in stage 1)
+- `npm run validate:packs` validates every builtin pack against the zod schema
 - A task is done only when `typecheck` and `test` pass. Run `build` too when touching config or PWA setup.
 
 ## Layout
@@ -54,7 +54,7 @@ Never special-case a game inside `src/engine`.
 - Work one stage at a time. At the end of each stage: update the status in `docs/ROADMAP.md`, commit, and suggest `/clear` if the session is heavy.
 
 ## Git
-`git init` at the start. One commit per stage, conventional messages (`feat:`, `fix:`, `test:`, `docs:`, `chore:`).
+One commit per stage, conventional messages (`feat:`, `fix:`, `test:`, `docs:`, `chore:`).
 
 ## Read only when relevant
 - Working on packs, schemas or content generation: read `docs/CONTENT.md`
