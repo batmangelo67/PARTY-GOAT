@@ -54,9 +54,7 @@ export function NhieSetupScreen() {
           </Section>
         </>
       )}
-      <Section title={t("picker.title")} aside={t("picker.selected", { count: config.packIds?.length ?? 0 })}>
-        <ContentPicker gameId={NHIE_ID} kinds={NHIE_KINDS} selectedIds={config.packIds} onChange={config.setPackIds} />
-      </Section>
+      <ContentPicker gameId={NHIE_ID} kinds={NHIE_KINDS} selectedIds={config.packIds} onChange={config.setPackIds} />
     </Screen>
   );
 }

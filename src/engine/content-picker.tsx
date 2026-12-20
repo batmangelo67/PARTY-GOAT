@@ -1,13 +1,14 @@
 import { useEffect, useMemo, useState } from "react";
 import { useLocation, useNavigate } from "react-router";
-import { DEFAULT_MAX_SPICE } from "../app/constants";
+import { DEFAULT_MAX_SPICE, MAX_SELECTED_PACKS } from "../app/constants";
 import { useSettingsStore } from "../app/settings-store";
 import { useContentStore } from "../content/content-store";
+import { addPackEvictingOldest, normalizeSelection, sameSelection, togglePack } from "../content/pack-selection";
 import type { Pack, PackKind } from "../content/schema";
-import { useT } from "../i18n/use-t";
 import type { Language } from "../i18n/languages";
-import { spiceKey } from "../i18n/labels";
-import { Notice } from "./ui";
+import { useT } from "../i18n/use-t";
+import { PackSheet, type PackSheetFilters } from "./pack-sheet";
+import { Section } from "./ui";
 
 interface ContentPickerProps {
   gameId: string;
@@ -16,47 +17,55 @@ interface ContentPickerProps {
   onChange: (ids: string[]) => void;
 }
 
-interface PackFilters {
-  gameId: string;
-  kinds: readonly PackKind[];
-  language: Language;
-  allLanguages: boolean;
-  showSpicy: boolean;
+function packsForGame(packs: readonly Pack[], gameId: string, kinds: readonly PackKind[]): Pack[] {
+  return packs.filter((pack) => kinds.includes(pack.kind) && pack.games.includes(gameId));
 }
 
-function filterPacks(packs: Pack[], filters: PackFilters): Pack[] {
+function filterPacks(packs: readonly Pack[], language: Language, filters: PackSheetFilters): Pack[] {
   return packs.filter(
     (pack) =>
-      filters.kinds.includes(pack.kind) &&
-      pack.games.includes(filters.gameId) &&
-      (filters.allLanguages || pack.language === filters.language) &&
-      (filters.showSpicy || pack.spice <= DEFAULT_MAX_SPICE),
+      (filters.allLanguages || pack.language === language) && (filters.showSpicy || pack.spice <= DEFAULT_MAX_SPICE),
   );
 }
 
-function FilterChip({ label, active, onClick }: { label: string; active: boolean; onClick: () => void }) {
+// Open the filters wide enough to keep every pack already chosen visible.
+function filtersFor(packs: readonly Pack[], language: Language, ids: readonly string[] | null): PackSheetFilters {
+  const chosen = packs.filter((pack) => ids?.includes(pack.id));
+  return {
+    allLanguages: chosen.some((pack) => pack.language !== language),
+    showSpicy: chosen.some((pack) => pack.spice > DEFAULT_MAX_SPICE),
+  };
+}
+
+function PackSummary({ chosen, onOpen }: { chosen: readonly Pack[]; onOpen: () => void }) {
+  const t = useT();
   return (
     <button
       type="button"
-      aria-pressed={active}
-      onClick={onClick}
-      className={`min-h-11 rounded-full px-4 text-sm font-bold transition ${active ? "bg-info text-ink" : "bg-panel text-muted"}`}
+      onClick={onOpen}
+      className="flex min-h-tap w-full items-center gap-3 rounded-2xl bg-panel px-4 py-3 text-left active:bg-raised"
     >
-      {label}
+      <span className="flex min-w-0 flex-1 flex-wrap gap-2">
+        {chosen.length === 0 && <span className="font-semibold text-muted">{t("picker.none")}</span>}
+        {chosen.map((pack) => (
+          <span key={pack.id} className="max-w-full truncate rounded-full bg-raised px-3 py-1 text-sm font-bold">
+            {pack.title}
+          </span>
+        ))}
+      </span>
+      <span className="shrink-0 font-bold text-accent">{t(chosen.length ? "picker.change" : "picker.choose")}</span>
     </button>
   );
 }
 
 export function ContentPicker({ gameId, kinds, selectedIds, onChange }: ContentPickerProps) {
   const t = useT();
-  const packs = useContentStore((state) => state.packs);
+  const allPacks = useContentStore((state) => state.packs);
   const language = useSettingsStore((state) => state.language);
-  const [allLanguages, setAllLanguages] = useState(false);
-  const [showSpicy, setShowSpicy] = useState(false);
-  const visible = useMemo(
-    () => filterPacks(packs, { gameId, kinds, language, allLanguages, showSpicy }),
-    [packs, gameId, kinds, language, allLanguages, showSpicy],
-  );
+  const gamePacks = useMemo(() => packsForGame(allPacks, gameId, kinds), [allPacks, gameId, kinds]);
+  const [filters, setFilters] = useState(() => filtersFor(gamePacks, language, selectedIds));
+  const [open, setOpen] = useState(false);
+  const visible = useMemo(() => filterPacks(gamePacks, language, filters), [gamePacks, language, filters]);
 
   const location = useLocation();
   const navigate = useNavigate();
@@ -65,69 +74,43 @@ export function ContentPicker({ gameId, kinds, selectedIds, onChange }: ContentP
   // Coming back from the pack editor: reveal and select the pack that was just created.
   useEffect(() => {
     if (!createdPackId) return;
-    const created = packs.find((p) => p.id === createdPackId);
-    if (created && kinds.includes(created.kind) && created.games.includes(gameId)) {
-      if (created.language !== language) setAllLanguages(true);
-      if (created.spice > DEFAULT_MAX_SPICE) setShowSpicy(true);
-      onChange([...new Set([...(selectedIds ?? visible.map((p) => p.id)), created.id])]);
+    const created = gamePacks.find((p) => p.id === createdPackId);
+    if (created) {
+      setFilters((current) => ({
+        allLanguages: current.allLanguages || created.language !== language,
+        showSpicy: current.showSpicy || created.spice > DEFAULT_MAX_SPICE,
+      }));
+      onChange(addPackEvictingOldest(selectedIds ?? [], created.id));
     }
     navigate(location.pathname + location.search, { replace: true, state: null });
   }, [createdPackId]);
 
   useEffect(() => {
-    if (createdPackId) return;
-    const visibleIds = new Set(visible.map((p) => p.id));
-    if (selectedIds === null) onChange([...visibleIds]);
-    else if (selectedIds.some((id) => !visibleIds.has(id))) onChange(selectedIds.filter((id) => visibleIds.has(id)));
-  }, [visible, selectedIds, onChange, createdPackId]);
+    if (createdPackId || allPacks.length === 0) return;
+    const normalized = normalizeSelection(selectedIds, visible.map((p) => p.id));
+    if (!sameSelection(selectedIds, normalized)) onChange(normalized);
+  }, [visible, selectedIds, onChange, createdPackId, allPacks.length]);
 
-  const selected = new Set(selectedIds ?? []);
-  const toggle = (id: string) => onChange(selected.has(id) ? [...selected].filter((x) => x !== id) : [...selected, id]);
+  const chosenIds = selectedIds ?? [];
+  const chosen = chosenIds.map((id) => gamePacks.find((p) => p.id === id)).filter((p): p is Pack => p !== undefined);
+  const openEditor = () =>
+    navigate(`/packs/new?kind=${kinds[0]}&game=${gameId}&returnTo=${encodeURIComponent(location.pathname)}`);
 
   return (
-    <div className="flex flex-col gap-2">
-      <div className="flex flex-wrap gap-2">
-        <FilterChip label={t("picker.allLanguages")} active={allLanguages} onClick={() => setAllLanguages(!allLanguages)} />
-        <FilterChip label={t("picker.showSpicy")} active={showSpicy} onClick={() => setShowSpicy(!showSpicy)} />
-      </div>
-      {visible.length === 0 && <Notice>{t("picker.empty")}</Notice>}
-      <button
-        type="button"
-        onClick={() =>
-          navigate(`/packs/new?kind=${kinds[0]}&game=${gameId}&returnTo=${encodeURIComponent(location.pathname)}`)
-        }
-        className="min-h-tap rounded-2xl border-2 border-dashed border-line px-4 font-bold text-muted active:bg-raised"
-      >
-        {t("picker.newPack")}
-      </button>
-      {visible.map((pack) => {
-        const checked = selected.has(pack.id);
-        return (
-          <button
-            key={pack.id}
-            type="button"
-            role="checkbox"
-            aria-checked={checked}
-            onClick={() => toggle(pack.id)}
-            className={`flex min-h-tap items-center gap-3 rounded-2xl px-4 py-3 text-left transition ${checked ? "bg-raised ring-2 ring-accent" : "bg-panel"}`}
-          >
-            <span
-              aria-hidden
-              className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-lg text-lg font-black ${checked ? "bg-accent text-accent-ink" : "border-2 border-line"}`}
-            >
-              {checked ? "✓" : ""}
-            </span>
-            <span className="min-w-0 flex-1">
-              <span className="block truncate font-bold">{pack.title}</span>
-              <span className="block text-sm text-muted">
-                {t("picker.items", { count: pack.items.length })} · {t(spiceKey(pack.spice))}
-                {pack.source === "custom" && ` · ${t("source.custom")}`}
-              </span>
-            </span>
-            <span className="rounded-md bg-ink px-2 py-1 text-xs font-bold text-muted">{t(`language.short.${pack.language}`)}</span>
-          </button>
-        );
-      })}
-    </div>
+    <Section title={t("picker.title")} aside={t("picker.count", { count: chosen.length, max: MAX_SELECTED_PACKS })}>
+      <PackSummary chosen={chosen} onOpen={() => setOpen(true)} />
+      {open && (
+        <PackSheet
+          packs={visible}
+          selectedIds={chosenIds}
+          filters={filters}
+          onFiltersChange={setFilters}
+          onToggle={(id) => onChange(togglePack(chosenIds, id))}
+          onClear={() => onChange([])}
+          onNewPack={openEditor}
+          onClose={() => setOpen(false)}
+        />
+      )}
+    </Section>
   );
 }

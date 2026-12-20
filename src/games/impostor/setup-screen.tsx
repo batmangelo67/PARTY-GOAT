@@ -44,9 +44,7 @@ export function ImpostorSetupScreen() {
           onChange={(value) => config.update({ impostorCount: value })}
         />
       </Section>
-      <Section title={t("picker.title")} aside={t("picker.selected", { count: config.packIds?.length ?? 0 })}>
-        <ContentPicker gameId={IMPOSTOR_ID} kinds={IMPOSTOR_KINDS} selectedIds={config.packIds} onChange={config.setPackIds} />
-      </Section>
+      <ContentPicker gameId={IMPOSTOR_ID} kinds={IMPOSTOR_KINDS} selectedIds={config.packIds} onChange={config.setPackIds} />
       <Section title={t("impostor.setup.clueMode")}>
         <Segmented
           ariaLabel={t("impostor.setup.clueMode")}

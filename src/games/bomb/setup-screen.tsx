@@ -25,9 +25,7 @@ export function BombSetupScreen() {
       <Section title={t("setup.players")}>
         <PlayerEditor />
       </Section>
-      <Section title={t("picker.title")} aside={t("picker.selected", { count: config.packIds?.length ?? 0 })}>
-        <ContentPicker gameId={BOMB_ID} kinds={BOMB_KINDS} selectedIds={config.packIds} onChange={config.setPackIds} />
-      </Section>
+      <ContentPicker gameId={BOMB_ID} kinds={BOMB_KINDS} selectedIds={config.packIds} onChange={config.setPackIds} />
       <Section title={t("bomb.setup.fuse")}>
         <Segmented
           ariaLabel={t("bomb.setup.fuse")}

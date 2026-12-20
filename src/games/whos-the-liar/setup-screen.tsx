@@ -41,9 +41,7 @@ export function LiarSetupScreen() {
           onChange={(value) => config.update({ liarCount: value })}
         />
       </Section>
-      <Section title={t("picker.title")} aside={t("picker.selected", { count: config.packIds?.length ?? 0 })}>
-        <ContentPicker gameId={LIAR_ID} kinds={LIAR_KINDS} selectedIds={config.packIds} onChange={config.setPackIds} />
-      </Section>
+      <ContentPicker gameId={LIAR_ID} kinds={LIAR_KINDS} selectedIds={config.packIds} onChange={config.setPackIds} />
       <Section title={t("liar.setup.answerMode")}>
         <Segmented
           ariaLabel={t("liar.setup.answerMode")}
