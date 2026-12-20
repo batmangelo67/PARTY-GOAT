@@ -11,228 +11,193 @@
   "items": [
     {
       "word": "Teddy Bear",
-      "hint": "Lonely nights",
+      "hint": "Cuddly",
       "difficulty": "easy"
     },
     {
       "word": "Yo-yo",
-      "hint": "Carnival prize",
+      "hint": "String",
       "difficulty": "easy"
     },
     {
       "word": "Hula Hoop",
-      "hint": "Summer lawn",
+      "hint": "Waist",
       "difficulty": "easy"
     },
     {
       "word": "Rubber Duck",
-      "hint": "Splash zone",
+      "hint": "Bath",
       "difficulty": "easy"
     },
     {
       "word": "Jack-in-the-Box",
-      "hint": "Birthday wish",
+      "hint": "Surprise",
       "difficulty": "easy"
     },
     {
       "word": "Kite",
-      "hint": "Spring breeze",
+      "hint": "Wind",
       "difficulty": "easy"
     },
     {
       "word": "Play-Doh",
-      "hint": "Kindergarten",
+      "hint": "Squishy",
       "difficulty": "easy"
     },
     {
       "word": "Action Figure",
-      "hint": "Collector's pride",
+      "hint": "Collectibles",
       "difficulty": "easy"
     },
     {
       "word": "Dollhouse",
-      "hint": "Tea party guests",
+      "hint": "Miniature",
       "difficulty": "easy"
     },
     {
       "word": "Rocking Horse",
-      "hint": "Christmas morning",
+      "hint": "Wooden",
       "difficulty": "easy"
     },
     {
       "word": "Crayons",
-      "hint": "Lunchtime doodles",
+      "hint": "Drawing",
       "difficulty": "easy"
     },
     {
       "word": "Water Pistol",
-      "hint": "Summer heat",
+      "hint": "Summer",
       "difficulty": "easy"
     },
     {
       "word": "Sticker Album",
-      "hint": "Swapping at school",
+      "hint": "Swapping",
       "difficulty": "easy"
     },
     {
       "word": "Rubik's Cube",
-      "hint": "Idle fingers",
+      "hint": "Puzzle",
       "difficulty": "medium"
     },
     {
       "word": "Etch A Sketch",
-      "hint": "Doodling in class",
+      "hint": "Doodling",
       "difficulty": "medium"
     },
     {
       "word": "Spirograph",
-      "hint": "Bored Sunday",
+      "hint": "Patterns",
       "difficulty": "medium"
     },
     {
       "word": "Slinky",
-      "hint": "Grandpa's attic",
+      "hint": "Stairs",
       "difficulty": "medium"
     },
     {
       "word": "Scooter",
-      "hint": "Morning school run",
+      "hint": "Wheels",
       "difficulty": "medium"
     },
     {
       "word": "Game Boy",
-      "hint": "Long car trips",
+      "hint": "Handheld",
       "difficulty": "medium"
     },
     {
       "word": "Magic 8 Ball",
-      "hint": "Sleepover truths",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Stacking Cups",
-      "hint": "Baby shower",
+      "hint": "Fortune telling",
       "difficulty": "medium"
     },
     {
       "word": "Pogo Stick",
-      "hint": "Bruised knees",
+      "hint": "Bouncing",
       "difficulty": "medium"
     },
     {
       "word": "Hot Wheels",
-      "hint": "Garage floor",
+      "hint": "Cars",
       "difficulty": "medium"
     },
     {
       "word": "Beyblade",
-      "hint": "Lunchbox stickers",
+      "hint": "Battles",
       "difficulty": "medium"
     },
     {
       "word": "Furby",
-      "hint": "Gift wrap",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Lite-Brite",
-      "hint": "Lights out",
+      "hint": "Talking toy",
       "difficulty": "medium"
     },
     {
       "word": "Silly Putty",
-      "hint": "Newspaper comics",
+      "hint": "Stretchy",
       "difficulty": "medium"
     },
     {
       "word": "Mr. Potato Head",
-      "hint": "Dinner plates",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Lincoln Logs",
-      "hint": "Snowbound weekend",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Speak & Spell",
-      "hint": "Homework hour",
+      "hint": "Faces",
       "difficulty": "medium"
     },
     {
       "word": "View-Master",
-      "hint": "Rainy afternoons",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Clackers",
-      "hint": "Wrist workout",
+      "hint": "Pictures",
       "difficulty": "hard"
     },
     {
       "word": "Cootie Catcher",
-      "hint": "Passing notes",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Jacks",
-      "hint": "Sixties recess",
+      "hint": "Folded paper",
       "difficulty": "hard"
     },
     {
       "word": "Spinning Top",
-      "hint": "Recess rivalry",
+      "hint": "Spinning",
       "difficulty": "hard"
     },
     {
       "word": "Tin Can Telephone",
-      "hint": "Whispered secrets",
+      "hint": "Homemade",
       "difficulty": "hard"
     },
     {
       "word": "Kaleidoscope",
-      "hint": "Lazy daydreams",
+      "hint": "Colours",
       "difficulty": "hard"
     },
     {
       "word": "Pick-up Sticks",
-      "hint": "Quiet tension",
+      "hint": "Steady hands",
       "difficulty": "hard"
     },
     {
       "word": "Lego Bricks",
-      "hint": "Barefoot pain",
+      "hint": "Building",
       "difficulty": "easy"
     },
     {
       "word": "Slap Bracelets",
-      "hint": "Sleepover dares",
+      "hint": "Wrist",
       "difficulty": "easy"
     },
     {
       "word": "Rag Doll",
-      "hint": "Hugged too hard",
+      "hint": "Handmade",
       "difficulty": "easy"
     },
     {
       "word": "Hacky Sack",
-      "hint": "Park bench",
+      "hint": "Kicking",
       "difficulty": "easy"
     },
     {
       "word": "Bubble Wand",
-      "hint": "Park picnic",
+      "hint": "Soap",
       "difficulty": "easy"
     },
     {
       "word": "Pogs",
-      "hint": "Lunch money",
+      "hint": "Collecting",
       "difficulty": "medium"
-    },
-    {
-      "word": "Kendama",
-      "hint": "Weekend tournaments",
-      "difficulty": "hard"
     }
   ]
 }

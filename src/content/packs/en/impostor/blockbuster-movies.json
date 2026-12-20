@@ -11,227 +11,202 @@
   "items": [
     {
       "word": "Titanic",
-      "hint": "Pass the tissues",
+      "hint": "Romance",
       "difficulty": "easy"
     },
     {
       "word": "Jaws",
-      "hint": "Sunscreen season",
+      "hint": "Beach",
       "difficulty": "easy"
     },
     {
       "word": "Avatar",
-      "hint": "Popcorn overload",
+      "hint": "3D glasses",
       "difficulty": "easy"
     },
     {
       "word": "The Lion King",
-      "hint": "Family cinema trip",
+      "hint": "Animals",
       "difficulty": "easy"
     },
     {
       "word": "Star Wars",
-      "hint": "Nerdy weekend marathon",
+      "hint": "Space",
       "difficulty": "easy"
     },
     {
       "word": "Harry Potter",
-      "hint": "Midnight release queue",
+      "hint": "Magic",
       "difficulty": "easy"
     },
     {
       "word": "Jurassic Park",
-      "hint": "Hold on tight",
+      "hint": "Theme park",
       "difficulty": "easy"
     },
     {
       "word": "Frozen",
-      "hint": "Snow day indoors",
+      "hint": "Princess",
       "difficulty": "easy"
     },
     {
       "word": "Toy Story",
-      "hint": "Childhood memories",
+      "hint": "Pixar",
       "difficulty": "easy"
     },
     {
       "word": "Shrek",
-      "hint": "Kids' sleepover",
+      "hint": "Fairy tale",
       "difficulty": "easy"
     },
     {
       "word": "Top Gun",
-      "hint": "Cocky swagger",
+      "hint": "Pilots",
       "difficulty": "easy"
     },
     {
       "word": "Ghostbusters",
-      "hint": "Late-night scares",
+      "hint": "Comedy",
       "difficulty": "easy"
     },
     {
       "word": "E.T.",
-      "hint": "Bittersweet goodbye",
+      "hint": "Aliens",
       "difficulty": "easy"
     },
     {
       "word": "Back to the Future",
-      "hint": "Retro nostalgia",
+      "hint": "Time travel",
       "difficulty": "easy"
     },
     {
       "word": "The Matrix",
-      "hint": "Slow motion",
+      "hint": "Sci-fi",
       "difficulty": "easy"
     },
     {
       "word": "Pirates of the Caribbean",
-      "hint": "Treasure hunt weekend",
+      "hint": "Treasure",
       "difficulty": "easy"
     },
     {
       "word": "Finding Nemo",
-      "hint": "Lost and found",
+      "hint": "Ocean",
       "difficulty": "easy"
     },
     {
       "word": "Home Alone",
-      "hint": "Christmas chaos",
+      "hint": "Christmas",
       "difficulty": "easy"
     },
     {
       "word": "Gladiator",
-      "hint": "Epic showdown",
+      "hint": "Ancient Rome",
       "difficulty": "medium"
     },
     {
       "word": "Inception",
-      "hint": "Puzzle night",
+      "hint": "Dreams",
       "difficulty": "medium"
     },
     {
       "word": "Grease",
-      "hint": "Summer fling",
+      "hint": "Musical",
       "difficulty": "medium"
     },
     {
       "word": "Dirty Dancing",
-      "hint": "Forbidden romance",
+      "hint": "Dancing",
       "difficulty": "medium"
     },
     {
       "word": "Forrest Gump",
-      "hint": "Feel-good story",
+      "hint": "Tom Hanks",
       "difficulty": "medium"
     },
     {
       "word": "Mamma Mia!",
-      "hint": "Bachelorette weekend",
+      "hint": "Wedding",
       "difficulty": "medium"
     },
     {
       "word": "Mission: Impossible",
-      "hint": "Heist night",
+      "hint": "Spies",
       "difficulty": "medium"
     },
     {
       "word": "The Godfather",
-      "hint": "Family dinner",
+      "hint": "Mafia",
       "difficulty": "medium"
     },
     {
       "word": "Schindler's List",
-      "hint": "Heavy watch",
+      "hint": "War",
       "difficulty": "medium"
     },
     {
       "word": "Goodfellas",
-      "hint": "Cool and dangerous",
+      "hint": "New York",
       "difficulty": "medium"
     },
     {
       "word": "Rocky",
-      "hint": "Early morning run",
+      "hint": "Training montage",
       "difficulty": "medium"
     },
     {
       "word": "The Sound of Music",
-      "hint": "Wholesome classic",
+      "hint": "Mountains",
       "difficulty": "medium"
     },
     {
       "word": "Mary Poppins",
-      "hint": "Old-fashioned charm",
+      "hint": "Nanny",
       "difficulty": "medium"
     },
     {
       "word": "Indiana Jones",
-      "hint": "Action-packed afternoon",
+      "hint": "Adventure",
       "difficulty": "medium"
     },
     {
       "word": "The Terminator",
-      "hint": "Nightmare future",
+      "hint": "Robots",
       "difficulty": "medium"
     },
     {
       "word": "Independence Day",
-      "hint": "Summer blockbuster",
+      "hint": "Invasion",
       "difficulty": "medium"
     },
     {
       "word": "Casablanca",
-      "hint": "Brief farewell",
+      "hint": "Black and white",
       "difficulty": "medium"
     },
     {
       "word": "The Wizard of Oz",
-      "hint": "Tornado warning",
+      "hint": "Witches",
       "difficulty": "medium"
     },
     {
       "word": "Apocalypse Now",
-      "hint": "Sweaty nightmare",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Chinatown",
-      "hint": "Who's lying?",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Nosferatu",
-      "hint": "Silent movie night",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Metropolis",
-      "hint": "Factory shift",
+      "hint": "Vietnam",
       "difficulty": "hard"
     },
     {
       "word": "Blade Runner",
-      "hint": "Existential crisis",
+      "hint": "Dystopia",
       "difficulty": "hard"
     },
     {
       "word": "The Thing",
-      "hint": "Snowed-in suspicion",
+      "hint": "Horror",
       "difficulty": "hard"
     },
     {
       "word": "Alien",
-      "hint": "Unwanted guest",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Solaris",
-      "hint": "Haunting memory",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Seven Samurai",
-      "hint": "Hired heroes",
+      "hint": "Spaceship",
       "difficulty": "hard"
     }
   ]

@@ -11,227 +11,217 @@
   "items": [
     {
       "word": "Taylor Swift",
-      "hint": "Breakup playlist",
+      "hint": "Stadium tours",
       "difficulty": "easy"
     },
     {
       "word": "Beyoncé",
-      "hint": "Stadium-sized swagger",
+      "hint": "Diva",
       "difficulty": "easy"
     },
     {
       "word": "Rihanna",
-      "hint": "Pool party days",
+      "hint": "Makeup brand",
       "difficulty": "easy"
     },
     {
       "word": "Kim Kardashian",
-      "hint": "Reality TV binge",
+      "hint": "Reality TV",
       "difficulty": "easy"
     },
     {
       "word": "Justin Bieber",
-      "hint": "Teen crush years",
+      "hint": "Teen idol",
       "difficulty": "easy"
     },
     {
       "word": "Michael Jackson",
-      "hint": "Dance floor legend",
+      "hint": "Dance moves",
       "difficulty": "easy"
     },
     {
       "word": "Madonna",
-      "hint": "Controversy headlines",
+      "hint": "Eighties",
       "difficulty": "easy"
     },
     {
       "word": "Elvis Presley",
-      "hint": "Vintage jukebox",
+      "hint": "Rock and roll",
       "difficulty": "easy"
     },
     {
       "word": "Oprah Winfrey",
-      "hint": "Daytime TV confession",
+      "hint": "Talk show",
       "difficulty": "easy"
     },
     {
       "word": "Brad Pitt",
-      "hint": "Tabloid romance drama",
+      "hint": "Heartthrob",
       "difficulty": "easy"
     },
     {
       "word": "Dwayne Johnson",
-      "hint": "Friday action night",
+      "hint": "Action hero",
       "difficulty": "easy"
     },
     {
       "word": "Shakira",
-      "hint": "Latin dance nights",
+      "hint": "Latin pop",
       "difficulty": "easy"
     },
     {
       "word": "Harry Styles",
-      "hint": "Teen bedroom posters",
+      "hint": "Boy band",
       "difficulty": "easy"
     },
     {
       "word": "Ed Sheeran",
-      "hint": "Cosy pub night",
+      "hint": "Ginger",
       "difficulty": "easy"
     },
     {
       "word": "Adele",
-      "hint": "Late-night sob session",
+      "hint": "Ballads",
       "difficulty": "easy"
     },
     {
       "word": "Zendaya",
-      "hint": "Red carpet glamour",
+      "hint": "Red carpet",
       "difficulty": "easy"
     },
     {
       "word": "Cardi B",
-      "hint": "Viral moment",
+      "hint": "Rapper",
       "difficulty": "medium"
     },
     {
       "word": "Drake",
-      "hint": "Late-night texts",
+      "hint": "Canada",
       "difficulty": "medium"
     },
     {
       "word": "Billie Eilish",
-      "hint": "Bedroom studio",
+      "hint": "Gen Z",
       "difficulty": "medium"
     },
     {
       "word": "Bruno Mars",
-      "hint": "Throwback party",
+      "hint": "Funk",
       "difficulty": "medium"
     },
     {
       "word": "Dua Lipa",
-      "hint": "Club nights out",
+      "hint": "Dance-pop",
       "difficulty": "medium"
     },
     {
       "word": "Lady Gaga",
-      "hint": "Costume changes",
+      "hint": "Wild outfits",
       "difficulty": "medium"
     },
     {
       "word": "Bad Bunny",
-      "hint": "Trendy sneakers",
+      "hint": "Reggaeton",
       "difficulty": "medium"
     },
     {
       "word": "Selena Gomez",
-      "hint": "Teen TV years",
+      "hint": "Disney Channel",
       "difficulty": "medium"
     },
     {
       "word": "Timothée Chalamet",
-      "hint": "Art-house film night",
+      "hint": "Indie films",
       "difficulty": "medium"
     },
     {
       "word": "Sabrina Carpenter",
-      "hint": "Teen pop era",
+      "hint": "Summer hit",
       "difficulty": "medium"
     },
     {
       "word": "Tom Holland",
-      "hint": "Fangirl sleepover",
+      "hint": "Superhero",
       "difficulty": "medium"
     },
     {
       "word": "Olivia Rodrigo",
-      "hint": "Angsty teen diary",
+      "hint": "Breakup songs",
       "difficulty": "medium"
     },
     {
       "word": "Post Malone",
-      "hint": "Chill sunny afternoons",
+      "hint": "Tattoos",
       "difficulty": "medium"
     },
     {
       "word": "Jennifer Lopez",
-      "hint": "Slick showbiz hustle",
+      "hint": "Actress and singer",
       "difficulty": "medium"
     },
     {
       "word": "Millie Bobby Brown",
-      "hint": "Grown-up child star",
+      "hint": "Child star",
       "difficulty": "medium"
     },
     {
-      "word": "Björk",
-      "hint": "Odd fashion statements",
-      "difficulty": "hard"
-    },
-    {
       "word": "Mariah Carey",
-      "hint": "Christmas season buzz",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Tilda Swinton",
-      "hint": "Ghostly calm",
+      "hint": "Christmas",
       "difficulty": "hard"
     },
     {
       "word": "Freddie Mercury",
-      "hint": "Stadium singalong",
+      "hint": "Rock band",
       "difficulty": "hard"
     },
     {
       "word": "Prince",
-      "hint": "Eighties guitar hero",
+      "hint": "Guitar legend",
       "difficulty": "hard"
     },
     {
       "word": "Kendrick Lamar",
-      "hint": "Serious rap debate",
+      "hint": "Hip hop",
       "difficulty": "hard"
     },
     {
       "word": "Lenny Kravitz",
-      "hint": "Cool rocker vibe",
+      "hint": "Rock star",
       "difficulty": "hard"
     },
     {
       "word": "Ariana Grande",
-      "hint": "Pastel and sparkle",
+      "hint": "High notes",
       "difficulty": "easy"
     },
     {
       "word": "Marilyn Monroe",
-      "hint": "Vintage glamour",
+      "hint": "Blonde icon",
       "difficulty": "easy"
     },
     {
       "word": "Elton John",
-      "hint": "Epic farewell tour",
+      "hint": "Piano",
       "difficulty": "medium"
     },
     {
       "word": "Dolly Parton",
-      "hint": "Rags-to-riches story",
+      "hint": "Country",
       "difficulty": "medium"
     },
     {
       "word": "Eminem",
-      "hint": "Heated comeback",
+      "hint": "Fast lyrics",
       "difficulty": "medium"
     },
     {
       "word": "Jay-Z",
-      "hint": "Investor pitch night",
+      "hint": "Business mogul",
       "difficulty": "hard"
     },
     {
       "word": "Frank Sinatra",
-      "hint": "Smoky lounge night",
+      "hint": "Crooner",
       "difficulty": "hard"
     }
   ]

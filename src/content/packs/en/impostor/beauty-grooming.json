@@ -11,142 +11,142 @@
   "items": [
     {
       "word": "Mascara",
-      "hint": "Night out",
+      "hint": "Lashes",
       "difficulty": "easy"
     },
     {
       "word": "Lipstick",
-      "hint": "First date",
+      "hint": "Lips",
       "difficulty": "easy"
     },
     {
       "word": "Shampoo",
-      "hint": "Shower mishap",
+      "hint": "Shower",
       "difficulty": "easy"
     },
     {
       "word": "Deodorant",
-      "hint": "Long commute",
+      "hint": "Spray",
       "difficulty": "easy"
     },
     {
       "word": "Razor",
-      "hint": "Summer shorts",
+      "hint": "Shaving",
       "difficulty": "easy"
     },
     {
       "word": "Face mask",
-      "hint": "Girls' sleepover",
+      "hint": "Pamper night",
       "difficulty": "easy"
     },
     {
       "word": "Sunscreen",
-      "hint": "Bright day out",
+      "hint": "Sun",
       "difficulty": "easy"
     },
     {
       "word": "Hair dryer",
-      "hint": "Rushed morning",
+      "hint": "Hot air",
       "difficulty": "easy"
     },
     {
       "word": "Nail polish",
-      "hint": "Drying fingers",
+      "hint": "Nails",
       "difficulty": "easy"
     },
     {
       "word": "Hand cream",
-      "hint": "Hospital ward",
+      "hint": "Dry skin",
       "difficulty": "easy"
     },
     {
       "word": "Lip balm",
-      "hint": "Cold walk",
+      "hint": "Winter",
       "difficulty": "easy"
     },
     {
       "word": "Tweezers",
-      "hint": "Eyebrow emergency",
+      "hint": "Eyebrows",
       "difficulty": "easy"
     },
     {
       "word": "Bath bomb",
-      "hint": "Self-care Sunday",
+      "hint": "Bath",
       "difficulty": "easy"
     },
     {
       "word": "Concealer",
-      "hint": "Hangover mask",
+      "hint": "Makeup",
       "difficulty": "easy"
     },
     {
       "word": "Body spray",
-      "hint": "School dance",
+      "hint": "Scent",
       "difficulty": "easy"
     },
     {
       "word": "Hair straightener",
-      "hint": "Frizzy day",
+      "hint": "Hair styling",
       "difficulty": "easy"
     },
     {
       "word": "Cotton pads",
-      "hint": "Cosy night in",
+      "hint": "Makeup removal",
       "difficulty": "easy"
     },
     {
       "word": "Moisturiser",
-      "hint": "Long flight",
+      "hint": "Skincare routine",
       "difficulty": "easy"
     },
     {
       "word": "Beard trimmer",
-      "hint": "Stubble week",
+      "hint": "Stubble",
       "difficulty": "medium"
     },
     {
       "word": "Eyeliner",
-      "hint": "Dramatic look",
+      "hint": "Eyes",
       "difficulty": "medium"
     },
     {
       "word": "Bronzer",
-      "hint": "Photo shoot",
+      "hint": "Tan",
       "difficulty": "medium"
     },
     {
       "word": "Highlighter",
-      "hint": "Club night",
+      "hint": "Glow",
       "difficulty": "medium"
     },
     {
       "word": "Foundation",
-      "hint": "Art class",
+      "hint": "Skin tone",
       "difficulty": "medium"
     },
     {
       "word": "Eyeshadow",
-      "hint": "Glam night",
+      "hint": "Colours",
       "difficulty": "medium"
     },
     {
       "word": "Dry shampoo",
-      "hint": "Festival weekend",
+      "hint": "No shower",
       "difficulty": "medium"
     },
     {
       "word": "Hair gel",
-      "hint": "Sticky fingers",
+      "hint": "Spiky hair",
       "difficulty": "medium"
     },
     {
       "word": "Hair clippers",
-      "hint": "Lockdown trim",
+      "hint": "Buzz cut",
       "difficulty": "medium"
     },
     {
       "word": "Toner",
-      "hint": "Skincare shelf",
+      "hint": "Skincare steps",
       "difficulty": "medium"
     },
     {
@@ -156,82 +156,82 @@
     },
     {
       "word": "Hairspray",
-      "hint": "Stormy weather",
+      "hint": "Hold",
       "difficulty": "medium"
     },
     {
       "word": "Shaving foam",
-      "hint": "Practical joke",
+      "hint": "Lather",
       "difficulty": "medium"
     },
     {
       "word": "Perfume",
-      "hint": "Birthday gift",
+      "hint": "Gift",
       "difficulty": "medium"
     },
     {
       "word": "Aftershave",
-      "hint": "Dad at Christmas",
+      "hint": "Men's grooming",
       "difficulty": "medium"
     },
     {
       "word": "Hair mousse",
-      "hint": "Dinner party",
+      "hint": "Curls",
       "difficulty": "medium"
     },
     {
       "word": "Facial steamer",
-      "hint": "Snuffly cold",
+      "hint": "Steam",
       "difficulty": "medium"
     },
     {
       "word": "Hair curler",
-      "hint": "Party prep",
+      "hint": "Waves",
       "difficulty": "medium"
     },
     {
       "word": "Retinol",
-      "hint": "Night routine",
+      "hint": "Anti-ageing",
       "difficulty": "hard"
     },
     {
       "word": "Serum",
-      "hint": "Science fair",
+      "hint": "Dropper bottle",
       "difficulty": "hard"
     },
     {
       "word": "Lash curler",
-      "hint": "Pinch me",
+      "hint": "Clamp",
       "difficulty": "hard"
     },
     {
       "word": "Hair wax",
-      "hint": "Surfer look",
+      "hint": "Short hair",
       "difficulty": "hard"
     },
     {
       "word": "Clay mask",
-      "hint": "Hot tub",
+      "hint": "Pores",
       "difficulty": "hard"
     },
     {
       "word": "Cuticle oil",
-      "hint": "Weekly ritual",
+      "hint": "Manicure",
       "difficulty": "hard"
     },
     {
       "word": "Setting spray",
-      "hint": "Long shift",
+      "hint": "Long-lasting",
       "difficulty": "hard"
     },
     {
       "word": "Micellar water",
-      "hint": "Quick cleanse",
+      "hint": "Cleansing",
       "difficulty": "hard"
     },
     {
       "word": "Pumice stone",
-      "hint": "Foot care",
+      "hint": "Feet",
       "difficulty": "hard"
     }
   ]

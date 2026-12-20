@@ -11,12 +11,12 @@
   "items": [
     {
       "word": "Bloody Mary",
-      "hint": "Late night dare",
+      "hint": "Sleepover dare",
       "difficulty": "easy"
     },
     {
       "word": "Slender Man",
-      "hint": "Creepy photos",
+      "hint": "Creepy internet",
       "difficulty": "easy"
     },
     {
@@ -26,212 +26,147 @@
     },
     {
       "word": "Alligators in the Sewers",
-      "hint": "Lost pets",
+      "hint": "City myth",
       "difficulty": "easy"
     },
     {
       "word": "Killer in the Backseat",
-      "hint": "Car keys",
+      "hint": "Driving at night",
       "difficulty": "easy"
     },
     {
       "word": "Tooth Fairy",
-      "hint": "Loose molar",
+      "hint": "Kids",
       "difficulty": "easy"
     },
     {
       "word": "Pop Rocks and Soda",
-      "hint": "Sizzling tongue",
+      "hint": "Snack myth",
       "difficulty": "easy"
     },
     {
       "word": "Halloween Poison Candy",
-      "hint": "Sugar suspicion",
+      "hint": "Trick or treat",
       "difficulty": "easy"
     },
     {
       "word": "Men in Black",
-      "hint": "Night patrols",
+      "hint": "Agents",
       "difficulty": "easy"
     },
     {
       "word": "Kidney Heist",
-      "hint": "Business trip",
+      "hint": "Ice bath",
       "difficulty": "easy"
     },
     {
       "word": "Chemtrails",
-      "hint": "Lazy clouds",
+      "hint": "Sky",
       "difficulty": "easy"
     },
     {
       "word": "Illuminati",
-      "hint": "Secret dinners",
+      "hint": "Secret society",
       "difficulty": "easy"
     },
     {
       "word": "Flat Earth",
-      "hint": "Long voyages",
+      "hint": "NASA lies",
       "difficulty": "easy"
     },
     {
       "word": "Area 51",
-      "hint": "Guarded fences",
+      "hint": "Aliens",
       "difficulty": "easy"
     },
     {
       "word": "Moon Landing Hoax",
-      "hint": "Studio lights",
+      "hint": "Studio",
       "difficulty": "easy"
     },
     {
       "word": "Coca-Cola Secret",
-      "hint": "Family recipe",
+      "hint": "Recipe",
       "difficulty": "easy"
     },
     {
       "word": "Mandela Effect",
-      "hint": "Childhood cartoons",
+      "hint": "Memories",
       "difficulty": "medium"
     },
     {
       "word": "Lizard People",
-      "hint": "Scaly neighbours",
+      "hint": "Shapeshifters",
       "difficulty": "medium"
     },
     {
       "word": "Black Helicopters",
-      "hint": "Whispered warnings",
+      "hint": "Government",
       "difficulty": "medium"
     },
     {
       "word": "Jersey Devil",
-      "hint": "Family ghost story",
+      "hint": "Monster",
       "difficulty": "medium"
     },
     {
       "word": "Krampus",
-      "hint": "Naughty list",
+      "hint": "Christmas",
       "difficulty": "medium"
     },
     {
       "word": "Wendigo",
-      "hint": "Deep winter",
+      "hint": "Forest",
       "difficulty": "medium"
     },
     {
       "word": "Creepy Clown Sightings",
-      "hint": "Funfair fright",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Bat Boy",
-      "hint": "Grocery aisle",
+      "hint": "Woods at night",
       "difficulty": "medium"
     },
     {
       "word": "Cell Phone Radiation",
-      "hint": "Late night scrolling",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Beehive Hair Spiders",
-      "hint": "Retro salon",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Dead Man's Curve",
-      "hint": "Lonely highway",
+      "hint": "5G",
       "difficulty": "medium"
     },
     {
       "word": "Hellhounds",
-      "hint": "Midnight howls",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Phantom Piper",
-      "hint": "Distant tune",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Goatman",
-      "hint": "Campfire chat",
+      "hint": "Black dog",
       "difficulty": "medium"
     },
     {
       "word": "Banshee",
-      "hint": "Rattling windows",
+      "hint": "Screaming",
       "difficulty": "medium"
     },
     {
       "word": "Gremlins",
-      "hint": "Broken gadgets",
+      "hint": "Machines",
       "difficulty": "medium"
     },
     {
       "word": "Spontaneous Combustion",
-      "hint": "Hot seat",
+      "hint": "Fire",
       "difficulty": "medium"
     },
     {
       "word": "Haunted Doll",
-      "hint": "Charity shop",
+      "hint": "Toys",
       "difficulty": "medium"
     },
     {
       "word": "Alien Autopsy",
-      "hint": "Secret footage",
+      "hint": "Footage",
       "difficulty": "medium"
     },
     {
       "word": "Moon Rock Gift",
-      "hint": "Museum shop",
+      "hint": "NASA",
       "difficulty": "medium"
     },
     {
-      "word": "Agartha",
-      "hint": "Hidden kingdom",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Bloop",
-      "hint": "Deep ocean",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Bielefeld Conspiracy",
-      "hint": "Map errors",
-      "difficulty": "hard"
-    },
-    {
       "word": "Paul Is Dead",
-      "hint": "Endless rumours",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Dulce Base",
-      "hint": "Flashing lights",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Piltdown Man",
-      "hint": "Old bones",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Cottingley Fairies",
-      "hint": "Summer giggles",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Tulpa",
-      "hint": "Lonely company",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Phantom Time Hypothesis",
-      "hint": "Date confusion",
+      "hint": "Beatles",
       "difficulty": "hard"
     }
   ]

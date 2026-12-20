@@ -11,227 +11,212 @@
   "items": [
     {
       "word": "Nike",
-      "hint": "Gym socks",
+      "hint": "Trainers",
       "difficulty": "easy"
     },
     {
       "word": "Apple",
-      "hint": "Queues outside",
+      "hint": "Phones",
       "difficulty": "easy"
     },
     {
       "word": "Coca-Cola",
-      "hint": "Christmas trucks",
+      "hint": "Fizzy drink",
       "difficulty": "easy"
     },
     {
       "word": "Pepsi",
-      "hint": "Taste test",
+      "hint": "Rival brands",
       "difficulty": "easy"
     },
     {
       "word": "Lego",
-      "hint": "Barefoot pain",
+      "hint": "Toys",
       "difficulty": "easy"
     },
     {
       "word": "Ikea",
-      "hint": "Saturday shopping",
+      "hint": "Furniture",
       "difficulty": "easy"
     },
     {
       "word": "Amazon",
-      "hint": "Impulse buys",
+      "hint": "Delivery",
       "difficulty": "easy"
     },
     {
       "word": "Mercedes-Benz",
-      "hint": "Business travel",
+      "hint": "Luxury car",
       "difficulty": "easy"
     },
     {
       "word": "Tesla",
-      "hint": "Electricity bill",
+      "hint": "Electric",
       "difficulty": "easy"
     },
     {
       "word": "Puma",
-      "hint": "Morning jog",
+      "hint": "Animal logo",
       "difficulty": "easy"
     },
     {
       "word": "Nutella",
-      "hint": "Breakfast toast",
+      "hint": "Breakfast",
       "difficulty": "easy"
     },
     {
       "word": "Samsung",
-      "hint": "Phone upgrades",
+      "hint": "TVs",
       "difficulty": "easy"
     },
     {
       "word": "Sony",
-      "hint": "Teenage music",
+      "hint": "Electronics",
       "difficulty": "easy"
     },
     {
       "word": "Nokia",
-      "hint": "Indestructible phone",
+      "hint": "Old phones",
       "difficulty": "easy"
     },
     {
       "word": "Lacoste",
-      "hint": "Preppy style",
+      "hint": "Polo shirts",
       "difficulty": "medium"
     },
     {
       "word": "Red Bull",
-      "hint": "Extreme sports",
+      "hint": "Energy",
       "difficulty": "medium"
     },
     {
       "word": "Volkswagen",
-      "hint": "Family van",
+      "hint": "Family car",
       "difficulty": "medium"
     },
     {
       "word": "Ferrero Rocher",
-      "hint": "Christmas gift",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Moleskine",
-      "hint": "Writing sessions",
+      "hint": "Chocolate",
       "difficulty": "medium"
     },
     {
       "word": "Fiat",
-      "hint": "Tiny parking spot",
+      "hint": "Small cars",
       "difficulty": "medium"
     },
     {
       "word": "Peroni",
-      "hint": "Sunny terrace",
+      "hint": "Beer",
       "difficulty": "medium"
     },
     {
       "word": "Campari",
-      "hint": "Aperitivo hour",
+      "hint": "Aperitivo",
       "difficulty": "medium"
     },
     {
       "word": "Ben & Jerry's",
-      "hint": "Freezer drawer",
+      "hint": "Ice cream",
       "difficulty": "medium"
     },
     {
       "word": "Heinz",
-      "hint": "Breakfast tray",
+      "hint": "Sauces",
       "difficulty": "medium"
     },
     {
       "word": "Oreo",
-      "hint": "Milk glass",
+      "hint": "Biscuits",
       "difficulty": "medium"
     },
     {
       "word": "Kinder",
-      "hint": "Kids' pocket money",
+      "hint": "Kids",
       "difficulty": "medium"
     },
     {
       "word": "Haribo",
-      "hint": "Cinema snacks",
+      "hint": "Sweets",
       "difficulty": "medium"
     },
     {
       "word": "BMW",
-      "hint": "Midlife crisis",
+      "hint": "German cars",
       "difficulty": "medium"
     },
     {
       "word": "Adidas",
-      "hint": "Gym class",
+      "hint": "Sportswear",
       "difficulty": "hard"
     },
     {
       "word": "Shell",
-      "hint": "Road trip stop",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Alessi",
-      "hint": "Modern art",
+      "hint": "Petrol",
       "difficulty": "hard"
     },
     {
       "word": "Barilla",
-      "hint": "Sunday lunch",
+      "hint": "Pasta",
       "difficulty": "hard"
     },
     {
       "word": "Vespa",
-      "hint": "Summer breeze",
+      "hint": "Italian icon",
       "difficulty": "hard"
     },
     {
       "word": "Bialetti",
-      "hint": "Morning coffee",
+      "hint": "Coffee",
       "difficulty": "hard"
     },
     {
       "word": "Benetton",
-      "hint": "Nineties shopping",
+      "hint": "Colours",
       "difficulty": "hard"
     },
     {
       "word": "Nintendo",
-      "hint": "Rainy holidays",
+      "hint": "Games consoles",
       "difficulty": "easy"
     },
     {
       "word": "Gillette",
-      "hint": "Bathroom shelf",
+      "hint": "Razors",
       "difficulty": "easy"
     },
     {
       "word": "Kit Kat",
-      "hint": "Office break",
+      "hint": "Snack break",
       "difficulty": "easy"
     },
     {
       "word": "Dove",
-      "hint": "Shower time",
+      "hint": "Soap",
       "difficulty": "easy"
     },
     {
       "word": "Gatorade",
-      "hint": "Halftime break",
+      "hint": "Sports drink",
       "difficulty": "medium"
     },
     {
       "word": "Kellogg's",
-      "hint": "Sunday cereal",
+      "hint": "Cereal",
       "difficulty": "medium"
     },
     {
       "word": "Smirnoff",
-      "hint": "Night out",
+      "hint": "Spirits",
       "difficulty": "medium"
     },
     {
       "word": "Häagen-Dazs",
-      "hint": "Date night",
+      "hint": "Tub",
       "difficulty": "medium"
     },
     {
-      "word": "Olivetti",
-      "hint": "Quiet typing",
-      "difficulty": "hard"
-    },
-    {
       "word": "Lavazza",
-      "hint": "Morning ritual",
+      "hint": "Espresso",
       "difficulty": "hard"
     }
   ]

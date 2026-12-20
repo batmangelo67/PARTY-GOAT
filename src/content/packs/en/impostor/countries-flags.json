@@ -11,228 +11,208 @@
   "items": [
     {
       "word": "China",
-      "hint": "Takeout night",
+      "hint": "Chopsticks",
       "difficulty": "easy"
     },
     {
       "word": "India",
-      "hint": "Long train trip",
+      "hint": "Spices",
       "difficulty": "easy"
     },
     {
       "word": "United Kingdom",
-      "hint": "Rainy bank holiday",
+      "hint": "Rain",
       "difficulty": "easy"
     },
     {
       "word": "South Africa",
-      "hint": "Sunshine holiday",
+      "hint": "Safari",
       "difficulty": "easy"
     },
     {
       "word": "Norway",
-      "hint": "Frozen fingers",
+      "hint": "Northern lights",
       "difficulty": "easy"
     },
     {
       "word": "Thailand",
-      "hint": "Gap year",
+      "hint": "Beaches",
       "difficulty": "medium"
     },
     {
       "word": "Peru",
-      "hint": "Ancient trail",
+      "hint": "Andes",
       "difficulty": "medium"
     },
     {
       "word": "Kenya",
-      "hint": "Marathon training",
+      "hint": "Runners",
       "difficulty": "medium"
     },
     {
       "word": "Iceland",
-      "hint": "Puffy jacket",
+      "hint": "Volcanoes",
       "difficulty": "easy"
     },
     {
       "word": "New Zealand",
-      "hint": "Long flight",
+      "hint": "Sheep",
       "difficulty": "medium"
     },
     {
       "word": "Indonesia",
-      "hint": "Island hopping",
+      "hint": "Islands",
       "difficulty": "medium"
     },
     {
       "word": "Cuba",
-      "hint": "Tropical hangover",
+      "hint": "Caribbean",
       "difficulty": "medium"
     },
     {
       "word": "Austria",
-      "hint": "Snowy resort",
+      "hint": "Alps",
       "difficulty": "easy"
     },
     {
-      "word": "Bhutan",
-      "hint": "Hidden valley",
-      "difficulty": "hard"
-    },
-    {
       "word": "Kazakhstan",
-      "hint": "Space launch",
+      "hint": "Steppe",
       "difficulty": "hard"
     },
     {
       "word": "Madagascar",
-      "hint": "Island escape",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Uzbekistan",
-      "hint": "Camel caravan",
+      "hint": "Indian Ocean",
       "difficulty": "hard"
     },
     {
       "word": "Mongolia",
-      "hint": "Wide open space",
+      "hint": "Nomads",
       "difficulty": "hard"
     },
     {
       "word": "Nepal",
-      "hint": "Thin air",
+      "hint": "Himalayas",
       "difficulty": "hard"
     },
     {
       "word": "Ethiopia",
-      "hint": "Ancient history",
+      "hint": "Coffee",
       "difficulty": "hard"
     },
     {
       "word": "Liechtenstein",
-      "hint": "Pocket size",
+      "hint": "Tiny",
       "difficulty": "hard"
     },
     {
       "word": "Jamaica",
-      "hint": "Relaxed vibes",
+      "hint": "Sprinters",
       "difficulty": "easy"
     },
     {
       "word": "Vietnam",
-      "hint": "Backpacker trail",
+      "hint": "Street food",
       "difficulty": "easy"
     },
     {
       "word": "Philippines",
-      "hint": "Typhoon season",
+      "hint": "Typhoons",
       "difficulty": "easy"
     },
     {
       "word": "United States",
-      "hint": "Cross-country drive",
+      "hint": "Huge",
       "difficulty": "easy"
     },
     {
       "word": "Malta",
-      "hint": "Sunburnt island",
+      "hint": "Mediterranean",
       "difficulty": "easy"
     },
     {
       "word": "Bahamas",
-      "hint": "Winter escape",
+      "hint": "Cruise",
       "difficulty": "easy"
     },
     {
       "word": "Cyprus",
-      "hint": "Sunny resort",
+      "hint": "Sunny island",
       "difficulty": "easy"
     },
     {
       "word": "Panama",
-      "hint": "Ship crossing",
+      "hint": "Canal",
       "difficulty": "easy"
     },
     {
       "word": "Pakistan",
-      "hint": "Painted lorries",
+      "hint": "Cricket",
       "difficulty": "easy"
     },
     {
       "word": "Malaysia",
-      "hint": "Batik shirts",
+      "hint": "Southeast Asia",
       "difficulty": "medium"
     },
     {
       "word": "Ghana",
-      "hint": "Fair trade",
+      "hint": "West Africa",
       "difficulty": "medium"
     },
     {
       "word": "Kuwait",
-      "hint": "Desert heat",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Zambia",
-      "hint": "Long drive",
+      "hint": "Oil",
       "difficulty": "medium"
     },
     {
       "word": "Namibia",
-      "hint": "Ghost towns",
+      "hint": "Desert",
       "difficulty": "medium"
     },
     {
       "word": "Tanzania",
-      "hint": "Wild migration",
+      "hint": "East Africa",
       "difficulty": "medium"
     },
     {
       "word": "Cambodia",
-      "hint": "Tuk-tuk ride",
+      "hint": "Temples",
       "difficulty": "medium"
     },
     {
       "word": "Myanmar",
-      "hint": "Old kingdom",
+      "hint": "Buddhism",
       "difficulty": "medium"
     },
     {
       "word": "Algeria",
-      "hint": "Desert sunset",
+      "hint": "Sahara",
       "difficulty": "medium"
     },
     {
       "word": "Uganda",
-      "hint": "Green hills",
+      "hint": "Gorillas",
       "difficulty": "medium"
     },
     {
       "word": "Bolivia",
-      "hint": "Mountain train",
+      "hint": "Altitude",
       "difficulty": "medium"
     },
     {
       "word": "Paraguay",
-      "hint": "Hidden heart",
+      "hint": "Landlocked",
       "difficulty": "medium"
     },
     {
       "word": "Lebanon",
-      "hint": "Party capital",
+      "hint": "Middle East",
       "difficulty": "medium"
     },
     {
       "word": "Oman",
-      "hint": "Gentle pace",
+      "hint": "Arabian",
       "difficulty": "medium"
-    },
-    {
-      "word": "Suriname",
-      "hint": "Far-off corner",
-      "difficulty": "hard"
     }
   ]
 }
