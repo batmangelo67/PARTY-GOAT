@@ -1,7 +1,7 @@
 import { useSettingsStore } from "../app/settings-store";
 import { logError } from "./logger";
 
-type Cue = "reveal" | "tap" | "tick" | "end" | "tie" | "win" | "boom";
+type Cue = "reveal" | "tap" | "tick" | "end" | "tie" | "win" | "boom" | "bleat";
 
 interface Note {
   frequency: number;
@@ -29,6 +29,13 @@ const CUES: Record<Cue, Note[]> = {
     { frequency: 523, start: 0, duration: 0.12 },
     { frequency: 659, start: 0.12, duration: 0.12 },
     { frequency: 784, start: 0.24, duration: 0.3 },
+  ],
+  // A wobbly "meh-eh-eh" for the 3D mascot: quick alternating pitches fake a goat's vibrato.
+  bleat: [
+    { frequency: 520, start: 0, duration: 0.09, type: "sawtooth", gain: 0.1 },
+    { frequency: 470, start: 0.08, duration: 0.08, type: "sawtooth", gain: 0.1 },
+    { frequency: 530, start: 0.15, duration: 0.08, type: "sawtooth", gain: 0.1 },
+    { frequency: 450, start: 0.22, duration: 0.16, type: "sawtooth", gain: 0.09 },
   ],
   boom: [
     { frequency: 900, start: 0, duration: 1.4, noise: true, gain: 0.9 },

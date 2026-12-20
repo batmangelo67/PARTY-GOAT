@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { pick, pickMany, randomId, randomInt, shuffle } from "./random";
+import { pick, pickMany, randomFloat, randomId, randomInt, shuffle } from "./random";
 
 describe("random", () => {
   it("randomInt stays in range", () => {
@@ -30,6 +30,15 @@ describe("random", () => {
 
   it("pick fails loudly on an empty list", () => {
     expect(() => pick([])).toThrow(RangeError);
+  });
+
+  it("randomFloat stays in range and refuses empty ranges", () => {
+    for (let i = 0; i < 500; i++) {
+      const value = randomFloat(-2, 3);
+      expect(value).toBeGreaterThanOrEqual(-2);
+      expect(value).toBeLessThan(3);
+    }
+    expect(() => randomFloat(1, 1)).toThrow(RangeError);
   });
 
   it("randomId is 16 hex chars", () => {

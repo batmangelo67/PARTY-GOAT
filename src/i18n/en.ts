@@ -446,6 +446,9 @@ export const en = {
   "game.resume": "Keep playing",
   "game.toSetup": "Change setup",
 
+  "setup.fix.players": "Add players",
+  "setup.fix.packs": "Choose packs",
+  "home.goatHint": "Tap the goat",
   "setup.done": "Done",
   "setup.more": "More options",
   "setup.fewer": "Fewer options",

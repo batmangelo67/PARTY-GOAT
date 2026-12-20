@@ -20,7 +20,8 @@ Ask before adding any dependency.
 ```
 src/app/       routes, home grid, settings, constants
 src/engine/    players, PassPhone, Timer, Voting, random, no-repeat history
-src/games/<id>/  one folder per game (Setup + Play + pure logic + tests)
+src/games/<id>/  one folder per game (Setup + Play + pure logic + tests, optional 3D hero art)
+src/art/       2D mascot and glyph helpers, plus three.js stage and 3D scenes (see docs/DESIGN.md)
 src/content/   schema.ts, loader.ts, packs/{en,it}/*.json
 src/i18n/      en.ts, it.ts, useT
 src/storage/   idb wrappers

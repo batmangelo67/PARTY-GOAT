@@ -11,6 +11,7 @@ export const bombGame: GameDefinition = {
   descriptionKey: "bomb.description",
   accent: BOMB_ACCENT,
   Glyph: BombGlyph,
+  loadArt: () => import("./bomb-art").then((module) => module.buildBombHeroArt),
   acceptsKinds: BOMB_KINDS,
   packs: packAccess(useBombConfig),
   SetupScreen: lazy(() => import("./setup-screen").then((module) => ({ default: module.BombSetupScreen }))),

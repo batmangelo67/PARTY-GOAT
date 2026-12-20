@@ -41,3 +41,11 @@ export function randomId(): string {
   crypto.getRandomValues(bytes);
   return Array.from(bytes, (b) => b.toString(16).padStart(2, "0")).join("");
 }
+
+// Uniform float in [min, max), for visual jitter in the 3D art.
+export function randomFloat(min: number, max: number): number {
+  if (!(max > min)) throw new RangeError(`randomFloat needs max > min, got ${min}..${max}`);
+  const buffer = new Uint32Array(1);
+  crypto.getRandomValues(buffer);
+  return min + (buffer[0]! / UINT32_RANGE) * (max - min);
+}

@@ -11,6 +11,7 @@ export const whosTheLiarGame: GameDefinition = {
   descriptionKey: "liar.description",
   accent: LIAR_ACCENT,
   Glyph: WhosTheLiarGlyph,
+  loadArt: () => import("./liar-art").then((module) => module.buildLiarArt),
   acceptsKinds: LIAR_KINDS,
   packs: packAccess(useLiarConfig),
   SetupScreen: lazy(() => import("./setup-screen").then((module) => ({ default: module.LiarSetupScreen }))),

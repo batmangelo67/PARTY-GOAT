@@ -243,3 +243,28 @@ html[data-motion="off"] *::after {
   animation: none !important;
   transition: none !important;
 }
+
+@layer utilities {
+  .nudge {
+    animation: nudge 450ms ease-in-out;
+  }
+}
+
+@keyframes nudge {
+  0%,
+  100% {
+    transform: none;
+  }
+  25% {
+    transform: translateX(-6px);
+  }
+  75% {
+    transform: translateX(6px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nudge {
+    animation: none;
+  }
+}

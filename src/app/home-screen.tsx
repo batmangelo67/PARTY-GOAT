@@ -3,6 +3,11 @@ import { Link } from "react-router";
 import { GameBadge } from "../art/game-badge";
 import { hexToChannels } from "../art/game-theme";
 import { Goat } from "../art/goat";
+import type { GoatParams } from "../art/goat-scene";
+import { ThreeStage, type ArtLoader } from "../art/three-stage";
+import { playCue, unlockAudio } from "../engine/sound";
+import { useSettingsStore } from "./settings-store";
+import { THEMES } from "./themes";
 import { usePlayersStore } from "../engine/players-store";
 import { Screen, Section } from "../engine/ui";
 import { GAMES } from "../games/registry";
@@ -10,6 +15,33 @@ import type { GameDefinition } from "../games/types";
 import { useT } from "../i18n/use-t";
 import { APP_NAME } from "./constants";
 import { PlayAgainCard } from "./play-again-card";
+
+const loadGoat: ArtLoader<GoatParams> = () => import("../art/goat-scene").then((module) => module.buildGoatArt);
+
+function bleat() {
+  unlockAudio();
+  playCue("bleat");
+}
+
+// The mascot in 3D, wearing the theme colour; the flat goat stands in while it loads or without WebGL.
+function GoatHero() {
+  const t = useT();
+  const theme = useSettingsStore((state) => state.theme);
+  const params = { hatColor: `rgb(${THEMES[theme].accent.split(" ").join(", ")})` };
+  return (
+    <div className="relative -mx-4">
+      <ThreeStage
+        load={loadGoat}
+        params={params}
+        onTap={bleat}
+        cameraZ={6.2}
+        className="h-[28dvh] min-h-48 w-full cursor-pointer"
+        fallback={<Goat mood="happy" size={120} className="float text-accent" title={APP_NAME} />}
+      />
+      <span className="pointer-events-none absolute bottom-1 right-5 text-xs font-semibold text-muted/70">{t("home.goatHint")}</span>
+    </div>
+  );
+}
 
 function GameTile({ game, index }: { game: GameDefinition; index: number }) {
   const t = useT();
@@ -38,12 +70,12 @@ export function HomeScreen() {
   const playerCount = usePlayersStore((state) => state.players.length);
   return (
     <Screen>
-      <header className="flex items-center justify-between gap-2 pt-4">
-        <div className="min-w-0">
+      <header>
+        <GoatHero />
+        <div className="text-center">
           <h1 className="text-[2.75rem] font-black leading-[0.9] tracking-tighter text-accent">{APP_NAME}</h1>
           <p className="mt-2 text-base font-semibold text-muted">{t("home.tagline")}</p>
         </div>
-        <Goat mood="happy" size={92} className="float shrink-0 text-accent" title={APP_NAME} />
       </header>
       <div className="mt-5">
         <PlayAgainCard />
