@@ -1,4 +1,5 @@
 import { MAX_SELECTED_PACKS } from "../app/constants";
+import { groupPacks, type PackHeading } from "../content/pack-groups";
 import { isSelectionFull } from "../content/pack-selection";
 import type { Pack } from "../content/schema";
 import { spiceKey } from "../i18n/labels";
@@ -7,7 +8,6 @@ import { Button, Notice, Toggle } from "./ui";
 
 export interface PackSheetFilters {
   allLanguages: boolean;
-  showSpicy: boolean;
 }
 
 interface PackSheetProps {
@@ -54,6 +54,16 @@ function PackRow({ pack, checked, blocked, onToggle }: { pack: Pack; checked: bo
   );
 }
 
+function HeadingLabel({ heading }: { heading: PackHeading }) {
+  const t = useT();
+  return (
+    <h3 className="mt-3 text-sm font-bold uppercase tracking-widest text-muted">
+      {t(`group.${heading.group}`)}
+      {heading.section && ` · ${t(`section.${heading.section}`)}`}
+    </h3>
+  );
+}
+
 function SheetHeader({ count, full, onClear }: { count: number; full: boolean; onClear: () => void }) {
   const t = useT();
   return (
@@ -84,14 +94,19 @@ export function PackSheet(props: PackSheetProps) {
       <div className="px-safe flex-1 overflow-y-auto overscroll-contain pb-6 pt-1">
         <div className="flex flex-col gap-2">
           {packs.length === 0 && <Notice>{t("picker.empty")}</Notice>}
-          {packs.map((pack) => (
-            <PackRow
-              key={pack.id}
-              pack={pack}
-              checked={selected.has(pack.id)}
-              blocked={full && !selected.has(pack.id)}
-              onToggle={() => props.onToggle(pack.id)}
-            />
+          {groupPacks(packs).map((heading) => (
+            <div key={`${heading.group}/${heading.section ?? ""}`} className="flex flex-col gap-2">
+              <HeadingLabel heading={heading} />
+              {heading.packs.map((pack) => (
+                <PackRow
+                  key={pack.id}
+                  pack={pack}
+                  checked={selected.has(pack.id)}
+                  blocked={full && !selected.has(pack.id)}
+                  onToggle={() => props.onToggle(pack.id)}
+                />
+              ))}
+            </div>
           ))}
           <button
             type="button"
@@ -101,16 +116,11 @@ export function PackSheet(props: PackSheetProps) {
             {t("picker.newPack")}
           </button>
         </div>
-        <div className="mt-6 flex flex-col gap-2">
+        <div className="mt-6">
           <Toggle
             label={t("picker.allLanguages")}
             checked={filters.allLanguages}
-            onChange={(allLanguages) => props.onFiltersChange({ ...filters, allLanguages })}
-          />
-          <Toggle
-            label={t("picker.showSpicy")}
-            checked={filters.showSpicy}
-            onChange={(showSpicy) => props.onFiltersChange({ ...filters, showSpicy })}
+            onChange={(allLanguages) => props.onFiltersChange({ allLanguages })}
           />
         </div>
       </div>

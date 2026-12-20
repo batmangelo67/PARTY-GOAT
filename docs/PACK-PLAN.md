@@ -1,6 +1,6 @@
 # PARTY GOAT: Pack quality and quantity plan
 
-Status: **proposal, waiting for approval**. Written 2026-12-20. `docs/TAXONOMY.md` stays the source of truth for what packs should exist; this file is the order of work.
+Status: **Stage A done, Stage B in progress**. Written 2026-12-20. `docs/TAXONOMY.md` stays the source of truth for what packs should exist; this file is the order of work.
 
 ## Where we are
 

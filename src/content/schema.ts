@@ -12,6 +12,31 @@ export const ITEM_LIMITS = {
 } as const;
 
 export const PROMPT_TYPES = ["truth", "dare"] as const;
+export const DIFFICULTIES = ["easy", "medium", "hard"] as const;
+export type Difficulty = (typeof DIFFICULTIES)[number];
+
+// Picker folders, in the order they are shown.
+export const PACK_GROUPS = [
+  "general",
+  "food",
+  "entertainment",
+  "gaming",
+  "sports",
+  "geography",
+  "lifestyle",
+  "tech",
+  "society",
+  "family",
+  "word-rules",
+  "other",
+  "adults",
+] as const;
+export type PackGroup = (typeof PACK_GROUPS)[number];
+
+export const PACK_SECTIONS = ["football", "basketball"] as const;
+export type PackSection = (typeof PACK_SECTIONS)[number];
+
+export const MAX_EXAMPLES = 6;
 
 export const PACK_SOURCES = ["builtin", "custom"] as const;
 export type PackSource = (typeof PACK_SOURCES)[number];
@@ -22,12 +47,15 @@ const packBaseShape = {
   language: z.enum(LANGUAGES),
   spice: z.number().int().min(0).max(MAX_SPICE),
   games: z.array(z.string().min(1)).min(1),
+  group: z.enum(PACK_GROUPS).optional(),
+  section: z.enum(PACK_SECTIONS).optional(),
   source: z.enum(PACK_SOURCES).optional(),
 };
 
 export const wordItemSchema = z.strictObject({
   word: z.string().trim().min(1).max(ITEM_LIMITS.word),
   hint: z.string().trim().min(1).max(ITEM_LIMITS.hint).optional(),
+  difficulty: z.enum(DIFFICULTIES).optional(),
 });
 
 export const questionPairItemSchema = z.strictObject({
@@ -38,6 +66,7 @@ export const questionPairItemSchema = z.strictObject({
 export const promptItemSchema = z.strictObject({
   text: z.string().trim().min(ITEM_LIMITS.minPrompt).max(ITEM_LIMITS.prompt),
   type: z.enum(PROMPT_TYPES).optional(),
+  examples: z.array(z.string().trim().min(1).max(ITEM_LIMITS.word)).min(1).max(MAX_EXAMPLES).optional(),
 });
 
 const wordsPackSchema = z.strictObject({

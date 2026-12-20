@@ -3,23 +3,25 @@
 Read this when creating or editing packs, the schema, or the loader.
 
 ## Pack shape
-Discriminated union on `kind`. One JSON file per pack in `src/content/packs/{en,it}/`.
+Discriminated union on `kind`. One JSON file per pack in `src/content/packs/<lang>/<game>/<slug>.json`.
 
 ```json
 {
-  "id": "en-food",
+  "id": "en-impostor-food",
   "title": "Food",
   "language": "en",
   "spice": 0,
   "kind": "words",
   "games": ["impostor"],
-  "items": [{ "word": "Pizza", "hint": "Italian" }]
+  "group": "food",
+  "items": [{ "word": "Pizza", "hint": "Friday night", "difficulty": "easy" }]
 }
 ```
 
-- `id`: `<lang>-<slug>`, unique, kebab-case. File name = `<slug>.json`.
+- `id`: `<lang>-<game>-<slug>`, unique, kebab-case. File = `<lang>/<game>/<slug>.json`. A builtin pack serves exactly one game (`games` has one id).
+- `group`: picker folder (`PACK_GROUPS` in `schema.ts`, e.g. `general`, `food`, `sports`, `adults`). Required for builtin packs. Optional `section` (`football`, `basketball`) adds a sub-heading.
 - `language`: `"en" | "it"`.
-- `spice`: 0 clean, 1 mild/cheeky, 2 spicy, 3 very spicy. Default UI filter shows 0-1.
+- `spice`: 0 clean, 1 mild/cheeky, 2 spicy, 3 very spicy. No filter hides spicy packs; they sit in the `adults` folder, last in the picker, and are never picked by default.
 - `games`: ids of games that can use the pack.
 - `source`: `"builtin"` (set by loader) or `"custom"` (user-made, stored in IndexedDB).
 - Item IDs are derived (pack id + index/hash), never hand-written, and must stay stable.
@@ -28,9 +30,9 @@ Discriminated union on `kind`. One JSON file per pack in `src/content/packs/{en,
 
 | kind | item shape | used by |
 |---|---|---|
-| `words` | `{ word, hint? }` | Impostor, Who's got the bomb, Mind match |
+| `words` | `{ word, hint?, difficulty? }` | Impostor |
 | `question-pairs` | `{ question, liarQuestion }` | Who's the Liar |
-| `prompts` | `{ text, type?: "truth" \| "dare" }` | Never have I ever, Truth or dare, Most likely to, 10/10 but... |
+| `prompts` | `{ text, type?: "truth" \| "dare", examples?: string[] }` | Who's got the bomb, Never have I ever, Truth or dare, Most likely to, 10/10 but... |
 | `cards` (later) | `{ word, banned: string[] }` | Forbidden words |
 | `numeric` (later) | `{ question, answer, unit, decoyQuestion?, decoyAnswer? }` | Circa, Circa Impostor |
 
@@ -40,8 +42,9 @@ Adding a kind = new zod schema in the union + loader support + tests. Don't chan
 
 **words**
 - The pack title is the category. Every item fits it clearly.
-- `hint`: 1-3 words, related to the word but never containing it or a direct synonym. A good hint narrows it down without giving it away (Pizza -> "Italian", Messi -> "Argentina").
-- 40+ items per pack, no duplicates, mix of easy and medium.
+- `hint`: 1-3 words, one step removed. Follow the "Impostor hint rules" in `docs/TAXONOMY.md`: never the category, a synonym, part of the name or the single most obvious attribute (Pizza -> "Friday night", not "Italian"; Lion -> "Sunset", not "Mane").
+- `difficulty`: `easy | medium | hard`, about 40/40/20 per pack.
+- 40+ items per pack, no duplicates.
 
 **question-pairs**
 - Both questions must be answerable with similar-looking answers (same answer type: number, name, short phrase).
@@ -53,6 +56,7 @@ Adding a kind = new zod schema in the union + loader support + tests. Don't chan
 - Answers must be factually correct and verifiable. Include the unit. Prefer stable facts over ones that change yearly. Flag any doubtful answer instead of guessing.
 
 **prompts**
+- Bomb: each item is one category (`text`, e.g. "Things in a kitchen") with 3-6 `examples`. The pack is a folder of 60-100 categories.
 - `text` is the full card as it is read aloud (for Never have I ever, include the "Never have I ever" / "Non ho mai" opening).
 - 3-200 characters. `type` is only for Truth or dare (`truth` or `dare`); leave it out otherwise.
 - 40+ items per pack. Put the cheekier cards in a separate pack with a higher `spice`.

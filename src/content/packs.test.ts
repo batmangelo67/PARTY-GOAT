@@ -6,7 +6,8 @@ import { importBuiltinPacks, loadBuiltinPacks, parsePackFile } from "./loader";
 const MIN_WORD_PACKS_PER_LANGUAGE = 8;
 const MIN_PAIR_PACKS_PER_LANGUAGE = 3;
 const MIN_PROMPT_PACKS_PER_LANGUAGE = 3;
-const MIN_BOMB_PACKS_PER_LANGUAGE = 6;
+const MIN_BOMB_PACKS_PER_LANGUAGE = 1;
+const MIN_BOMB_EXAMPLES = 3;
 const MAX_HINT_WORDS = 3;
 
 const { entries } = await importBuiltinPacks();
@@ -25,9 +26,20 @@ describe("builtin packs", () => {
     expect(errors).toEqual([]);
   });
 
-  it.each(entries)("%s id matches its folder and file name", (path, raw) => {
-    const [, language, slug] = path.match(/packs\/(\w+)\/([\w-]+)\.json$/) ?? [];
-    expect(raw).toMatchObject({ id: `${language}-${slug}`, language });
+  it.each(entries)("%s id, language and game match its folders", (path, raw) => {
+    const [, language, game, slug] = path.match(/packs\/(\w+)\/([\w-]+)\/([\w-]+)\.json$/) ?? [];
+    expect(raw).toMatchObject({ id: `${language}-${game}-${slug}`, language, games: [game] });
+  });
+
+  it("each sit in a picker folder", () => {
+    for (const pack of packs) expect(pack.group, pack.id).toBeDefined();
+  });
+
+  it("give every bomb prompt a few example answers", () => {
+    for (const pack of packs) {
+      if (!pack.games.includes("bomb") || pack.kind !== "prompts") continue;
+      for (const item of pack.items) expect(item.examples?.length ?? 0, `${pack.id}: ${item.text}`).toBeGreaterThanOrEqual(MIN_BOMB_EXAMPLES);
+    }
   });
 
   it("have unique ids", () => {

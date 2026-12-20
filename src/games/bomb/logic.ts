@@ -64,15 +64,20 @@ export function undoPass(state: HolderState): HolderState {
 }
 
 export interface Category {
-  packId: string;
+  id: string;
   title: string;
-  example: string;
+  example?: string;
 }
 
-export function pickCategory(packs: readonly PackOf<"words">[], currentPackId?: string): Category {
-  const others = packs.filter((pack) => pack.id !== currentPackId);
-  const pack = pick(others.length > 0 ? others : packs);
-  return { packId: pack.id, title: pack.title, example: pick(pack.items).word };
+// Picks a prompt not used yet this game; once every prompt has been seen, any but the current one will do.
+export function pickCategory(packs: readonly PackOf<"prompts">[], usedIds: readonly string[] = []): Category {
+  const pool = packs.flatMap((pack) => pack.items);
+  const used = new Set(usedIds);
+  const fresh = pool.filter((item) => !used.has(item.id));
+  const lastId = usedIds[usedIds.length - 1];
+  const notLast = pool.filter((item) => item.id !== lastId);
+  const item = pick(fresh.length > 0 ? fresh : notLast.length > 0 ? notLast : pool);
+  return { id: item.id, title: item.text, example: item.examples ? pick(item.examples) : undefined };
 }
 
 export function explosionRanking<T extends { id: string }>(players: readonly T[], explosions: Readonly<Record<string, number>>) {

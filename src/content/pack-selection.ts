@@ -16,15 +16,17 @@ export function addPackEvictingOldest(selected: readonly string[], id: string, m
   return [...selected, id].slice(-max);
 }
 
-/** First visit picks the first packs on offer; later visits drop hidden packs and trim to the cap. */
+/** First visit picks the default packs; later visits drop hidden packs and trim to the cap. If every chosen pack is gone (renamed or deleted), start again from the defaults. */
 export function normalizeSelection(
   selected: readonly string[] | null,
   visibleIds: readonly string[],
+  defaultIds: readonly string[] = visibleIds,
   max = MAX_SELECTED_PACKS,
 ): string[] {
-  if (selected === null) return visibleIds.slice(0, max);
+  if (selected === null) return defaultIds.slice(0, max);
   const visible = new Set(visibleIds);
-  return selected.filter((id) => visible.has(id)).slice(0, max);
+  const kept = selected.filter((id) => visible.has(id)).slice(0, max);
+  return kept.length === 0 && selected.length > 0 ? defaultIds.slice(0, max) : kept;
 }
 
 export function sameSelection(a: readonly string[] | null, b: readonly string[]): boolean {

@@ -27,12 +27,17 @@ describe("pack selection", () => {
   it("defaults to the first five packs on offer", () => {
     expect(normalizeSelection(null, ids(9))).toEqual(ids(5));
     expect(normalizeSelection(null, ["a", "b"])).toEqual(["a", "b"]);
+    expect(normalizeSelection(null, ["spicy", "a"], ["a"])).toEqual(["a"]);
   });
 
   it("drops hidden packs and trims old oversized selections", () => {
     expect(normalizeSelection(["a", "gone", "b"], ["a", "b"])).toEqual(["a", "b"]);
     expect(normalizeSelection(ids(8), ids(8))).toEqual(ids(5));
     expect(normalizeSelection([], ids(3))).toEqual([]);
+  });
+
+  it("falls back to the defaults when every chosen pack is gone", () => {
+    expect(normalizeSelection(["old-a", "old-b"], ["a", "b", "c"], ["b", "c"])).toEqual(["b", "c"]);
   });
 
   it("compares selections in order", () => {

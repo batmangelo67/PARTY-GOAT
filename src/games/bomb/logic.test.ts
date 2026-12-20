@@ -70,12 +70,31 @@ describe("bomb holder", () => {
 });
 
 describe("bomb categories and ranking", () => {
-  const pack = (id: string) =>
-    withItemIds({ id, title: id, language: "en", spice: 0, kind: "words", games: ["bomb"], items: [{ word: `${id} word` }] }, "builtin") as PackOf<"words">;
+  const pack = withItemIds(
+    {
+      id: "en-bomb-test",
+      title: "Test",
+      language: "en",
+      spice: 0,
+      kind: "prompts",
+      games: ["bomb"],
+      items: [{ text: "Animals", examples: ["Dog"] }, { text: "Fruits" }, { text: "Colours" }],
+    },
+    "builtin",
+  ) as PackOf<"prompts">;
+  const [animals, fruits, colours] = pack.items.map((item) => item.id);
 
-  it("picks a different category when it can", () => {
-    for (let i = 0; i < 50; i++) expect(pickCategory([pack("a"), pack("b")], "a").packId).toBe("b");
-    expect(pickCategory([pack("a")], "a")).toEqual({ packId: "a", title: "a", example: "a word" });
+  it("uses each prompt once before repeating", () => {
+    for (let i = 0; i < 50; i++) expect(pickCategory([pack], [animals!, fruits!]).title).toBe("Colours");
+    expect(pickCategory([pack], [fruits!, colours!])).toEqual({ id: animals, title: "Animals", example: "Dog" });
+  });
+
+  it("avoids the current prompt once all are used", () => {
+    for (let i = 0; i < 50; i++) expect(pickCategory([pack], [animals!, fruits!, colours!]).id).not.toBe(colours);
+  });
+
+  it("has no example when the prompt gives none", () => {
+    expect(pickCategory([pack], [animals!, colours!]).example).toBeUndefined();
   });
 
   it("ranks fewest explosions first", () => {

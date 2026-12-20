@@ -3,6 +3,7 @@ import { useLocation, useNavigate } from "react-router";
 import { DEFAULT_MAX_SPICE, MAX_SELECTED_PACKS } from "../app/constants";
 import { useSettingsStore } from "../app/settings-store";
 import { useContentStore } from "../content/content-store";
+import { orderedPacks } from "../content/pack-groups";
 import { addPackEvictingOldest, normalizeSelection, sameSelection, togglePack } from "../content/pack-selection";
 import type { Pack, PackKind } from "../content/schema";
 import type { Language } from "../i18n/languages";
@@ -22,19 +23,17 @@ function packsForGame(packs: readonly Pack[], gameId: string, kinds: readonly Pa
 }
 
 function filterPacks(packs: readonly Pack[], language: Language, filters: PackSheetFilters): Pack[] {
-  return packs.filter(
-    (pack) =>
-      (filters.allLanguages || pack.language === language) && (filters.showSpicy || pack.spice <= DEFAULT_MAX_SPICE),
-  );
+  return orderedPacks(packs.filter((pack) => filters.allLanguages || pack.language === language));
 }
 
-// Open the filters wide enough to keep every pack already chosen visible.
+// Open the language filter wide enough to keep every pack already chosen visible.
 function filtersFor(packs: readonly Pack[], language: Language, ids: readonly string[] | null): PackSheetFilters {
-  const chosen = packs.filter((pack) => ids?.includes(pack.id));
-  return {
-    allLanguages: chosen.some((pack) => pack.language !== language),
-    showSpicy: chosen.some((pack) => pack.spice > DEFAULT_MAX_SPICE),
-  };
+  return { allLanguages: packs.some((pack) => ids?.includes(pack.id) && pack.language !== language) };
+}
+
+// A first visit starts with the mild packs in the picker's order.
+function defaultPackIds(visible: readonly Pack[]): string[] {
+  return visible.filter((pack) => pack.spice <= DEFAULT_MAX_SPICE).map((pack) => pack.id);
 }
 
 function PackSummary({ chosen, onOpen }: { chosen: readonly Pack[]; onOpen: () => void }) {
@@ -76,10 +75,7 @@ export function ContentPicker({ gameId, kinds, selectedIds, onChange }: ContentP
     if (!createdPackId) return;
     const created = gamePacks.find((p) => p.id === createdPackId);
     if (created) {
-      setFilters((current) => ({
-        allLanguages: current.allLanguages || created.language !== language,
-        showSpicy: current.showSpicy || created.spice > DEFAULT_MAX_SPICE,
-      }));
+      setFilters((current) => ({ allLanguages: current.allLanguages || created.language !== language }));
       onChange(addPackEvictingOldest(selectedIds ?? [], created.id));
     }
     navigate(location.pathname + location.search, { replace: true, state: null });
@@ -87,7 +83,7 @@ export function ContentPicker({ gameId, kinds, selectedIds, onChange }: ContentP
 
   useEffect(() => {
     if (createdPackId || allPacks.length === 0) return;
-    const normalized = normalizeSelection(selectedIds, visible.map((p) => p.id));
+    const normalized = normalizeSelection(selectedIds, visible.map((p) => p.id), defaultPackIds(visible));
     if (!sameSelection(selectedIds, normalized)) onChange(normalized);
   }, [visible, selectedIds, onChange, createdPackId, allPacks.length]);
 

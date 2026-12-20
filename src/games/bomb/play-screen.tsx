@@ -34,12 +34,13 @@ export function BombPlayScreen() {
   const navigate = useNavigate();
   const players = usePlayersStore((state) => state.players);
   const config = useBombConfig();
-  const packs = useSelectedPacks("words", config.packIds);
+  const packs = useSelectedPacks("prompts", config.packIds);
   const { explosions, addExplosion, resetExplosions } = useExplosionsStore();
   const valid = players.length >= MIN_PLAYERS && packs.length > 0;
 
   const [phase, setPhase] = useState<Phase>("ready");
   const [category, setCategory] = useState(() => (packs.length > 0 ? pickCategory(packs) : null));
+  const [usedIds, setUsedIds] = useState<string[]>(() => (category ? [category.id] : []));
   const [holder, setHolder] = useState<HolderState>(() => startHolder(randomInt(Math.max(players.length, 1))));
   const [fuse, setFuse] = useState<Fuse | null>(null);
   const [loserId, setLoserId] = useState("");
@@ -61,7 +62,11 @@ export function BombPlayScreen() {
   if (!valid || !category) return <Navigate to={SETUP_PATH} replace />;
 
   const holderName = players[holder.index]?.name ?? "?";
-  const skipCategory = () => setCategory(pickCategory(packs, category.packId));
+  const skipCategory = () => {
+    const next = pickCategory(packs, usedIds);
+    setCategory(next);
+    setUsedIds((ids) => [...ids, next.id]);
+  };
 
   const lightFuse = () => {
     unlockAudio();
@@ -99,7 +104,7 @@ export function BombPlayScreen() {
     <div className="text-center">
       <p className="text-sm font-bold uppercase tracking-widest text-muted">{t("bomb.play.category")}</p>
       <p className="mt-1 break-words text-5xl font-black leading-tight tracking-tight text-accent">{category.title}</p>
-      {config.showExample && <p className="mt-2 text-lg text-muted">{t("bomb.play.example", { word: category.example })}</p>}
+      {config.showExample && category.example && <p className="mt-2 text-lg text-muted">{t("bomb.play.example", { word: category.example })}</p>}
     </div>
   );
 

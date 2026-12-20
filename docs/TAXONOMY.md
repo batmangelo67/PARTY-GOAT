@@ -151,7 +151,10 @@ Phrased as "...most likely to [do something]".
 - Classic (colors, breakfast foods, pets, sports) [0]; Party [1]; Real Talk [1]; Deep & Personal [1]; Spicy & Taboo [2]
 - ➕ Sports & Football [0]; ➕ Italy & Daily Life [0]
 
-## 6. Changes to existing docs (apply in the refactor stage)
+## 6. Changes to existing docs (refactor stage)
+
+Done in Stage A (2026-12-20): schema fields, per-game folders and ids, Bomb on `prompts`, picker folders, no spice gating, CONTENT.md hint examples. Still open: `numeric` and `cards` kinds (with their games), Mind match, difficulty filter (Stage B).
+
 
 - **Schema**: add `group` and optional `section` to packs, `difficulty` to `words` and `cards` items, `examples` to `prompts` items, and the `numeric` and `cards` kinds. A pack has exactly one game.
 - **Bomb**: moves from `words` packs (pack title = category) to `prompts` packs (each prompt = one category). Migrate the Stage 4 builtin bomb packs and update the game, the picker and the tests.
