@@ -1,9 +1,9 @@
 import { useNavigate } from "react-router";
 import { ContentPicker } from "../../engine/content-picker";
-import { PlayerEditor } from "../../engine/player-editor";
 import { usePlayersStore } from "../../engine/players-store";
-import { basicSetupProblems, StartFooter } from "../../engine/setup-fields";
-import { Screen, Section, Segmented, Toggle } from "../../engine/ui";
+import { OptionGroup, PlayersPanel, SetupLayout, SetupSection } from "../../engine/setup-fields";
+import { basicSetupProblems } from "../../engine/setup-problems";
+import { Segmented, Toggle } from "../../engine/ui";
 import { useT } from "../../i18n/use-t";
 import { useBombConfig } from "./config-store";
 import { BOMB_ID, BOMB_KINDS } from "./constants";
@@ -17,38 +17,39 @@ export function BombSetupScreen() {
   const [min, max] = FUSE_RANGES_SECONDS[config.fuseLength];
 
   return (
-    <Screen
-      title={t("bomb.name")}
-      backTo="/"
-      footer={<StartFooter problems={basicSetupProblems(t, players, config.packIds)} onStart={() => navigate(`/play/${BOMB_ID}`)} />}
+    <SetupLayout
+      problems={basicSetupProblems(t, players, config.packIds)}
+      onStart={() => navigate(`/play/${BOMB_ID}`)}
+      playerCount={players.length}
+      packCount={config.packIds?.length ?? 0}
     >
-      <Section title={t("setup.players")}>
-        <PlayerEditor />
-      </Section>
-      <Section title={t("picker.title")} aside={t("picker.selected", { count: config.packIds?.length ?? 0 })}>
+      <SetupSection number={1} step="players" title={t("setup.step.players")}>
+        <PlayersPanel />
+      </SetupSection>
+      <SetupSection number={2} step="packs" title={t("picker.title")}>
         <ContentPicker gameId={BOMB_ID} kinds={BOMB_KINDS} selectedIds={config.packIds} onChange={config.setPackIds} />
-      </Section>
-      <Section title={t("bomb.setup.fuse")}>
-        <Segmented
-          ariaLabel={t("bomb.setup.fuse")}
-          options={FUSE_LENGTHS.map((length) => ({ value: length, label: t(`bomb.fuse.${length}`) }))}
-          value={config.fuseLength}
-          onChange={(fuseLength) => config.update({ fuseLength })}
-        />
-        <p className="mt-2 text-sm text-muted">{t("bomb.fuse.range", { min, max })}</p>
-      </Section>
-      <Section title={t("bomb.setup.categoryMode")}>
-        <Segmented
-          ariaLabel={t("bomb.setup.categoryMode")}
-          options={CATEGORY_MODES.map((mode) => ({ value: mode, label: t(`bomb.category.${mode}`) }))}
-          value={config.categoryMode}
-          onChange={(categoryMode) => config.update({ categoryMode })}
-        />
-        <p className="mt-2 text-sm text-muted">{t(`bomb.category.${config.categoryMode}Help`)}</p>
-      </Section>
-      <div className="mt-6">
-        <Toggle label={t("bomb.setup.showExample")} checked={config.showExample} onChange={(showExample) => config.update({ showExample })} />
-      </div>
-    </Screen>
+      </SetupSection>
+      <SetupSection number={3} title={t("setup.step.options")}>
+        <OptionGroup label={t("bomb.setup.fuse")} help={t("bomb.fuse.range", { min, max })}>
+          <Segmented
+            ariaLabel={t("bomb.setup.fuse")}
+            options={FUSE_LENGTHS.map((length) => ({ value: length, label: t(`bomb.fuse.${length}`) }))}
+            value={config.fuseLength}
+            onChange={(fuseLength) => config.update({ fuseLength })}
+          />
+        </OptionGroup>
+        <OptionGroup label={t("bomb.setup.categoryMode")} help={t(`bomb.category.${config.categoryMode}Help`)}>
+          <Segmented
+            ariaLabel={t("bomb.setup.categoryMode")}
+            options={CATEGORY_MODES.map((mode) => ({ value: mode, label: t(`bomb.category.${mode}`) }))}
+            value={config.categoryMode}
+            onChange={(categoryMode) => config.update({ categoryMode })}
+          />
+        </OptionGroup>
+        <div className="mt-5">
+          <Toggle label={t("bomb.setup.showExample")} checked={config.showExample} onChange={(showExample) => config.update({ showExample })} />
+        </div>
+      </SetupSection>
+    </SetupLayout>
   );
 }

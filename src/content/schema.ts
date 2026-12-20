@@ -11,6 +11,9 @@ export const ITEM_LIMITS = {
   minPrompt: 3,
 } as const;
 
+// Room for one emoji, including multi-part ones like 🧑‍🔧.
+export const ICON_MAX_LENGTH = 16;
+
 export const PROMPT_TYPES = ["truth", "dare"] as const;
 
 export const PACK_SOURCES = ["builtin", "custom"] as const;
@@ -19,6 +22,7 @@ export type PackSource = (typeof PACK_SOURCES)[number];
 const packBaseShape = {
   id: z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, "id must be kebab-case"),
   title: z.string().trim().min(1).max(40),
+  icon: z.string().trim().min(1).max(ICON_MAX_LENGTH).optional(),
   language: z.enum(LANGUAGES),
   spice: z.number().int().min(0).max(MAX_SPICE),
   games: z.array(z.string().min(1)).min(1),

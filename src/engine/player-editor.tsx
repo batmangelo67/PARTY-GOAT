@@ -4,7 +4,7 @@ import { useT } from "../i18n/use-t";
 import type { MessageKey } from "../i18n/en";
 import { checkPlayerName, type PlayerNameProblem } from "./players";
 import { usePlayersStore } from "./players-store";
-import { Notice } from "./ui";
+import { Notice, PlayerAvatar } from "./ui";
 
 const PROBLEM_KEYS: Record<Exclude<PlayerNameProblem, "empty">, MessageKey> = {
   duplicate: "players.duplicate",
@@ -21,7 +21,8 @@ function PlayerRow({ id, name, index }: { id: string; name: string; index: numbe
   };
 
   return (
-    <li className="flex items-center gap-2 rounded-2xl bg-panel pl-4">
+    <li className="pop-in flex items-center gap-3 rounded-2xl bg-panel pl-2">
+      <PlayerAvatar name={draft || name} seat={index} size="sm" />
       <input
         aria-label={t("players.nameLabel", { index: index + 1 })}
         value={draft}
@@ -79,7 +80,7 @@ export function PlayerEditor() {
         <button
           type="submit"
           disabled={problem !== null || !name.trim()}
-          className="min-h-tap rounded-2xl bg-accent px-5 font-extrabold text-accent-ink disabled:opacity-40"
+          className="press min-h-tap rounded-2xl bg-accent px-5 font-extrabold text-accent-ink shadow-chunky disabled:opacity-40"
         >
           {t("players.add")}
         </button>

@@ -1,6 +1,7 @@
 {
   "id": "it-dopo-mezzanotte",
   "title": "Dopo mezzanotte",
+  "icon": "🌙",
   "language": "it",
   "spice": 2,
   "kind": "question-pairs",

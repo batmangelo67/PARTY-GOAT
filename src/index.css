@@ -128,3 +128,122 @@
     animation: none;
   }
 }
+
+@layer utilities {
+  .screen-enter {
+    animation: screen-enter 320ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  }
+  .rise-in {
+    animation: rise-in 420ms cubic-bezier(0.2, 0.9, 0.3, 1.15) both;
+  }
+  .card-flip-in {
+    animation: card-flip-in 460ms cubic-bezier(0.2, 0.9, 0.3, 1.1) both;
+  }
+  .nudge {
+    animation: nudge 450ms ease-in-out;
+  }
+  .shake {
+    animation: shake 500ms cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
+  }
+  .ring-pulse {
+    animation: ring-pulse 1.8s ease-out infinite;
+  }
+  .press {
+    transition: transform 120ms ease, filter 120ms ease, background-color 160ms ease;
+  }
+  .press:active:not(:disabled) {
+    transform: scale(0.97);
+  }
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@keyframes screen-enter {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes card-flip-in {
+  from {
+    opacity: 0;
+    transform: perspective(900px) rotateY(-80deg) scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes nudge {
+  0%,
+  100% {
+    transform: none;
+  }
+  25% {
+    transform: translateX(-6px);
+  }
+  75% {
+    transform: translateX(6px);
+  }
+}
+
+@keyframes shake {
+  10%,
+  90% {
+    transform: translate(-2px, 1px);
+  }
+  20%,
+  80% {
+    transform: translate(4px, -2px);
+  }
+  30%,
+  50%,
+  70% {
+    transform: translate(-6px, 3px);
+  }
+  40%,
+  60% {
+    transform: translate(6px, -3px);
+  }
+}
+
+@keyframes ring-pulse {
+  0% {
+    box-shadow: 0 0 0 0 var(--ring-color, rgba(215, 255, 62, 0.5));
+  }
+  100% {
+    box-shadow: 0 0 0 28px rgba(0, 0, 0, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .screen-enter,
+  .rise-in,
+  .card-flip-in,
+  .nudge,
+  .shake,
+  .ring-pulse {
+    animation: none;
+  }
+  .press:active:not(:disabled) {
+    transform: none;
+  }
+}

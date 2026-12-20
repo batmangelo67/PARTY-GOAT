@@ -1,6 +1,7 @@
 {
   "id": "it-non-ho-mai-piccante",
   "title": "Non ho mai: piccante",
+  "icon": "🌶️",
   "language": "it",
   "spice": 2,
   "kind": "prompts",

@@ -19,8 +19,9 @@ Ask before adding any dependency.
 ## Layout
 ```
 src/app/       routes, home grid, settings, constants
-src/engine/    players, PassPhone, Timer, Voting, random, no-repeat history
-src/games/<id>/  one folder per game (Setup + Play + pure logic + tests)
+src/engine/    players, PassPhone, Timer, Voting, random, no-repeat history, setup flow
+src/art/       three.js stage (lazy-loaded), toon helpers, mascot + confetti scenes
+src/games/<id>/  one folder per game (Setup + Play + pure logic + tests + 3D hero art)
 src/content/   schema.ts, loader.ts, packs/{en,it}/*.json
 src/i18n/      en.ts, it.ts, useT
 src/storage/   idb wrappers

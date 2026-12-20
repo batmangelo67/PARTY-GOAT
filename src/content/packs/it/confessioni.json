@@ -1,6 +1,7 @@
 {
   "id": "it-confessioni",
   "title": "Confessioni",
+  "icon": "🤫",
   "language": "it",
   "spice": 1,
   "kind": "question-pairs",

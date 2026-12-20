@@ -1,6 +1,7 @@
 {
   "id": "it-film-e-tv",
   "title": "Film e TV",
+  "icon": "🎬",
   "language": "it",
   "spice": 0,
   "kind": "words",

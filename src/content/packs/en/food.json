@@ -1,6 +1,7 @@
 {
   "id": "en-food",
   "title": "Food",
+  "icon": "🍔",
   "language": "en",
   "spice": 0,
   "kind": "words",

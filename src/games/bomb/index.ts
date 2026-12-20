@@ -8,6 +8,8 @@ export const bombGame: GameDefinition = {
   nameKey: "bomb.name",
   descriptionKey: "bomb.description",
   icon: "💣",
+  color: "#ffb547",
+  loadArt: () => import("./bomb-art").then((module) => module.buildBombHeroArt),
   acceptsKinds: BOMB_KINDS,
   SetupScreen: BombSetupScreen,
   PlayScreen: BombPlayScreen,

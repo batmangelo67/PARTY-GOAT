@@ -1,6 +1,7 @@
 {
   "id": "it-tutti-i-giorni",
   "title": "Tutti i giorni",
+  "icon": "☕",
   "language": "it",
   "spice": 0,
   "kind": "question-pairs",

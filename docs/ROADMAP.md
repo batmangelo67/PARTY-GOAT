@@ -14,7 +14,7 @@ Update the Status column at the end of every stage.
 | 5 | Truth or dare, Most likely to, 10/10 but... | todo |
 | 6 | Forbidden words, Mind match | todo |
 | 7 | Circa + Circa Impostor | todo |
-| 8 | Polish: animations, sounds, themes, spice filters | todo |
+| 8 | Polish: animations, sounds, themes, spice filters | in progress: UI redesign, guided setup flow, topic grid, three.js art, iPhone tuning done; themes and spice filters left |
 
 ## Decisions already made
 - Single-phone, pass-the-phone play only. No realtime backend.

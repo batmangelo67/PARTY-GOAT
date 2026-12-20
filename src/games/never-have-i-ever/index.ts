@@ -8,6 +8,8 @@ export const neverHaveIEverGame: GameDefinition = {
   nameKey: "nhie.name",
   descriptionKey: "nhie.description",
   icon: "🙊",
+  color: "#4fe3ff",
+  loadArt: () => import("./nhie-art").then((module) => module.buildNhieArt),
   acceptsKinds: NHIE_KINDS,
   SetupScreen: NhieSetupScreen,
   PlayScreen: NhiePlayScreen,

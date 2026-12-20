@@ -9,6 +9,7 @@ Discriminated union on `kind`. One JSON file per pack in `src/content/packs/{en,
 {
   "id": "en-food",
   "title": "Food",
+  "icon": "🍔",
   "language": "en",
   "spice": 0,
   "kind": "words",
@@ -18,6 +19,7 @@ Discriminated union on `kind`. One JSON file per pack in `src/content/packs/{en,
 ```
 
 - `id`: `<lang>-<slug>`, unique, kebab-case. File name = `<slug>.json`.
+- `icon` (optional): one emoji shown on the pack tile in the topic picker. Packs without one fall back to the kind's icon.
 - `language`: `"en" | "it"`.
 - `spice`: 0 clean, 1 mild/cheeky, 2 spicy, 3 very spicy. Default UI filter shows 0-1.
 - `games`: ids of games that can use the pack.

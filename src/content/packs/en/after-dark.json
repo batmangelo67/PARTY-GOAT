@@ -1,6 +1,7 @@
 {
   "id": "en-after-dark",
   "title": "After Dark",
+  "icon": "🌙",
   "language": "en",
   "spice": 2,
   "kind": "question-pairs",

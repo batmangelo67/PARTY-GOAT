@@ -8,6 +8,8 @@ export const whosTheLiarGame: GameDefinition = {
   nameKey: "liar.name",
   descriptionKey: "liar.description",
   icon: "🤥",
+  color: "#ff7ac6",
+  loadArt: () => import("./liar-art").then((module) => module.buildLiarArt),
   acceptsKinds: LIAR_KINDS,
   SetupScreen: LiarSetupScreen,
   PlayScreen: LiarPlayScreen,

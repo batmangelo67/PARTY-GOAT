@@ -14,6 +14,9 @@ export default {
         "accent-ink": "#1b2100",
         danger: "#ff5d55",
         info: "#9b8cff",
+        pink: "#ff7ac6",
+        orange: "#ffb547",
+        cyan: "#4fe3ff",
       },
       fontFamily: {
         sans: [
@@ -31,6 +34,10 @@ export default {
       },
       spacing: {
         tap: "3.5rem",
+      },
+      boxShadow: {
+        chunky: "inset 0 -4px 0 rgba(0, 0, 0, 0.22)",
+        lift: "0 10px 30px -12px rgba(0, 0, 0, 0.7)",
       },
     },
   },

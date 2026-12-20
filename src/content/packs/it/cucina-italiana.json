@@ -1,6 +1,7 @@
 {
   "id": "it-cucina-italiana",
   "title": "Cucina italiana",
+  "icon": "🍝",
   "language": "it",
   "spice": 0,
   "kind": "words",

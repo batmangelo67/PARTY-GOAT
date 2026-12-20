@@ -8,6 +8,8 @@ export const impostorGame: GameDefinition = {
   nameKey: "impostor.name",
   descriptionKey: "impostor.description",
   icon: "🕵️",
+  color: "#9b8cff",
+  loadArt: () => import("./impostor-art").then((module) => module.buildImpostorArt),
   acceptsKinds: IMPOSTOR_KINDS,
   SetupScreen: ImpostorSetupScreen,
   PlayScreen: ImpostorPlayScreen,

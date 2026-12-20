@@ -8,6 +8,9 @@ import { ScoreList } from "../../engine/score-list";
 import { playCue, unlockAudio } from "../../engine/sound";
 import { Button, Screen, Section } from "../../engine/ui";
 import { useT } from "../../i18n/use-t";
+import { BurstOverlay } from "../../art/burst-overlay";
+import { ThreeStage, type ArtLoader } from "../../art/three-stage";
+import type { BombArtParams } from "./bomb-art";
 import { BombVisual } from "./bomb-visual";
 import { useBombConfig } from "./config-store";
 import { BOMB_ID } from "./constants";
@@ -17,11 +20,25 @@ import { useFuse } from "./use-fuse";
 
 type Phase = "ready" | "running" | "exploded" | "over";
 
+const loadBombArt: ArtLoader<BombArtParams> = () => import("./bomb-art").then((module) => module.buildBombArt);
+
+function Bomb({ beatMs, active }: BombArtParams) {
+  return (
+    <ThreeStage
+      load={loadBombArt}
+      params={{ beatMs, active }}
+      cameraZ={6.4}
+      className="h-56 w-full"
+      fallback={<BombVisual beatMs={beatMs} active={active} />}
+    />
+  );
+}
+
 function BigActionButton({ className, ...props }: ButtonHTMLAttributes<HTMLButtonElement>) {
   return (
     <button
       type="button"
-      className={`w-full rounded-3xl bg-accent font-black tracking-tight text-accent-ink transition active:scale-[0.98] active:brightness-90 ${className}`}
+      className={`press w-full rounded-3xl bg-accent font-black tracking-tight text-accent-ink shadow-chunky active:brightness-90 ${className}`}
       {...props}
     />
   );
@@ -120,7 +137,7 @@ export function BombPlayScreen() {
       >
         <div className="flex min-h-full flex-col items-center justify-center gap-6 py-6">
           {categoryBlock}
-          <BombVisual beatMs={tickMs} active={false} />
+          <Bomb beatMs={tickMs} active={false} />
           <p className="text-2xl font-black">{t("bomb.play.starts", { name: holderName })}</p>
           <p className="text-center text-muted">{t("bomb.play.help")}</p>
         </div>
@@ -149,7 +166,7 @@ export function BombPlayScreen() {
       >
         <div className="flex min-h-full flex-col items-center justify-center gap-4 py-4">
           {categoryBlock}
-          <BombVisual beatMs={tickMs} active />
+          <Bomb beatMs={tickMs} active />
           <p key={holder.index} className="pop-in text-center text-3xl font-black">
             {t("bomb.play.holder", { name: holderName })}
           </p>
@@ -176,9 +193,15 @@ export function BombPlayScreen() {
           </div>
         }
       >
-        <h1 className="pop-in pt-10 text-center text-5xl font-black leading-tight text-danger">
-          {t("bomb.boom.title", { name: players.find((p) => p.id === loserId)?.name ?? "?" })}
-        </h1>
+        <BurstOverlay key="boom" style="boom" />
+        <div className="shake">
+          <p aria-hidden className="pop-in pt-8 text-center text-7xl">
+            💥
+          </p>
+          <h1 className="pop-in pt-2 text-center text-5xl font-black leading-tight text-danger">
+            {t("bomb.boom.title", { name: players.find((p) => p.id === loserId)?.name ?? "?" })}
+          </h1>
+        </div>
         <Section title={t("bomb.boom.scores")}>{rankingList}</Section>
       </Screen>
     );
@@ -195,7 +218,8 @@ export function BombPlayScreen() {
         </div>
       }
     >
-      <h1 className="pt-8 text-4xl font-black">{t("bomb.over.title")}</h1>
+      <BurstOverlay key="party" style="party" />
+      <h1 className="rise-in pt-8 text-4xl font-black">{t("bomb.over.title")}</h1>
       {ranking[0] && <p className="mt-2 text-xl font-bold text-accent">{t("bomb.over.winner", { name: ranking[0].name })}</p>}
       <Section title={t("bomb.boom.scores")}>{rankingList}</Section>
     </Screen>

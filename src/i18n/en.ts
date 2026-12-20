@@ -63,7 +63,7 @@ export const en = {
   "error.crash": "Something broke — {message}. Go back home and try again.",
   "error.drawFailed": "Couldn't start the round — {reason}. Try again or pick other packs.",
 
-  "picker.title": "Packs",
+  "picker.title": "Topics",
   "picker.items": "{count} items",
   "picker.allLanguages": "All languages",
   "picker.showSpicy": "Show spicy",
@@ -73,7 +73,6 @@ export const en = {
   "setup.players": "Players",
   "setup.editPlayers": "Edit players",
   "setup.start": "Start game",
-  "setup.needPacks": "Pick at least one pack.",
   "setup.timer": "Discussion timer",
 
   "pass.passTo": "Pass the phone to",
@@ -255,6 +254,20 @@ export const en = {
   "import.done": "Done",
 
   "picker.newPack": "+ New pack",
+  "picker.selectedOf": "{count} of {total} selected",
+  "picker.all": "Select all",
+  "picker.none": "Clear",
+  "picker.newPackTile": "Make your own",
+  "setup.step.players": "Who's playing",
+  "setup.step.options": "House rules",
+  "setup.summaryPlayers": "Players: {count}",
+  "setup.summaryPacks": "Topics: {count}",
+  "setup.playersDone": "Done",
+  "setup.edit": "Edit",
+  "setup.cta.players": "Add {count} more to start",
+  "setup.cta.packs": "Pick a topic to start",
+  "home.pickGame": "Pick a game",
+  "home.goatHint": "Tap the goat",
 
   "common.newGame": "New game",
 

@@ -65,7 +65,7 @@ export const it: Messages = {
   "error.crash": "Qualcosa si è rotto — {message}. Torna alla home e riprova.",
   "error.drawFailed": "Impossibile iniziare il round — {reason}. Riprova o scegli altri pacchetti.",
 
-  "picker.title": "Pacchetti",
+  "picker.title": "Argomenti",
   "picker.items": "{count} voci",
   "picker.allLanguages": "Tutte le lingue",
   "picker.showSpicy": "Mostra piccanti",
@@ -75,7 +75,6 @@ export const it: Messages = {
   "setup.players": "Giocatori",
   "setup.editPlayers": "Modifica giocatori",
   "setup.start": "Si gioca",
-  "setup.needPacks": "Scegli almeno un pacchetto.",
   "setup.timer": "Tempo per discutere",
 
   "pass.passTo": "Passa il telefono a",
@@ -257,6 +256,20 @@ export const it: Messages = {
   "import.done": "Fatto",
 
   "picker.newPack": "+ Nuovo pacchetto",
+  "picker.selectedOf": "{count} su {total} scelti",
+  "picker.all": "Scegli tutti",
+  "picker.none": "Togli tutti",
+  "picker.newPackTile": "Creane uno tuo",
+  "setup.step.players": "Chi gioca",
+  "setup.step.options": "Regole della casa",
+  "setup.summaryPlayers": "Giocatori: {count}",
+  "setup.summaryPacks": "Argomenti: {count}",
+  "setup.playersDone": "Fatto",
+  "setup.edit": "Modifica",
+  "setup.cta.players": "Aggiungine ancora {count} per iniziare",
+  "setup.cta.packs": "Scegli un argomento per iniziare",
+  "home.pickGame": "Scegli un gioco",
+  "home.goatHint": "Tocca la capra",
 
   "common.newGame": "Nuova partita",
 

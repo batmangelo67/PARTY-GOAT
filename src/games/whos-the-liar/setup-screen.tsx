@@ -1,10 +1,10 @@
 import { useNavigate } from "react-router";
 import { ContentPicker } from "../../engine/content-picker";
-import { PlayerEditor } from "../../engine/player-editor";
 import { usePlayersStore } from "../../engine/players-store";
 import { clampHiddenRoleCount, maxHiddenRoles } from "../../engine/roles";
-import { basicSetupProblems, DiscussionTimerField, StartFooter } from "../../engine/setup-fields";
-import { Screen, Section, Segmented, Stepper, Toggle } from "../../engine/ui";
+import { DiscussionTimerField, OptionGroup, PlayersPanel, SetupLayout, SetupSection } from "../../engine/setup-fields";
+import { basicSetupProblems } from "../../engine/setup-problems";
+import { Segmented, Stepper, Toggle } from "../../engine/ui";
 import { useT } from "../../i18n/use-t";
 import { useLiarConfig } from "./config-store";
 import { LIAR_ID, LIAR_KINDS } from "./constants";
@@ -24,41 +24,43 @@ export function LiarSetupScreen() {
   };
 
   return (
-    <Screen
-      title={t("liar.name")}
-      backTo="/"
-      footer={<StartFooter problems={basicSetupProblems(t, players, config.packIds)} onStart={start} />}
+    <SetupLayout
+      problems={basicSetupProblems(t, players, config.packIds)}
+      onStart={start}
+      playerCount={players.length}
+      packCount={config.packIds?.length ?? 0}
     >
-      <Section title={t("setup.players")}>
-        <PlayerEditor />
-      </Section>
-      <Section title={t("liar.setup.liarCount")}>
-        <Stepper
-          label={t("liar.setup.liarCount")}
-          value={liarCount}
-          min={1}
-          max={maxHiddenRoles(players.length)}
-          onChange={(value) => config.update({ liarCount: value })}
-        />
-      </Section>
-      <Section title={t("picker.title")} aside={t("picker.selected", { count: config.packIds?.length ?? 0 })}>
+      <SetupSection number={1} step="players" title={t("setup.step.players")}>
+        <PlayersPanel />
+      </SetupSection>
+      <SetupSection number={2} step="packs" title={t("picker.title")}>
         <ContentPicker gameId={LIAR_ID} kinds={LIAR_KINDS} selectedIds={config.packIds} onChange={config.setPackIds} />
-      </Section>
-      <Section title={t("liar.setup.answerMode")}>
-        <Segmented
-          ariaLabel={t("liar.setup.answerMode")}
-          options={answerOptions}
-          value={config.answerMode}
-          onChange={(answerMode) => config.update({ answerMode })}
-        />
-        <p className="mt-2 text-sm text-muted">{t(`liar.answer.${config.answerMode}Help`)}</p>
-      </Section>
-      <Section title={t("setup.timer")}>
-        <DiscussionTimerField value={config.minutes} onChange={(minutes) => config.update({ minutes })} />
-      </Section>
-      <div className="mt-6">
-        <Toggle label={t("liar.setup.liarKnows")} checked={config.liarKnows} onChange={(liarKnows) => config.update({ liarKnows })} />
-      </div>
-    </Screen>
+      </SetupSection>
+      <SetupSection number={3} title={t("setup.step.options")}>
+        <OptionGroup label={t("liar.setup.liarCount")}>
+          <Stepper
+            label={t("liar.setup.liarCount")}
+            value={liarCount}
+            min={1}
+            max={maxHiddenRoles(players.length)}
+            onChange={(value) => config.update({ liarCount: value })}
+          />
+        </OptionGroup>
+        <OptionGroup label={t("liar.setup.answerMode")} help={t(`liar.answer.${config.answerMode}Help`)}>
+          <Segmented
+            ariaLabel={t("liar.setup.answerMode")}
+            options={answerOptions}
+            value={config.answerMode}
+            onChange={(answerMode) => config.update({ answerMode })}
+          />
+        </OptionGroup>
+        <OptionGroup label={t("setup.timer")}>
+          <DiscussionTimerField value={config.minutes} onChange={(minutes) => config.update({ minutes })} />
+        </OptionGroup>
+        <div className="mt-5">
+          <Toggle label={t("liar.setup.liarKnows")} checked={config.liarKnows} onChange={(liarKnows) => config.update({ liarKnows })} />
+        </div>
+      </SetupSection>
+    </SetupLayout>
   );
 }
