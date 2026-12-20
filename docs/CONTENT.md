@@ -42,12 +42,13 @@ Adding a kind = new zod schema in the union + loader support + tests. Don't chan
 
 **words**
 - The pack title is the category. Every item fits it clearly.
-- `hint`: 1-3 words, an association one step removed (Pizza -> "Friday night", not "Italian"). Full rules in `docs/TAXONOMY.md` ("Impostor hint rules"): further, not closer.
+- `hint`: 1-3 words that point to a zone of 3+ words, not to the word itself (Lion -> "Savanna", Pizza -> "Oven"). Obvious once you know the word; no riddles or trivia. Full rules in `docs/TAXONOMY.md` ("Impostor word rules" and "Impostor hint rules").
 - `difficulty` on every builtin word, about 40% easy, 40% medium, 20% hard. 40+ items per pack, no duplicates, no word in two packs of the same language.
 
 **question-pairs**
 - Both questions must be answerable with similar-looking answers (same answer type: number, name, short phrase).
 - They must differ enough that a thoughtful group can spot the liar from the answers.
+- Never opposites (best / worst) and never different scales (age to move out / age to retire). See `docs/TAXONOMY.md`.
 - Example: "What's the best age to get married?" / "What's the best age to have kids?"
 - Mostly light and funny; use `spice` for the cheekier ones.
 

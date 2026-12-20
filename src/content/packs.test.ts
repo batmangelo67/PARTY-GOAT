@@ -77,6 +77,14 @@ describe("builtin packs", () => {
     }
   });
 
+  it("never use the pack title as an impostor hint", () => {
+    for (const pack of packs) {
+      if (pack.kind !== "words") continue;
+      const title = pack.title.toLowerCase();
+      for (const item of pack.items) expect(item.hint?.toLowerCase().includes(title) ?? false, `${pack.id}: ${item.word}`).toBe(false);
+    }
+  });
+
   it("have no duplicate words across word packs of the same language", () => {
     for (const language of LANGUAGES) {
       const words = packs.flatMap((p) => (p.kind === "words" && p.language === language ? p.items.map((i) => i.word.toLowerCase()) : []));
