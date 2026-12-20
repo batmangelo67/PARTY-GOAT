@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { ALL_FOLDERS, folderChips, inFolder, normalizeSelection, pickerRows, toggleSelection } from "./picker-selection";
-import { defaultPacks, resolvePacks } from "./resolve-packs";
+import { ALL_FOLDERS, folderChips, inFolder, isSelectionFull, normalizeSelection, pickerRows, surpriseSelection, toggleSelection } from "./picker-selection";
+import { defaultPacks, resolvePacks, spreadByGroup } from "./resolve-packs";
 import type { Pack } from "./schema";
 
 const make = (id: string, title: string, language: "en" | "it" = "en", spice = 0, games = ["nhie"]) =>
@@ -36,6 +36,37 @@ describe("picker selection", () => {
     expect(toggleSelection(["a", "c"], defaults, "b")).toBeNull();
     expect(normalizeSelection(["c", "b", "a"], defaults)).toBeNull();
     expect(normalizeSelection([], defaults)).toEqual([]);
+  });
+});
+
+describe("pack limit", () => {
+  const grouped = (id: string, group: string) => ({ ...make(id, id), group }) as Pack;
+
+  it("refuses a sixth pack but still lets one be removed", () => {
+    const five = ["a", "b", "c", "d", "e"];
+    expect(isSelectionFull(five.length)).toBe(true);
+    expect(toggleSelection(five, [], "f")).toEqual(five);
+    expect(toggleSelection(five, [], "c")).toEqual(["a", "b", "d", "e"]);
+    expect(toggleSelection(null, five, "f")).toBeNull();
+  });
+
+  it("spreads the default mix across topics, General first", () => {
+    const packs = [grouped("f1", "food"), grouped("f2", "food"), grouped("g1", "general"), grouped("s1", "sports"), grouped("f3", "food")];
+    expect(spreadByGroup(packs, 4).map((p) => p.id)).toEqual(["g1", "f1", "s1", "f2"]);
+  });
+
+  it("caps the default mix and old saved choices at five packs", () => {
+    const many = Array.from({ length: 8 }, (_, i) => make(`p${i}`, `Pack ${i}`));
+    const scope = { gameId: "nhie", kinds: ["prompts"] as const, language: "en" as const, maxSpice: 1 };
+    expect(defaultPacks(many, scope)).toHaveLength(5);
+    expect(resolvePacks(many, scope, many.map((p) => p.id))).toHaveLength(5);
+  });
+
+  it("surprises with at most five distinct packs", () => {
+    const many = Array.from({ length: 8 }, (_, i) => make(`p${i}`, `Pack ${i}`));
+    const ids = surpriseSelection(many);
+    expect(new Set(ids).size).toBe(5);
+    expect(surpriseSelection(many.slice(0, 2))).toHaveLength(2);
   });
 });
 

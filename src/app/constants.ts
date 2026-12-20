@@ -11,6 +11,7 @@ export const DEFAULT_DISCUSSION_MINUTES = 3;
 export const DEFAULT_MAX_SPICE = 1;
 export const DEFAULT_THEME = "lime";
 export const MAX_SPICE = 3;
+export const MAX_SELECTED_PACKS = 5;
 
 export const MAX_ANSWER_LENGTH = 60;
 export const TIMER_WARNING_SECONDS = 10;
