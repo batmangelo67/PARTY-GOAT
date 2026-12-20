@@ -8,6 +8,7 @@ import type { DiscussionMinutes } from "./discussion-minutes";
 import { quickStartAction, startSession, type SessionOrigin } from "./game-session";
 import { usePlayLogStore } from "./play-log-store";
 import type { Player } from "./players";
+import { problemTarget, SETUP_PLAYERS_ID, type ProblemTarget } from "./setup-targets";
 import { unlockAudio } from "./sound";
 import { Button, Segmented } from "./ui";
 
@@ -39,6 +40,24 @@ export function packsProblem(t: Translate, packCount: number): string | null {
 export function basicSetupProblems(t: Translate, players: readonly Player[], packCount: number): string[] {
   return [playersProblem(t, players), packsProblem(t, packCount)].filter((problem) => problem !== null);
 }
+
+const NUDGE_MS = 500;
+
+// Scrolls to the players list, opens it if folded, shakes it and puts the cursor in the new-name field.
+// The focus happens inside the tap itself: iOS only opens the keyboard for focus that comes from a tap.
+function revealPlayers(): void {
+  const section = document.getElementById(SETUP_PLAYERS_ID);
+  if (!section) return;
+  section.querySelector<HTMLButtonElement>("[data-players-summary]")?.click();
+  section.querySelector<HTMLInputElement>("input[data-new-player]")?.focus({ preventScroll: true });
+  section.scrollIntoView({ behavior: "smooth", block: "start" });
+  section.classList.remove("nudge");
+  void section.offsetWidth;
+  section.classList.add("nudge");
+  window.setTimeout(() => section.classList.remove("nudge"), NUDGE_MS);
+}
+
+const FIX_LABELS = { players: "setup.fix.players", packs: "setup.fix.packs" } as const satisfies Record<ProblemTarget, string>;
 
 interface StartFooterProps {
   problems: string[];
@@ -72,12 +91,25 @@ export function StartFooter({ problems, packIds, onBeforeStart }: StartFooterPro
     else setParams({}, { replace: true });
   });
 
+  // Instead of a dead grey button, a blocked start offers to take the group to the fix.
+  const target = problems[0] ? problemTarget(t, problems[0]) : null;
+  const fix = () => {
+    if (target === "packs") void navigate(`/play/${gameId}/packs`);
+    else revealPlayers();
+  };
+
   return (
     <div className="flex flex-col gap-2">
       {problems[0] && <p className="text-center text-sm font-semibold text-danger">{problems[0]}</p>}
-      <Button disabled={problems.length > 0} onClick={() => start("setup")}>
-        {t("setup.start")}
-      </Button>
+      {target ? (
+        <Button variant="secondary" onClick={fix}>
+          {t(FIX_LABELS[target])}
+        </Button>
+      ) : (
+        <Button disabled={problems.length > 0} onClick={() => start("setup")}>
+          {t("setup.start")}
+        </Button>
+      )}
     </div>
   );
 }

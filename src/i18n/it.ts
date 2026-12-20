@@ -448,6 +448,9 @@ export const it: Messages = {
   "game.resume": "Continua a giocare",
   "game.toSetup": "Cambia impostazioni",
 
+  "setup.fix.players": "Aggiungi giocatori",
+  "setup.fix.packs": "Scegli i pacchetti",
+  "home.goatHint": "Tocca la capra",
   "setup.done": "Fatto",
   "setup.more": "Altre opzioni",
   "setup.fewer": "Meno opzioni",

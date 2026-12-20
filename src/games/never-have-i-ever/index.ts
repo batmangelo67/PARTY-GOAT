@@ -11,6 +11,7 @@ export const neverHaveIEverGame: GameDefinition = {
   descriptionKey: "nhie.description",
   accent: NHIE_ACCENT,
   Glyph: NeverHaveIEverGlyph,
+  loadArt: () => import("./nhie-art").then((module) => module.buildNhieArt),
   acceptsKinds: NHIE_KINDS,
   packs: packAccess(useNhieConfig),
   SetupScreen: lazy(() => import("./setup-screen").then((module) => ({ default: module.NhieSetupScreen }))),

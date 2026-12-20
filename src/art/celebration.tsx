@@ -1,4 +1,4 @@
-import { ConfettiBurst } from "./confetti";
+import { BurstOverlay } from "./burst-overlay";
 import { Goat, type GoatMood } from "./goat";
 
 // The goat reacting to the end of a round: a party with confetti, or a shocked face.
@@ -6,7 +6,7 @@ export function Celebration({ mood }: { mood: Extract<GoatMood, "party" | "shock
   return (
     <div className="flex justify-center pt-4">
       <Goat mood={mood} size={104} className={`pop-in text-accent ${mood === "shock" ? "wiggle" : ""}`} />
-      {mood === "party" && <ConfettiBurst />}
+      {mood === "party" && <BurstOverlay key="party" style="party" />}
     </div>
   );
 }
@@ -18,6 +18,7 @@ export function Explosion() {
       <span aria-hidden className="shock-ring absolute inset-0 rounded-full border-[6px] border-danger opacity-0" />
       <span aria-hidden className="shock-ring absolute inset-0 rounded-full border-4 border-game opacity-0 [animation-delay:160ms]" />
       <Goat mood="shock" size={120} className="wiggle text-accent" />
+      <BurstOverlay key="boom" style="boom" />
     </div>
   );
 }

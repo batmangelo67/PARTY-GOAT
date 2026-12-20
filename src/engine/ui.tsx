@@ -53,7 +53,7 @@ export function Screen({ title, backTo, onBack, footer, settled = false, childre
         </header>
       )}
       <main className={`fade-in px-safe flex-1 overflow-y-auto overscroll-contain pb-6 ${hasHeader ? "" : "pt-safe"}`}>{children}</main>
-      {footer && <footer className="px-safe pb-safe border-t border-line/60 bg-ink/90 pt-3 backdrop-blur">{footer}</footer>}
+      {footer && <footer className="px-safe pb-safe border-t border-line/60 bg-ink pt-3">{footer}</footer>}
     </div>
   );
 }
@@ -82,9 +82,9 @@ export function Button({ variant = "primary", className = "", type = "button", .
   );
 }
 
-export function Section({ title, aside, children }: { title: ReactNode; aside?: ReactNode; children: ReactNode }) {
+export function Section({ title, aside, children, id }: { title: ReactNode; aside?: ReactNode; children: ReactNode; id?: string }) {
   return (
-    <section className="mt-6">
+    <section id={id} className="mt-6 scroll-mt-4">
       <div className="mb-2 flex items-baseline justify-between gap-3">
         <h2 className="text-sm font-bold uppercase tracking-widest text-muted">{title}</h2>
         {aside && <span className="text-sm text-muted">{aside}</span>}

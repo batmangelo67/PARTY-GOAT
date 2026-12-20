@@ -11,6 +11,7 @@ export const impostorGame: GameDefinition = {
   descriptionKey: "impostor.description",
   accent: IMPOSTOR_ACCENT,
   Glyph: ImpostorGlyph,
+  loadArt: () => import("./impostor-art").then((module) => module.buildImpostorArt),
   acceptsKinds: IMPOSTOR_KINDS,
   packs: packAccess(useImpostorConfig),
   SetupScreen: lazy(() => import("./setup-screen").then((module) => ({ default: module.ImpostorSetupScreen }))),

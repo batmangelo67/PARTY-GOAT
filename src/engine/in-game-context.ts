@@ -1,4 +1,5 @@
 import { createContext, useContext, type ComponentType } from "react";
+import type { ArtLoader } from "../art/three-stage";
 
 export interface InGameControls {
   requestExit: () => void;
@@ -14,6 +15,7 @@ export function useInGame(): InGameControls | null {
 export interface GameIdentity {
   accent: string;
   Glyph: ComponentType;
+  loadArt?: ArtLoader<undefined>;
 }
 
 // The game a screen belongs to (setup, picker, play): Screen shows its badge in the header.

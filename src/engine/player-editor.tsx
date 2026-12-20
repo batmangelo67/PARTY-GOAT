@@ -68,6 +68,7 @@ export function PlayerEditor() {
         <input
           value={name}
           maxLength={MAX_PLAYER_NAME_LENGTH}
+          data-new-player=""
           placeholder={t("players.addPlaceholder")}
           aria-label={t("players.addPlaceholder")}
           enterKeyHint="done"

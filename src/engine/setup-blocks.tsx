@@ -6,6 +6,8 @@ import { useT } from "../i18n/use-t";
 import { PlayerEditor } from "./player-editor";
 import { usePlayersStore } from "./players-store";
 import { StartFooter } from "./setup-fields";
+import { SETUP_PLAYERS_ID } from "./setup-targets";
+import { SetupHero } from "../art/setup-hero";
 import { Screen, Section } from "./ui";
 
 const PACK_TITLES_SHOWN = 3;
@@ -23,12 +25,13 @@ export function SetupPlayers({ min = MIN_PLAYERS, hint }: { min?: number; hint?:
     ) : undefined;
 
   return (
-    <Section title={t("setup.players")} aside={toggle}>
+    <Section id={SETUP_PLAYERS_ID} title={t("setup.players")} aside={toggle}>
       {editing ? (
         <PlayerEditor />
       ) : (
         <button
           type="button"
+          data-players-summary=""
           onClick={() => setEditing(true)}
           aria-label={t("setup.editPlayers")}
           className="flex min-h-tap w-full flex-wrap items-center gap-2 rounded-2xl bg-panel px-3 py-3 text-left active:bg-raised"
@@ -111,6 +114,7 @@ export function SetupLayout({ title, gameId, problems, packs, isMix, onBeforeSta
       backTo="/"
       footer={<StartFooter problems={problems} packIds={packs.map((pack) => pack.id)} onBeforeStart={onBeforeStart} />}
     >
+      <SetupHero />
       {players}
       <PackSummary gameId={gameId} packs={packs} isMix={isMix} />
       {children}

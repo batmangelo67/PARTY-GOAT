@@ -10,7 +10,24 @@ import { playCue, unlockAudio } from "../../engine/sound";
 import { Button, Screen, Section } from "../../engine/ui";
 import { useLeaveGame } from "../../engine/use-leave-game";
 import { useT } from "../../i18n/use-t";
+import { ThreeStage, type ArtLoader } from "../../art/three-stage";
+import type { BombArtParams } from "./bomb-art";
 import { BombVisual } from "./bomb-visual";
+
+const loadBombArt: ArtLoader<BombArtParams> = () => import("./bomb-art").then((module) => module.buildBombArt);
+
+// The 3D bomb; the flat one shows while it loads or without WebGL.
+function Bomb({ beatMs, active }: BombArtParams) {
+  return (
+    <ThreeStage
+      load={loadBombArt}
+      params={{ beatMs, active }}
+      cameraZ={6.4}
+      className="h-56 w-full"
+      fallback={<BombVisual beatMs={beatMs} active={active} />}
+    />
+  );
+}
 import { useBombConfig } from "./config-store";
 import { BOMB_ID } from "./constants";
 import { useExplosionsStore } from "./explosions-store";
@@ -121,7 +138,7 @@ export function BombPlayScreen() {
       >
         <div className="flex min-h-full flex-col items-center justify-center gap-6 py-6">
           {categoryBlock}
-          <BombVisual beatMs={tickMs} active={false} />
+          <Bomb beatMs={tickMs} active={false} />
           <p className="text-2xl font-black">{t("bomb.play.starts", { name: holderName })}</p>
           <p className="text-center text-muted">{t("bomb.play.help")}</p>
         </div>
@@ -153,7 +170,7 @@ export function BombPlayScreen() {
           <p key={holder.index} className="pop-in text-center text-3xl font-black">
             {t("bomb.play.holder", { name: holderName })}
           </p>
-          <BombVisual beatMs={tickMs} active />
+          <Bomb beatMs={tickMs} active />
         </div>
       </Screen>
     );

@@ -71,7 +71,7 @@ The theme accent (Settings > Colour) is for actions; the game colour is for iden
 
 | Mood | Where |
 |---|---|
-| `happy` | Home header |
+| `happy` | Fallback for the 3D home goat (while three.js loads, or without WebGL) |
 | `wink` | App icon and favicon |
 | `party` | Round results where the group won, final rankings (with the confetti burst) |
 | `shock` | Explosion, impostor or liar got away, a tie in the vote |
@@ -99,10 +99,27 @@ Home tiles carry a light diagonal wash of their game colour. No photos, no gradi
 - Durations: 120-260 ms for UI (pop-in, sheet, fade), 1-1.4 s for celebrations. Nothing blocks input.
 - Reveal: the secret card flips in (`flip-in`, 260 ms).
 - Countdown: a ring drains around the clock; the last 10 s pulse in `danger`.
-- Win: a one-shot canvas confetti burst (`ConfettiBurst`, about 70 pieces, 1.4 s) plus the party goat.
-- Explosion: white flash, shock rings and the shocked goat; the next action is on screen at once.
+- Win: a one-shot 3D confetti burst (`BurstOverlay` style `party`, 150 pieces, 3.4 s) plus the party goat.
+- Explosion: white flash, shock rings, 3D debris and a fireball (`BurstOverlay` style `boom`) and the shocked goat; the next action is on screen at once.
 - `prefers-reduced-motion` and Settings > Animations off disable every animation (CSS rules in `index.css`,
-  `ConfettiBurst` checks both).
+  `BurstOverlay` skips itself and every 3D stage draws one still frame).
+
+## 3D art
+
+Drawn in code with three.js (no model or texture files), cel-shaded with inked outlines (`src/art/toon.ts`).
+
+| Scene | Where |
+|---|---|
+| Party goat (`src/art/goat-scene.ts`) | Home header. Follows the finger, hops and bleats on tap; the hat takes the theme accent |
+| Game hero (`loadArt` on `GameDefinition`) | Top of the setup screen: spy (Impostor), speech bubbles (Who's the Liar), bomb, fanned cards (Never have I ever) |
+| Party scene (`src/art/party-scene.ts`) | Setup hero for games without their own art: shapes in the game colour around its badge |
+| 3D bomb (`src/games/bomb/bomb-art.ts`) | Bomb play: beats with the fuse, shakes and glows red as it speeds up; sparks from the fuse |
+| Bursts (`src/art/burst-art.ts`) | Confetti for wins, debris for the explosion; full screen, never block taps |
+
+`ThreeStage` (`src/art/three-stage.tsx`) loads three.js on first use and shows the flat art until it's ready or when
+WebGL is missing. iPhone rules, in `src/art/stage-runtime.ts`: pixel ratio capped at 2, no antialiasing on retina,
+resolution steps down when frames run slow, drawing pauses when the stage is scrolled off screen, taps use `click` so
+a scroll is never a tap, and each stage frees its WebGL context when it leaves. Randomness goes through `randomFloat`.
 
 ## Loading
 
@@ -114,6 +131,9 @@ on a slow phone never shows a blank screen. Round loading uses the sleepy goat.
 Art is code: the mascot, glyphs, confetti, splash and patterns. The generated PNG icons (`npm run make:icons`,
 rendered from `src/art/goat-paths.ts`) are the only binary assets; the two 512 px icons are only used when installing,
 so `vite.config.ts` keeps them out of the offline precache.
+
+three.js lives in its own lazy chunks (about 565 KB raw), fetched the first time a 3D stage shows and precached for
+offline play. Adding the 3D art cost the initial load +1.4 KB JS and +0.7 KB CSS; offline precache 1956 → 2531 KiB.
 
 Measured when the identity landed: initial JS + CSS +13 KB raw (+6.6 KB gzip), precached icons +25 KB,
 offline precache 750 → 782 KiB. Check `npm run build` before and after visual changes and keep the growth this small.
