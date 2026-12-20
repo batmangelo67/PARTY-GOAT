@@ -153,7 +153,7 @@ Phrased as "...most likely to [do something]".
 
 ## 6. Changes to existing docs (refactor stage)
 
-Done in Stage A (2026-12-20): schema fields, per-game folders and ids, Bomb on `prompts`, picker folders, no spice gating, CONTENT.md hint examples. Still open: `numeric` and `cards` kinds (with their games), Mind match, difficulty filter (Stage B).
+Done in Stage A (2026-12-20): schema fields, per-game folders and ids, Bomb on `prompts`, picker folders, no spice gating, CONTENT.md hint examples. Difficulty filter done in Stage B. Still open: `numeric` and `cards` kinds (with their games), Mind match.
 
 
 - **Schema**: add `group` and optional `section` to packs, `difficulty` to `words` and `cards` items, `examples` to `prompts` items, and the `numeric` and `cards` kinds. A pack has exactly one game.

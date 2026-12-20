@@ -50,6 +50,6 @@ Update the Status column at the end of every stage.
 Every game exports `{ id, nameKey, descriptionKey, icon, acceptsKinds, SetupScreen, PlayScreen }` and is registered in one registry file. Games reuse: players, PassPhone, Timer, Voting, random, history, content picker. If a game needs something new in the engine, add it generically, not per game.
 
 ## Next up
-Pack quality and quantity: see `docs/PACK-PLAN.md` (Stage A done: per-game packs, Bomb on prompts, picker folders). Pack picker now caps a game at 5 packs (`MAX_SELECTED_PACKS`).
+Pack quality and quantity: see `docs/PACK-PLAN.md` (Stages A-B done; next C: Bomb packs). Pack picker now caps a game at 5 packs (`MAX_SELECTED_PACKS`).
 
 Stage 5: Truth or dare, Most likely to, 10/10 but... (all `prompts` packs). Bulk pack generation from stage 3 is still open; consider lazy-loading packs once the bundle grows.

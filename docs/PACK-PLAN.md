@@ -1,6 +1,6 @@
 # PARTY GOAT: Pack quality and quantity plan
 
-Status: **Stage A done, Stage B in progress**. Written 2026-12-20. `docs/TAXONOMY.md` stays the source of truth for what packs should exist; this file is the order of work.
+Status: **Stages A and B done (2026-12-20)**. Next: C (Bomb packs). Written 2026-12-20. `docs/TAXONOMY.md` stays the source of truth for what packs should exist; this file is the order of work.
 
 ## Where we are
 
@@ -18,6 +18,11 @@ Status: **Stage A done, Stage B in progress**. Written 2026-12-20. `docs/TAXONOM
 2. **Bomb shares Impostor's packs**, and the pack title is the category. With the new 5-pack cap, a Bomb game only has 5 categories, so rounds repeat fast. TAXONOMY already plans Bomb `prompts` packs (one pack = 60-100 categories); that fixes it.
 3. **Too few packs and items** for Who's the Liar and Never have I ever (3 packs each, Liar packs only 20 pairs).
 4. **Structure not done yet**: no `group`/`section`, packs serve two games, `docs/CONTENT.md` still shows the old close-hint examples.
+
+## Done
+
+- **A**: per-game folders and ids, `group`/`section`, Bomb on `prompts` with examples (one 50-category General pack per language), picker folders, spicy packs in Adults (never picked by default).
+- **B**: every Impostor hint rewritten (one step removed), `difficulty` on every word, thin packs topped up to 40, 8 new packs per language. Impostor now has 22 EN + 23 IT packs (about 1,780 words). Difficulty filter on the Impostor setup. Tests enforce 40+ words, difficulty mix, short hints that never repeat the word or the pack title.
 
 ## Stages (one commit each, EN first then IT written natively)
 

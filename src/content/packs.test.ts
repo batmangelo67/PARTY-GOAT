@@ -9,6 +9,9 @@ const MIN_PROMPT_PACKS_PER_LANGUAGE = 3;
 const MIN_BOMB_PACKS_PER_LANGUAGE = 1;
 const MIN_BOMB_EXAMPLES = 3;
 const MAX_HINT_WORDS = 3;
+const MIN_IMPOSTOR_WORDS = 40;
+const MIN_EASY_SHARE = 0.2;
+const MAX_HARD_SHARE = 0.4;
 
 const { entries } = await importBuiltinPacks();
 const { packs, errors } = await loadBuiltinPacks();
@@ -71,6 +74,26 @@ describe("builtin packs", () => {
         expect(hint.includes(item.word.toLowerCase()), `${pack.id}: hint of ${item.word}`).toBe(false);
         expect(hint.split(/\s+/).length, `${pack.id}: hint of ${item.word}`).toBeLessThanOrEqual(MAX_HINT_WORDS);
       }
+    }
+  });
+
+  it("give every impostor word a difficulty and keep a sensible mix", () => {
+    for (const pack of packs) {
+      if (pack.kind !== "words") continue;
+      expect(pack.items.length, `${pack.id} size`).toBeGreaterThanOrEqual(MIN_IMPOSTOR_WORDS);
+      const share = (level: string) => pack.items.filter((i) => i.difficulty === level).length / pack.items.length;
+      for (const item of pack.items) expect(item.difficulty, `${pack.id}: ${item.word}`).toBeDefined();
+      expect(share("easy"), `${pack.id} easy share`).toBeGreaterThanOrEqual(MIN_EASY_SHARE);
+      expect(share("hard"), `${pack.id} hard share`).toBeGreaterThan(0);
+      expect(share("hard"), `${pack.id} hard share`).toBeLessThanOrEqual(MAX_HARD_SHARE);
+    }
+  });
+
+  it("never use the pack title as a hint", () => {
+    for (const pack of packs) {
+      if (pack.kind !== "words") continue;
+      const title = pack.title.toLowerCase();
+      for (const item of pack.items) expect(item.hint?.toLowerCase().includes(title), `${pack.id}: ${item.word}`).toBe(false);
     }
   });
 

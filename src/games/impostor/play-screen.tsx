@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useMemo, useState } from "react";
 import { Navigate, useNavigate } from "react-router";
 import { MIN_PLAYERS } from "../../app/constants";
 import { useSelectedPacks } from "../../content/use-selected-packs";
@@ -19,7 +19,7 @@ import { useT } from "../../i18n/use-t";
 import { useImpostorConfig } from "./config-store";
 import { IMPOSTOR_ID } from "./constants";
 import { ImpostorSecret } from "./impostor-secret";
-import { buildImpostorRound } from "./logic";
+import { buildImpostorRound, filterByDifficulty } from "./logic";
 
 type Phase = "pass" | "starter" | "discussion" | "vote" | "guess" | "result";
 
@@ -31,7 +31,8 @@ export function ImpostorPlayScreen() {
   const players = usePlayersStore((state) => state.players);
   const addPoints = useScoreboardStore((state) => state.addPoints);
   const config = useImpostorConfig();
-  const packs = useSelectedPacks("words", config.packIds);
+  const selectedPacks = useSelectedPacks("words", config.packIds);
+  const packs = useMemo(() => filterByDifficulty(selectedPacks, config.difficulty), [selectedPacks, config.difficulty]);
   const valid = players.length >= MIN_PLAYERS && packs.length > 0;
   const [phase, setPhase] = useState<Phase>("pass");
   const [accusedId, setAccusedId] = useState("");

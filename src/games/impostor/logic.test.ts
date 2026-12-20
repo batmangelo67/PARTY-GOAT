@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { withItemIds } from "../../content/items";
 import type { PackOf } from "../../content/schema";
-import { buildImpostorRound, countHints, resolveClues } from "./logic";
+import { buildImpostorRound, countHints, countWords, filterByDifficulty, resolveClues } from "./logic";
 
 describe("impostor clue modes", () => {
   it("shows nothing in none mode", () => {
@@ -48,5 +48,30 @@ describe("impostor round", () => {
       "custom",
     ) as PackOf<"words">;
     expect(countHints([pack])).toEqual({ withHint: 1, total: 2 });
+  });
+});
+
+describe("impostor difficulty filter", () => {
+  const pack = (id: string, items: PackOf<"words">["items"][number][]) =>
+    withItemIds({ id, title: id, language: "en", spice: 0, kind: "words", games: ["impostor"], items }, "builtin") as PackOf<"words">;
+  const mixed = pack("mixed", [
+    { word: "Cat", difficulty: "easy" },
+    { word: "Lynx", difficulty: "hard" },
+    { word: "Custom" },
+  ] as PackOf<"words">["items"]);
+  const easyOnly = pack("easy", [{ word: "Dog", difficulty: "easy" }] as PackOf<"words">["items"]);
+
+  it("keeps all words for all", () => {
+    expect(countWords(filterByDifficulty([mixed, easyOnly], "all"))).toBe(4);
+  });
+
+  it("keeps matching words plus words without a difficulty, and drops empty packs", () => {
+    const hard = filterByDifficulty([mixed, easyOnly], "hard");
+    expect(hard.map((p) => p.id)).toEqual(["mixed"]);
+    expect(hard[0]!.items.map((i) => i.word)).toEqual(["Lynx", "Custom"]);
+  });
+
+  it("falls back to everything when nothing matches", () => {
+    expect(countWords(filterByDifficulty([easyOnly], "hard"))).toBe(1);
   });
 });

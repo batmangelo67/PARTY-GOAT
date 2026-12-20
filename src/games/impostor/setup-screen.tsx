@@ -9,14 +9,14 @@ import { Screen, Section, Segmented, Stepper, Toggle } from "../../engine/ui";
 import { useT } from "../../i18n/use-t";
 import { useImpostorConfig } from "./config-store";
 import { IMPOSTOR_ID, IMPOSTOR_KINDS } from "./constants";
-import { CLUE_MODES, countHints } from "./logic";
+import { CLUE_MODES, countHints, countWords, DIFFICULTY_FILTERS, filterByDifficulty } from "./logic";
 
 export function ImpostorSetupScreen() {
   const t = useT();
   const navigate = useNavigate();
   const players = usePlayersStore((state) => state.players);
   const config = useImpostorConfig();
-  const packs = useSelectedPacks("words", config.packIds);
+  const packs = filterByDifficulty(useSelectedPacks("words", config.packIds), config.difficulty);
   const impostorCount = clampHiddenRoleCount(config.impostorCount, players.length);
   const hints = countHints(packs);
   const clueOptions = CLUE_MODES.map((mode) => ({ value: mode, label: t(`impostor.clue.${mode}`) }));
@@ -45,6 +45,14 @@ export function ImpostorSetupScreen() {
         />
       </Section>
       <ContentPicker gameId={IMPOSTOR_ID} kinds={IMPOSTOR_KINDS} selectedIds={config.packIds} onChange={config.setPackIds} />
+      <Section title={t("impostor.setup.difficulty")} aside={t("impostor.setup.wordCount", { count: countWords(packs) })}>
+        <Segmented
+          ariaLabel={t("impostor.setup.difficulty")}
+          options={DIFFICULTY_FILTERS.map((level) => ({ value: level, label: t(`difficulty.${level}`) }))}
+          value={config.difficulty}
+          onChange={(difficulty) => config.update({ difficulty })}
+        />
+      </Section>
       <Section title={t("impostor.setup.clueMode")}>
         <Segmented
           ariaLabel={t("impostor.setup.clueMode")}
