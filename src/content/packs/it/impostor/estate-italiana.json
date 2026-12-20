@@ -10,7 +10,7 @@
     {"word": "Ombrellone", "hint": "Prima fila", "difficulty": "easy"},
     {"word": "Crema solare", "hint": "Protezione 50", "difficulty": "easy"},
     {"word": "Ferragosto", "hint": "Città vuote", "difficulty": "easy"},
-    {"word": "Sagra", "hint": "Porchetta", "difficulty": "medium"},
+    {"word": "Sagra", "hint": "Paese in festa", "difficulty": "medium"},
     {"word": "Tormentone", "hint": "Radio", "difficulty": "easy"},
     {"word": "Spiaggia libera", "hint": "Gratis", "difficulty": "easy"},
     {"word": "Stabilimento balneare", "hint": "Lettini a pagamento", "difficulty": "medium"},
@@ -41,12 +41,12 @@
     {"word": "Discoteca", "hint": "Buttafuori", "difficulty": "easy"},
     {"word": "Concerto all'aperto", "hint": "Prato", "difficulty": "medium"},
     {"word": "Telo mare", "hint": "Sabbia", "difficulty": "easy"},
-    {"word": "Settimana enigmistica", "hint": "Penna", "difficulty": "hard"},
+    {"word": "Settimana enigmistica", "hint": "Passatempo", "difficulty": "medium"},
     {"word": "Caffè shakerato", "hint": "Ghiaccio", "difficulty": "medium"},
     {"word": "Ghiacciolo", "hint": "Bastoncino", "difficulty": "easy"},
     {"word": "Tuffo", "hint": "Trampolino", "difficulty": "easy"},
     {"word": "Scogli", "hint": "Granchi", "difficulty": "medium"},
-    {"word": "Ventaglio", "hint": "Chiesa", "difficulty": "hard"},
+    {"word": "Ventaglio", "hint": "Caldo", "difficulty": "medium"},
     {"word": "Sdraio", "hint": "Dita pizzicate", "difficulty": "hard"}
   ]
 }

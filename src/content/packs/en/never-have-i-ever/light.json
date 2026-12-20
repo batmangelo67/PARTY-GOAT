@@ -20,8 +20,8 @@
     {"text": "Never have I ever tripped going up the stairs."},
     {"text": "Never have I ever said \"you too\" when a waiter told me to enjoy my meal."},
     {"text": "Never have I ever broken a bone."},
-    {"text": "Never have I ever been on TV."},
-    {"text": "Never have I ever ridden a horse."},
+    {"text": "Never have I ever gone back home to check I'd locked the door."},
+    {"text": "Never have I ever hidden from someone I knew in a supermarket."},
     {"text": "Never have I ever eaten something that fell on the floor."},
     {"text": "Never have I ever talked to a plant."},
     {"text": "Never have I ever watched the same series three times."},
@@ -29,15 +29,15 @@
     {"text": "Never have I ever looked for my phone while holding it."},
     {"text": "Never have I ever kept a library book far too long."},
     {"text": "Never have I ever dyed my hair a wild colour."},
-    {"text": "Never have I ever won a trophy."},
+    {"text": "Never have I ever spent more than an hour choosing something to watch."},
     {"text": "Never have I ever sleepwalked."},
     {"text": "Never have I ever finished a whole tub of ice cream in one go."},
     {"text": "Never have I ever met a celebrity."},
     {"text": "Never have I ever practised an award speech in the mirror."},
-    {"text": "Never have I ever fallen off a bike."},
+    {"text": "Never have I ever got lost while following the sat nav."},
     {"text": "Never have I ever locked myself out of my house."},
     {"text": "Never have I ever worn socks with sandals in public."},
-    {"text": "Never have I ever built a snowman."},
+    {"text": "Never have I ever eaten straight from the pan to avoid washing a plate."},
     {"text": "Never have I ever missed a flight."},
     {"text": "Never have I ever named my car or my bike."},
     {"text": "Never have I ever had a nickname I hated."},
@@ -46,6 +46,6 @@
     {"text": "Never have I ever cooked a meal nobody could eat."},
     {"text": "Never have I ever taken a selfie with a stranger's dog."},
     {"text": "Never have I ever learned a dance from a video."},
-    {"text": "Never have I ever slept in a tent."}
+    {"text": "Never have I ever pressed the lift button again when it was already lit."}
   ]
 }

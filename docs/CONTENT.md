@@ -42,13 +42,15 @@ Adding a kind = new zod schema in the union + loader support + tests. Don't chan
 
 **words**
 - The pack title is the category. Every item fits it clearly.
-- `hint`: 1-3 words, one step removed. Follow the "Impostor hint rules" in `docs/TAXONOMY.md`: never the category, a synonym, part of the name or the single most obvious attribute (Pizza -> "Friday night", not "Italian"; Lion -> "Sunset", not "Mane").
+- Words follow the "Impostor word rules" in `docs/TAXONOMY.md`: known by everyone, concrete, clearly different from the rest of the pack.
+- `hint`: 1-3 words that point to a zone of 3+ words, not to the word itself (Lion -> "Savanna", Pizza -> "Oven"). Obvious once you know the word; no riddles or trivia. See "Impostor hint rules" in `docs/TAXONOMY.md`.
 - `difficulty`: `easy | medium | hard`, about 40/40/20 per pack.
-- 40+ items per pack, no duplicates.
+- About 40 items per pack, no duplicates. Quality over size: drop a weak word rather than pad.
 
 **question-pairs**
 - Both questions must be answerable with similar-looking answers (same answer type: number, name, short phrase).
 - They must differ enough that a thoughtful group can spot the liar from the answers.
+- Never opposites (best / worst, love / hate): the liar's answer sticks out at once. Never different scales (age to move out / age to retire): one number gives it away.
 - Example: "What's the best age to get married?" / "What's the best age to have kids?"
 - Mostly light and funny; use `spice` for the cheekier ones.
 
@@ -56,9 +58,10 @@ Adding a kind = new zod schema in the union + loader support + tests. Don't chan
 - Answers must be factually correct and verifiable. Include the unit. Prefer stable facts over ones that change yearly. Flag any doubtful answer instead of guessing.
 
 **prompts**
-- Bomb: each item is one category (`text`, e.g. "Things in a kitchen") with 3-6 `examples`. The pack is a folder of 60-100 categories.
+- Bomb: each item is one category (`text`, e.g. "Things in a kitchen") with 3-6 `examples`. The pack is a folder of 60-100 categories. A category needs 30+ easy answers so a round never runs dry (no shapes, colours, pets).
 - `text` is the full card as it is read aloud (for Never have I ever, include the "Never have I ever" / "Non ho mai" opening).
 - 3-200 characters. `type` is only for Truth or dare (`truth` or `dare`); leave it out otherwise.
+- Never have I ever: aim for cards that roughly a third to two thirds of a group has done, with a story behind them. Skip near-universal (built a snowman) and rare (been on TV) ones.
 - 40+ items per pack. Put the cheekier cards in a separate pack with a higher `spice`.
 
 **cards (later)**

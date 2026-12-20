@@ -45,13 +45,19 @@ Pack fields: `id, title, language, spice (0-3), kind, games, group, section?`.
 - No duplicates inside a pack. Avoid near-duplicates across packs of the same game and language.
 - Generate per game, EN first, then IT natively. Each batch must pass `validate:packs`.
 
+### Impostor word rules (important)
+- Everyone at a mixed party (16-60) knows the word in that language. If one player in five would say "what's that?", drop it.
+- Concrete and easy to clue from several angles (look, use, place, feeling). Abstract or one-fact words make dead rounds.
+- Clearly inside the pack title, and clearly different from every other word in the pack (no Motorbike + Jet ski, Rain + Drizzle).
+- Fit the game: a word works when honest players can each give a different one-word clue without saying it outright.
+
 ### Impostor hint rules (important)
-- 1-3 words. A hint is an association one step removed, not a description.
-- It must not be: the category, a synonym, a translation, part of the name, the first letter, a rhyme, or the single most obvious attribute.
-- Test: if someone could guess the word from the hint alone in about 3 tries inside that category, it is too close. Make it vaguer.
-- Better a bit far than too close. A hint should help the impostor blend in, not hand them the answer.
-- Examples: Pizza -> "Friday night" or "Oven" (not "Italian" or "Cheese"). Lion -> "Sunset" or "Pride" is still close, so prefer "Sunset" (not "Mane" or "Africa"). Keep it indirect.
-- Spread difficulty: roughly 40% easy, 40% medium, 20% hard per pack.
+- The hint shows the impostor a **zone**, not the word. It must be true of the word and of at least 3 other words a player could think of in the same category (ideally in the pack). Test: name 3 other words it fits. If you can't, it is too close.
+- It must be obvious once you know the word: anyone holding the word agrees "yes, that fits". No riddles, puns, trivia, private jokes or far-fetched links (Lion -> "Sunset" is too random).
+- Never the category, a synonym, a translation, part of the name, the first letter or a rhyme.
+- 1-3 words, never the pack title.
+- Examples: Lion -> "Savanna" (zebra, giraffe, elephant...), Pizza -> "Oven" (bread, lasagne, cake...), Guitar -> "Strings" (violin, harp, cello...), Superman -> "Cape" (Batman, Thor, Dracula...).
+- Spread difficulty: roughly 40% easy, 40% medium, 20% hard per pack. Difficulty is how hard the word is to clue without giving it away, not how obscure it is.
 
 ### Circa quality rules
 - Only facts with a stable, checkable answer. Prefer dates, distances, heights, records, counts, official figures.

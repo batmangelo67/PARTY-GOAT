@@ -22,7 +22,9 @@ Status: **Stages A and B done (2026-12-20)**. Next: C (Bomb packs). Written 2026
 ## Done
 
 - **A**: per-game folders and ids, `group`/`section`, Bomb on `prompts` with examples (one 50-category General pack per language), picker folders, spicy packs in Adults (never picked by default).
-- **B**: every Impostor hint rewritten (one step removed), `difficulty` on every word, thin packs topped up to 40, 8 new packs per language. Impostor now has 22 EN + 23 IT packs (about 1,780 words). Difficulty filter on the Impostor setup. Tests enforce 40+ words, difficulty mix, short hints that never repeat the word or the pack title.
+- **B**: every Impostor hint rewritten (one step removed), `difficulty` on every word, thin packs topped up to 40, 8 new packs per language. Impostor now has 22 EN + 23 IT packs (about 1,780 words). Difficulty filter on the Impostor setup. Tests enforce 30+ words, difficulty mix, short hints that never repeat the word or the pack title.
+
+- **Quality pass (2026-12-20)**: no new content, only better fit. Every Impostor hint rewritten as a "zone" hint (fits 3+ words, never a riddle). Obscure or near-duplicate words dropped (packs now 34-42). Who's the Liar: opposite and mismatched-scale pairs replaced (20 per language). Never Have I Ever: cards almost everyone or no one has done replaced. Bomb: thin categories (shapes, colours, pets…) swapped for broad ones. Rules live in `docs/TAXONOMY.md`.
 
 ## Stages (one commit each, EN first then IT written natively)
 
