@@ -1,76 +1,599 @@
 {
   "id": "en-bomb-adults",
-  "title": "Adults",
+  "title": "Adults 21+",
   "language": "en",
   "spice": 3,
   "kind": "prompts",
-  "games": ["bomb"],
+  "games": [
+    "bomb"
+  ],
   "group": "adults",
   "items": [
-    { "text": "Excuses to leave an awkward date", "examples": ["I've got an early start", "My cat is sick", "Forgot to feed my plants", "My flatmate's crying", "Work emergency"] },
-    { "text": "Things said in bed that also work while driving", "examples": ["Left or right?", "Almost there", "Slow down a bit", "Keep your eyes on the road", "Not so fast"] },
-    { "text": "Hangover foods", "examples": ["Bacon sandwich", "Full fry-up", "Greasy chips", "Cheese toastie", "Kebab at 3am"] },
-    { "text": "Bar drinks and shots", "examples": ["Negroni", "Mojito", "Sambuca", "Tequila shot", "Espresso martini"] },
-    { "text": "Topics to avoid on a first date", "examples": ["Exes", "Salary", "Diet plans", "Your credit score", "Astrology"] },
-    { "text": "Things people lie about on dating profiles", "examples": ["Height", "Age", "Photo age", "Hobbies", "Job title"] },
-    { "text": "Things you google at 3am", "examples": ["Can dogs eat grapes", "Is my mole normal", "Cheap flights", "Why am I so tired", "Leftover rice recipes"] },
-    { "text": "Dating app red flags", "examples": ["Ghosting", "Only talks about exes", "Wrong photos", "Terrible grammar", "Bad sports takes"] },
-    { "text": "Things you order at 2am", "examples": ["Kebab", "Pizza", "Chicken wings", "Noodles", "Burger"] },
-    { "text": "Things that get you kicked out of a pub", "examples": ["Bringing a dog", "Fighting", "Being too loud", "Smoking inside", "Ignoring last orders"] },
-    { "text": "Karaoke songs everyone knows", "examples": ["Bohemian Rhapsody", "Don't Stop Believin'", "Mr Brightside", "Sweet Caroline", "Wonderwall"] },
-    { "text": "Ways to end a night out", "examples": ["Taxi home", "Night bus", "Mate's sofa", "Kebab shop", "Lost phone"] },
-    { "text": "Things at a stag do", "examples": ["Pub crawl", "Paintball", "Go-karts", "Escape room", "Axe throwing"] },
-    { "text": "Things at a hen party", "examples": ["Sashes", "Pink cocktails", "Dress-up quiz", "Photo booth", "Limo ride"] },
-    { "text": "Bad habits in a flatshare", "examples": ["Leaving dishes", "Hogging the Wi-Fi", "Thermostat wars", "Stealing milk", "Snoring"] },
-    { "text": "Dishes you should not cook on a first date", "examples": ["Spaghetti", "Garlic prawns", "Fish", "Curry", "Corn on the cob"] },
-    { "text": "Tattoos people regret", "examples": ["Ex's name", "Tribal armband", "Butterfly", "Smiley face", "Misspelled word"] },
-    { "text": "Ways to ask for a second date", "examples": ["Drinks next week?", "Museum trip?", "Free on Thursday?", "You pick the place", "Dog walk?"] },
-    { "text": "Things a bouncer checks", "examples": ["ID", "Guest list", "Hand stamp", "Bag", "Wristband"] },
-    { "text": "Things you find in a student fridge", "examples": ["Ketchup", "Mouldy cheese", "Mystery tupperware", "Half a lemon", "Expired milk"] },
-    { "text": "Things you would never say at a job interview", "examples": ["I need the money", "My last boss was nuts", "I'm here for the snacks", "Is it lunch yet?", "I'm just here for a coffee"] },
-    { "text": "Excuses for skipping the gym", "examples": ["Leg day tomorrow", "I'm resting", "Too much rain", "Doing my taxes", "Lost my trainers"] },
-    { "text": "New Year's resolutions people break", "examples": ["Go to the gym", "Quit sugar", "Read more", "Learn Spanish", "Save money"] },
-    { "text": "Lazy weekend activities", "examples": ["Netflix binge", "Duvet day", "Brunch", "Video games", "Long bath"] },
-    { "text": "Hangover cures people swear by", "examples": ["Fry-up", "Coconut water", "Hair of the dog", "Lucozade", "Sleeping it off"] },
-    { "text": "Things you do in a sauna", "examples": ["Sweat", "Chat", "Pour water on the stones", "Nap", "Plunge in cold water"] },
-    { "text": "Slang for drunk", "examples": ["Tipsy", "Merry", "Mullered", "Plastered", "Hammered"] },
-    { "text": "Slang for money", "examples": ["Quid", "Dosh", "Cash", "Brass", "Bread"] },
-    { "text": "Pub games", "examples": ["Darts", "Pool", "Pub quiz", "Dominoes", "Cribbage"] },
-    { "text": "Things a bartender dreads", "examples": ["Sticky tables", "Tab disputes", "Card payments that fail", "Loud shouting", "Blocking the bar"] },
-    { "text": "Things you would spend a lottery win on", "examples": ["Villa", "Holiday", "Sports car", "Paying off debt", "Bigger fridge"] },
-    { "text": "Things at a cheesy 80s disco", "examples": ["Glitter ball", "Shell suit", "Leg warmers", "Big hair", "Shoulder pads"] },
-    { "text": "Mid-life crisis purchases", "examples": ["Sports car", "Motorbike", "Electric guitar", "New tattoo", "Man bun"] },
-    { "text": "Things people pretend to know about wine", "examples": ["Tannins", "Notes of oak", "Legs", "Terroir", "Bouquet"] },
-    { "text": "Things that vanish at a house party", "examples": ["Phone chargers", "Coats", "Vodka", "Shoes", "Sense of direction"] },
-    { "text": "Things people do before going out", "examples": ["Pre-drinks", "Tidy up the flat", "Sort my hair", "Playlist on", "Doubt my outfit"] },
-    { "text": "Things that take ages to get ready for", "examples": ["Wedding", "Job interview", "Night out", "Hair day", "First date"] },
-    { "text": "Things to say when you're busted", "examples": ["It's not what it looks like", "Wrong number", "I was just passing", "Long story", "It was like that"] },
-    { "text": "Things your flatmate does too loudly", "examples": ["Chewing", "Snoring", "Gaming", "Showering", "Cooking eggs"] },
-    { "text": "Things you say at a karaoke bar", "examples": ["Let me sing this one", "I'm not drunk", "One more song", "Who's next?", "Where's the mic?"] },
-    { "text": "Things at a fancy-dress party", "examples": ["Toga", "Superhero cape", "Wig", "Inflatable costume", "Angel wings"] },
-    { "text": "Things you give up for January", "examples": ["Alcohol", "Crisps", "Takeaways", "Caffeine", "Sweets"] },
-    { "text": "Things you hope nobody notices", "examples": ["Holes in your socks", "Stain on your shirt", "Tag still on", "Sneezing in silence", "Spinach in your teeth"] },
-    { "text": "Things people argue about at the pub", "examples": ["Football teams", "Best pizza topping", "Who's paying", "Film rankings", "Who's the best Doctor"] },
-    { "text": "Things people compare to their ex", "examples": ["Cooking", "Texting", "Taste in films", "Their mum", "Their car"] },
-    { "text": "Things you would tell a stranger at a bus stop", "examples": ["Bad day", "Weather gossip", "Which bus?", "Your dog's name", "Good shoes"] },
-    { "text": "Things that get you on a group chat", "examples": ["Late reply", "Bad meme", "Wrong photo", "Forwarded rumour", "Read receipts"] },
-    { "text": "Things you would do with a free weekend", "examples": ["Sleep in", "Road trip", "Pub lunch", "Sort out the flat", "Binge a series"] },
-    { "text": "Things guests bring to a dinner party", "examples": ["Wine", "Flowers", "Dessert", "Board game", "Gift card"] },
-    { "text": "Things you regret saying after a few drinks", "examples": ["Your ex is terrible", "Life is pointless", "Let's get a dog", "I love you, mate", "My boss is an idiot"] },
-    { "text": "Excuses for a late night out", "examples": ["Early shift tomorrow", "Babysitter", "Got to walk the dog", "Last train", "Must feed the cat"] },
-    { "text": "Things you bring to a barbecue", "examples": ["Beer", "Cool box", "Chocolate for dessert", "Sun cream", "Bottle opener"] },
-    { "text": "Things on a rooftop bar menu", "examples": ["Cocktails", "Sharing platter", "Sliders", "Truffle chips", "Olives"] },
-    { "text": "Things that make a flat look untidy", "examples": ["Laundry pile", "Shoes at the door", "Pizza boxes", "Dishes in the sink", "Post on the floor"] },
-    { "text": "Things you do after too many episodes", "examples": ["Stare at the ceiling", "Order food", "Cry a little", "Google the cast", "Start another series"] },
-    { "text": "Things that happen at a house party at 4am", "examples": ["Someone sleeping in the bath", "Last song on repeat", "A tray of shots", "Argument about the cat", "Sudden tidying"] },
-    { "text": "Sneaky ways to leave a party", "examples": ["The Irish goodbye", "Pretend to take a call", "Tell a host you're leaving", "Fake a yawn", "Grab a coat and go"] },
-    { "text": "Things that get you a dodgy look", "examples": ["Wearing socks with sandals", "Wrong order at a bar", "Sneezing loudly", "Parking across two spaces", "Talking too loud"] },
-    { "text": "Adult classes people take for fun", "examples": ["Pottery", "Cocktail making", "Salsa", "Wine tasting", "Life drawing"] },
-    { "text": "Things at a dodgy karaoke bar", "examples": ["Sticky mic", "Lyrics on the wall", "Half-price pints", "Screaming crowd", "Broken disco ball"] },
-    { "text": "Things that are tricky to split with flatmates", "examples": ["Bills", "Cleaning rota", "Shared snacks", "Wi-Fi password", "Sofa spot"] },
-    { "text": "Things you buy in a rush before a big date", "examples": ["Mints", "New shirt", "Cologne", "Flowers", "Lip balm"] },
-    { "text": "Things people hide in a messy room", "examples": ["Laundry", "Takeaway boxes", "Post", "Unopened parcels", "Gym kit"] },
-    { "text": "Things that get you a cringe reaction", "examples": ["Reading your old texts", "Dad jokes", "Old photos", "Wrong name at a party", "Your playlist"] },
-    { "text": "Things you do to fake being busy", "examples": ["Walk fast", "Look at your phone", "Carry a stack of papers", "Hum seriously", "Stare at a screen"] }
+    {
+      "text": "Words for penis",
+      "examples": [
+        "Dick",
+        "Cock",
+        "Willy",
+        "Knob",
+        "Schlong",
+        "Johnson"
+      ]
+    },
+    {
+      "text": "Words for boobs",
+      "examples": [
+        "Tits",
+        "Jugs",
+        "Knockers",
+        "Melons",
+        "Rack",
+        "Boobies"
+      ]
+    },
+    {
+      "text": "Words for a bum",
+      "examples": [
+        "Ass",
+        "Arse",
+        "Butt",
+        "Booty",
+        "Bum",
+        "Cheeks"
+      ]
+    },
+    {
+      "text": "Words for having sex",
+      "examples": [
+        "Fuck",
+        "Shag",
+        "Bang",
+        "Bonk",
+        "Screw",
+        "Smash"
+      ]
+    },
+    {
+      "text": "Words for masturbating",
+      "examples": [
+        "Wank",
+        "Jerk off",
+        "Rub one out",
+        "Flick the bean",
+        "Self love"
+      ]
+    },
+    {
+      "text": "Sex positions",
+      "examples": [
+        "Missionary",
+        "Doggy",
+        "Cowgirl",
+        "Spooning",
+        "69",
+        "Reverse cowgirl"
+      ]
+    },
+    {
+      "text": "Sex toys",
+      "examples": [
+        "Vibrator",
+        "Dildo",
+        "Butt plug",
+        "Cock ring",
+        "Love egg"
+      ]
+    },
+    {
+      "text": "Porn categories",
+      "examples": [
+        "MILF",
+        "Amateur",
+        "POV",
+        "Threesome",
+        "Hentai",
+        "Cosplay"
+      ]
+    },
+    {
+      "text": "Places to have sex",
+      "examples": [
+        "Car",
+        "Shower",
+        "Beach",
+        "Kitchen table",
+        "Hotel",
+        "Office"
+      ]
+    },
+    {
+      "text": "Things in a sex shop",
+      "examples": [
+        "Lube",
+        "Handcuffs",
+        "Lingerie",
+        "Whips",
+        "Condoms"
+      ]
+    },
+    {
+      "text": "Swear words",
+      "examples": [
+        "Fuck",
+        "Shit",
+        "Bastard",
+        "Bollocks",
+        "Dickhead",
+        "Bloody hell"
+      ]
+    },
+    {
+      "text": "Things you shout when you stub your toe",
+      "examples": [
+        "Fuck",
+        "Shit",
+        "Ow",
+        "Son of a bitch",
+        "Bloody hell"
+      ]
+    },
+    {
+      "text": "Kinks",
+      "examples": [
+        "Feet",
+        "Spanking",
+        "Bondage",
+        "Role play",
+        "Blindfolds",
+        "Watching"
+      ]
+    },
+    {
+      "text": "Role-play costumes",
+      "examples": [
+        "Nurse",
+        "Cop",
+        "Teacher",
+        "Maid",
+        "Firefighter",
+        "Pirate"
+      ]
+    },
+    {
+      "text": "Things you moan in bed",
+      "examples": [
+        "Yes",
+        "Don't stop",
+        "Oh god",
+        "Harder",
+        "Right there"
+      ]
+    },
+    {
+      "text": "Bad things to say during sex",
+      "examples": [
+        "Is it in?",
+        "My mum called",
+        "Are you done?",
+        "Oops",
+        "Wrong name"
+      ]
+    },
+    {
+      "text": "Lies told after sex",
+      "examples": [
+        "Best ever",
+        "That never happens",
+        "I'll call you",
+        "I came too"
+      ]
+    },
+    {
+      "text": "Excuses to leave after a hookup",
+      "examples": [
+        "Early meeting",
+        "Dog needs feeding",
+        "Gym",
+        "Flatmate locked out"
+      ]
+    },
+    {
+      "text": "Things said in bed that also work while driving",
+      "examples": [
+        "Left or right?",
+        "Almost there",
+        "Slow down",
+        "Not so fast",
+        "Keep going"
+      ]
+    },
+    {
+      "text": "Things you need for a dirty weekend",
+      "examples": [
+        "Condoms",
+        "Lube",
+        "Lingerie",
+        "Champagne",
+        "Do not disturb sign"
+      ]
+    },
+    {
+      "text": "Turn-ons",
+      "examples": [
+        "Confidence",
+        "Nice hands",
+        "Deep voice",
+        "Good smell",
+        "Dirty talk"
+      ]
+    },
+    {
+      "text": "Turn-offs in bed",
+      "examples": [
+        "Socks on",
+        "Bad breath",
+        "Talking about an ex",
+        "Phone out",
+        "Snoring"
+      ]
+    },
+    {
+      "text": "Mood killers",
+      "examples": [
+        "Parents calling",
+        "Cramp",
+        "Loud fart",
+        "Cat watching",
+        "Broken condom"
+      ]
+    },
+    {
+      "text": "Sexy underwear",
+      "examples": [
+        "Thong",
+        "Lace bra",
+        "Stockings",
+        "Boxer briefs",
+        "G-string"
+      ]
+    },
+    {
+      "text": "Places on the body to kiss",
+      "examples": [
+        "Neck",
+        "Ears",
+        "Thighs",
+        "Stomach",
+        "Collarbone"
+      ]
+    },
+    {
+      "text": "Places to hide a sex toy",
+      "examples": [
+        "Sock drawer",
+        "Under the bed",
+        "Shoebox",
+        "Wardrobe",
+        "Suitcase"
+      ]
+    },
+    {
+      "text": "Foods that look rude",
+      "examples": [
+        "Banana",
+        "Aubergine",
+        "Peach",
+        "Cucumber",
+        "Hot dog",
+        "Melons"
+      ]
+    },
+    {
+      "text": "Things in a BDSM dungeon",
+      "examples": [
+        "Whip",
+        "Chains",
+        "Cage",
+        "Paddle",
+        "Leather",
+        "Ropes"
+      ]
+    },
+    {
+      "text": "Fake porn star names",
+      "examples": [
+        "Rod Steel",
+        "Candy Kane",
+        "Dick Long",
+        "Holly Wood",
+        "Lance Hardwood"
+      ]
+    },
+    {
+      "text": "Names for a sex tape",
+      "examples": [
+        "Back Door Diaries",
+        "Sheets Happen",
+        "Fifty Shades of Hay",
+        "Netflix and Chill"
+      ]
+    },
+    {
+      "text": "Strip club words",
+      "examples": [
+        "Pole",
+        "Lap dance",
+        "VIP",
+        "Tips",
+        "Champagne room"
+      ]
+    },
+    {
+      "text": "Things people sext",
+      "examples": [
+        "Eggplant emoji",
+        "Peach emoji",
+        "What are you wearing",
+        "Come over",
+        "Thinking of you"
+      ]
+    },
+    {
+      "text": "Sex noises",
+      "examples": [
+        "Moan",
+        "Groan",
+        "Squeak",
+        "Slap",
+        "Gasp"
+      ]
+    },
+    {
+      "text": "Things people do in a hot tub",
+      "examples": [
+        "Make out",
+        "Drink",
+        "Hook up",
+        "Lose their swimsuit"
+      ]
+    },
+    {
+      "text": "Reasons to fake an orgasm",
+      "examples": [
+        "Tired",
+        "Bored",
+        "Late",
+        "To be nice",
+        "Want to sleep"
+      ]
+    },
+    {
+      "text": "Excuses for a hickey",
+      "examples": [
+        "Curling iron",
+        "Bruise",
+        "Allergy",
+        "Fell over",
+        "Vacuum cleaner"
+      ]
+    },
+    {
+      "text": "What you'd find in someone's nightstand",
+      "examples": [
+        "Condoms",
+        "Lube",
+        "Tissues",
+        "Vibrator",
+        "Handcuffs"
+      ]
+    },
+    {
+      "text": "Things that happen at a bachelor party",
+      "examples": [
+        "Strippers",
+        "Shots",
+        "Penis straws",
+        "Inflatable doll",
+        "Bad decisions"
+      ]
+    },
+    {
+      "text": "Hookup locations at a festival",
+      "examples": [
+        "Tent",
+        "Portaloo",
+        "Behind the stage",
+        "Car park",
+        "Camper van"
+      ]
+    },
+    {
+      "text": "Ways to say you're horny",
+      "examples": [
+        "Frisky",
+        "In the mood",
+        "Randy",
+        "Thirsty",
+        "Hot and bothered"
+      ]
+    },
+    {
+      "text": "Words for a sexy person",
+      "examples": [
+        "Snack",
+        "Hottie",
+        "Smoke show",
+        "Fit",
+        "Stunner",
+        "Dime"
+      ]
+    },
+    {
+      "text": "Things you shave",
+      "examples": [
+        "Legs",
+        "Armpits",
+        "Balls",
+        "Bikini line",
+        "Face"
+      ]
+    },
+    {
+      "text": "Things you say to get laid",
+      "examples": [
+        "Want to come up?",
+        "Netflix?",
+        "One more drink?",
+        "My place is close"
+      ]
+    },
+    {
+      "text": "Pickup lines",
+      "examples": [
+        "Are you tired?",
+        "Is it hot in here?",
+        "Do you come here often?",
+        "Nice shoes"
+      ]
+    },
+    {
+      "text": "Things in a porn film plot",
+      "examples": [
+        "Pizza delivery",
+        "Plumber",
+        "Massage",
+        "Pool boy",
+        "Casting"
+      ]
+    },
+    {
+      "text": "Body parts you lick",
+      "examples": [
+        "Neck",
+        "Ear",
+        "Lips",
+        "Nipples",
+        "Fingers"
+      ]
+    },
+    {
+      "text": "Hangover foods",
+      "examples": [
+        "Kebab",
+        "Bacon sandwich",
+        "Pizza",
+        "Fries",
+        "Fry-up"
+      ]
+    },
+    {
+      "text": "Bar drinks and shots",
+      "examples": [
+        "Tequila",
+        "Sambuca",
+        "Jägerbomb",
+        "Vodka shot",
+        "Mojito"
+      ]
+    },
+    {
+      "text": "Drinking game punishments",
+      "examples": [
+        "Down it",
+        "Two fingers",
+        "Shot",
+        "Body shot",
+        "Truth"
+      ]
+    },
+    {
+      "text": "Things you regret the morning after",
+      "examples": [
+        "Texting your ex",
+        "Kebab",
+        "Tequila",
+        "The hookup",
+        "Your outfit"
+      ]
+    },
+    {
+      "text": "Things a stripper takes off",
+      "examples": [
+        "Bra",
+        "Thong",
+        "Gloves",
+        "Stockings",
+        "Hat"
+      ]
+    },
+    {
+      "text": "Ways to describe a bad lay",
+      "examples": [
+        "Starfish",
+        "Two minutes",
+        "Dead fish",
+        "Too much teeth",
+        "Selfish"
+      ]
+    },
+    {
+      "text": "Sexy movie genres",
+      "examples": [
+        "Erotic thriller",
+        "Romance",
+        "Softcore",
+        "Steamy drama"
+      ]
+    },
+    {
+      "text": "Rude emoji",
+      "examples": [
+        "Aubergine",
+        "Peach",
+        "Water drops",
+        "Tongue",
+        "Devil face"
+      ]
+    },
+    {
+      "text": "Things you do on a sex cam",
+      "examples": [
+        "Strip",
+        "Dance",
+        "Moan",
+        "Read tips",
+        "Use a toy"
+      ]
+    },
+    {
+      "text": "Names for testicles",
+      "examples": [
+        "Balls",
+        "Nuts",
+        "Bollocks",
+        "Family jewels",
+        "Plums"
+      ]
+    },
+    {
+      "text": "Insults for a bad driver",
+      "examples": [
+        "Wanker",
+        "Dickhead",
+        "Idiot",
+        "Prick",
+        "Tosser"
+      ]
+    },
+    {
+      "text": "Things that are big in porn",
+      "examples": [
+        "Boobs",
+        "Dicks",
+        "Moans",
+        "Budget",
+        "Lies"
+      ]
+    }
   ]
 }

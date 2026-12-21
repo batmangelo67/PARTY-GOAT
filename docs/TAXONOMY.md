@@ -40,7 +40,7 @@ Pack fields: `id, title, language, spice (0-3), kind, games, group, section?`.
 ## 3. Rules that apply to all content
 
 - Original content only. Nothing copied from other apps or sites.
-- Clean-ish fun by default. Adults folders may be cheeky and suggestive but not explicit. Nothing demeaning, no slurs, no real private individuals. Every dare must be skippable and never dangerous or non-consensual.
+- Clean-ish fun by default. Adults folders at spice 3 are explicit 21+: swearing, sex acts, positions, toys and porn terms by name. Hard limits even there: adults only (no minors, school-age or babysitter framing, no step-family or incest tropes), nothing non-consensual, no bestiality, no choking or other dangerous acts, no slurs, no real private individuals, no religious baiting. Physical dares target a "willing player" and always have a drink or skip way out.
 - 🇮🇹 Italian is natural, informal (tu), with local references (Serie A, regions, cucina, TV, uni life).
 - No duplicates inside a pack. Avoid near-duplicates across packs of the same game and language.
 - Generate per game, EN first, then IT natively. Each batch must pass `validate:packs`.

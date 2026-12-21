@@ -1,80 +1,596 @@
 {
   "id": "it-bomb-adults",
-  "title": "Solo per adulti",
+  "title": "Solo per adulti 21+",
   "language": "it",
   "spice": 3,
   "kind": "prompts",
-  "games": ["bomb"],
+  "games": [
+    "bomb"
+  ],
   "group": "adults",
   "items": [
-    { "text": "Scuse per lasciare un appuntamento", "examples": ["Devo dare da mangiare al gatto", "Mi ha chiamato mia madre", "Domani devo alzarmi presto", "Ho una riunione alle 8", "Il treno parte tra poco"] },
-    { "text": "Cocktail da aperitivo", "examples": ["Spritz", "Negroni", "Americano", "Hugo", "Moscow Mule", "Campari soda"] },
-    { "text": "Cibi per i postumi della festa", "examples": ["Cornetto", "Panino al bacon", "Brodo", "Acqua gasata", "Pizza al taglio", "Cappuccino"] },
-    { "text": "Frasi da rimorchio al bar", "examples": ["Ci siamo già visti?", "Sei di queste parti?", "Ti offro da bere?", "Hai il numero del Wi-Fi?", "Sei qui da molto?"] },
-    { "text": "Bevande alcoliche", "examples": ["Birra", "Vino rosso", "Grappa", "Amaro", "Prosecco", "Limoncello"] },
-    { "text": "Cose che sbagli dopo il terzo spritz", "examples": ["Dire 'ti voglio bene' a tutti", "Chiamare l'ex", "Ordinare un kebab", "Cantare a squarciagola", "Ballare sul divano"] },
-    { "text": "Frasi da film romantico", "examples": ["Sei tu il mio destino", "Non mi lasciare mai", "Ti aspetterò sotto la pioggia", "Ogni giorno ti amo di più", "Scappiamo insieme"] },
-    { "text": "Esercizi in palestra", "examples": ["Squat", "Panca piana", "Stretching", "Burpees", "Plank", "Tapis roulant"] },
-    { "text": "Cose che costano troppo in città", "examples": ["Affitto", "Caffè in centro", "Parcheggio", "Benzina", "Bolletta", "Spesa al supermercato"] },
-    { "text": "Scuse per saltare una cena di lavoro", "examples": ["Un'emergenza con il gatto", "Mal di testa improvviso", "Devo lavare la macchina", "Sono già a casa", "Un impegno con mia nonna"] },
-    { "text": "Bugie piccole", "examples": ["Ho già mangiato", "Il treno è in ritardo", "Sono quasi arrivato", "Ho letto il libro", "Il telefono era muto"] },
-    { "text": "Cose da evitare al primo appuntamento", "examples": ["Parlare dell'ex", "Controllare il telefono", "Ordinare due dolci", "Lamentarsi del lavoro", "Parlare solo di sé"] },
-    { "text": "Cose da portare a una cena tra amici", "examples": ["Vino", "Dolce", "Fiori", "Pane", "Antipasti", "Bottiglia di grappa"] },
-    { "text": "Piatti da trattoria romana", "examples": ["Carbonara", "Cacio e pepe", "Amatriciana", "Coda alla vaccinara", "Saltimbocca", "Carciofi alla giudia"] },
-    { "text": "Giochi da bere", "examples": ["Beer pong", "Flip cup", "Carte da bere", "Indovina chi", "Shottino a sorpresa", "Il bicchiere più lungo"] },
-    { "text": "Scene tipiche di una festa in casa", "examples": ["Qualcuno balla in cucina", "Il vicino chiama", "Il bagno è occupato", "Finisce il ghiaccio", "Qualcuno dorme sul divano"] },
-    { "text": "Lamentele da trentenni", "examples": ["Il mutuo", "Il mal di schiena", "Il gruppo di WhatsApp", "Il capo", "Le bollette", "La palestra abbandonata"] },
-    { "text": "Sport da guardare in tv", "examples": ["Calcio", "Tennis", "Formula 1", "Basket", "Ciclismo", "MotoGP"] },
-    { "text": "Lavoretti da studenti", "examples": ["Cameriere", "Ripetizioni", "Babysitter", "Rider", "Volantinaggio", "Commesso"] },
-    { "text": "Cose da non dire al colloquio", "examples": ["Quanto guadagno?", "Lavoro solo il lunedì", "Mi annoio facilmente", "Non ho letto l'annuncio", "Ho scelto questa azienda a caso"] },
-    { "text": "Modi per dire 'ubriaco'", "examples": ["Brillo", "Sbronzo", "Ciucco", "Alticcio", "Su di giri", "Ubriaco fradicio"] },
-    { "text": "Modi per dire 'soldi'", "examples": ["Grana", "Quattrini", "Spiccioli", "Gruzzolo", "Bigliettoni", "Due lire"] },
-    { "text": "Serie TV da maratona", "examples": ["Breaking Bad", "Gomorra", "The Crown", "Friends", "Stranger Things", "La casa di carta"] },
-    { "text": "Cose da fare a Ferragosto in città", "examples": ["Passeggiata deserta", "Gelato", "Cinema d'estate", "Aperitivo in terrazza", "Bagno al lago"] },
-    { "text": "Cose che si ordinano in un fast food", "examples": ["Hamburger", "Patatine", "Nuggets", "Kebab", "Panino", "Bibita"] },
-    { "text": "Strumenti da barbecue", "examples": ["Griglia", "Pinze", "Carbone", "Spiedini", "Grembiule", "Accendino"] },
-    { "text": "Cose che si fanno in discoteca", "examples": ["Ballare", "Fare la fila", "Chiamare un taxi", "Cercare gli amici", "Bere acqua", "Foto con il flash"] },
-    { "text": "Cose da portare in montagna", "examples": ["Scarponi", "Giacca a vento", "Torcia frontale", "Termos", "Crema solare", "Guanti"] },
-    { "text": "Scuse per non cucinare", "examples": ["Ho già ordinato", "Il frigo è vuoto", "Ho mal di schiena", "Usciamo a mangiare", "Ho il forno rotto"] },
-    { "text": "Cose che si dicono prima di uscire", "examples": ["Ci vediamo alle 9", "Porto io il vino", "Mi cambio e arrivo", "Ho dimenticato il portafoglio", "Sono in ritardo di un minuto"] },
-    { "text": "Cose da fare il mattino dopo la festa", "examples": ["Bere acqua", "Controllare il telefono", "Chiedere cosa è successo", "Mangiare un cornetto", "Dormire fino alle due"] },
-    { "text": "Cose da dire durante una partita", "examples": ["Che arbitro!", "Passa la palla!", "Dai, forza!", "Ma è rigore?", "Ho visto di meglio"] },
-    { "text": "Piatti da aperitivo", "examples": ["Tagliere", "Olive", "Patatine", "Cracker", "Tramezzini", "Bruschette"] },
-    { "text": "Lavori da ufficio noiosi", "examples": ["Riunione", "Verbale", "Foglio Excel", "Ricerca di mercato", "Fotocopie", "Mail di sollecito"] },
-    { "text": "Parole inglesi usate in ufficio", "examples": ["Meeting", "Deadline", "Feedback", "Brainstorming", "Follow up", "Call"] },
-    { "text": "Motivi per cambiare lavoro", "examples": ["Stipendio basso", "Capo tossico", "Pendolarismo lungo", "Nessuna crescita", "Ufficio troppo freddo"] },
-    { "text": "Film da vedere con gli amici", "examples": ["Hangover", "Fast & Furious", "Il Padrino", "Ritorno al futuro", "Jumanji", "Ocean's Eleven"] },
-    { "text": "Lavori in cucina di un ristorante", "examples": ["Chef", "Sous chef", "Lavapiatti", "Pizzaiolo", "Cameriere", "Barista"] },
-    { "text": "Lamentele dei coinquilini", "examples": ["Piatti nel lavandino", "Bagno sporco", "Musica alta", "Bollette non pagate", "Spesa sparita"] },
-    { "text": "Cose che si fanno fino a tardi", "examples": ["Netflix", "Scrollare il telefono", "Ultimo caffè", "Chiacchiere con gli amici", "Pulire la cucina"] },
-    { "text": "Esultanze da tifoso", "examples": ["Corsa sotto la curva", "Braccia al cielo", "Abbraccio a uno sconosciuto", "Bandiera al vento", "Coro improvvisato"] },
-    { "text": "Scuse per non uscire il sabato", "examples": ["Ho un matrimonio", "Sono a pezzi", "Devo studiare", "Ho già un piano", "Ho lavorato troppo"] },
-    { "text": "Cose da fare a Milano il venerdì sera", "examples": ["Navigli", "Aperitivo in Brera", "Concerto al Forum", "Cena in Isola", "Bar sui Navigli"] },
-    { "text": "Cose che si portano a un matrimonio", "examples": ["Regalo", "Busta con gli auguri", "Abito elegante", "Scarpe comode", "Ombrello"] },
-    { "text": "Cose che rimangono sul comodino", "examples": ["Occhiali", "Libro", "Caricabatterie", "Crema per le mani", "Bicchiere d'acqua", "Sveglia"] },
-    { "text": "Cose da fare nel weekend in campagna", "examples": ["Passeggiata nei boschi", "Pranzo in agriturismo", "Degustazione", "Piscina", "Pedalata tra i campi"] },
-    { "text": "Cibi da festa di laurea", "examples": ["Pasticcini", "Tramezzini", "Prosecco", "Torta alla crema", "Bruschette", "Arrosticini"] },
-    { "text": "Cose che fanno i barman", "examples": ["Shakera", "Mescolare", "Filtrare", "Decorare con la scorza", "Versare il ghiaccio"] },
-    { "text": "Cose che si perdono ai concerti", "examples": ["Amici", "Telefono", "Scarpe", "Il portafoglio", "La voce", "Il senso del tempo"] },
-    { "text": "Cocktail analcolici", "examples": ["Virgin mojito", "Shirley Temple", "Analcolico al pompelmo", "Spritz analcolico", "Tè freddo alla menta"] },
-    { "text": "Cose che si fanno con gli amici dopo cena", "examples": ["Giochi di carte", "Karaoke", "Passeggiata", "Film in casa", "Partita a Uno"] },
-    { "text": "Cose da trovare in un locale notturno", "examples": ["Buttafuori", "Guardaroba", "Dj", "Fila lunga", "Specchio nel bagno", "Divanetti"] },
-    { "text": "Modi per dire 'bello'", "examples": ["Figo", "Bomba", "Pazzesco", "Mozzafiato", "Spaccatutto", "Top"] },
-    { "text": "Cose da mangiare alla sagra", "examples": ["Porchetta", "Salsiccia", "Fritto misto", "Polenta", "Trippa", "Gnocchi"] },
-    { "text": "Cose che si portano in spiaggia da grandi", "examples": ["Ombrellone", "Sedia pieghevole", "Frigo portatile", "Libro", "Crema solare", "Cappello"] },
-    { "text": "Scuse per arrivare tardi in discoteca", "examples": ["Fila al bancomat", "Ho dovuto truccarmi", "Il taxi non arrivava", "Ero in cerca di parcheggio", "Mi sono perso"] },
-    { "text": "Cose che fanno ridere gli amici", "examples": ["Imitazioni", "Battute di papà", "Balletti", "Ricordi d'infanzia", "Gaffe"] },
-    { "text": "Cose che si perdono in aereo", "examples": ["Telefono", "Caricabatterie", "Pazienza", "Il bagaglio a mano", "Un calzino"] },
-    { "text": "Cose che si comprano all'ultimo minuto", "examples": ["Regalo", "Vino", "Pacchetto di sigarette", "Ghiaccio", "Biglietti del treno"] },
-    { "text": "Cose che si fanno con una birra in mano", "examples": ["Brindare", "Chiacchierare", "Guardare la partita", "Fare un selfie", "Raccontare storie"] },
-    { "text": "Dolci da fine cena", "examples": ["Tiramisù", "Cannolo", "Sfogliatella", "Panna cotta", "Tartufo", "Millefoglie"] },
-    { "text": "Frasi da dire al cameriere", "examples": ["Il conto, per favore", "Lo stesso per me", "Un altro giro", "Acqua naturale, grazie", "È tutto ottimo"] },
-    { "text": "Cose che si rompono in cucina durante la cena", "examples": ["Un bicchiere", "Il tappo della bottiglia", "Una sedia", "Un piatto", "La candela"] },
-    { "text": "Motivi per svegliarsi tardi", "examples": ["Sveglia non suonata", "Notte in bianco", "Batteria scarica", "Ultimo sonno", "Il gatto sul letto"] },
-    { "text": "Cose che si portano in valigia per un weekend", "examples": ["Due magliette", "Costume", "Caricabatterie", "Pigiama", "Occhiali da sole"] },
-    { "text": "Cose da fare in una domenica pigra", "examples": ["Dormire fino a tardi", "Divano e film", "Pranzo lungo", "Telefonata a mamma", "Passeggiata lenta"] },
-    { "text": "Scuse per una serata annullata", "examples": ["Mi è scesa la febbre", "Il treno è stato cancellato", "Ho la casa allagata", "Il cane si è perso", "Ho un esame domani"] },
-    { "text": "Cose che ci si dice al karaoke", "examples": ["Sei bravissimo", "Ora tocca a te", "Non ti fermare", "Cantiamo insieme", "Mi hai commosso"] },
-    { "text": "Cose che si vedono in piazza di sabato", "examples": ["Musicisti di strada", "Venditori di rose", "Turisti con mappa", "Gelatai", "Bambini che rincorrono i piccioni"] }
+    {
+      "text": "Modi per dire pene",
+      "examples": [
+        "Cazzo",
+        "Uccello",
+        "Pisello",
+        "Minchia",
+        "Batacchio",
+        "Manico"
+      ]
+    },
+    {
+      "text": "Modi per dire tette",
+      "examples": [
+        "Poppe",
+        "Zinne",
+        "Bocce",
+        "Meloni",
+        "Davanzale",
+        "Seno"
+      ]
+    },
+    {
+      "text": "Modi per dire sedere",
+      "examples": [
+        "Culo",
+        "Chiappe",
+        "Fondoschiena",
+        "Lato B",
+        "Deretano"
+      ]
+    },
+    {
+      "text": "Modi per dire fare sesso",
+      "examples": [
+        "Scopare",
+        "Trombare",
+        "Chiavare",
+        "Fare l'amore",
+        "Darci dentro"
+      ]
+    },
+    {
+      "text": "Modi per dire vagina",
+      "examples": [
+        "Figa",
+        "Passera",
+        "Patata",
+        "Topa",
+        "Gnocca"
+      ]
+    },
+    {
+      "text": "Posizioni sessuali",
+      "examples": [
+        "Missionaria",
+        "Pecorina",
+        "Smorzacandela",
+        "Sessantanove",
+        "Cucchiaio"
+      ]
+    },
+    {
+      "text": "Sex toy",
+      "examples": [
+        "Vibratore",
+        "Dildo",
+        "Plug anale",
+        "Ovetto",
+        "Anello fallico"
+      ]
+    },
+    {
+      "text": "Categorie porno",
+      "examples": [
+        "MILF",
+        "Amatoriale",
+        "Soggettiva",
+        "Hentai",
+        "Cosa a tre",
+        "Cosplay"
+      ]
+    },
+    {
+      "text": "Posti dove fare sesso",
+      "examples": [
+        "Macchina",
+        "Doccia",
+        "Spiaggia",
+        "Ascensore",
+        "Camerino",
+        "Tavolo della cucina"
+      ]
+    },
+    {
+      "text": "Cose in un sexy shop",
+      "examples": [
+        "Lubrificante",
+        "Manette",
+        "Lingerie",
+        "Fruste",
+        "Preservativi"
+      ]
+    },
+    {
+      "text": "Parolacce",
+      "examples": [
+        "Cazzo",
+        "Merda",
+        "Stronzo",
+        "Coglione",
+        "Vaffanculo",
+        "Minchia"
+      ]
+    },
+    {
+      "text": "Cose che urli quando sbatti il mignolo",
+      "examples": [
+        "Cazzo",
+        "Porca miseria",
+        "Mannaggia",
+        "Ahia",
+        "Merda"
+      ]
+    },
+    {
+      "text": "Insulti da automobilista",
+      "examples": [
+        "Coglione",
+        "Stronzo",
+        "Testa di cazzo",
+        "Imbranato",
+        "Ma vaffanculo"
+      ]
+    },
+    {
+      "text": "Feticismi",
+      "examples": [
+        "Piedi",
+        "Sculacciate",
+        "Bondage",
+        "Giochi di ruolo",
+        "Bende",
+        "Guardare"
+      ]
+    },
+    {
+      "text": "Travestimenti a letto",
+      "examples": [
+        "Infermiera",
+        "Poliziotto",
+        "Cameriera",
+        "Pompiere",
+        "Pirata"
+      ]
+    },
+    {
+      "text": "Cose che si gemono a letto",
+      "examples": [
+        "Sì",
+        "Non fermarti",
+        "Oddio",
+        "Più forte",
+        "Proprio lì"
+      ]
+    },
+    {
+      "text": "Cose da non dire mai a letto",
+      "examples": [
+        "È dentro?",
+        "Ha chiamato mia madre",
+        "Hai finito?",
+        "Ops",
+        "Nome sbagliato"
+      ]
+    },
+    {
+      "text": "Bugie dette dopo il sesso",
+      "examples": [
+        "Il migliore di sempre",
+        "Non mi succede mai",
+        "Ti chiamo",
+        "Sono venuta anch'io"
+      ]
+    },
+    {
+      "text": "Scuse per scappare dopo una notte e via",
+      "examples": [
+        "Riunione presto",
+        "Il cane",
+        "Palestra",
+        "Il coinquilino è chiuso fuori"
+      ]
+    },
+    {
+      "text": "Frasi da letto che valgono anche alla guida",
+      "examples": [
+        "Destra o sinistra?",
+        "Ci siamo quasi",
+        "Rallenta",
+        "Non così veloce",
+        "Vai avanti"
+      ]
+    },
+    {
+      "text": "Cose per un weekend di fuoco",
+      "examples": [
+        "Preservativi",
+        "Lubrificante",
+        "Lingerie",
+        "Prosecco",
+        "Cartello non disturbare"
+      ]
+    },
+    {
+      "text": "Cose che eccitano",
+      "examples": [
+        "Sicurezza",
+        "Belle mani",
+        "Voce profonda",
+        "Buon profumo",
+        "Dirty talk"
+      ]
+    },
+    {
+      "text": "Cose che smontano a letto",
+      "examples": [
+        "Calzini",
+        "Alito pesante",
+        "Parlare dell'ex",
+        "Telefono in mano",
+        "Russare"
+      ]
+    },
+    {
+      "text": "Cose che rovinano il momento",
+      "examples": [
+        "Chiamata della mamma",
+        "Crampo",
+        "Scoreggia",
+        "Il gatto che guarda",
+        "Preservativo rotto"
+      ]
+    },
+    {
+      "text": "Intimo sexy",
+      "examples": [
+        "Perizoma",
+        "Reggiseno di pizzo",
+        "Autoreggenti",
+        "Boxer aderenti",
+        "Tanga"
+      ]
+    },
+    {
+      "text": "Punti del corpo da baciare",
+      "examples": [
+        "Collo",
+        "Orecchie",
+        "Cosce",
+        "Pancia",
+        "Clavicola"
+      ]
+    },
+    {
+      "text": "Posti dove nascondere un sex toy",
+      "examples": [
+        "Cassetto dei calzini",
+        "Sotto il letto",
+        "Scatola delle scarpe",
+        "Armadio",
+        "Valigia"
+      ]
+    },
+    {
+      "text": "Cibi dalla forma maliziosa",
+      "examples": [
+        "Banana",
+        "Melanzana",
+        "Pesca",
+        "Cetriolo",
+        "Würstel",
+        "Meloni"
+      ]
+    },
+    {
+      "text": "Cose in una stanza sadomaso",
+      "examples": [
+        "Frusta",
+        "Catene",
+        "Gabbia",
+        "Paddle",
+        "Pelle",
+        "Corde"
+      ]
+    },
+    {
+      "text": "Nomi d'arte da pornodivo",
+      "examples": [
+        "Rocco Duro",
+        "Candy Panna",
+        "Dick Lungo",
+        "Vera Bollente",
+        "Max Manico"
+      ]
+    },
+    {
+      "text": "Titoli di un video hot",
+      "examples": [
+        "Pecorina in Sardegna",
+        "Il postino bussa due volte",
+        "Sotto le lenzuola",
+        "Netflix e altro"
+      ]
+    },
+    {
+      "text": "Cose da strip club",
+      "examples": [
+        "Palo",
+        "Lap dance",
+        "Privé",
+        "Mance",
+        "Bottiglia"
+      ]
+    },
+    {
+      "text": "Emoji del sexting",
+      "examples": [
+        "Melanzana",
+        "Pesca",
+        "Goccioline",
+        "Lingua",
+        "Diavoletto"
+      ]
+    },
+    {
+      "text": "Rumori del sesso",
+      "examples": [
+        "Gemito",
+        "Sospiro",
+        "Cigolio",
+        "Schiaffo",
+        "Ansimare"
+      ]
+    },
+    {
+      "text": "Cose che si fanno in idromassaggio",
+      "examples": [
+        "Limonare",
+        "Bere",
+        "Scopare",
+        "Perdere il costume"
+      ]
+    },
+    {
+      "text": "Motivi per fingere un orgasmo",
+      "examples": [
+        "Stanchezza",
+        "Noia",
+        "È tardi",
+        "Per gentilezza",
+        "Voglia di dormire"
+      ]
+    },
+    {
+      "text": "Scuse per un succhiotto",
+      "examples": [
+        "Piastra per capelli",
+        "Livido",
+        "Allergia",
+        "Sono caduto",
+        "Aspirapolvere"
+      ]
+    },
+    {
+      "text": "Cose nel comodino",
+      "examples": [
+        "Preservativi",
+        "Lubrificante",
+        "Fazzoletti",
+        "Vibratore",
+        "Manette"
+      ]
+    },
+    {
+      "text": "Cose a un addio al celibato",
+      "examples": [
+        "Spogliarellista",
+        "Shot",
+        "Cannucce a forma di pene",
+        "Bambola gonfiabile",
+        "Pessime scelte"
+      ]
+    },
+    {
+      "text": "Posti per scopare a un festival",
+      "examples": [
+        "Tenda",
+        "Bagno chimico",
+        "Dietro al palco",
+        "Parcheggio",
+        "Camper"
+      ]
+    },
+    {
+      "text": "Modi per dire che sei eccitato",
+      "examples": [
+        "Arrapato",
+        "Infoiato",
+        "Su di giri",
+        "Assetato",
+        "Acceso"
+      ]
+    },
+    {
+      "text": "Modi per dire che qualcuno è figo",
+      "examples": [
+        "Gnocca",
+        "Manzo",
+        "Figo da paura",
+        "Strafiga",
+        "Bono"
+      ]
+    },
+    {
+      "text": "Cose che si depilano",
+      "examples": [
+        "Gambe",
+        "Ascelle",
+        "Palle",
+        "Inguine",
+        "Baffetti"
+      ]
+    },
+    {
+      "text": "Frasi per portarsi qualcuno a letto",
+      "examples": [
+        "Sali un attimo?",
+        "Netflix?",
+        "Un ultimo drink?",
+        "Abito qui vicino"
+      ]
+    },
+    {
+      "text": "Trame dei film porno",
+      "examples": [
+        "Il pizzaiolo",
+        "L'idraulico",
+        "Il massaggio",
+        "Il bagnino",
+        "Il provino"
+      ]
+    },
+    {
+      "text": "Parti del corpo da leccare",
+      "examples": [
+        "Collo",
+        "Orecchio",
+        "Labbra",
+        "Capezzoli",
+        "Dita"
+      ]
+    },
+    {
+      "text": "Cibi per i postumi",
+      "examples": [
+        "Kebab",
+        "Pizza",
+        "Pasta in bianco",
+        "Cornetto",
+        "Panino unto"
+      ]
+    },
+    {
+      "text": "Cocktail da aperitivo",
+      "examples": [
+        "Spritz",
+        "Negroni",
+        "Americano",
+        "Hugo",
+        "Moscow mule"
+      ]
+    },
+    {
+      "text": "Shot da discoteca",
+      "examples": [
+        "Tequila",
+        "Sambuca",
+        "Jägerbomb",
+        "Vodka",
+        "Limoncello"
+      ]
+    },
+    {
+      "text": "Penitenze dei giochi alcolici",
+      "examples": [
+        "Bevi tutto",
+        "Due dita",
+        "Shot",
+        "Body shot",
+        "Verità"
+      ]
+    },
+    {
+      "text": "Cose di cui ti penti il giorno dopo",
+      "examples": [
+        "Scrivere all'ex",
+        "Kebab",
+        "Tequila",
+        "La scopata",
+        "L'outfit"
+      ]
+    },
+    {
+      "text": "Cose che si toglie una spogliarellista",
+      "examples": [
+        "Reggiseno",
+        "Perizoma",
+        "Guanti",
+        "Calze",
+        "Cappello"
+      ]
+    },
+    {
+      "text": "Modi per dire che uno è scarso a letto",
+      "examples": [
+        "Stoccafisso",
+        "Due minuti",
+        "Pesce lesso",
+        "Troppi denti",
+        "Egoista"
+      ]
+    },
+    {
+      "text": "Nomi per i testicoli",
+      "examples": [
+        "Palle",
+        "Coglioni",
+        "Gioielli di famiglia",
+        "Marroni",
+        "Zebedei"
+      ]
+    },
+    {
+      "text": "Cose che si fanno in webcam",
+      "examples": [
+        "Spogliarsi",
+        "Ballare",
+        "Gemere",
+        "Leggere le mance",
+        "Usare un toy"
+      ]
+    },
+    {
+      "text": "Cose grandi nei porno",
+      "examples": [
+        "Tette",
+        "Cazzi",
+        "Gemiti",
+        "Budget",
+        "Bugie"
+      ]
+    },
+    {
+      "text": "Cose che si dicono in dialetto a letto",
+      "examples": [
+        "Minchia",
+        "Daje",
+        "Mannaggia",
+        "Uè",
+        "Bella lì"
+      ]
+    },
+    {
+      "text": "Cose da fare in un motel",
+      "examples": [
+        "Scopare",
+        "Idromassaggio",
+        "Specchio",
+        "Dormire poco",
+        "Pagare in contanti"
+      ]
+    }
   ]
 }

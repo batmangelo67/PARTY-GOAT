@@ -1,6 +1,6 @@
 {
   "id": "en-forbidden-words-spicy-taboo",
-  "title": "Spicy & Taboo",
+  "title": "Spicy & Taboo 21+",
   "language": "en",
   "spice": 3,
   "kind": "cards",
@@ -16,28 +16,25 @@
         "Latex",
         "Safe",
         "Wrapper"
-      ],
-      "difficulty": "easy"
+      ]
     },
     {
       "word": "Orgasm",
       "banned": [
         "Climax",
         "Peak",
-        "Pleasure",
+        "Cum",
         "Moan"
-      ],
-      "difficulty": "medium"
+      ]
     },
     {
       "word": "Threesome",
       "banned": [
         "Three",
-        "Triangle",
-        "Menage",
-        "Bed"
-      ],
-      "difficulty": "easy"
+        "Extra",
+        "Bed",
+        "Group"
+      ]
     },
     {
       "word": "Striptease",
@@ -46,18 +43,7 @@
         "Pole",
         "Dancer",
         "Undress"
-      ],
-      "difficulty": "easy"
-    },
-    {
-      "word": "Hangover",
-      "banned": [
-        "Headache",
-        "Morning after",
-        "Aspirin",
-        "Regret"
-      ],
-      "difficulty": "easy"
+      ]
     },
     {
       "word": "One-night stand",
@@ -66,18 +52,88 @@
         "Morning",
         "Bar",
         "Hookup"
-      ],
-      "difficulty": "medium"
+      ]
     },
     {
-      "word": "Lingerie",
+      "word": "Blowjob",
       "banned": [
-        "Underwear",
-        "Lace",
-        "Bra",
-        "Silk"
-      ],
-      "difficulty": "easy"
+        "Oral",
+        "Mouth",
+        "Suck",
+        "Head"
+      ]
+    },
+    {
+      "word": "Vibrator",
+      "banned": [
+        "Toy",
+        "Buzz",
+        "Batteries",
+        "Pleasure"
+      ]
+    },
+    {
+      "word": "Dildo",
+      "banned": [
+        "Toy",
+        "Rubber",
+        "Fake",
+        "Penis"
+      ]
+    },
+    {
+      "word": "Porn",
+      "banned": [
+        "Video",
+        "Website",
+        "Adult",
+        "Watch"
+      ]
+    },
+    {
+      "word": "Doggy style",
+      "banned": [
+        "Position",
+        "Behind",
+        "Knees",
+        "Dog"
+      ]
+    },
+    {
+      "word": "Missionary",
+      "banned": [
+        "Position",
+        "On top",
+        "Classic",
+        "Boring"
+      ]
+    },
+    {
+      "word": "Handcuffs",
+      "banned": [
+        "Police",
+        "Wrists",
+        "Tied",
+        "Keys"
+      ]
+    },
+    {
+      "word": "Lube",
+      "banned": [
+        "Wet",
+        "Slippery",
+        "Gel",
+        "Bottle"
+      ]
+    },
+    {
+      "word": "Nude",
+      "banned": [
+        "Naked",
+        "Photo",
+        "Send",
+        "Phone"
+      ]
     },
     {
       "word": "Hickey",
@@ -85,403 +141,296 @@
         "Neck",
         "Bite",
         "Mark",
-        "Love"
-      ],
-      "difficulty": "medium"
+        "Suck"
+      ]
     },
     {
-      "word": "Handcuffs",
+      "word": "Lap dance",
       "banned": [
-        "Police",
-        "Lock",
-        "Wrist",
-        "Kinky"
-      ],
-      "difficulty": "easy"
+        "Strip club",
+        "Chair",
+        "Grind",
+        "Money"
+      ]
     },
     {
-      "word": "Foreplay",
+      "word": "Quickie",
       "banned": [
-        "Before",
-        "Warm-up",
-        "Tease",
-        "Kiss"
-      ],
-      "difficulty": "medium"
+        "Fast",
+        "Short",
+        "Minutes",
+        "Hurry"
+      ]
     },
     {
-      "word": "Vibrator",
+      "word": "Spanking",
       "banned": [
-        "Toy",
-        "Battery",
-        "Buzz",
-        "Pleasure"
-      ],
-      "difficulty": "medium"
+        "Hand",
+        "Bottom",
+        "Slap",
+        "Naughty"
+      ]
     },
     {
-      "word": "Joint",
+      "word": "Orgy",
       "banned": [
-        "Weed",
-        "Rolling paper",
-        "Smoke",
-        "Cannabis"
-      ],
-      "difficulty": "easy"
+        "Group",
+        "Many",
+        "People",
+        "Party"
+      ]
     },
     {
-      "word": "Magic mushrooms",
+      "word": "Booty call",
       "banned": [
-        "Trip",
-        "Fungi",
-        "Psychedelic",
-        "Hallucination"
-      ],
-      "difficulty": "medium"
+        "Late",
+        "Night",
+        "Text",
+        "Come over"
+      ]
     },
     {
-      "word": "Edible",
+      "word": "Friends with benefits",
       "banned": [
-        "Brownie",
-        "Cannabis",
-        "Gummy",
-        "Munchies"
-      ],
-      "difficulty": "medium"
+        "Mates",
+        "Casual",
+        "No strings",
+        "Sex"
+      ]
     },
     {
-      "word": "Blackout",
+      "word": "Masturbation",
       "banned": [
-        "Memory",
-        "Drunk",
-        "Forget",
-        "Night"
-      ],
-      "difficulty": "easy"
+        "Alone",
+        "Hand",
+        "Self",
+        "Touch"
+      ]
+    },
+    {
+      "word": "Sex tape",
+      "banned": [
+        "Video",
+        "Film",
+        "Camera",
+        "Leak"
+      ]
+    },
+    {
+      "word": "Cam girl",
+      "banned": [
+        "Webcam",
+        "Live",
+        "Tips",
+        "Online"
+      ]
+    },
+    {
+      "word": "Fetish",
+      "banned": [
+        "Kink",
+        "Feet",
+        "Weird",
+        "Turn on"
+      ]
+    },
+    {
+      "word": "Dirty talk",
+      "banned": [
+        "Words",
+        "Filthy",
+        "Bed",
+        "Say"
+      ]
+    },
+    {
+      "word": "Thong",
+      "banned": [
+        "Underwear",
+        "Tiny",
+        "String",
+        "Bottom"
+      ]
+    },
+    {
+      "word": "Lingerie",
+      "banned": [
+        "Lace",
+        "Bra",
+        "Sexy",
+        "Underwear"
+      ]
+    },
+    {
+      "word": "Strip club",
+      "banned": [
+        "Dancer",
+        "Pole",
+        "Money",
+        "Bachelor"
+      ]
     },
     {
       "word": "Walk of shame",
       "banned": [
         "Morning",
         "Heels",
-        "Clothes",
+        "Yesterday",
         "Home"
-      ],
-      "difficulty": "medium"
+      ]
     },
     {
-      "word": "Booty call",
+      "word": "Hangover",
       "banned": [
-        "Late",
-        "Text",
-        "Hookup",
-        "Call"
-      ],
-      "difficulty": "medium"
+        "Headache",
+        "Morning after",
+        "Aspirin",
+        "Regret"
+      ]
     },
     {
-      "word": "Sexting",
+      "word": "Virgin",
       "banned": [
-        "Phone",
-        "Message",
-        "Dirty",
-        "Photo"
-      ],
-      "difficulty": "easy"
+        "First time",
+        "Never",
+        "Pure",
+        "Cherry"
+      ]
     },
     {
-      "word": "Lap dance",
+      "word": "Body count",
       "banned": [
-        "Club",
-        "Chair",
-        "Tip",
-        "Stripper"
-      ],
-      "difficulty": "medium"
-    },
-    {
-      "word": "Strip club",
-      "banned": [
-        "Pole",
-        "Dancer",
-        "Tips",
-        "Neon"
-      ],
-      "difficulty": "medium"
-    },
-    {
-      "word": "Seduce",
-      "banned": [
-        "Charm",
-        "Tempt",
-        "Bedroom",
-        "Flirt"
-      ],
-      "difficulty": "medium"
-    },
-    {
-      "word": "Kinky",
-      "banned": [
-        "Fetish",
-        "Whip",
-        "Leather",
-        "Weird"
-      ],
-      "difficulty": "medium"
-    },
-    {
-      "word": "Role play",
-      "banned": [
-        "Costume",
-        "Pretend",
-        "Nurse",
-        "Fantasy"
-      ],
-      "difficulty": "medium"
-    },
-    {
-      "word": "Aphrodisiac",
-      "banned": [
-        "Oysters",
-        "Mood",
-        "Desire",
-        "Food"
-      ],
-      "difficulty": "hard"
-    },
-    {
-      "word": "Viagra",
-      "banned": [
-        "Pill",
-        "Blue",
-        "Erection",
-        "Medicine"
-      ],
-      "difficulty": "medium"
-    },
-    {
-      "word": "Porn",
-      "banned": [
-        "Adult",
-        "Video",
-        "Site",
-        "Explicit"
-      ],
-      "difficulty": "easy"
-    },
-    {
-      "word": "Friends with benefits",
-      "banned": [
-        "Casual",
-        "Friend",
-        "Fling",
-        "No strings"
-      ],
-      "difficulty": "medium"
-    },
-    {
-      "word": "Ghosting",
-      "banned": [
-        "Disappear",
-        "Ignore",
-        "Silence",
-        "Reply"
-      ],
-      "difficulty": "easy"
-    },
-    {
-      "word": "Cheating",
-      "banned": [
-        "Unfaithful",
-        "Affair",
-        "Partner",
-        "Betray"
-      ],
-      "difficulty": "easy"
-    },
-    {
-      "word": "Tequila",
-      "banned": [
-        "Shot",
-        "Salt",
-        "Lime",
-        "Mexico"
-      ],
-      "difficulty": "easy"
-    },
-    {
-      "word": "Festival",
-      "banned": [
-        "Tent",
-        "Music",
-        "Mud",
-        "Wristband"
-      ],
-      "difficulty": "easy"
-    },
-    {
-      "word": "Bong",
-      "banned": [
-        "Smoke",
-        "Water",
-        "Pipe",
-        "Weed"
-      ],
-      "difficulty": "medium"
-    },
-    {
-      "word": "Naked",
-      "banned": [
-        "Nude",
-        "Clothes",
-        "Bare",
-        "Skinny dip"
-      ],
-      "difficulty": "easy"
-    },
-    {
-      "word": "Massage",
-      "banned": [
-        "Oil",
-        "Hands",
-        "Spa",
-        "Back"
-      ],
-      "difficulty": "easy"
+        "Number",
+        "Slept",
+        "Partners",
+        "How many"
+      ]
     },
     {
       "word": "Sugar daddy",
       "banned": [
         "Rich",
-        "Gifts",
         "Older",
-        "Money"
-      ],
-      "difficulty": "medium"
+        "Money",
+        "Gifts"
+      ]
     },
     {
-      "word": "Cocaine",
+      "word": "Swingers",
       "banned": [
-        "White",
-        "Powder",
-        "Nose",
-        "Line"
-      ],
-      "difficulty": "medium"
+        "Couples",
+        "Swap",
+        "Party",
+        "Partners"
+      ]
     },
     {
-      "word": "Ecstasy",
+      "word": "Sexting",
       "banned": [
-        "MDMA",
-        "Pill",
-        "Rave",
-        "Molly"
-      ],
-      "difficulty": "medium"
+        "Messages",
+        "Phone",
+        "Dirty",
+        "Send"
+      ]
     },
     {
-      "word": "Dominatrix",
+      "word": "Blindfold",
       "banned": [
-        "Whip",
-        "Leather",
-        "Boss",
-        "Heels"
-      ],
-      "difficulty": "hard"
+        "Eyes",
+        "Cover",
+        "See",
+        "Dark"
+      ]
     },
     {
-      "word": "Hookup",
+      "word": "Butt plug",
       "banned": [
-        "Casual",
-        "Night",
-        "Stranger",
-        "Fling"
-      ],
-      "difficulty": "easy"
+        "Toy",
+        "Bottom",
+        "Anal",
+        "Back"
+      ]
     },
     {
-      "word": "Cuddle",
+      "word": "Boobs",
       "banned": [
-        "Hug",
-        "Snuggle",
-        "Blanket",
-        "Bed"
-      ],
-      "difficulty": "easy"
+        "Breasts",
+        "Chest",
+        "Tits",
+        "Bra"
+      ]
+    },
+    {
+      "word": "Penis",
+      "banned": [
+        "Dick",
+        "Cock",
+        "Man",
+        "Balls"
+      ]
+    },
+    {
+      "word": "Morning wood",
+      "banned": [
+        "Wake up",
+        "Erection",
+        "Hard",
+        "Early"
+      ]
+    },
+    {
+      "word": "Make-out",
+      "banned": [
+        "Kiss",
+        "Tongue",
+        "Snog",
+        "Couch"
+      ]
+    },
+    {
+      "word": "Mile high club",
+      "banned": [
+        "Plane",
+        "Toilet",
+        "Flight",
+        "Sky"
+      ]
+    },
+    {
+      "word": "Skinny dipping",
+      "banned": [
+        "Naked",
+        "Swim",
+        "Pool",
+        "Night"
+      ]
+    },
+    {
+      "word": "Bachelor party",
+      "banned": [
+        "Stag",
+        "Groom",
+        "Strippers",
+        "Wedding"
+      ]
     },
     {
       "word": "Safe word",
       "banned": [
         "Stop",
-        "Kinky",
-        "Signal",
-        "Rule"
-      ],
-      "difficulty": "hard"
-    },
-    {
-      "word": "Pole dancing",
-      "banned": [
-        "Stripper",
-        "Club",
-        "Spin",
-        "Fitness"
-      ],
-      "difficulty": "medium"
-    },
-    {
-      "word": "Nightstand",
-      "banned": [
-        "Bedside",
-        "Drawer",
-        "Lamp",
-        "Table"
-      ],
-      "difficulty": "easy"
-    },
-    {
-      "word": "Sex toy",
-      "banned": [
-        "Vibrator",
-        "Dildo",
-        "Bed",
-        "Battery",
-        "Pleasure"
-      ],
-      "difficulty": "medium"
+        "BDSM",
+        "Word",
+        "Pain"
+      ]
     },
     {
       "word": "OnlyFans",
       "banned": [
-        "Subscription",
-        "Nude",
-        "Cam",
-        "Money",
-        "Site"
-      ],
-      "difficulty": "medium"
-    },
-    {
-      "word": "Doggy style",
-      "banned": [
-        "Position",
-        "Behind",
-        "Sex",
-        "Back",
-        "Dog"
-      ],
-      "difficulty": "medium"
-    },
-    {
-      "word": "Deepthroat",
-      "banned": [
-        "Oral",
-        "Mouth",
-        "Throat",
-        "Sex",
-        "Gag"
-      ],
-      "difficulty": "hard"
+        "Subscribe",
+        "Content",
+        "Creator",
+        "Paid"
+      ]
     }
   ]
 }

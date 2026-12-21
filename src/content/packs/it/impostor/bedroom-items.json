@@ -1,6 +1,6 @@
 {
   "id": "it-impostor-bedroom-items",
-  "title": "Accessori segreti da camera",
+  "title": "Sex toy e accessori da camera",
   "language": "it",
   "spice": 3,
   "kind": "words",
@@ -9,50 +9,230 @@
   ],
   "group": "adults",
   "items": [
-    { "word": "Candele profumate", "hint": "Lume", "difficulty": "easy" },
-    { "word": "Lenzuola di seta", "hint": "Lusso", "difficulty": "easy" },
-    { "word": "Benda", "hint": "Occhi chiusi", "difficulty": "easy" },
-    { "word": "Preservativo", "hint": "Protezione", "difficulty": "easy" },
-    { "word": "Lubrificante", "hint": "Comodino", "difficulty": "easy" },
-    { "word": "Olio da massaggio", "hint": "Relax", "difficulty": "easy" },
-    { "word": "Specchio sul soffitto", "hint": "Riflesso", "difficulty": "easy" },
-    { "word": "Piuma", "hint": "Solletico", "difficulty": "easy" },
-    { "word": "Cuscino a forma di cuore", "hint": "Romantico", "difficulty": "easy" },
-    { "word": "Vestaglia", "hint": "Mattino", "difficulty": "easy" },
-    { "word": "Calze a rete", "hint": "Gambe", "difficulty": "easy" },
-    { "word": "Corsetto", "hint": "Stringere", "difficulty": "easy" },
-    { "word": "Guanti di pizzo", "hint": "Eleganza", "difficulty": "easy" },
-    { "word": "Pelliccia finta", "hint": "Morbido", "difficulty": "easy" },
-    { "word": "Cravatta", "hint": "Nodo", "difficulty": "easy" },
-    { "word": "Ventaglio", "hint": "Caldo", "difficulty": "easy" },
-    { "word": "Cioccolatini", "hint": "Dolci", "difficulty": "easy" },
-    { "word": "Rosa rossa", "hint": "Romanticismo", "difficulty": "easy" },
-    { "word": "Manette di peluche", "hint": "Legati", "difficulty": "medium" },
-    { "word": "Maschera di velluto", "hint": "Mistero", "difficulty": "medium" },
-    { "word": "Lingerie", "hint": "Intimo", "difficulty": "medium" },
-    { "word": "Tenda rossa", "hint": "Sipario", "difficulty": "medium" },
-    { "word": "Lampada rossa", "hint": "Luce soffusa", "difficulty": "medium" },
-    { "word": "Materasso ad acqua", "hint": "Ondeggiare", "difficulty": "medium" },
-    { "word": "Letto a baldacchino", "hint": "Tende", "difficulty": "medium" },
-    { "word": "Incenso", "hint": "Profumo", "difficulty": "medium" },
-    { "word": "Accappatoio", "hint": "Doccia", "difficulty": "medium" },
-    { "word": "Foulard", "hint": "Seta", "difficulty": "medium" },
-    { "word": "Sandali con tacco", "hint": "Tacchi", "difficulty": "medium" },
-    { "word": "Velo", "hint": "Trasparente", "difficulty": "medium" },
-    { "word": "Cintura", "hint": "Fibbia", "difficulty": "medium" },
-    { "word": "Tappeto di pelo", "hint": "Pavimento", "difficulty": "medium" },
-    { "word": "Cuffia da notte", "hint": "Dormire", "difficulty": "medium" },
-    { "word": "Vino rosso", "hint": "Calici", "difficulty": "medium" },
-    { "word": "Playlist romantica", "hint": "Musica", "difficulty": "medium" },
-    { "word": "Pigiama di seta", "hint": "Notte", "difficulty": "medium" },
-    { "word": "Libro di poesie", "hint": "Versi", "difficulty": "hard" },
-    { "word": "Collana di perle", "hint": "Gioiello", "difficulty": "hard" },
-    { "word": "Bacchetta magica", "hint": "Magia", "difficulty": "hard" },
-    { "word": "Smoking", "hint": "Elegante", "difficulty": "hard" },
-    { "word": "Vestito di paillette", "hint": "Brillare", "difficulty": "hard" },
-    { "word": "Vasca idromassaggio", "hint": "Bolle", "difficulty": "hard" },
-    { "word": "Romanzo rosa", "hint": "Amore", "difficulty": "hard" },
-    { "word": "Maglione di cashmere", "hint": "Lana", "difficulty": "hard" },
-    { "word": "Candelabro d'argento", "hint": "Candele", "difficulty": "hard" }
+    {
+      "word": "Vibratore",
+      "hint": "Ronzio",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Dildo",
+      "hint": "Cassetto segreto",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Plug anale",
+      "hint": "Dietro",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Strap-on",
+      "hint": "Imbracatura",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Anello fallico",
+      "hint": "Resistenza",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Masturbatore maschile",
+      "hint": "Da soli",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Lubrificante",
+      "hint": "Scivoloso",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Preservativo",
+      "hint": "Protezione",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Manette pelose",
+      "hint": "Polsi legati",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Benda per gli occhi",
+      "hint": "Non vedere",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Ball gag",
+      "hint": "Silenzio",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Frusta di cuoio",
+      "hint": "Sadomaso",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Frustino",
+      "hint": "Pelle",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Paddle",
+      "hint": "Sculacciate",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Pinze per capezzoli",
+      "hint": "Pizzico",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Ovetto vibrante",
+      "hint": "Telecomando",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Wand massaggiante",
+      "hint": "Ronzio",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Corde shibari",
+      "hint": "Nodi",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Lingerie",
+      "hint": "Pizzo",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Autoreggenti",
+      "hint": "Giarrettiera",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Perizoma",
+      "hint": "Mutande",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Mutandine aperte",
+      "hint": "Cassetto intimo",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Mutande commestibili",
+      "hint": "Caramelle",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Olio da massaggio",
+      "hint": "Scivoloso",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Vernice per il corpo",
+      "hint": "Pasticcio",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Piuma",
+      "hint": "Solletico",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Altalena erotica",
+      "hint": "Gancio al soffitto",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Tuta in latex",
+      "hint": "Abbigliamento fetish",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Collare e guinzaglio",
+      "hint": "Giochi di ruolo",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Costume da infermiera",
+      "hint": "Travestimento",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Divisa da poliziotto",
+      "hint": "Travestimento",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Specchio sul soffitto",
+      "hint": "Guardarsi",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Dadi erotici",
+      "hint": "Giochi a letto",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Kamasutra",
+      "hint": "Libro posizioni",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Candela per massaggi",
+      "hint": "Cera calda",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Rivista porno",
+      "hint": "Vecchia scuola",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Gabbia di castità",
+      "hint": "Chiuso a chiave",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Pompa per il pene",
+      "hint": "Più grande",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Copricapezzoli con nappe",
+      "hint": "Burlesque",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Palo da lap dance",
+      "hint": "Ballare",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Cinghie da letto",
+      "hint": "Testiera",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Barra divaricatrice",
+      "hint": "Legato",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Maschera in pelle",
+      "hint": "Abbigliamento fetish",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Lenzuola di seta",
+      "hint": "Lusso",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Orecchie da coniglietta",
+      "hint": "Travestimento",
+      "difficulty": "easy"
+    }
   ]
 }

@@ -20,7 +20,7 @@ Discriminated union on `kind`. One JSON file per pack in `src/content/packs/<lan
 
 - `id`: `<lang>-<game>-<slug>`, unique, kebab-case. File: `packs/<lang>/<game>/<slug>.json`.
 - `language`: `"en" | "it"`.
-- `spice`: 0 clean, 1 mild/cheeky, 2 spicy, 3 very spicy. Default UI filter shows 0-1.
+- `spice`: 0 clean, 1 mild/cheeky, 2 spicy, 3 explicit 21+ (titles end in "21+"; limits in `docs/TAXONOMY.md`). Default UI filter shows all levels.
 - `games`: exactly one game id for builtin packs (a pack belongs to one game).
 - `group`: the folder in the picker (kebab-case, required for builtin packs). `section`: optional sub-folder (Sports: `football`, `basketball`, `other`).
 - `source`: `"builtin"` (set by loader) or `"custom"` (user-made, stored in IndexedDB).

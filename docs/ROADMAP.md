@@ -69,7 +69,7 @@ Update the Status column at the end of every stage.
 Every game exports `{ id, nameKey, descriptionKey, icon, acceptsKinds, SetupScreen, PlayScreen }` and is registered in one registry file. Games reuse: players, PassPhone, Timer, Voting, random, history, content picker. If a game needs something new in the engine, add it generically, not per game.
 
 ## Next up
-All eleven stages are done. Open items:
+All eleven stages are done. Latest content pass: the 13 sexual Adults packs per language (EN + IT) were rewritten as explicit 21+ (swearing, sex acts, toys, porn terms), with the limits listed in `docs/TAXONOMY.md`. Open items:
 - Deferred from the UX audit (details in `docs/UX-AUDIT.md`): a Done control for the iOS number keypad in Circa,
   a message when renaming a player to a taken name, a smaller shared vendor chunk, and including remembered
   options, recents and starred packs in backups.
