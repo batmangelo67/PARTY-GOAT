@@ -11,122 +11,122 @@
   "items": [
     {
       "word": "Spanakopita",
-      "hint": "Pausa dal lavoro",
+      "hint": "Spinaci",
       "difficulty": "easy"
     },
     {
       "word": "Falafel",
-      "hint": "Pranzo da strada",
+      "hint": "Ceci",
       "difficulty": "easy"
     },
     {
       "word": "Tzatziki",
-      "hint": "Aperitivo estivo",
+      "hint": "Cetriolo",
       "difficulty": "easy"
     },
     {
       "word": "Paella",
-      "hint": "Pranzo di gruppo",
+      "hint": "Spagna",
       "difficulty": "easy"
     },
     {
       "word": "Moussaka",
-      "hint": "Teglia da forno",
+      "hint": "Melanzane",
       "difficulty": "easy"
     },
     {
       "word": "Couscous",
-      "hint": "Cena di venerdì",
+      "hint": "Semola",
       "difficulty": "easy"
     },
     {
       "word": "Tagine",
-      "hint": "Cucina lenta",
+      "hint": "Marocco",
       "difficulty": "easy"
     },
     {
       "word": "Gazpacho",
-      "hint": "Caldo di agosto",
+      "hint": "Zuppa fredda",
       "difficulty": "easy"
     },
     {
       "word": "Souvlaki",
-      "hint": "Notte in taverna",
+      "hint": "Spiedini",
       "difficulty": "easy"
     },
     {
       "word": "Patatas bravas",
-      "hint": "Serata tra amici",
+      "hint": "Tapas",
       "difficulty": "easy"
     },
     {
       "word": "Pan con tomate",
-      "hint": "Colazione in vacanza",
+      "hint": "Catalogna",
       "difficulty": "easy"
     },
     {
       "word": "Insalata greca",
-      "hint": "Pranzo d'estate",
+      "hint": "Olive",
       "difficulty": "easy"
     },
     {
       "word": "Feta",
-      "hint": "Cena all'aperto",
+      "hint": "Formaggio greco",
       "difficulty": "easy"
     },
     {
       "word": "Shawarma",
-      "hint": "Fame notturna",
+      "hint": "Girarrosto",
       "difficulty": "easy"
     },
     {
       "word": "Harissa",
-      "hint": "Sfida piccante",
+      "hint": "Peperoncino",
       "difficulty": "easy"
     },
     {
       "word": "Tabbouleh",
-      "hint": "Pranzo in giardino",
+      "hint": "Prezzemolo",
       "difficulty": "easy"
     },
     {
       "word": "Baklava",
-      "hint": "Miele e noci",
+      "hint": "Miele",
       "difficulty": "easy"
     },
     {
       "word": "Baba ganoush",
-      "hint": "Spuntino in terrazza",
+      "hint": "Crema affumicata",
       "difficulty": "medium"
     },
     {
       "word": "Shakshuka",
-      "hint": "Colazione tardiva",
+      "hint": "Uova",
       "difficulty": "medium"
     },
     {
       "word": "Dolma",
-      "hint": "Tavolo di festa",
+      "hint": "Foglie di vite",
       "difficulty": "medium"
     },
     {
       "word": "Halloumi",
-      "hint": "Grigliata d'estate",
+      "hint": "Griglia",
       "difficulty": "medium"
     },
     {
       "word": "Mezze",
-      "hint": "Chiacchiere al tavolo",
+      "hint": "Piattini",
       "difficulty": "medium"
     },
     {
       "word": "Bouillabaisse",
-      "hint": "Porto al tramonto",
+      "hint": "Marsiglia",
       "difficulty": "medium"
     },
     {
       "word": "Lahmacun",
-      "hint": "Cena di mezzanotte",
+      "hint": "Pizza turca",
       "difficulty": "medium"
     },
     {
@@ -136,102 +136,62 @@
     },
     {
       "word": "Fattoush",
-      "hint": "Dispensa vuota",
+      "hint": "Pane croccante",
       "difficulty": "medium"
     },
     {
       "word": "Labneh",
-      "hint": "Antipasto leggero",
+      "hint": "Yogurt",
       "difficulty": "medium"
     },
     {
       "word": "Za'atar",
-      "hint": "Spezie di mamma",
+      "hint": "Erbe",
       "difficulty": "medium"
     },
     {
       "word": "Kibbeh",
-      "hint": "Cena tra amici",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Ful medames",
-      "hint": "Colazione di strada",
+      "hint": "Bulgur",
       "difficulty": "medium"
     },
     {
       "word": "Manakish",
-      "hint": "Merenda in strada",
+      "hint": "Focaccia",
       "difficulty": "medium"
     },
     {
       "word": "Gözleme",
-      "hint": "Mercato della domenica",
+      "hint": "Turchia",
       "difficulty": "medium"
     },
     {
       "word": "Pide",
-      "hint": "Forno di quartiere",
+      "hint": "Barchetta",
       "difficulty": "medium"
     },
     {
       "word": "Gambas al ajillo",
-      "hint": "Cena a due",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Muhammara",
-      "hint": "Pranzo di ottobre",
+      "hint": "Aglio",
       "difficulty": "medium"
     },
     {
       "word": "Tapenade",
-      "hint": "Aperitivo di lusso",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Pan bagnat",
-      "hint": "Pranzo al mare",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Chorba",
-      "hint": "Zuppa d'inverno",
+      "hint": "Provenza",
       "difficulty": "hard"
     },
     {
       "word": "Insalata nizzarda",
-      "hint": "Pranzo in riva",
+      "hint": "Tonno",
       "difficulty": "hard"
     },
     {
       "word": "Dakos",
-      "hint": "Vacanze al sole",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Fasolada",
-      "hint": "Pranzo di gennaio",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Sheesh taouk",
-      "hint": "Cena alla griglia",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Melokhia",
-      "hint": "Cena d'estate",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Stifado",
-      "hint": "Pranzo di domenica",
+      "hint": "Creta",
       "difficulty": "hard"
     },
     {
       "word": "Kofta",
-      "hint": "Festa di famiglia",
+      "hint": "Polpette",
       "difficulty": "medium"
     }
   ]

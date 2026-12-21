@@ -11,227 +11,217 @@
   "items": [
     {
       "word": "Rickroll",
-      "hint": "Anni Ottanta",
+      "hint": "Scherzo link",
       "difficulty": "easy"
     },
     {
       "word": "Nyan Cat",
-      "hint": "Corsa infinita",
+      "hint": "Arcobaleno",
       "difficulty": "easy"
     },
     {
       "word": "Harlem Shake",
-      "hint": "Serata in discoteca",
+      "hint": "Ballo di gruppo",
       "difficulty": "easy"
     },
     {
       "word": "Ice bucket challenge",
-      "hint": "Caldo di luglio",
+      "hint": "Beneficenza",
       "difficulty": "easy"
     },
     {
       "word": "Gangnam Style",
-      "hint": "Ballo a sorpresa",
+      "hint": "K-pop",
       "difficulty": "easy"
     },
     {
       "word": "Doge",
-      "hint": "Scrittura creativa",
+      "hint": "Shiba",
       "difficulty": "easy"
     },
     {
       "word": "Keyboard Cat",
-      "hint": "Pisolino sul divano",
+      "hint": "Pianola",
       "difficulty": "easy"
     },
     {
       "word": "Trollface",
-      "hint": "Commento velenoso",
+      "hint": "Sorriso",
       "difficulty": "easy"
     },
     {
       "word": "Stonks",
-      "hint": "Grafici in salita",
+      "hint": "Borsa",
       "difficulty": "easy"
     },
     {
       "word": "Salt Bae",
-      "hint": "Ristorante di lusso",
+      "hint": "Bistecca",
       "difficulty": "easy"
     },
     {
       "word": "Unboxing",
-      "hint": "Pacco arrivato",
+      "hint": "Scatola",
       "difficulty": "easy"
     },
     {
       "word": "Flash mob",
-      "hint": "Coro improvvisato",
+      "hint": "Folla",
       "difficulty": "easy"
     },
     {
       "word": "Yolo",
-      "hint": "Ultimo giorno",
+      "hint": "Vivi ora",
       "difficulty": "easy"
     },
     {
       "word": "Dab",
-      "hint": "Vittoria a metà",
+      "hint": "Mossa",
       "difficulty": "easy"
     },
     {
       "word": "Grumpy Cat",
-      "hint": "Lunedì mattina",
+      "hint": "Broncio",
       "difficulty": "easy"
     },
     {
       "word": "Distracted boyfriend",
-      "hint": "Passeggiata in centro",
+      "hint": "Fidanzata",
       "difficulty": "easy"
     },
     {
       "word": "Ok boomer",
-      "hint": "Discussione a cena",
+      "hint": "Generazioni",
       "difficulty": "medium"
     },
     {
       "word": "Success Kid",
-      "hint": "Piccola vittoria",
+      "hint": "Pugno chiuso",
       "difficulty": "medium"
     },
     {
       "word": "Reaction video",
-      "hint": "Schermo che ride",
+      "hint": "Reazioni",
       "difficulty": "medium"
     },
     {
       "word": "Algoritmo",
-      "hint": "Pubblicità mirata",
+      "hint": "Social",
       "difficulty": "medium"
     },
     {
       "word": "Suoneria Nokia",
-      "hint": "Anni duemila",
+      "hint": "Telefonino",
       "difficulty": "medium"
     },
     {
       "word": "Hamster ballerino",
-      "hint": "Sabato sera",
+      "hint": "Criceto",
       "difficulty": "medium"
     },
     {
       "word": "Meme a catena",
-      "hint": "Messaggio da girare",
+      "hint": "Inoltra",
       "difficulty": "medium"
     },
     {
       "word": "Cringe",
-      "hint": "Imbarazzo sul palco",
+      "hint": "Imbarazzo",
       "difficulty": "medium"
     },
     {
       "word": "Sticker",
-      "hint": "Quaderno di scuola",
+      "hint": "Adesivi",
       "difficulty": "medium"
     },
     {
       "word": "Gif",
-      "hint": "Ciclo breve",
+      "hint": "Animazione",
       "difficulty": "medium"
     },
     {
       "word": "Emoji",
-      "hint": "Faccine nella chat",
+      "hint": "Faccine",
       "difficulty": "medium"
     },
     {
       "word": "Influencer",
-      "hint": "Vita in vetrina",
+      "hint": "Follower",
       "difficulty": "medium"
     },
     {
       "word": "Podcast",
-      "hint": "Viaggio in metro",
+      "hint": "Ascoltare",
       "difficulty": "medium"
     },
     {
       "word": "Story",
-      "hint": "Ventiquattro ore",
+      "hint": "Instagram",
       "difficulty": "medium"
     },
     {
       "word": "Bot",
-      "hint": "Chat senza persone",
+      "hint": "Automatico",
       "difficulty": "medium"
     },
     {
       "word": "Duetto",
-      "hint": "Canzone in coppia",
+      "hint": "Coppia",
       "difficulty": "medium"
     },
     {
       "word": "Vlog",
-      "hint": "Giornata raccontata",
+      "hint": "Video diario",
       "difficulty": "medium"
     },
     {
       "word": "Spoiler",
-      "hint": "Commento prematuro",
+      "hint": "Finale",
       "difficulty": "medium"
     },
     {
       "word": "Trollata",
-      "hint": "Scherzo in chat",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Gattino ciambella",
-      "hint": "Colazione pelosa",
+      "hint": "Provocazione",
       "difficulty": "hard"
     },
     {
       "word": "Keep calm",
-      "hint": "Frase rassicurante",
+      "hint": "Corona",
       "difficulty": "hard"
     },
     {
       "word": "Bruh",
-      "hint": "Scuotere la testa",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Rage comic",
-      "hint": "Vecchia bacheca",
+      "hint": "Facepalm",
       "difficulty": "hard"
     },
     {
       "word": "Dancing baby",
-      "hint": "Anni Novanta",
+      "hint": "Neonato",
       "difficulty": "hard"
     },
     {
       "word": "Flexing",
-      "hint": "Vantarsi in chat",
+      "hint": "Ostentare",
       "difficulty": "hard"
     },
     {
       "word": "Remix",
-      "hint": "Musica a sorpresa",
+      "hint": "DJ",
       "difficulty": "hard"
     },
     {
       "word": "Fotomontaggio",
-      "hint": "Foto sospetta",
+      "hint": "Photoshop",
       "difficulty": "hard"
     },
     {
       "word": "Fidget spinner",
-      "hint": "Pausa in classe",
+      "hint": "Trottola",
       "difficulty": "easy"
     },
     {
       "word": "Mannequin challenge",
-      "hint": "Nessun movimento",
+      "hint": "Immobili",
       "difficulty": "easy"
     }
   ]

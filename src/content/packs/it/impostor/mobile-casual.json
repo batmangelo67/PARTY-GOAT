@@ -11,227 +11,172 @@
   "items": [
     {
       "word": "Candy Crush",
-      "hint": "Pausa in coda",
+      "hint": "Caramelle",
       "difficulty": "easy"
     },
     {
       "word": "Angry Birds",
-      "hint": "Dispetto tra fratelli",
+      "hint": "Fionda",
       "difficulty": "easy"
     },
     {
       "word": "Flappy Bird",
-      "hint": "Frustrazione a letto",
+      "hint": "Tubi",
       "difficulty": "easy"
     },
     {
       "word": "Snake",
-      "hint": "Lezione noiosa",
+      "hint": "Nokia",
       "difficulty": "easy"
     },
     {
       "word": "Solitario",
-      "hint": "Serata di calma",
+      "hint": "Carte",
       "difficulty": "easy"
     },
     {
       "word": "Sudoku",
-      "hint": "Matita e silenzio",
+      "hint": "Numeri",
       "difficulty": "easy"
     },
     {
       "word": "Subway Surfers",
-      "hint": "Ritardo al treno",
+      "hint": "Binari",
       "difficulty": "easy"
     },
     {
       "word": "Temple Run",
-      "hint": "Mattina di corsa",
+      "hint": "Corsa infinita",
       "difficulty": "easy"
     },
     {
       "word": "2048",
-      "hint": "Pomeriggio in ufficio",
+      "hint": "Tessere",
       "difficulty": "easy"
     },
     {
       "word": "Wordle",
-      "hint": "Caffè del mattino",
+      "hint": "Cinque lettere",
       "difficulty": "easy"
     },
     {
       "word": "Fruit Ninja",
-      "hint": "Cena frettolosa",
+      "hint": "Frutta",
       "difficulty": "easy"
     },
     {
       "word": "Doodle Jump",
-      "hint": "Noia in aula",
+      "hint": "Salti",
       "difficulty": "easy"
     },
     {
       "word": "Cut the Rope",
-      "hint": "Bambino capriccioso",
+      "hint": "Mostriciattolo",
       "difficulty": "easy"
     },
     {
       "word": "Among Us",
-      "hint": "Gita di gruppo",
+      "hint": "Astronauti",
       "difficulty": "easy"
     },
     {
       "word": "Plants vs Zombies",
-      "hint": "Sole di giugno",
+      "hint": "Giardino",
       "difficulty": "easy"
     },
     {
       "word": "Clash of Clans",
-      "hint": "Sogno di potere",
+      "hint": "Villaggio",
       "difficulty": "easy"
     },
     {
       "word": "Brawl Stars",
-      "hint": "Serata con amici",
+      "hint": "Supercell",
       "difficulty": "easy"
     },
     {
       "word": "Hay Day",
-      "hint": "Vita semplice",
+      "hint": "Fattoria",
       "difficulty": "easy"
     },
     {
       "word": "Bubble Shooter",
-      "hint": "Attesa in banca",
+      "hint": "Bolle",
       "difficulty": "medium"
     },
     {
       "word": "Crossy Road",
-      "hint": "Semaforo rosso",
+      "hint": "Attraversare",
       "difficulty": "medium"
     },
     {
       "word": "Hill Climb Racing",
-      "hint": "Gita fuori porta",
+      "hint": "Salita",
       "difficulty": "medium"
     },
     {
       "word": "Agar.io",
-      "hint": "Pranzo abbondante",
+      "hint": "Cellule",
       "difficulty": "medium"
     },
     {
       "word": "Monument Valley",
-      "hint": "Pomeriggio di arte",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Threes",
-      "hint": "Conti della spesa",
+      "hint": "Illusioni",
       "difficulty": "medium"
     },
     {
       "word": "Piano Tiles",
-      "hint": "Recital scolastico",
+      "hint": "Tasti",
       "difficulty": "medium"
     },
     {
       "word": "Block Blast",
-      "hint": "Trasloco di casa",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Tiny Wings",
-      "hint": "Giornata di vento",
+      "hint": "Blocchi",
       "difficulty": "medium"
     },
     {
       "word": "Jetpack Joyride",
-      "hint": "Gita a rischio",
+      "hint": "Volare",
       "difficulty": "medium"
     },
     {
       "word": "Cookie Clicker",
-      "hint": "Pausa notturna",
+      "hint": "Clic",
       "difficulty": "medium"
     },
     {
       "word": "Royal Match",
-      "hint": "Serata di gala",
+      "hint": "Re",
       "difficulty": "medium"
     },
     {
       "word": "Coin Master",
-      "hint": "Giorno di paga",
+      "hint": "Monete",
       "difficulty": "medium"
     },
     {
       "word": "Clash Royale",
-      "hint": "Gara di famiglia",
+      "hint": "Torri",
       "difficulty": "medium"
     },
     {
       "word": "Jigsaw Puzzle",
-      "hint": "Tavolo da pranzo",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Dots",
-      "hint": "Compiti di matematica",
+      "hint": "Pezzi",
       "difficulty": "medium"
     },
     {
       "word": "Tower Defense",
-      "hint": "Battaglia di cortile",
+      "hint": "Difesa",
       "difficulty": "medium"
     },
     {
       "word": "Gardenscapes",
-      "hint": "Festa di primavera",
+      "hint": "Maggiordomo",
       "difficulty": "medium"
     },
     {
       "word": "Plague Inc",
-      "hint": "Notizie allarmanti",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Alto's Odyssey",
-      "hint": "Lungo viaggio",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Badland",
-      "hint": "Mondo strano",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Mini Metro",
-      "hint": "Coda alla fermata",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Lumines",
-      "hint": "Dopo mezzanotte",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Osu!",
-      "hint": "Cuffie nelle orecchie",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Florence",
-      "hint": "Cena romantica",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Hitman GO",
-      "hint": "Pausa sul bus",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Vainglory",
-      "hint": "Pranzo di lavoro",
+      "hint": "Pandemia",
       "difficulty": "hard"
     }
   ]

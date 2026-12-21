@@ -12,227 +12,222 @@
   "items": [
     {
       "word": "Ajax",
-      "hint": "Vivaio di talenti",
+      "hint": "Amsterdam",
       "difficulty": "easy"
     },
     {
       "word": "Benfica",
-      "hint": "Tradizione d'Europa",
+      "hint": "Lisbona",
       "difficulty": "easy"
     },
     {
       "word": "Porto",
-      "hint": "Cena e chiacchiere",
+      "hint": "Penisola iberica",
       "difficulty": "easy"
     },
     {
       "word": "Bayern Monaco",
-      "hint": "Vincente da sempre",
+      "hint": "Germania",
       "difficulty": "easy"
     },
     {
       "word": "Borussia Dortmund",
-      "hint": "Muro di tifosi",
+      "hint": "Muro giallo",
       "difficulty": "easy"
     },
     {
       "word": "PSG",
-      "hint": "Grandi acquisti",
+      "hint": "Sceicchi",
       "difficulty": "easy"
     },
     {
       "word": "Celtic",
-      "hint": "Cori a squarciagola",
+      "hint": "Glasgow",
       "difficulty": "easy"
     },
     {
       "word": "Galatasaray",
-      "hint": "Serata incandescente",
+      "hint": "Istanbul",
       "difficulty": "easy"
     },
     {
       "word": "Marsiglia",
-      "hint": "Sole e vento",
+      "hint": "Francia",
       "difficulty": "easy"
     },
     {
       "word": "Lione",
-      "hint": "Pranzo tra amici",
+      "hint": "Ligue 1",
       "difficulty": "easy"
     },
     {
       "word": "Shakhtar Donetsk",
-      "hint": "Lavoro duro",
+      "hint": "Ucraina",
       "difficulty": "easy"
     },
     {
       "word": "Zenit",
-      "hint": "Gelo d'inverno",
+      "hint": "San Pietroburgo",
       "difficulty": "easy"
     },
     {
       "word": "Olympiacos",
-      "hint": "Tifo rovente",
+      "hint": "Grecia",
       "difficulty": "easy"
     },
     {
       "word": "Anderlecht",
-      "hint": "Festa di quartiere",
+      "hint": "Belgio",
       "difficulty": "easy"
     },
     {
       "word": "Club Brugge",
-      "hint": "Calma d'estate",
+      "hint": "Fiandre",
       "difficulty": "easy"
     },
     {
       "word": "Basilea",
-      "hint": "Pioggia di aprile",
+      "hint": "Svizzera",
       "difficulty": "easy"
     },
     {
       "word": "Salisburgo",
-      "hint": "Sole di montagna",
+      "hint": "Austria",
       "difficulty": "easy"
     },
     {
       "word": "Dinamo Kiev",
-      "hint": "Anni d'oro",
+      "hint": "Est Europa",
       "difficulty": "easy"
     },
     {
       "word": "Lewandowski",
-      "hint": "Ore di allenamento",
+      "hint": "Bomber",
       "difficulty": "medium"
     },
     {
       "word": "Mbappé",
-      "hint": "Giovane e veloce",
+      "hint": "Velocità",
       "difficulty": "medium"
     },
     {
       "word": "Neymar",
-      "hint": "Festa sfrenata",
+      "hint": "Dribbling",
       "difficulty": "medium"
     },
     {
       "word": "Messi",
-      "hint": "Fame di trofei",
+      "hint": "Pallone d'Oro",
       "difficulty": "medium"
     },
     {
       "word": "Maradona",
-      "hint": "Eroe di quartiere",
+      "hint": "Mano de Dios",
       "difficulty": "medium"
     },
     {
       "word": "Kaká",
-      "hint": "Sorriso sincero",
+      "hint": "Milan",
       "difficulty": "medium"
     },
     {
       "word": "Benzema",
-      "hint": "Eleganza in area",
+      "hint": "Real Madrid",
       "difficulty": "medium"
     },
     {
       "word": "Pelé",
-      "hint": "Bianco e nero",
+      "hint": "Brasile",
       "difficulty": "medium"
     },
     {
       "word": "Robben",
-      "hint": "Mai stanco",
+      "hint": "Mancino",
       "difficulty": "medium"
     },
     {
       "word": "Van Basten",
-      "hint": "Gol in cielo",
+      "hint": "Olanda",
       "difficulty": "medium"
     },
     {
       "word": "Eto'o",
-      "hint": "Tanta fame",
+      "hint": "Triplete",
       "difficulty": "medium"
     },
     {
       "word": "Ronaldinho",
-      "hint": "Festa in spiaggia",
+      "hint": "Sorriso",
       "difficulty": "medium"
     },
     {
       "word": "Zidane",
-      "hint": "Ultimo gesto",
+      "hint": "Testata",
       "difficulty": "medium"
     },
     {
       "word": "Schmeichel",
-      "hint": "Notte di parate",
+      "hint": "Portiere",
       "difficulty": "medium"
     },
     {
       "word": "Casillas",
-      "hint": "Guanti puliti",
+      "hint": "Spagna",
       "difficulty": "medium"
     },
     {
       "word": "Ballack",
-      "hint": "Sguardo serio",
+      "hint": "Centrocampista",
       "difficulty": "medium"
     },
     {
       "word": "Sergio Ramos",
-      "hint": "Sempre in area",
+      "hint": "Difensore",
       "difficulty": "medium"
     },
     {
       "word": "Xabi Alonso",
-      "hint": "Calcio ragionato",
+      "hint": "Regista",
       "difficulty": "medium"
     },
     {
       "word": "Gol in trasferta",
-      "hint": "Vecchia regola",
+      "hint": "Regola abolita",
       "difficulty": "hard"
     },
     {
       "word": "Remontada",
-      "hint": "Notte di miracoli",
+      "hint": "Rimonta",
       "difficulty": "hard"
     },
     {
       "word": "Tabellone",
-      "hint": "Mani nell'urna",
+      "hint": "Sorteggio",
       "difficulty": "hard"
     },
     {
       "word": "Gruppo della morte",
-      "hint": "Mesi di fatica",
+      "hint": "Girone difficile",
       "difficulty": "hard"
     },
     {
       "word": "Lotteria dei rigori",
-      "hint": "Mani sudate",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Heynckes",
-      "hint": "Carriera lunga",
+      "hint": "Dischetto",
       "difficulty": "hard"
     },
     {
       "word": "Coppa dalle grandi orecchie",
-      "hint": "Notte di maggio",
+      "hint": "Trofeo",
       "difficulty": "hard"
     },
     {
       "word": "Ottavi di finale",
-      "hint": "Anticipo di primavera",
+      "hint": "Eliminazione diretta",
       "difficulty": "hard"
     },
     {
       "word": "Supercoppa Europea",
-      "hint": "Inizio di stagione",
+      "hint": "Agosto",
       "difficulty": "hard"
     }
   ]

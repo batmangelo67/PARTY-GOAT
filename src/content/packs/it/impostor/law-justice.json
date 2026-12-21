@@ -11,227 +11,212 @@
   "items": [
     {
       "word": "Giudice",
-      "hint": "Tutti in piedi",
+      "hint": "Toga",
       "difficulty": "easy"
     },
     {
       "word": "Tribunale",
-      "hint": "Ore di coda",
+      "hint": "Aula",
       "difficulty": "easy"
     },
     {
       "word": "Processo",
-      "hint": "Puntata senza fine",
+      "hint": "Udienza",
       "difficulty": "easy"
     },
     {
       "word": "Sentenza",
-      "hint": "Respiro trattenuto",
+      "hint": "Decisione",
       "difficulty": "easy"
     },
     {
       "word": "Verdetto",
-      "hint": "Cuore in gola",
+      "hint": "Colpevole",
       "difficulty": "easy"
     },
     {
       "word": "Testimone",
-      "hint": "Ricordo a metà",
+      "hint": "Giuramento",
       "difficulty": "easy"
     },
     {
       "word": "Giuria",
-      "hint": "Estranei responsabili",
+      "hint": "Popolari",
       "difficulty": "easy"
     },
     {
       "word": "Imputato",
-      "hint": "Sudore sulla fronte",
+      "hint": "Accusato",
       "difficulty": "easy"
     },
     {
       "word": "Reato",
-      "hint": "Scelta sbagliata",
+      "hint": "Codice penale",
       "difficulty": "easy"
     },
     {
       "word": "Appello",
-      "hint": "Ripensarci",
+      "hint": "Secondo grado",
       "difficulty": "easy"
     },
     {
       "word": "Contratto",
-      "hint": "Accordo a voce",
+      "hint": "Firma",
       "difficulty": "easy"
     },
     {
       "word": "Querela",
-      "hint": "Vicino arrabbiato",
+      "hint": "Denuncia",
       "difficulty": "easy"
     },
     {
       "word": "Multa",
-      "hint": "Ritardo al parcheggio",
+      "hint": "Vigili",
       "difficulty": "easy"
     },
     {
       "word": "Condanna",
-      "hint": "Giorni infiniti",
+      "hint": "Pena",
       "difficulty": "easy"
     },
     {
       "word": "Assoluzione",
-      "hint": "Sospiro di sollievo",
+      "hint": "Innocente",
       "difficulty": "easy"
     },
     {
       "word": "Alibi",
-      "hint": "Scusa pronta",
+      "hint": "Dov'eri",
       "difficulty": "easy"
     },
     {
       "word": "Indagine",
-      "hint": "Filo da seguire",
+      "hint": "Polizia",
       "difficulty": "easy"
     },
     {
       "word": "Prova",
-      "hint": "Dettaglio dimenticato",
+      "hint": "Impronte",
       "difficulty": "easy"
     },
     {
       "word": "Ricorso",
-      "hint": "Non mi arrendo",
+      "hint": "Opposizione",
       "difficulty": "medium"
     },
     {
       "word": "Cassazione",
-      "hint": "Ultima fermata",
+      "hint": "Ultimo grado",
       "difficulty": "medium"
     },
     {
       "word": "Mediazione",
-      "hint": "Caffè tra vicini",
+      "hint": "Accordo",
       "difficulty": "medium"
     },
     {
       "word": "Arbitrato",
-      "hint": "Regole del campo",
+      "hint": "Terzo imparziale",
       "difficulty": "medium"
     },
     {
       "word": "Usucapione",
-      "hint": "Orto ormai tuo",
+      "hint": "Possesso",
       "difficulty": "medium"
     },
     {
       "word": "Locazione",
-      "hint": "Traslochi di settembre",
+      "hint": "Affitto",
       "difficulty": "medium"
     },
     {
       "word": "Eredità",
-      "hint": "Litigi per l'orologio",
+      "hint": "Parenti",
       "difficulty": "medium"
     },
     {
       "word": "Divorzio",
-      "hint": "Anello nel cassetto",
+      "hint": "Separazione",
       "difficulty": "medium"
     },
     {
       "word": "Affidamento",
-      "hint": "Weekend a metà",
+      "hint": "Figli",
       "difficulty": "medium"
     },
     {
       "word": "Testamento",
-      "hint": "Parenti in attesa",
+      "hint": "Notaio",
       "difficulty": "medium"
     },
     {
       "word": "Ipoteca",
-      "hint": "Trent'anni di rate",
+      "hint": "Mutuo",
       "difficulty": "medium"
     },
     {
       "word": "Pignoramento",
-      "hint": "Busta rossa",
+      "hint": "Ufficiale giudiziario",
       "difficulty": "medium"
     },
     {
       "word": "Fideiussione",
-      "hint": "Firma dell'amico",
+      "hint": "Garante",
       "difficulty": "medium"
     },
     {
       "word": "Diffamazione",
-      "hint": "Voce che gira",
+      "hint": "Calunnie",
       "difficulty": "medium"
     },
     {
       "word": "Prescrizione",
-      "hint": "Troppo tardi",
+      "hint": "Tempo scaduto",
       "difficulty": "medium"
     },
     {
       "word": "Risarcimento",
-      "hint": "Assicurazione in ritardo",
+      "hint": "Danni",
       "difficulty": "medium"
     },
     {
       "word": "Intercettazione",
-      "hint": "Voce registrata",
+      "hint": "Telefono",
       "difficulty": "medium"
     },
     {
       "word": "Patteggiamento",
-      "hint": "Mezza verità",
+      "hint": "Sconto di pena",
       "difficulty": "medium"
     },
     {
       "word": "Ergastolo",
-      "hint": "Anni senza finestre",
+      "hint": "Fine pena mai",
       "difficulty": "hard"
     },
     {
       "word": "Latitanza",
-      "hint": "Vita da nomade",
+      "hint": "Fuga",
       "difficulty": "hard"
     },
     {
       "word": "Estradizione",
-      "hint": "Passaporto in mano",
+      "hint": "Estero",
       "difficulty": "hard"
     },
     {
       "word": "Cavillo",
-      "hint": "Virgola fuori posto",
+      "hint": "Dettaglio",
       "difficulty": "hard"
     },
     {
       "word": "Usura",
-      "hint": "Prestito troppo caro",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Surrogazione",
-      "hint": "Ponte tra banche",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Interdizione",
-      "hint": "Mani legate",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Chiamata in correità",
-      "hint": "Lista di nomi",
+      "hint": "Interessi",
       "difficulty": "hard"
     },
     {
       "word": "Cauzione",
-      "hint": "Libertà a pagamento",
+      "hint": "Soldi",
       "difficulty": "hard"
     }
   ]

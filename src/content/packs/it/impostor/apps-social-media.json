@@ -11,227 +11,202 @@
   "items": [
     {
       "word": "WhatsApp",
-      "hint": "Messaggi a mezzanotte",
+      "hint": "Chat di gruppo",
       "difficulty": "easy"
     },
     {
       "word": "Instagram",
-      "hint": "Brunch domenicale",
+      "hint": "Storie",
       "difficulty": "easy"
     },
     {
       "word": "TikTok",
-      "hint": "Ore perse",
+      "hint": "Video brevi",
       "difficulty": "easy"
     },
     {
       "word": "Facebook",
-      "hint": "Zii e cugini",
+      "hint": "Amicizie",
       "difficulty": "easy"
     },
     {
       "word": "YouTube",
-      "hint": "Pausa infinita",
+      "hint": "Video",
       "difficulty": "easy"
     },
     {
       "word": "Spotify",
-      "hint": "Viaggio in auto",
+      "hint": "Playlist",
       "difficulty": "easy"
     },
     {
       "word": "Netflix",
-      "hint": "Serata pigra",
+      "hint": "Serie TV",
       "difficulty": "easy"
     },
     {
       "word": "Google Maps",
-      "hint": "Litigio in macchina",
+      "hint": "Indicazioni",
       "difficulty": "easy"
     },
     {
       "word": "Snapchat",
-      "hint": "Selfie a sorpresa",
+      "hint": "Foto che spariscono",
       "difficulty": "easy"
     },
     {
       "word": "Telegram",
-      "hint": "Gruppo di studio",
+      "hint": "Canali",
       "difficulty": "easy"
     },
     {
       "word": "Tinder",
-      "hint": "Sabato in cerca",
+      "hint": "Swipe",
       "difficulty": "easy"
     },
     {
       "word": "Uber",
-      "hint": "Dopo il bar",
+      "hint": "Passaggio",
       "difficulty": "easy"
     },
     {
       "word": "Airbnb",
-      "hint": "Valigia pronta",
+      "hint": "Case vacanza",
       "difficulty": "easy"
     },
     {
       "word": "Duolingo",
-      "hint": "Lezione mattutina",
+      "hint": "Lingue",
       "difficulty": "easy"
     },
     {
       "word": "Zoom",
-      "hint": "Lunedì in ritardo",
+      "hint": "Videochiamate",
       "difficulty": "easy"
     },
     {
       "word": "Shazam",
-      "hint": "Ritornello in testa",
+      "hint": "Canzoni",
       "difficulty": "easy"
     },
     {
       "word": "Waze",
-      "hint": "Ritardo all'appuntamento",
+      "hint": "Traffico",
       "difficulty": "easy"
     },
     {
       "word": "Pinterest",
-      "hint": "Ispirazione infinita",
+      "hint": "Ispirazione",
       "difficulty": "easy"
     },
     {
       "word": "Twitter",
-      "hint": "Rabbia del lunedì",
+      "hint": "Cinguettii",
       "difficulty": "medium"
     },
     {
       "word": "LinkedIn",
-      "hint": "Camicia buona",
+      "hint": "Lavoro",
       "difficulty": "medium"
     },
     {
       "word": "Reddit",
-      "hint": "Caffè e curiosità",
+      "hint": "Forum",
       "difficulty": "medium"
     },
     {
       "word": "Discord",
-      "hint": "Chiacchiere notturne",
+      "hint": "Chat vocale",
       "difficulty": "medium"
     },
     {
       "word": "Twitch",
-      "hint": "Tifo da casa",
+      "hint": "Dirette",
       "difficulty": "medium"
     },
     {
       "word": "BeReal",
-      "hint": "Notifica improvvisa",
+      "hint": "Foto",
       "difficulty": "medium"
     },
     {
       "word": "Threads",
-      "hint": "Conversazione infinita",
+      "hint": "Post",
       "difficulty": "medium"
     },
     {
       "word": "Deliveroo",
-      "hint": "Sera di pigrizia",
+      "hint": "Cibo a domicilio",
       "difficulty": "medium"
     },
     {
       "word": "Glovo",
-      "hint": "Fame improvvisa",
+      "hint": "Consegne",
       "difficulty": "medium"
     },
     {
       "word": "Satispay",
-      "hint": "Conto in sospeso",
+      "hint": "Pagamenti",
       "difficulty": "medium"
     },
     {
       "word": "Tumblr",
-      "hint": "Pomeriggio di nostalgia",
+      "hint": "Blog",
       "difficulty": "medium"
     },
     {
       "word": "Vinted",
-      "hint": "Pulizie di primavera",
+      "hint": "Usato",
       "difficulty": "medium"
     },
     {
       "word": "Revolut",
-      "hint": "Aeroporto alle sei",
+      "hint": "Banca",
       "difficulty": "medium"
     },
     {
       "word": "Dropbox",
-      "hint": "Soffitta piena",
+      "hint": "Cloud",
       "difficulty": "medium"
     },
     {
       "word": "Trello",
-      "hint": "Riunione lampo",
+      "hint": "Bacheca",
       "difficulty": "medium"
     },
     {
       "word": "Gmail",
-      "hint": "Ansia da risposta",
+      "hint": "Email",
       "difficulty": "medium"
     },
     {
       "word": "Google Drive",
-      "hint": "Tesi in corso",
+      "hint": "Documenti",
       "difficulty": "medium"
     },
     {
       "word": "Notion",
-      "hint": "Quaderno ordinato",
+      "hint": "Appunti",
       "difficulty": "medium"
     },
     {
-      "word": "Mastodon",
-      "hint": "Gigante dimenticato",
-      "difficulty": "hard"
-    },
-    {
       "word": "Clubhouse",
-      "hint": "Salotto aperto",
+      "hint": "Audio",
       "difficulty": "hard"
     },
     {
       "word": "Myspace",
-      "hint": "Adolescenza online",
+      "hint": "Anni Duemila",
       "difficulty": "hard"
     },
     {
       "word": "Vine",
-      "hint": "Scherzo ripetuto",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Periscope",
-      "hint": "Diretta di quartiere",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Foursquare",
-      "hint": "Giro della città",
+      "hint": "Chiuso",
       "difficulty": "hard"
     },
     {
       "word": "Flickr",
-      "hint": "Foto di nonna",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Orkut",
-      "hint": "Vecchi amici",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Hi5",
-      "hint": "Primi profili",
+      "hint": "Fotografie",
       "difficulty": "hard"
     }
   ]

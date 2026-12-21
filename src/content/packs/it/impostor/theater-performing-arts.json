@@ -11,227 +11,202 @@
   "items": [
     {
       "word": "Romeo e Giulietta",
-      "hint": "Amore segreto",
+      "hint": "Balcone",
       "difficulty": "easy"
     },
     {
       "word": "Il fantasma dell'opera",
-      "hint": "Amore ossessivo",
+      "hint": "Maschera",
       "difficulty": "easy"
     },
     {
       "word": "Cats",
-      "hint": "Costumi aderenti",
+      "hint": "Gatti",
       "difficulty": "easy"
     },
     {
       "word": "Les Misérables",
-      "hint": "Vita di stenti",
+      "hint": "Rivoluzione",
       "difficulty": "easy"
     },
     {
       "word": "Lo schiaccianoci",
-      "hint": "Sogno di bambina",
+      "hint": "Natale",
       "difficulty": "easy"
     },
     {
       "word": "La Traviata",
-      "hint": "Sogni spezzati",
+      "hint": "Verdi",
       "difficulty": "easy"
     },
     {
       "word": "West Side Story",
-      "hint": "Tensione di quartiere",
+      "hint": "Gang",
       "difficulty": "easy"
     },
     {
       "word": "Grease",
-      "hint": "Ballo del liceo",
+      "hint": "Anni Cinquanta",
       "difficulty": "easy"
     },
     {
       "word": "Sweeney Todd",
-      "hint": "Cena sospetta",
+      "hint": "Barbiere",
       "difficulty": "easy"
     },
     {
       "word": "Cenerentola",
-      "hint": "Ballo reale",
+      "hint": "Scarpetta",
       "difficulty": "easy"
     },
     {
       "word": "Il Gobbo di Notre-Dame",
-      "hint": "Diverso dagli altri",
+      "hint": "Campane",
       "difficulty": "easy"
     },
     {
       "word": "La Bella e la Bestia",
-      "hint": "Amore che trasforma",
+      "hint": "Rosa",
       "difficulty": "easy"
     },
     {
       "word": "Hamilton",
-      "hint": "Sfida a duello",
+      "hint": "Rap",
       "difficulty": "medium"
     },
     {
       "word": "Chicago",
-      "hint": "Fama improvvisa",
+      "hint": "Jazz",
       "difficulty": "medium"
     },
     {
       "word": "Carmen",
-      "hint": "Gelosia pericolosa",
+      "hint": "Bizet",
       "difficulty": "medium"
     },
     {
       "word": "Madama Butterfly",
-      "hint": "Attesa interminabile",
+      "hint": "Giappone",
       "difficulty": "medium"
     },
     {
       "word": "Il barbiere di Siviglia",
-      "hint": "Serenata notturna",
+      "hint": "Rossini",
       "difficulty": "medium"
     },
     {
       "word": "Il flauto magico",
-      "hint": "Prova di coraggio",
+      "hint": "Mozart",
       "difficulty": "medium"
     },
     {
       "word": "Macbeth",
-      "hint": "Notte di tempesta",
+      "hint": "Streghe",
       "difficulty": "medium"
     },
     {
       "word": "Otello",
-      "hint": "Invidia sottile",
+      "hint": "Gelosia",
       "difficulty": "medium"
     },
     {
       "word": "Amleto",
-      "hint": "Corte velenosa",
+      "hint": "Teschio",
       "difficulty": "medium"
     },
     {
       "word": "Rigoletto",
-      "hint": "Festa mascherata",
+      "hint": "Buffone",
       "difficulty": "medium"
     },
     {
       "word": "Aida",
-      "hint": "Guerra e amore",
+      "hint": "Egitto",
       "difficulty": "medium"
     },
     {
       "word": "Wicked",
-      "hint": "Amicizia improbabile",
+      "hint": "Streghe di Oz",
       "difficulty": "medium"
     },
     {
       "word": "Cabaret",
-      "hint": "Ombre sul palco",
+      "hint": "Berlino",
       "difficulty": "medium"
     },
     {
       "word": "Il lago dei cigni",
-      "hint": "Doppio ruolo",
+      "hint": "Tutù",
       "difficulty": "medium"
     },
     {
       "word": "Giselle",
-      "hint": "Amore eterno",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Re Lear",
-      "hint": "Rancori di famiglia",
+      "hint": "Balletto",
       "difficulty": "medium"
     },
     {
       "word": "Bohème",
-      "hint": "Poveri e innamorati",
+      "hint": "Parigi",
       "difficulty": "medium"
     },
     {
       "word": "Turandot",
-      "hint": "Enigmi mortali",
+      "hint": "Nessun dorma",
       "difficulty": "medium"
     },
     {
       "word": "Hair",
-      "hint": "Fiori e proteste",
+      "hint": "Hippy",
       "difficulty": "medium"
     },
     {
       "word": "Peter Pan",
-      "hint": "Sogno di volare",
+      "hint": "Capitan Uncino",
       "difficulty": "medium"
     },
     {
       "word": "Don Giovanni",
-      "hint": "Cena con ospite",
+      "hint": "Seduttore",
       "difficulty": "medium"
     },
     {
       "word": "Nabucco",
-      "hint": "Coro commovente",
+      "hint": "Va' pensiero",
       "difficulty": "medium"
     },
     {
       "word": "Tosca",
-      "hint": "Preghiera in chiesa",
+      "hint": "Puccini",
       "difficulty": "hard"
     },
     {
       "word": "Pagliacci",
-      "hint": "Pianto e trucco",
+      "hint": "Clown",
       "difficulty": "hard"
     },
     {
       "word": "Sogno di una notte di mezza estate",
-      "hint": "Incantesimo di giugno",
+      "hint": "Fate",
       "difficulty": "hard"
     },
     {
       "word": "Aspettando Godot",
-      "hint": "Attesa senza fine",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Il giardino dei ciliegi",
-      "hint": "Nostalgia di casa",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Il misantropo",
-      "hint": "Brontolone cronico",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Lo zoo di vetro",
-      "hint": "Famiglia malinconica",
+      "hint": "Attesa",
       "difficulty": "hard"
     },
     {
       "word": "Arlecchino servitore di due padroni",
-      "hint": "Pranzi di fretta",
+      "hint": "Goldoni",
       "difficulty": "hard"
     },
     {
       "word": "Miseria e nobiltà",
-      "hint": "Pranzo arrangiato",
+      "hint": "Scarpetta",
       "difficulty": "hard"
     },
     {
       "word": "Sei personaggi in cerca d'autore",
-      "hint": "Prove interrotte",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Coppelia",
-      "hint": "Sorriso immobile",
+      "hint": "Pirandello",
       "difficulty": "hard"
     }
   ]

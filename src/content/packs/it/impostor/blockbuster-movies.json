@@ -11,227 +11,227 @@
   "items": [
     {
       "word": "Titanic",
-      "hint": "Fazzoletti di carta",
+      "hint": "Nave",
       "difficulty": "easy"
     },
     {
       "word": "Avatar",
-      "hint": "Code al botteghino",
+      "hint": "Blu",
       "difficulty": "easy"
     },
     {
       "word": "Jurassic Park",
-      "hint": "Gita fuori porta",
+      "hint": "Dinosauri",
       "difficulty": "easy"
     },
     {
       "word": "Il Re Leone",
-      "hint": "Eredità di famiglia",
+      "hint": "Disney",
       "difficulty": "easy"
     },
     {
       "word": "Frozen",
-      "hint": "Divano e coperta",
+      "hint": "Ghiaccio",
       "difficulty": "easy"
     },
     {
       "word": "Harry Potter",
-      "hint": "Coda in libreria",
+      "hint": "Magia",
       "difficulty": "easy"
     },
     {
       "word": "Shrek",
-      "hint": "Cena dai suoceri",
+      "hint": "Orco",
       "difficulty": "easy"
     },
     {
       "word": "Il Padrino",
-      "hint": "Affari di famiglia",
+      "hint": "Mafia",
       "difficulty": "easy"
     },
     {
       "word": "Lo squalo",
-      "hint": "Vacanza rovinata",
+      "hint": "Mare",
       "difficulty": "easy"
     },
     {
       "word": "Matrix",
-      "hint": "Dubbi esistenziali",
+      "hint": "Realtà virtuale",
       "difficulty": "easy"
     },
     {
       "word": "Mamma mia!",
-      "hint": "Karaoke di gruppo",
+      "hint": "ABBA",
       "difficulty": "easy"
     },
     {
       "word": "Star Wars",
-      "hint": "Festa dei fan",
+      "hint": "Spazio",
       "difficulty": "easy"
     },
     {
       "word": "Ghostbusters",
-      "hint": "Notte di Halloween",
+      "hint": "Fantasmi",
       "difficulty": "easy"
     },
     {
       "word": "Ghost",
-      "hint": "Serata romantica",
+      "hint": "Vasaio",
       "difficulty": "easy"
     },
     {
       "word": "Mary Poppins",
-      "hint": "Pulizie di primavera",
+      "hint": "Tata",
       "difficulty": "easy"
     },
     {
       "word": "Il Mago di Oz",
-      "hint": "Viaggio di gruppo",
+      "hint": "Strada gialla",
       "difficulty": "easy"
     },
     {
       "word": "Cars",
-      "hint": "Pausa in motel",
+      "hint": "Pixar",
       "difficulty": "easy"
     },
     {
       "word": "Il Grinch",
-      "hint": "Vigilia di Natale",
+      "hint": "Natale",
       "difficulty": "easy"
     },
     {
       "word": "Il Signore degli Anelli",
-      "hint": "Viaggio lunghissimo",
+      "hint": "Hobbit",
       "difficulty": "medium"
     },
     {
       "word": "Pirati dei Caraibi",
-      "hint": "Mare in tempesta",
+      "hint": "Tesoro",
       "difficulty": "medium"
     },
     {
       "word": "Ritorno al futuro",
-      "hint": "Festa in garage",
+      "hint": "Viaggio nel tempo",
       "difficulty": "medium"
     },
     {
       "word": "Indiana Jones",
-      "hint": "Lezione universitaria",
+      "hint": "Archeologo",
       "difficulty": "medium"
     },
     {
       "word": "Toy Story",
-      "hint": "Notte in cameretta",
+      "hint": "Giocattoli",
       "difficulty": "medium"
     },
     {
       "word": "Mission: Impossible",
-      "hint": "Festa in ambasciata",
+      "hint": "Spie",
       "difficulty": "medium"
     },
     {
       "word": "Fast & Furious",
-      "hint": "Amici di sempre",
+      "hint": "Auto veloci",
       "difficulty": "medium"
     },
     {
       "word": "Top Gun",
-      "hint": "Sfida tra rivali",
+      "hint": "Piloti",
       "difficulty": "medium"
     },
     {
       "word": "Pulp Fiction",
-      "hint": "Incontri strani",
+      "hint": "Tarantino",
       "difficulty": "medium"
     },
     {
       "word": "Il Gladiatore",
-      "hint": "Vendetta lenta",
+      "hint": "Antica Roma",
       "difficulty": "medium"
     },
     {
       "word": "Jumanji",
-      "hint": "Pomeriggio di pioggia",
+      "hint": "Gioco da tavolo",
       "difficulty": "medium"
     },
     {
       "word": "Piovono polpette",
-      "hint": "Pranzo a sorpresa",
+      "hint": "Cibo dal cielo",
       "difficulty": "medium"
     },
     {
       "word": "Ratatouille",
-      "hint": "Assaggio di ricordi",
+      "hint": "Topo",
       "difficulty": "medium"
     },
     {
       "word": "Il diavolo veste Prada",
-      "hint": "Colloquio di lavoro",
+      "hint": "Moda",
       "difficulty": "medium"
     },
     {
       "word": "Dune",
-      "hint": "Visioni ipnotiche",
+      "hint": "Deserto",
       "difficulty": "medium"
     },
     {
       "word": "La La Land",
-      "hint": "Tramonto romantico",
+      "hint": "Musical",
       "difficulty": "medium"
     },
     {
       "word": "Il Sesto Senso",
-      "hint": "Notte di paura",
+      "hint": "Bambino",
       "difficulty": "medium"
     },
     {
       "word": "Mad Max",
-      "hint": "Corsa pazza",
+      "hint": "Post-apocalisse",
       "difficulty": "medium"
     },
     {
       "word": "Fight Club",
-      "hint": "Nottata di rabbia",
+      "hint": "Botte",
       "difficulty": "hard"
     },
     {
       "word": "Blade Runner",
-      "hint": "Domande sull'anima",
+      "hint": "Replicanti",
       "difficulty": "hard"
     },
     {
       "word": "Inception",
-      "hint": "Mal di testa",
+      "hint": "Sogni",
       "difficulty": "hard"
     },
     {
       "word": "Gremlins",
-      "hint": "Regalo sotto l'albero",
+      "hint": "Mostriciattoli",
       "difficulty": "hard"
     },
     {
       "word": "Tron",
-      "hint": "Gioco di luce",
+      "hint": "Videogioco",
       "difficulty": "hard"
     },
     {
       "word": "Get Out",
-      "hint": "Weekend in campagna",
+      "hint": "Horror",
       "difficulty": "hard"
     },
     {
       "word": "Alien",
-      "hint": "Buio profondo",
+      "hint": "Astronave",
       "difficulty": "hard"
     },
     {
       "word": "Terminator",
-      "hint": "Giudizio finale",
+      "hint": "Robot",
       "difficulty": "hard"
     },
     {
       "word": "Shining",
-      "hint": "Isolamento invernale",
+      "hint": "Hotel",
       "difficulty": "hard"
     }
   ]

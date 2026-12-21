@@ -11,227 +11,192 @@
   "items": [
     {
       "word": "Triangolo delle Bermuda",
-      "hint": "Notte in barca",
+      "hint": "Sparizioni",
       "difficulty": "easy"
     },
     {
       "word": "Mostro di Loch Ness",
-      "hint": "Lago nebbioso",
+      "hint": "Scozia",
       "difficulty": "easy"
     },
     {
       "word": "Yeti",
-      "hint": "Vetta innevata",
+      "hint": "Himalaya",
       "difficulty": "easy"
     },
     {
       "word": "Bigfoot",
-      "hint": "Escursione notturna",
+      "hint": "Impronte",
       "difficulty": "easy"
     },
     {
       "word": "Fantasma",
-      "hint": "Stanza gelida",
+      "hint": "Spirito",
       "difficulty": "easy"
     },
     {
       "word": "Piramidi di Giza",
-      "hint": "Gita scolastica",
+      "hint": "Egitto",
       "difficulty": "easy"
     },
     {
       "word": "Sirena",
-      "hint": "Canto al tramonto",
+      "hint": "Coda di pesce",
       "difficulty": "easy"
     },
     {
       "word": "Telepatia",
-      "hint": "Stesso pensiero",
+      "hint": "Mente",
       "difficulty": "easy"
     },
     {
       "word": "Cerchi nel grano",
-      "hint": "Campo al mattino",
+      "hint": "Campi",
       "difficulty": "easy"
     },
     {
       "word": "Zombie",
-      "hint": "Corridoi d'ospedale",
+      "hint": "Morti viventi",
       "difficulty": "easy"
     },
     {
       "word": "Lupo mannaro",
-      "hint": "Foresta in autunno",
+      "hint": "Luna piena",
       "difficulty": "easy"
     },
     {
       "word": "Vampiro",
-      "hint": "Notte lunga",
+      "hint": "Sangue",
       "difficulty": "easy"
     },
     {
       "word": "Disco volante",
-      "hint": "Campagna a mezzanotte",
+      "hint": "Alieni",
       "difficulty": "easy"
     },
     {
       "word": "Mummia",
-      "hint": "Vecchio museo",
+      "hint": "Bende",
       "difficulty": "easy"
     },
     {
       "word": "Stonehenge",
-      "hint": "Alba d'estate",
+      "hint": "Pietre",
       "difficulty": "easy"
     },
     {
       "word": "Kraken",
-      "hint": "Mare in tempesta",
+      "hint": "Tentacoli",
       "difficulty": "easy"
     },
     {
       "word": "Chupacabra",
-      "hint": "Fattoria di notte",
+      "hint": "Capre",
       "difficulty": "easy"
     },
     {
       "word": "Il Golem",
-      "hint": "Passi pesanti",
+      "hint": "Argilla",
       "difficulty": "easy"
     },
     {
       "word": "Fata Morgana",
-      "hint": "Orizzonte ondulato",
+      "hint": "Miraggio",
       "difficulty": "medium"
     },
     {
       "word": "Poltergeist",
-      "hint": "Porte che sbattono",
+      "hint": "Oggetti che volano",
       "difficulty": "medium"
     },
     {
       "word": "Rapimento alieno",
-      "hint": "Cielo in movimento",
+      "hint": "Astronave",
       "difficulty": "medium"
     },
     {
       "word": "Linee di Nazca",
-      "hint": "Vista dall'aereo",
+      "hint": "Perù",
       "difficulty": "medium"
     },
     {
       "word": "Fenomeno di Tunguska",
-      "hint": "Boato lontano",
+      "hint": "Siberia",
       "difficulty": "medium"
     },
     {
       "word": "Rocce semoventi",
-      "hint": "Passi lenti",
+      "hint": "Deserto",
       "difficulty": "medium"
     },
     {
       "word": "Mary Celeste",
-      "hint": "Cena ancora calda",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Scomparsa in mare",
-      "hint": "Ultimo messaggio",
+      "hint": "Nave",
       "difficulty": "medium"
     },
     {
       "word": "Vaso di Pandora",
-      "hint": "Ultima speranza",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Clessidra del tempo",
-      "hint": "Ore lente",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Linee di Ley",
-      "hint": "Sensazione strana",
+      "hint": "Mito greco",
       "difficulty": "medium"
     },
     {
       "word": "Arca perduta",
-      "hint": "Mappa polverosa",
+      "hint": "Indiana Jones",
       "difficulty": "medium"
     },
     {
       "word": "Fuoco di Sant'Elmo",
-      "hint": "Tempesta in arrivo",
+      "hint": "Marinai",
       "difficulty": "medium"
     },
     {
       "word": "Lampi a palla",
-      "hint": "Cielo nero",
+      "hint": "Temporale",
       "difficulty": "medium"
     },
     {
       "word": "Pietra filosofale",
-      "hint": "Vecchio laboratorio",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Anello di Salomone",
-      "hint": "Potere segreto",
+      "hint": "Alchimia",
       "difficulty": "medium"
     },
     {
       "word": "Fuochi fatui",
-      "hint": "Passeggiata nella nebbia",
+      "hint": "Cimitero",
       "difficulty": "medium"
     },
     {
       "word": "Oracolo di Delfi",
-      "hint": "Domanda sul domani",
+      "hint": "Profezia",
       "difficulty": "medium"
     },
     {
       "word": "Atlantide",
-      "hint": "Mare che nasconde",
+      "hint": "Città sommersa",
       "difficulty": "hard"
     },
     {
       "word": "Area 51",
-      "hint": "Segreti di stato",
+      "hint": "Base segreta",
       "difficulty": "hard"
     },
     {
       "word": "Tesoro di Oak Island",
-      "hint": "Scavo nel bosco",
+      "hint": "Canada",
       "difficulty": "hard"
     },
     {
       "word": "Codice di Voynich",
-      "hint": "Cruciverba impossibile",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Anomalia di Hessdalen",
-      "hint": "Cielo acceso",
+      "hint": "Manoscritto",
       "difficulty": "hard"
     },
     {
       "word": "Passo Dyatlov",
-      "hint": "Tenda nella neve",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Uomo di Somerton",
-      "hint": "Sconosciuto sulla riva",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Kaspar Hauser",
-      "hint": "Stanza chiusa",
+      "hint": "Russia",
       "difficulty": "hard"
     },
     {
       "word": "Ordine dei Templari",
-      "hint": "Mappe sepolte",
+      "hint": "Cavalieri",
       "difficulty": "hard"
     }
   ]

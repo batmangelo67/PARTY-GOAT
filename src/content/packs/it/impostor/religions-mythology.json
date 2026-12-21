@@ -11,227 +11,217 @@
   "items": [
     {
       "word": "Zeus",
-      "hint": "Litigi in famiglia",
+      "hint": "Fulmini",
       "difficulty": "easy"
     },
     {
       "word": "Odino",
-      "hint": "Saggezza costosa",
+      "hint": "Corvi",
       "difficulty": "easy"
     },
     {
       "word": "Thor",
-      "hint": "Temporale improvviso",
+      "hint": "Martello",
       "difficulty": "easy"
     },
     {
       "word": "Atena",
-      "hint": "Mente strategica",
+      "hint": "Saggezza",
       "difficulty": "easy"
     },
     {
       "word": "Medusa",
-      "hint": "Specchio tradito",
+      "hint": "Serpenti",
       "difficulty": "easy"
     },
     {
       "word": "Pegaso",
-      "hint": "Fantasia sfrenata",
+      "hint": "Ali",
       "difficulty": "easy"
     },
     {
       "word": "Minotauro",
-      "hint": "Sentiero senza uscita",
+      "hint": "Labirinto",
       "difficulty": "easy"
     },
     {
       "word": "Cerbero",
-      "hint": "Porta blindata",
+      "hint": "Tre teste",
       "difficulty": "easy"
     },
     {
       "word": "Apollo",
-      "hint": "Gara di canto",
+      "hint": "Sole",
       "difficulty": "easy"
     },
     {
       "word": "Ercole",
-      "hint": "Stalla da pulire",
+      "hint": "Forza",
       "difficulty": "easy"
     },
     {
       "word": "Pandora",
-      "hint": "Regalo proibito",
+      "hint": "Vaso",
       "difficulty": "easy"
     },
     {
       "word": "Fenice",
-      "hint": "Dopo la tempesta",
+      "hint": "Fiamme",
       "difficulty": "easy"
     },
     {
       "word": "Anubi",
-      "hint": "Viaggio nell'aldilà",
+      "hint": "Sciacallo",
       "difficulty": "easy"
     },
     {
       "word": "Valchiria",
-      "hint": "Battaglia all'alba",
+      "hint": "Guerriere",
       "difficulty": "easy"
     },
     {
       "word": "Ermes",
-      "hint": "Corriere veloce",
+      "hint": "Messaggero",
       "difficulty": "easy"
     },
     {
       "word": "Persefone",
-      "hint": "Stagioni che cambiano",
+      "hint": "Inferi",
       "difficulty": "medium"
     },
     {
       "word": "Orfeo",
-      "hint": "Concerto triste",
+      "hint": "Lira",
       "difficulty": "medium"
     },
     {
       "word": "Giano",
-      "hint": "Fine dicembre",
+      "hint": "Due volti",
       "difficulty": "medium"
     },
     {
       "word": "Osiride",
-      "hint": "Coppia divina",
+      "hint": "Egitto",
       "difficulty": "medium"
     },
     {
       "word": "Chimera",
-      "hint": "Notte di incubi",
+      "hint": "Mostro",
       "difficulty": "medium"
     },
     {
       "word": "Sfinge",
-      "hint": "Domanda a tradimento",
+      "hint": "Enigma",
       "difficulty": "medium"
     },
     {
       "word": "Titano",
-      "hint": "Generazione dimenticata",
+      "hint": "Giganti",
       "difficulty": "medium"
     },
     {
       "word": "Olimpo",
-      "hint": "Vista dalla vetta",
+      "hint": "Dei",
       "difficulty": "medium"
     },
     {
       "word": "Ade",
-      "hint": "Traghetto per l'oltretomba",
+      "hint": "Oltretomba",
       "difficulty": "medium"
     },
     {
       "word": "Valhalla",
-      "hint": "Brindisi eterno",
+      "hint": "Vichinghi",
       "difficulty": "medium"
     },
     {
       "word": "Ragnarok",
-      "hint": "Profezia del caos",
+      "hint": "Fine del mondo",
       "difficulty": "medium"
     },
     {
       "word": "Quaresima",
-      "hint": "Pesce il venerdì",
+      "hint": "Digiuno",
       "difficulty": "medium"
     },
     {
       "word": "Avvento",
-      "hint": "Conto alla rovescia",
+      "hint": "Calendario",
       "difficulty": "medium"
     },
     {
       "word": "Ramadan",
-      "hint": "Luna nuova",
+      "hint": "Tramonto",
       "difficulty": "medium"
     },
     {
       "word": "Kippur",
-      "hint": "Resa dei conti",
+      "hint": "Ebraismo",
       "difficulty": "medium"
     },
     {
       "word": "Karma",
-      "hint": "Ricompensa tardiva",
+      "hint": "Destino",
       "difficulty": "medium"
     },
     {
       "word": "Oracolo",
-      "hint": "Consiglio del destino",
+      "hint": "Profezia",
       "difficulty": "hard"
     },
     {
       "word": "Eremita",
-      "hint": "Fuga dalla città",
+      "hint": "Solitudine",
       "difficulty": "hard"
     },
     {
       "word": "Mantra",
-      "hint": "Meditazione mattutina",
+      "hint": "Ripetizione",
       "difficulty": "hard"
     },
     {
       "word": "Mandala",
-      "hint": "Pazienza infinita",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Ierofante",
-      "hint": "Porta sbarrata",
+      "hint": "Cerchio",
       "difficulty": "hard"
     },
     {
       "word": "Brahma",
-      "hint": "Inizio di tutto",
+      "hint": "Induismo",
       "difficulty": "hard"
     },
     {
       "word": "Pellegrinaggio",
-      "hint": "Lungo cammino",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Kami",
-      "hint": "Ombra nel bosco",
+      "hint": "Santuario",
       "difficulty": "hard"
     },
     {
       "word": "Prometeo",
-      "hint": "Ribellione lassù",
+      "hint": "Fuoco",
       "difficulty": "easy"
     },
     {
       "word": "Cupido",
-      "hint": "Cuori in disordine",
+      "hint": "Frecce",
       "difficulty": "easy"
     },
     {
       "word": "Afrodite",
-      "hint": "Primo appuntamento",
+      "hint": "Bellezza",
       "difficulty": "easy"
     },
     {
       "word": "Morfeo",
-      "hint": "Ultimo sbadiglio",
+      "hint": "Sonno",
       "difficulty": "medium"
     },
     {
       "word": "Buddha",
-      "hint": "Lezione di calma",
+      "hint": "Illuminazione",
       "difficulty": "medium"
     },
     {
       "word": "Ganesh",
-      "hint": "Fortuna in viaggio",
+      "hint": "Elefante",
       "difficulty": "medium"
     }
   ]

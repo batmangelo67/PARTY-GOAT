@@ -11,227 +11,202 @@
   "items": [
     {
       "word": "Robot",
-      "hint": "Lavori di casa",
+      "hint": "Macchine",
       "difficulty": "easy"
     },
     {
       "word": "Alieni",
-      "hint": "Stranieri in città",
+      "hint": "Extraterrestri",
       "difficulty": "easy"
     },
     {
       "word": "Clone",
-      "hint": "Fratelli separati",
+      "hint": "Copia",
       "difficulty": "easy"
     },
     {
       "word": "Astronave",
-      "hint": "Vacanza nello spazio",
+      "hint": "Spazio",
       "difficulty": "easy"
     },
     {
       "word": "Macchina del tempo",
-      "hint": "Passato da correggere",
+      "hint": "Passato e futuro",
       "difficulty": "easy"
     },
     {
       "word": "Simulazione",
-      "hint": "Dubbi esistenziali",
+      "hint": "Matrix",
       "difficulty": "easy"
     },
     {
       "word": "Teletrasporto",
-      "hint": "Valigia persa",
+      "hint": "Star Trek",
       "difficulty": "easy"
     },
     {
       "word": "Cyborg",
-      "hint": "Battaglia finale",
+      "hint": "Mezzo uomo",
       "difficulty": "easy"
     },
     {
       "word": "Androide",
-      "hint": "Domande senza risposta",
+      "hint": "Umanoide",
       "difficulty": "easy"
     },
     {
       "word": "Mutante",
-      "hint": "Cambiamenti improvvisi",
+      "hint": "X-Men",
       "difficulty": "easy"
     },
     {
       "word": "Realtà virtuale",
-      "hint": "Giochi in salotto",
+      "hint": "Visore",
       "difficulty": "easy"
     },
     {
       "word": "Intelligenza artificiale",
-      "hint": "Domande al computer",
+      "hint": "Chatbot",
       "difficulty": "easy"
     },
     {
       "word": "Stazione spaziale",
-      "hint": "Mesi lontano",
+      "hint": "Orbita",
       "difficulty": "easy"
     },
     {
       "word": "Colonia su Marte",
-      "hint": "Nuova casa lontana",
+      "hint": "Pianeta rosso",
       "difficulty": "easy"
     },
     {
       "word": "Campo di forza",
-      "hint": "Pietre che rimbalzano",
+      "hint": "Scudo",
       "difficulty": "easy"
     },
     {
       "word": "Tunnel spaziale",
-      "hint": "Fila saltata",
+      "hint": "Scorciatoia",
       "difficulty": "easy"
     },
     {
       "word": "Buco nero",
-      "hint": "Calzini scomparsi",
+      "hint": "Gravità",
       "difficulty": "easy"
     },
     {
       "word": "Laser",
-      "hint": "Spettacolo di luci",
+      "hint": "Raggio",
       "difficulty": "easy"
     },
     {
       "word": "Terraformazione",
-      "hint": "Clima che cambia",
+      "hint": "Pianeti abitabili",
       "difficulty": "medium"
     },
     {
       "word": "Antimateria",
-      "hint": "Scienza di frontiera",
+      "hint": "Particelle",
       "difficulty": "medium"
     },
     {
       "word": "Ipersonno",
-      "hint": "Sveglia dopo anni",
+      "hint": "Viaggi lunghi",
       "difficulty": "medium"
     },
     {
       "word": "Gravità artificiale",
-      "hint": "Piedi per terra",
+      "hint": "Rotazione",
       "difficulty": "medium"
     },
     {
       "word": "Skynet",
-      "hint": "Paura dei computer",
+      "hint": "Terminator",
       "difficulty": "medium"
     },
     {
       "word": "Tuta spaziale",
-      "hint": "Passeggiata fuori",
+      "hint": "Casco",
       "difficulty": "medium"
     },
     {
       "word": "Nanorobot",
-      "hint": "Medicina del futuro",
+      "hint": "Minuscoli",
       "difficulty": "medium"
     },
     {
       "word": "Ologramma",
-      "hint": "Messaggio misterioso",
+      "hint": "Proiezione",
       "difficulty": "medium"
     },
     {
       "word": "Auto volante",
-      "hint": "Traffico sopra",
+      "hint": "Cielo",
       "difficulty": "medium"
     },
     {
       "word": "Città sottomarina",
-      "hint": "Viaggio sul fondale",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Cupola lunare",
-      "hint": "Caffè sulla Luna",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Antenna galattica",
-      "hint": "Ascolto notturno",
+      "hint": "Oceano",
       "difficulty": "medium"
     },
     {
       "word": "Controllo mentale",
-      "hint": "Scelte non tue",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Pianeta gemello",
-      "hint": "Cugino lontano",
+      "hint": "Ipnosi",
       "difficulty": "medium"
     },
     {
       "word": "Paradosso temporale",
-      "hint": "Errori che tornano",
+      "hint": "Nonno",
       "difficulty": "medium"
     },
     {
       "word": "Scudo termico",
-      "hint": "Fiamme dal cielo",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Terra cava",
-      "hint": "Caverne profonde",
+      "hint": "Rientro",
       "difficulty": "medium"
     },
     {
       "word": "Asteroide killer",
-      "hint": "Fine dei dinosauri",
+      "hint": "Impatto",
       "difficulty": "medium"
     },
     {
       "word": "Impianto neurale",
-      "hint": "Memoria da aggiornare",
+      "hint": "Cervello",
       "difficulty": "hard"
     },
     {
       "word": "Nave generazionale",
-      "hint": "Trasloco infinito",
+      "hint": "Secoli di viaggio",
       "difficulty": "hard"
     },
     {
       "word": "Universo parallelo",
-      "hint": "Scelte diverse",
+      "hint": "Multiverso",
       "difficulty": "hard"
     },
     {
       "word": "Sfera di Dyson",
-      "hint": "Energia infinita",
+      "hint": "Stella",
       "difficulty": "hard"
     },
     {
       "word": "Pianeta alieno",
-      "hint": "Mondo sconosciuto",
+      "hint": "Esopianeta",
       "difficulty": "hard"
     },
     {
       "word": "Velocità della luce",
-      "hint": "Ritardo cosmico",
+      "hint": "Anni luce",
       "difficulty": "hard"
     },
     {
       "word": "Sonda interstellare",
-      "hint": "Viaggio senza ritorno",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Lunga notte cosmica",
-      "hint": "Alba mai vista",
+      "hint": "Voyager",
       "difficulty": "hard"
     },
     {
       "word": "Mente collettiva",
-      "hint": "Coro di voci",
+      "hint": "Alveare",
       "difficulty": "hard"
     }
   ]

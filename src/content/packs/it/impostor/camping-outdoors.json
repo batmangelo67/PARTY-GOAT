@@ -11,227 +11,202 @@
   "items": [
     {
       "word": "Tenda",
-      "hint": "Vento di notte",
+      "hint": "Riparo",
       "difficulty": "easy"
     },
     {
       "word": "Sacco a pelo",
-      "hint": "Compagni che russano",
+      "hint": "Dormire fuori",
       "difficulty": "easy"
     },
     {
       "word": "Zaino",
-      "hint": "Escursione lunga",
+      "hint": "Spalle",
       "difficulty": "easy"
     },
     {
       "word": "Torcia",
-      "hint": "Nascondino al campo",
+      "hint": "Buio",
       "difficulty": "easy"
     },
     {
       "word": "Falò",
-      "hint": "Storie di paura",
+      "hint": "Fiamme",
       "difficulty": "easy"
     },
     {
       "word": "Marshmallow",
-      "hint": "Merenda dei bambini",
+      "hint": "Spiedino",
       "difficulty": "easy"
     },
     {
       "word": "Amaca",
-      "hint": "Giornata senza pensieri",
+      "hint": "Dondolare",
       "difficulty": "easy"
     },
     {
       "word": "Sentiero",
-      "hint": "Bivio da scegliere",
+      "hint": "Camminare",
       "difficulty": "easy"
     },
     {
       "word": "Mappa",
-      "hint": "Dove siamo?",
+      "hint": "Orientarsi",
       "difficulty": "easy"
     },
     {
       "word": "Fornelletto",
-      "hint": "Fame all'alba",
+      "hint": "Cucinare",
       "difficulty": "easy"
     },
     {
       "word": "Materassino",
-      "hint": "Schiena dolorante",
+      "hint": "Gonfiabile",
       "difficulty": "easy"
     },
     {
       "word": "Picchetto",
-      "hint": "Lavoro di squadra",
+      "hint": "Martello",
       "difficulty": "easy"
     },
     {
       "word": "Coltellino multiuso",
-      "hint": "Regalo di papà",
+      "hint": "Lama",
       "difficulty": "easy"
     },
     {
       "word": "Barbecue",
-      "hint": "Domenica al parco",
+      "hint": "Brace",
       "difficulty": "easy"
     },
     {
       "word": "Zanzariera",
-      "hint": "Finestra aperta",
+      "hint": "Zanzare",
       "difficulty": "easy"
     },
     {
       "word": "Cuscino gonfiabile",
-      "hint": "Viaggio in aereo",
+      "hint": "Viaggio",
       "difficulty": "easy"
     },
     {
       "word": "Ombrellone",
-      "hint": "Pelle scottata",
+      "hint": "Spiaggia",
       "difficulty": "easy"
     },
     {
       "word": "Thermos",
-      "hint": "Brodo caldo",
+      "hint": "Bevanda calda",
       "difficulty": "easy"
     },
     {
       "word": "Bussola",
-      "hint": "Nebbia fitta",
+      "hint": "Nord",
       "difficulty": "medium"
     },
     {
       "word": "Gavetta",
-      "hint": "Ricordi di naja",
+      "hint": "Militare",
       "difficulty": "medium"
     },
     {
       "word": "Borraccia",
-      "hint": "Estate in salita",
+      "hint": "Acqua",
       "difficulty": "medium"
     },
     {
       "word": "Stuoia",
-      "hint": "Pic-nic improvvisato",
+      "hint": "Pic-nic",
       "difficulty": "medium"
     },
     {
       "word": "Scarponi da trekking",
-      "hint": "Passo sicuro",
+      "hint": "Vesciche",
       "difficulty": "medium"
     },
     {
       "word": "Giacca impermeabile",
-      "hint": "Meteo incerto",
+      "hint": "Pioggia",
       "difficulty": "medium"
     },
     {
       "word": "Kit di primo soccorso",
-      "hint": "Caduta sul sentiero",
+      "hint": "Cerotti",
       "difficulty": "medium"
     },
     {
       "word": "Repellente per insetti",
-      "hint": "Serata sul prato",
+      "hint": "Spray",
       "difficulty": "medium"
     },
     {
       "word": "Binocolo",
-      "hint": "Panorama lontano",
+      "hint": "Lontano",
       "difficulty": "medium"
     },
     {
       "word": "Macchina fotografica",
-      "hint": "Ricordi da condividere",
+      "hint": "Foto",
       "difficulty": "medium"
     },
     {
       "word": "Seggiolino pieghevole",
-      "hint": "Sosta lunga",
+      "hint": "Sedersi",
       "difficulty": "medium"
     },
     {
       "word": "Tavolo pieghevole",
-      "hint": "Festa in giardino",
+      "hint": "Pranzo all'aperto",
       "difficulty": "medium"
     },
     {
       "word": "Canna da pesca",
-      "hint": "Pazienza infinita",
+      "hint": "Lago",
       "difficulty": "medium"
     },
     {
       "word": "Lampada solare",
-      "hint": "Serata in terrazza",
+      "hint": "Luce",
       "difficulty": "medium"
     },
     {
       "word": "Stufetta a gas",
-      "hint": "Inverno in montagna",
+      "hint": "Calore",
       "difficulty": "medium"
     },
     {
       "word": "Ascia",
-      "hint": "Forza nelle braccia",
+      "hint": "Legna",
       "difficulty": "medium"
     },
     {
       "word": "Accendino antivento",
-      "hint": "Mani congelate",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Sapone biodegradabile",
-      "hint": "Rispetto della natura",
+      "hint": "Fuoco",
       "difficulty": "medium"
     },
     {
       "word": "Ramponi",
-      "hint": "Passaggio gelato",
+      "hint": "Ghiaccio",
       "difficulty": "hard"
     },
     {
       "word": "Piccozza",
-      "hint": "Cordata di amici",
+      "hint": "Ghiacciaio",
       "difficulty": "hard"
     },
     {
       "word": "Moschettone",
-      "hint": "Legame stretto",
+      "hint": "Gancio",
       "difficulty": "hard"
     },
     {
       "word": "Imbragatura",
-      "hint": "Vita stretta",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Nodo a otto",
-      "hint": "Lezione del corso",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Altimetro",
-      "hint": "Mal di montagna",
+      "hint": "Arrampicata",
       "difficulty": "hard"
     },
     {
       "word": "Caschetto da roccia",
-      "hint": "Prima di tutto",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Sci d'alpinismo",
-      "hint": "Gara in salita",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Corda dinamica",
-      "hint": "Brivido in parete",
+      "hint": "Testa",
       "difficulty": "hard"
     }
   ]

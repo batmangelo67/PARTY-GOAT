@@ -11,187 +11,177 @@
   "items": [
     {
       "word": "Grand Canyon",
-      "hint": "Viaggio in auto",
+      "hint": "Arizona",
       "difficulty": "easy"
     },
     {
       "word": "Sahara",
-      "hint": "Caldo infernale",
+      "hint": "Dune",
       "difficulty": "medium"
     },
     {
       "word": "Aurora boreale",
-      "hint": "Notte al freddo",
+      "hint": "Luci nel cielo",
       "difficulty": "easy"
     },
     {
       "word": "Grande Barriera Corallina",
-      "hint": "Immersione mattutina",
+      "hint": "Australia",
       "difficulty": "medium"
     },
     {
       "word": "Monte Etna",
-      "hint": "Cenere sulla macchina",
+      "hint": "Sicilia",
       "difficulty": "medium"
     },
     {
       "word": "Monte Bianco",
-      "hint": "Sciare in alto",
+      "hint": "Alpi",
       "difficulty": "easy"
     },
     {
       "word": "Kilimanjaro",
-      "hint": "Fatica d'alta quota",
+      "hint": "Africa",
       "difficulty": "easy"
     },
     {
       "word": "Cascate Vittoria",
-      "hint": "Arcobaleno nel vapore",
+      "hint": "Zambesi",
       "difficulty": "hard"
     },
     {
       "word": "Yellowstone",
-      "hint": "Campeggio nel bosco",
+      "hint": "Geyser",
       "difficulty": "easy"
     },
     {
       "word": "Mar Morto",
-      "hint": "Galleggiare senza sforzo",
+      "hint": "Sale",
       "difficulty": "easy"
     },
     {
       "word": "Cascate dell'Iguazú",
-      "hint": "Rumore assordante",
+      "hint": "Argentina",
       "difficulty": "medium"
     },
     {
       "word": "Deserto del Gobi",
-      "hint": "Vento e polvere",
+      "hint": "Mongolia",
       "difficulty": "hard"
     },
     {
       "word": "Monte Fuji",
-      "hint": "Foto da cartolina",
+      "hint": "Giappone",
       "difficulty": "easy"
     },
     {
       "word": "Delta del Nilo",
-      "hint": "Fiume a rami",
+      "hint": "Egitto",
       "difficulty": "medium"
     },
     {
       "word": "Lago Baikal",
-      "hint": "Acqua gelida",
+      "hint": "Siberia",
       "difficulty": "easy"
     },
     {
       "word": "Cascate del Niagara",
-      "hint": "Barca bagnata",
+      "hint": "Canada",
       "difficulty": "easy"
     },
     {
       "word": "Foresta amazzonica",
-      "hint": "Verde infinito",
+      "hint": "Polmone verde",
       "difficulty": "medium"
     },
     {
       "word": "Krakatoa",
-      "hint": "Boato antico",
+      "hint": "Eruzione",
       "difficulty": "hard"
     },
     {
       "word": "Fiordi",
-      "hint": "Acqua tra monti",
+      "hint": "Norvegia",
       "difficulty": "medium"
     },
     {
       "word": "Ghiacciaio Perito Moreno",
-      "hint": "Rumore di crolli",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Namib",
-      "hint": "Dune che cambiano",
+      "hint": "Patagonia",
       "difficulty": "hard"
     },
     {
       "word": "Angel Falls",
-      "hint": "Caduta dall'alto",
+      "hint": "Venezuela",
       "difficulty": "hard"
     },
     {
       "word": "Gola del Verdon",
-      "hint": "Scogliere di pietra",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Ngorongoro",
-      "hint": "Cratere brulicante",
+      "hint": "Provenza",
       "difficulty": "medium"
     },
     {
       "word": "Madagascar",
-      "hint": "Isola remota",
+      "hint": "Lemuri",
       "difficulty": "easy"
     },
     {
       "word": "Groenlandia",
-      "hint": "Notte lunghissima",
+      "hint": "Ghiaccio",
       "difficulty": "medium"
     },
     {
       "word": "Borneo",
-      "hint": "Giungla umida",
+      "hint": "Oranghi",
       "difficulty": "easy"
     },
     {
       "word": "Tasmania",
-      "hint": "Isola lontana",
+      "hint": "Diavolo",
       "difficulty": "medium"
     },
     {
       "word": "Isola di Pasqua",
-      "hint": "Ultima terra",
+      "hint": "Moai",
       "difficulty": "easy"
     },
     {
       "word": "Galápagos",
-      "hint": "Mondo a parte",
+      "hint": "Tartarughe",
       "difficulty": "easy"
     },
     {
       "word": "Sumatra",
-      "hint": "Giungla e fango",
+      "hint": "Indonesia",
       "difficulty": "medium"
     },
     {
       "word": "Okinawa",
-      "hint": "Dieta e sole",
+      "hint": "Longevità",
       "difficulty": "hard"
     },
     {
       "word": "Hawaii",
-      "hint": "Vacanza di lusso",
+      "hint": "Surf",
       "difficulty": "easy"
     },
     {
       "word": "Fiji",
-      "hint": "Isole nel Pacifico",
+      "hint": "Pacifico",
       "difficulty": "easy"
     },
     {
       "word": "Seychelles",
-      "hint": "Sabbia candida",
+      "hint": "Oceano Indiano",
       "difficulty": "medium"
     },
     {
       "word": "Tahiti",
-      "hint": "Tramonti e fiori",
+      "hint": "Polinesia",
       "difficulty": "easy"
     },
     {
       "word": "Svalbard",
-      "hint": "Freddo estremo",
+      "hint": "Orsi polari",
       "difficulty": "medium"
     },
     {
@@ -201,37 +191,32 @@
     },
     {
       "word": "Lampedusa",
-      "hint": "Mare trasparente",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Vanuatu",
-      "hint": "Arcipelago lontano",
+      "hint": "Spiaggia dei Conigli",
       "difficulty": "hard"
     },
     {
       "word": "Mauritius",
-      "hint": "Lagune turchesi",
+      "hint": "Lusso",
       "difficulty": "easy"
     },
     {
       "word": "Bali",
-      "hint": "Surf e yoga",
+      "hint": "Templi",
       "difficulty": "easy"
     },
     {
       "word": "Azzorre",
-      "hint": "Oceano in mezzo",
+      "hint": "Atlantico",
       "difficulty": "medium"
     },
     {
       "word": "Stromboli",
-      "hint": "Lava di notte",
+      "hint": "Eolie",
       "difficulty": "medium"
     },
     {
       "word": "Everest",
-      "hint": "Notte gelida",
+      "hint": "Himalaya",
       "difficulty": "easy"
     }
   ]

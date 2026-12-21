@@ -12,227 +12,207 @@
   "items": [
     {
       "word": "Olimpia Milano",
-      "hint": "Tifo in tribuna",
+      "hint": "Armani",
       "difficulty": "easy"
     },
     {
       "word": "Virtus Bologna",
-      "hint": "Cena lunga",
+      "hint": "Bianconeri",
       "difficulty": "easy"
     },
     {
       "word": "Trento",
-      "hint": "Aria di montagna",
+      "hint": "Dolomiti",
       "difficulty": "easy"
     },
     {
       "word": "Venezia",
-      "hint": "Passeggiata lenta",
+      "hint": "Reyer",
       "difficulty": "easy"
     },
     {
       "word": "Sassari",
-      "hint": "Tifo senza freni",
+      "hint": "Sardegna",
       "difficulty": "easy"
     },
     {
       "word": "Brindisi",
-      "hint": "Sole d'agosto",
+      "hint": "Puglia",
       "difficulty": "easy"
     },
     {
       "word": "Pesaro",
-      "hint": "Bagni e ombrelloni",
+      "hint": "Marche",
       "difficulty": "easy"
     },
     {
       "word": "Caserta",
-      "hint": "Giardini infiniti",
+      "hint": "Reggia",
       "difficulty": "easy"
     },
     {
       "word": "Fenerbahce",
-      "hint": "Tifo fiammeggiante",
+      "hint": "Istanbul",
       "difficulty": "easy"
     },
     {
       "word": "Panathinaikos",
-      "hint": "Vecchia rivalità",
+      "hint": "Atene",
       "difficulty": "easy"
     },
     {
       "word": "CSKA Mosca",
-      "hint": "Disciplina ferrea",
+      "hint": "Russia",
       "difficulty": "easy"
     },
     {
       "word": "Maccabi Tel Aviv",
-      "hint": "Tifo e bandiere",
+      "hint": "Israele",
       "difficulty": "easy"
     },
     {
       "word": "Anadolu Efes",
-      "hint": "Storia antica",
+      "hint": "Turchia",
       "difficulty": "easy"
     },
     {
       "word": "Partizan",
-      "hint": "Notti di fuoco",
+      "hint": "Belgrado",
       "difficulty": "easy"
     },
     {
       "word": "Žalgiris",
-      "hint": "Spalti colorati",
+      "hint": "Lituania",
       "difficulty": "easy"
     },
     {
       "word": "Alba Berlino",
-      "hint": "Mattina presto",
+      "hint": "Germania",
       "difficulty": "easy"
     },
     {
       "word": "Baskonia",
-      "hint": "Partite infuocate",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Bamberg",
-      "hint": "Piccolo ma tosto",
+      "hint": "Paesi Baschi",
       "difficulty": "easy"
     },
     {
       "word": "Final Four",
-      "hint": "Serata di primavera",
+      "hint": "Fine stagione",
       "difficulty": "medium"
     },
     {
       "word": "Gallinari",
-      "hint": "Lunghe trasferte",
+      "hint": "NBA",
       "difficulty": "medium"
     },
     {
       "word": "Belinelli",
-      "hint": "Tiri in ritardo",
+      "hint": "Tiratore",
       "difficulty": "medium"
     },
     {
       "word": "Sabonis",
-      "hint": "Gigante paziente",
+      "hint": "Gigante",
       "difficulty": "medium"
     },
     {
       "word": "Mirotić",
-      "hint": "Pazienza in panchina",
+      "hint": "Barcellona",
       "difficulty": "medium"
     },
     {
       "word": "Dončić",
-      "hint": "Ragazzo dal futuro",
+      "hint": "Slovenia",
       "difficulty": "medium"
     },
     {
       "word": "Marc Gasol",
-      "hint": "Difesa e pensiero",
+      "hint": "Fratelli",
       "difficulty": "medium"
     },
     {
       "word": "Ricky Rubio",
-      "hint": "Passaggi a sorpresa",
+      "hint": "Assist",
       "difficulty": "medium"
     },
     {
       "word": "Navarro",
-      "hint": "Anni di esperienza",
+      "hint": "Bomba",
       "difficulty": "medium"
     },
     {
       "word": "Teodosić",
-      "hint": "Estro e follia",
+      "hint": "Serbo",
       "difficulty": "medium"
     },
     {
       "word": "Ettore Messina",
-      "hint": "Metodo rigoroso",
+      "hint": "Allenatore",
       "difficulty": "medium"
     },
     {
       "word": "Bargnani",
-      "hint": "Ritorno a casa",
+      "hint": "Prima scelta",
       "difficulty": "medium"
     },
     {
       "word": "Divac",
-      "hint": "Basket con cuore",
+      "hint": "Lakers",
       "difficulty": "medium"
     },
     {
       "word": "Bogdanović",
-      "hint": "Tiri caldi",
+      "hint": "Croazia",
       "difficulty": "medium"
     },
     {
       "word": "Valančiūnas",
-      "hint": "Cuore sotto canestro",
+      "hint": "Centro",
       "difficulty": "medium"
     },
     {
       "word": "Bodiroga",
-      "hint": "Calma e tiro",
+      "hint": "Ala",
       "difficulty": "medium"
     },
     {
       "word": "Scola",
-      "hint": "Cuore in campo",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Dino Radja",
-      "hint": "Passo indietro",
+      "hint": "Argentina",
       "difficulty": "medium"
     },
     {
       "word": "Eurocup",
-      "hint": "Torneo parallelo",
+      "hint": "Seconda coppa",
       "difficulty": "hard"
     },
     {
       "word": "Final Eight",
-      "hint": "Weekend di fuoco",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Playout",
-      "hint": "Ultima chance",
+      "hint": "Coppa Italia",
       "difficulty": "hard"
     },
     {
       "word": "Zona 2-3",
-      "hint": "Vecchio trucco",
+      "hint": "Difesa",
       "difficulty": "hard"
     },
     {
       "word": "Fallo tecnico",
-      "hint": "Sfuriata in panchina",
+      "hint": "Arbitro",
       "difficulty": "hard"
     },
     {
       "word": "Time-out",
-      "hint": "Pausa strategica",
+      "hint": "Panchina",
       "difficulty": "hard"
     },
     {
       "word": "Eurobasket",
-      "hint": "Vacanze interrotte",
+      "hint": "Nazionali",
       "difficulty": "hard"
     },
     {
       "word": "Coppa Korac",
-      "hint": "Anni ottanta",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Coppa Saporta",
-      "hint": "Trofeo dimenticato",
+      "hint": "Anni Ottanta",
       "difficulty": "hard"
     }
   ]

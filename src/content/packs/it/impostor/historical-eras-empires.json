@@ -11,227 +11,142 @@
   "items": [
     {
       "word": "Impero Romano",
-      "hint": "Gladiatori al cinema",
+      "hint": "Gladiatori",
       "difficulty": "easy"
     },
     {
       "word": "Rinascimento",
-      "hint": "Museo affollato",
+      "hint": "Arte",
       "difficulty": "easy"
     },
     {
       "word": "Medioevo",
-      "hint": "Film di spade",
+      "hint": "Cavalieri",
       "difficulty": "easy"
     },
     {
       "word": "Preistoria",
-      "hint": "Intorno al fuoco",
+      "hint": "Caverne",
       "difficulty": "easy"
     },
     {
       "word": "Antica Grecia",
-      "hint": "Filosofi in piazza",
+      "hint": "Filosofi",
       "difficulty": "easy"
     },
     {
       "word": "Impero Ottomano",
-      "hint": "Bazar affollato",
+      "hint": "Sultani",
       "difficulty": "easy"
     },
     {
       "word": "Età della pietra",
-      "hint": "Sasso in mano",
+      "hint": "Selce",
       "difficulty": "easy"
     },
     {
       "word": "Impero Inca",
-      "hint": "Oro scintillante",
+      "hint": "Ande",
       "difficulty": "easy"
     },
     {
       "word": "Impero Azteco",
-      "hint": "Mercato galleggiante",
+      "hint": "Messico",
       "difficulty": "easy"
     },
     {
       "word": "Rivoluzione francese",
-      "hint": "Pane troppo caro",
+      "hint": "Ghigliottina",
       "difficulty": "easy"
     },
     {
       "word": "Età del bronzo",
-      "hint": "Commercio lontano",
+      "hint": "Metalli",
       "difficulty": "easy"
     },
     {
       "word": "Antico Egitto",
-      "hint": "Caccia al tesoro",
+      "hint": "Faraoni",
       "difficulty": "easy"
     },
     {
       "word": "Impero Mongolo",
-      "hint": "Vento delle pianure",
+      "hint": "Gengis Khan",
       "difficulty": "easy"
     },
     {
       "word": "Impero Bizantino",
-      "hint": "Ultimo baluardo",
+      "hint": "Costantinopoli",
       "difficulty": "easy"
     },
     {
       "word": "Impero Persiano",
-      "hint": "Giardino perfetto",
+      "hint": "Re dei re",
       "difficulty": "easy"
     },
     {
       "word": "Età vittoriana",
-      "hint": "Tè delle cinque",
+      "hint": "Regina",
       "difficulty": "easy"
     },
     {
       "word": "Illuminismo",
-      "hint": "Dibattito a cena",
+      "hint": "Ragione",
       "difficulty": "easy"
     },
     {
       "word": "Dinastia Ming",
-      "hint": "Ammiragli sul mare",
+      "hint": "Porcellana",
       "difficulty": "easy"
     },
     {
-      "word": "Dinastia Han",
-      "hint": "Ideogrammi in cucina",
-      "difficulty": "medium"
-    },
-    {
       "word": "Impero Carolingio",
-      "hint": "Chiesa e spada",
+      "hint": "Carlo Magno",
       "difficulty": "medium"
     },
     {
       "word": "Impero Austro-Ungarico",
-      "hint": "Doppia corona",
+      "hint": "Asburgo",
       "difficulty": "medium"
     },
     {
       "word": "Età napoleonica",
-      "hint": "Carri e cavalli",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Impero Gupta",
-      "hint": "Monsone e spezie",
+      "hint": "Imperatore",
       "difficulty": "medium"
     },
     {
       "word": "Dinastia Tang",
-      "hint": "Lunghe carovane",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Impero Maurya",
-      "hint": "Remorso in battaglia",
+      "hint": "Poesia cinese",
       "difficulty": "medium"
     },
     {
       "word": "Età elisabettiana",
-      "hint": "Corsetti e ventagli",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Impero Abbaside",
-      "hint": "Racconti d'Oriente",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Impero Sassanide",
-      "hint": "Vicini bellicosi",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Impero Khmer",
-      "hint": "Città perduta",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Impero Songhai",
-      "hint": "Commercio nel deserto",
+      "hint": "Shakespeare",
       "difficulty": "medium"
     },
     {
       "word": "Regno delle Due Sicilie",
-      "hint": "Sole del Sud",
+      "hint": "Borboni",
       "difficulty": "medium"
     },
     {
       "word": "Età giolittiana",
-      "hint": "Vigilia di guerra",
+      "hint": "Primo Novecento",
       "difficulty": "medium"
     },
     {
       "word": "Repubblica di Venezia",
-      "hint": "Carnevale in maschera",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Impero Achemenide",
-      "hint": "Corrieri veloci",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Impero Ittita",
-      "hint": "Trattato di pace",
+      "hint": "Dogi",
       "difficulty": "medium"
     },
     {
       "word": "Repubblica di Genova",
-      "hint": "Vele all'orizzonte",
+      "hint": "Repubblica marinara",
       "difficulty": "medium"
     },
     {
-      "word": "Impero Seleucide",
-      "hint": "Successione difficile",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Dinastia Shang",
-      "hint": "Consulto degli spiriti",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Impero Kush",
-      "hint": "Reame dimenticato",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Lega Anseatica",
-      "hint": "Affari al freddo",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Impero del Mali",
-      "hint": "Viaggio alla Mecca",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Dinastia Zhou",
-      "hint": "Filosofi in cortile",
-      "difficulty": "hard"
-    },
-    {
       "word": "Impero Cartaginese",
-      "hint": "Commercio di porpora",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Repubblica Batava",
-      "hint": "Pioniere delle Indie",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Califfato Fatimide",
-      "hint": "Lampade nel deserto",
+      "hint": "Annibale",
       "difficulty": "hard"
     }
   ]

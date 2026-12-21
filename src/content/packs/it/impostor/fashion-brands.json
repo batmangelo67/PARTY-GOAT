@@ -11,227 +11,217 @@
   "items": [
     {
       "word": "Gucci",
-      "hint": "Vetrina di Natale",
+      "hint": "Lusso fiorentino",
       "difficulty": "easy"
     },
     {
       "word": "Prada",
-      "hint": "Sabato al museo",
+      "hint": "Milano",
       "difficulty": "easy"
     },
     {
       "word": "Nike",
-      "hint": "Corsa mattutina",
+      "hint": "Swoosh",
       "difficulty": "easy"
     },
     {
       "word": "Adidas",
-      "hint": "Campetto di periferia",
+      "hint": "Tre strisce",
       "difficulty": "easy"
     },
     {
       "word": "Zara",
-      "hint": "Shopping del sabato",
+      "hint": "Spagnolo",
       "difficulty": "easy"
     },
     {
       "word": "Burberry",
-      "hint": "Giornata di nebbia",
+      "hint": "Quadri",
       "difficulty": "easy"
     },
     {
       "word": "Chanel",
-      "hint": "Cena elegante",
+      "hint": "N°5",
       "difficulty": "easy"
     },
     {
       "word": "Louis Vuitton",
-      "hint": "Aeroporto in partenza",
+      "hint": "Monogramma",
       "difficulty": "easy"
     },
     {
       "word": "Dior",
-      "hint": "Ballo di debutto",
+      "hint": "Parigi",
       "difficulty": "easy"
     },
     {
       "word": "Calvin Klein",
-      "hint": "Vetrina in centro",
+      "hint": "Intimo",
       "difficulty": "easy"
     },
     {
       "word": "Ralph Lauren",
-      "hint": "Weekend in barca",
+      "hint": "Polo",
       "difficulty": "easy"
     },
     {
       "word": "Tommy Hilfiger",
-      "hint": "Pomeriggio al parco",
+      "hint": "Bandiera",
       "difficulty": "easy"
     },
     {
       "word": "Converse",
-      "hint": "Concerto punk",
+      "hint": "Tela",
       "difficulty": "easy"
     },
     {
       "word": "Puma",
-      "hint": "Gara di velocità",
+      "hint": "Felino",
       "difficulty": "easy"
     },
     {
       "word": "Versace",
-      "hint": "Festa in terrazza",
+      "hint": "Medusa",
       "difficulty": "easy"
     },
     {
       "word": "Armani",
-      "hint": "Sera di premiazioni",
+      "hint": "Giorgio",
       "difficulty": "easy"
     },
     {
       "word": "H&M",
-      "hint": "Carrello pieno",
+      "hint": "Economico",
       "difficulty": "easy"
     },
     {
       "word": "Levi's",
-      "hint": "Sabato in giro",
+      "hint": "Jeans",
       "difficulty": "easy"
     },
     {
       "word": "Valentino",
-      "hint": "Grande ballo",
+      "hint": "Rosso",
       "difficulty": "medium"
     },
     {
       "word": "Fendi",
-      "hint": "Pranzo tra amiche",
+      "hint": "Roma",
       "difficulty": "medium"
     },
     {
       "word": "Missoni",
-      "hint": "Pranzo di Natale",
+      "hint": "Righe colorate",
       "difficulty": "medium"
     },
     {
       "word": "Benetton",
-      "hint": "Terrazza in primavera",
+      "hint": "Colori",
       "difficulty": "medium"
     },
     {
       "word": "Diesel",
-      "hint": "Sabato in discoteca",
+      "hint": "Denim",
       "difficulty": "medium"
     },
     {
       "word": "Moschino",
-      "hint": "Sfilata di Carnevale",
+      "hint": "Ironia",
       "difficulty": "medium"
     },
     {
       "word": "Hermès",
-      "hint": "Ricevimento di nozze",
+      "hint": "Borsa Birkin",
       "difficulty": "medium"
     },
     {
       "word": "Lacoste",
-      "hint": "Pomeriggio d'estate",
+      "hint": "Coccodrillo",
       "difficulty": "medium"
     },
     {
       "word": "Balenciaga",
-      "hint": "Serata da influencer",
+      "hint": "Streetwear",
       "difficulty": "medium"
     },
     {
       "word": "Max Mara",
-      "hint": "Riunione in ufficio",
+      "hint": "Cappotti",
       "difficulty": "medium"
     },
     {
       "word": "Stone Island",
-      "hint": "Gita in motorino",
+      "hint": "Bussola",
       "difficulty": "medium"
     },
     {
       "word": "Moncler",
-      "hint": "Weekend in baita",
+      "hint": "Piumini",
       "difficulty": "medium"
     },
     {
       "word": "Ray-Ban",
-      "hint": "Sole accecante",
+      "hint": "Occhiali",
       "difficulty": "medium"
     },
     {
       "word": "Kappa",
-      "hint": "Partita di calcetto",
+      "hint": "Tuta",
       "difficulty": "medium"
     },
     {
       "word": "Geox",
-      "hint": "Giornata in piedi",
+      "hint": "Scarpe che respirano",
       "difficulty": "medium"
     },
     {
       "word": "Furla",
-      "hint": "Pausa pranzo veloce",
+      "hint": "Borse",
       "difficulty": "medium"
     },
     {
       "word": "Timberland",
-      "hint": "Lavoro nei campi",
+      "hint": "Scarponcini",
       "difficulty": "medium"
     },
     {
       "word": "Ferragamo",
-      "hint": "Premiere al cinema",
+      "hint": "Scarpe",
       "difficulty": "medium"
     },
     {
       "word": "Zegna",
-      "hint": "Colloquio di lavoro",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Brioni",
-      "hint": "Brindisi con champagne",
+      "hint": "Sartoria",
       "difficulty": "hard"
     },
     {
       "word": "Etro",
-      "hint": "Regalo di laurea",
+      "hint": "Paisley",
       "difficulty": "hard"
     },
     {
       "word": "Miu Miu",
-      "hint": "Festa di compleanno",
+      "hint": "Giovane",
       "difficulty": "hard"
     },
     {
       "word": "Pinko",
-      "hint": "Aperitivo estivo",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Kiton",
-      "hint": "Cena di Capodanno",
+      "hint": "Uccellino",
       "difficulty": "hard"
     },
     {
       "word": "Tod's",
-      "hint": "Passeggiata in centro",
+      "hint": "Mocassini",
       "difficulty": "hard"
     },
     {
       "word": "Bottega Veneta",
-      "hint": "Cena tra amici",
+      "hint": "Intrecciato",
       "difficulty": "hard"
     },
     {
       "word": "Fila",
-      "hint": "Compagni di scuola",
+      "hint": "Sportivo",
       "difficulty": "hard"
     }
   ]

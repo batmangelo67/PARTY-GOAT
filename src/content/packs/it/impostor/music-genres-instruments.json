@@ -11,52 +11,52 @@
   "items": [
     {
       "word": "Chitarra",
-      "hint": "Serenata",
+      "hint": "Corde",
       "difficulty": "easy"
     },
     {
       "word": "Batteria",
-      "hint": "Garage",
+      "hint": "Bacchette",
       "difficulty": "easy"
     },
     {
       "word": "Pianoforte",
-      "hint": "Salotto della nonna",
+      "hint": "Tasti",
       "difficulty": "easy"
     },
     {
       "word": "Violino",
-      "hint": "Lezioni dal maestro",
+      "hint": "Archetto",
       "difficulty": "easy"
     },
     {
       "word": "Tromba",
-      "hint": "Festa del patrono",
+      "hint": "Ottoni",
       "difficulty": "easy"
     },
     {
       "word": "Fisarmonica",
-      "hint": "Sagra",
+      "hint": "Liscio",
       "difficulty": "easy"
     },
     {
       "word": "Ukulele",
-      "hint": "Falò tra amici",
+      "hint": "Hawaii",
       "difficulty": "easy"
     },
     {
       "word": "Xilofono",
-      "hint": "Asilo",
+      "hint": "Lamelle",
       "difficulty": "easy"
     },
     {
       "word": "Triangolo",
-      "hint": "Recita scolastica",
+      "hint": "Percussione",
       "difficulty": "easy"
     },
     {
       "word": "Organo",
-      "hint": "Domenica in chiesa",
+      "hint": "Chiesa",
       "difficulty": "easy"
     },
     {
@@ -66,172 +66,167 @@
     },
     {
       "word": "Flauto",
-      "hint": "Lezione alle elementari",
+      "hint": "Soffiare",
       "difficulty": "easy"
     },
     {
       "word": "Rock",
-      "hint": "Notte di adrenalina",
+      "hint": "Chitarre elettriche",
       "difficulty": "easy"
     },
     {
       "word": "Pop",
-      "hint": "Autoradio in estate",
+      "hint": "Classifiche",
       "difficulty": "easy"
     },
     {
       "word": "Reggae",
-      "hint": "Vacanza rilassata",
+      "hint": "Giamaica",
       "difficulty": "easy"
     },
     {
       "word": "Disco",
-      "hint": "Ballo fino all'alba",
+      "hint": "Anni Settanta",
       "difficulty": "easy"
     },
     {
       "word": "Hip hop",
-      "hint": "Cuffie al parco",
+      "hint": "Rap",
       "difficulty": "easy"
     },
     {
       "word": "Heavy metal",
-      "hint": "Concerto assordante",
+      "hint": "Capelloni",
       "difficulty": "easy"
     },
     {
       "word": "Sassofono",
-      "hint": "Locale fumoso",
+      "hint": "Ance",
       "difficulty": "medium"
     },
     {
       "word": "Clarinetto",
-      "hint": "Esame al conservatorio",
+      "hint": "Legni",
       "difficulty": "medium"
     },
     {
       "word": "Tuba",
-      "hint": "Concertino di Natale",
+      "hint": "Banda",
       "difficulty": "medium"
     },
     {
       "word": "Oboe",
-      "hint": "Accordatura",
+      "hint": "Ancia doppia",
       "difficulty": "medium"
     },
     {
       "word": "Fagotto",
-      "hint": "Panino dolce",
+      "hint": "Note basse",
       "difficulty": "medium"
     },
     {
       "word": "Contrabbasso",
-      "hint": "Orchestra sinfonica",
+      "hint": "Grande",
       "difficulty": "medium"
     },
     {
       "word": "Bongo",
-      "hint": "Festa di quartiere",
+      "hint": "Tamburi",
       "difficulty": "medium"
     },
     {
       "word": "Didgeridoo",
-      "hint": "Meditazione profonda",
+      "hint": "Australia",
       "difficulty": "medium"
     },
     {
       "word": "Banjo",
-      "hint": "Estate in fattoria",
+      "hint": "Country",
       "difficulty": "medium"
     },
     {
       "word": "Armonica",
-      "hint": "Viaggio in treno",
+      "hint": "Bocca",
       "difficulty": "medium"
     },
     {
       "word": "Jazz",
-      "hint": "Ballo al bar",
+      "hint": "Improvvisazione",
       "difficulty": "medium"
     },
     {
       "word": "Blues",
-      "hint": "Malinconia notturna",
+      "hint": "Malinconia",
       "difficulty": "medium"
     },
     {
       "word": "Samba",
-      "hint": "Lezione di ballo",
+      "hint": "Brasile",
       "difficulty": "medium"
     },
     {
       "word": "Funk",
-      "hint": "Ritmo infinito",
+      "hint": "Basso",
       "difficulty": "medium"
     },
     {
       "word": "Techno",
-      "hint": "Serata infinita",
+      "hint": "Elettronica",
       "difficulty": "medium"
     },
     {
       "word": "Punk",
-      "hint": "Ribellione da liceo",
+      "hint": "Cresta",
       "difficulty": "medium"
     },
     {
       "word": "Tango",
-      "hint": "Sguardi intensi",
+      "hint": "Argentina",
       "difficulty": "medium"
     },
     {
       "word": "Sitar",
-      "hint": "Viaggio spirituale",
+      "hint": "India",
       "difficulty": "hard"
     },
     {
       "word": "Kazoo",
-      "hint": "Scherzo al compleanno",
+      "hint": "Ronzio",
       "difficulty": "hard"
     },
     {
       "word": "Cornamusa",
-      "hint": "Montagne nebbiose",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Bodhrán",
-      "hint": "Pub con birra",
+      "hint": "Scozia",
       "difficulty": "hard"
     },
     {
       "word": "Ska",
-      "hint": "Festa in piazza",
+      "hint": "Levare",
       "difficulty": "hard"
     },
     {
       "word": "Bossa nova",
-      "hint": "Brezza serale",
+      "hint": "Rio",
       "difficulty": "hard"
     },
     {
       "word": "Trap",
-      "hint": "Notte in città",
+      "hint": "Autotune",
       "difficulty": "hard"
     },
     {
       "word": "Gospel",
-      "hint": "Domenica mattina",
+      "hint": "Coro",
       "difficulty": "hard"
     },
     {
       "word": "Flamenco",
-      "hint": "Battito di mani",
+      "hint": "Spagna",
       "difficulty": "hard"
     },
     {
       "word": "Mandolino",
-      "hint": "Sera d'estate",
+      "hint": "Napoli",
       "difficulty": "medium"
     }
   ]

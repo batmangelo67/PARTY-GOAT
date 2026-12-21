@@ -11,227 +11,207 @@
   "items": [
     {
       "word": "Luna",
-      "hint": "Notte di innamorati",
+      "hint": "Maree",
       "difficulty": "easy"
     },
     {
       "word": "Sole",
-      "hint": "Caldo a mezzogiorno",
+      "hint": "Stella",
       "difficulty": "easy"
     },
     {
       "word": "Marte",
-      "hint": "Racconto di fantascienza",
+      "hint": "Pianeta rosso",
       "difficulty": "easy"
     },
     {
       "word": "Saturno",
-      "hint": "Hula hoop",
+      "hint": "Anelli",
       "difficulty": "easy"
     },
     {
       "word": "Stella",
-      "hint": "Ricordi d'infanzia",
+      "hint": "Brillare",
       "difficulty": "easy"
     },
     {
       "word": "Cometa",
-      "hint": "Visita rara",
+      "hint": "Coda",
       "difficulty": "easy"
     },
     {
       "word": "Razzo",
-      "hint": "Festa di capodanno",
+      "hint": "Lancio",
       "difficulty": "easy"
     },
     {
       "word": "Astronauta",
-      "hint": "Lavoro dei sogni",
+      "hint": "Casco",
       "difficulty": "easy"
     },
     {
       "word": "Telescopio",
-      "hint": "Passione d'inverno",
+      "hint": "Lente",
       "difficulty": "easy"
     },
     {
       "word": "Galassia",
-      "hint": "Cielo senza confini",
+      "hint": "Miliardi di stelle",
       "difficulty": "easy"
     },
     {
       "word": "Terra",
-      "hint": "Viaggio di ritorno",
+      "hint": "Casa",
       "difficulty": "easy"
     },
     {
       "word": "Giove",
-      "hint": "Capo di famiglia",
+      "hint": "Gigante gassoso",
       "difficulty": "easy"
     },
     {
       "word": "Venere",
-      "hint": "San Valentino",
+      "hint": "Stella del mattino",
       "difficulty": "easy"
     },
     {
       "word": "Via Lattea",
-      "hint": "Notte d'agosto",
+      "hint": "Striscia bianca",
       "difficulty": "easy"
     },
     {
       "word": "Meteorite",
-      "hint": "Desideri d'agosto",
+      "hint": "Cratere",
       "difficulty": "easy"
     },
     {
       "word": "Orbita",
-      "hint": "Giostra",
+      "hint": "Girare intorno",
       "difficulty": "easy"
     },
     {
       "word": "Eclissi",
-      "hint": "Presagio nefasto",
+      "hint": "Ombra",
       "difficulty": "easy"
     },
     {
       "word": "Universo",
-      "hint": "Dove viviamo",
+      "hint": "Infinito",
       "difficulty": "easy"
     },
     {
       "word": "Satellite",
-      "hint": "Antenna sul tetto",
+      "hint": "Segnale",
       "difficulty": "medium"
     },
     {
       "word": "Nebulosa",
-      "hint": "Sfumatura nel cielo",
+      "hint": "Nuvola cosmica",
       "difficulty": "medium"
     },
     {
       "word": "Asteroide",
-      "hint": "Allarme dal cielo",
+      "hint": "Roccia",
       "difficulty": "medium"
     },
     {
       "word": "Costellazioni",
-      "hint": "Gioco da bambini",
+      "hint": "Disegni nel cielo",
       "difficulty": "medium"
     },
     {
       "word": "Supernova",
-      "hint": "Gran finale",
+      "hint": "Esplosione",
       "difficulty": "medium"
     },
     {
       "word": "Big Bang",
-      "hint": "Oltre il tempo",
+      "hint": "Origine",
       "difficulty": "medium"
     },
     {
       "word": "Plutone",
-      "hint": "Confine ghiacciato",
+      "hint": "Declassato",
       "difficulty": "medium"
     },
     {
       "word": "Urano",
-      "hint": "Sospiro ghiacciato",
+      "hint": "Pianeta azzurro",
       "difficulty": "medium"
     },
     {
       "word": "Nettuno",
-      "hint": "Acque profonde",
+      "hint": "Blu",
       "difficulty": "medium"
     },
     {
       "word": "Mercurio",
-      "hint": "Termometro rotto",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Astrolabio",
-      "hint": "Marinai nel passato",
+      "hint": "Vicino al Sole",
       "difficulty": "medium"
     },
     {
       "word": "Apollo 11",
-      "hint": "Documentario storico",
+      "hint": "Allunaggio",
       "difficulty": "medium"
     },
     {
       "word": "Sonda spaziale",
-      "hint": "Messaggio in bottiglia",
+      "hint": "Esplorazione",
       "difficulty": "medium"
     },
     {
       "word": "Orsa Maggiore",
-      "hint": "Cartina del nord",
+      "hint": "Grande Carro",
       "difficulty": "medium"
     },
     {
       "word": "Hubble",
-      "hint": "Fama stellare",
+      "hint": "Telescopio orbitante",
       "difficulty": "medium"
     },
     {
       "word": "Zodiaco",
-      "hint": "Destino scritto",
+      "hint": "Oroscopo",
       "difficulty": "medium"
     },
     {
       "word": "Orione",
-      "hint": "Notti d'inverno",
+      "hint": "Cintura",
       "difficulty": "medium"
     },
     {
       "word": "Radiazione",
-      "hint": "Pericolo nascosto",
+      "hint": "Raggi",
       "difficulty": "medium"
     },
     {
       "word": "Quasar",
-      "hint": "Sguardo del passato",
+      "hint": "Lontanissimo",
       "difficulty": "hard"
     },
     {
       "word": "Pulsar",
-      "hint": "Ritmo d'universo",
+      "hint": "Impulsi",
       "difficulty": "hard"
     },
     {
       "word": "Nana bianca",
-      "hint": "Dopo la festa",
+      "hint": "Stella morta",
       "difficulty": "hard"
     },
     {
       "word": "Gigante rossa",
-      "hint": "Pancia piena",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Nube di Oort",
-      "hint": "Riserva segreta",
+      "hint": "Stella vecchia",
       "difficulty": "hard"
     },
     {
       "word": "Fascia di Kuiper",
-      "hint": "Viaggio in periferia",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Cefeide",
-      "hint": "Righello cosmico",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Eliosfera",
-      "hint": "Scudo invisibile",
+      "hint": "Oltre Nettuno",
       "difficulty": "hard"
     },
     {
       "word": "Cerere",
-      "hint": "Piccolo mondo",
+      "hint": "Pianeta nano",
       "difficulty": "hard"
     }
   ]

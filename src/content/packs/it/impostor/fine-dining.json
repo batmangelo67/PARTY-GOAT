@@ -11,227 +11,217 @@
   "items": [
     {
       "word": "Caviale",
-      "hint": "Serata di gala",
+      "hint": "Uova di storione",
       "difficulty": "easy"
     },
     {
       "word": "Ostriche",
-      "hint": "Mattina di mare",
+      "hint": "Limone",
       "difficulty": "easy"
     },
     {
       "word": "Aragosta",
-      "hint": "Cena di anniversario",
+      "hint": "Chele",
       "difficulty": "easy"
     },
     {
       "word": "Burrata",
-      "hint": "Pranzo in campagna",
+      "hint": "Puglia",
       "difficulty": "easy"
     },
     {
       "word": "Filetto Wellington",
-      "hint": "Festa di laurea",
+      "hint": "Pasta sfoglia",
       "difficulty": "easy"
     },
     {
       "word": "Wagyu",
-      "hint": "Cena da intenditori",
+      "hint": "Giappone",
       "difficulty": "easy"
     },
     {
       "word": "Branzino",
-      "hint": "Pesce del weekend",
+      "hint": "Pesce al forno",
       "difficulty": "easy"
     },
     {
       "word": "Tartare",
-      "hint": "Aperitivo al volo",
+      "hint": "Carne cruda",
       "difficulty": "easy"
     },
     {
       "word": "Insalata di mare",
-      "hint": "Spiaggia d'estate",
+      "hint": "Frutti di mare",
       "difficulty": "easy"
     },
     {
       "word": "Coniglio farcito",
-      "hint": "Piatto da domenica",
+      "hint": "Ripieno",
       "difficulty": "easy"
     },
     {
       "word": "Capesante",
-      "hint": "Festa di fidanzamento",
+      "hint": "Conchiglia",
       "difficulty": "easy"
     },
     {
       "word": "Vongole veraci",
-      "hint": "Sabato al mare",
+      "hint": "Spaghetti",
       "difficulty": "easy"
     },
     {
       "word": "Salmone affumicato",
-      "hint": "Brunch elegante",
+      "hint": "Norvegia",
       "difficulty": "easy"
     },
     {
       "word": "Scampi",
-      "hint": "Festa in barca",
+      "hint": "Crostacei",
       "difficulty": "easy"
     },
     {
       "word": "Chateaubriand",
-      "hint": "Cena d'affari",
+      "hint": "Filetto",
       "difficulty": "easy"
     },
     {
       "word": "Gratin dauphinois",
-      "hint": "Festa in casa",
+      "hint": "Patate",
       "difficulty": "easy"
     },
     {
       "word": "Pâté",
-      "hint": "Antipasto di lusso",
+      "hint": "Fegato",
       "difficulty": "easy"
     },
     {
       "word": "Sogliola alla mugnaia",
-      "hint": "Cena di mare",
+      "hint": "Burro",
       "difficulty": "easy"
     },
     {
       "word": "Pollo alla Kiev",
-      "hint": "Piatto da trattoria",
+      "hint": "Impanato",
       "difficulty": "medium"
     },
     {
       "word": "Soufflé",
-      "hint": "Attesa di mezz'ora",
+      "hint": "Si sgonfia",
       "difficulty": "medium"
     },
     {
       "word": "Tartufo bianco",
-      "hint": "Viaggio autunnale",
+      "hint": "Alba",
       "difficulty": "medium"
     },
     {
       "word": "Carne frollata",
-      "hint": "Ristorante stellato",
+      "hint": "Stagionatura",
       "difficulty": "medium"
     },
     {
       "word": "Carré d'agnello",
-      "hint": "Cena di primavera",
+      "hint": "Costolette",
       "difficulty": "medium"
     },
     {
       "word": "Duck confit",
-      "hint": "Pranzo di riguardo",
+      "hint": "Anatra",
       "difficulty": "medium"
     },
     {
       "word": "Terrina di fegato",
-      "hint": "Cena di vigilia",
+      "hint": "Stampo",
       "difficulty": "medium"
     },
     {
       "word": "Crudo di pesce",
-      "hint": "Mare d'agosto",
+      "hint": "Sashimi",
       "difficulty": "medium"
     },
     {
       "word": "Lumache alla bourguignonne",
-      "hint": "Cena da coraggiosi",
+      "hint": "Francia",
       "difficulty": "medium"
     },
     {
       "word": "Quaglia ripiena",
-      "hint": "Autunno in campagna",
+      "hint": "Uccellino",
       "difficulty": "medium"
     },
     {
       "word": "Anatra all'arancia",
-      "hint": "Cena di Natale",
+      "hint": "Agrumi",
       "difficulty": "medium"
     },
     {
       "word": "Croque monsieur",
-      "hint": "Pranzo veloce",
+      "hint": "Toast francese",
       "difficulty": "medium"
     },
     {
       "word": "Ossobuco",
-      "hint": "Cena d'inverno",
+      "hint": "Milano",
       "difficulty": "medium"
     },
     {
       "word": "Tagliata di manzo",
-      "hint": "Serata di carne",
+      "hint": "Rucola",
       "difficulty": "medium"
     },
     {
       "word": "Pesce San Pietro",
-      "hint": "Leggenda del mare",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Gougères",
-      "hint": "Aperitivo con vino",
+      "hint": "Pesce piatto",
       "difficulty": "medium"
     },
     {
       "word": "Sella di capriolo",
-      "hint": "Cena d'autunno",
+      "hint": "Selvaggina",
       "difficulty": "medium"
     },
     {
       "word": "Impepata di cozze",
-      "hint": "Pranzo di mare",
+      "hint": "Pepe",
       "difficulty": "medium"
     },
     {
       "word": "Riccio di mare",
-      "hint": "Mattina in barca",
+      "hint": "Spine",
       "difficulty": "hard"
     },
     {
       "word": "Bottarga",
-      "hint": "Sapore di sale",
+      "hint": "Muggine",
       "difficulty": "hard"
     },
     {
       "word": "Tournedos Rossini",
-      "hint": "Cena all'opera",
+      "hint": "Compositore",
       "difficulty": "hard"
     },
     {
       "word": "Foie gras",
-      "hint": "Aperitivo di gala",
+      "hint": "Oca",
       "difficulty": "hard"
     },
     {
       "word": "Pata negra",
-      "hint": "Tavola di lusso",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Pluma iberica",
-      "hint": "Serata alla brace",
+      "hint": "Prosciutto iberico",
       "difficulty": "hard"
     },
     {
       "word": "Velouté",
-      "hint": "Cena da chef",
+      "hint": "Crema",
       "difficulty": "hard"
     },
     {
       "word": "Nduja",
-      "hint": "Colazione piccante",
+      "hint": "Calabria",
       "difficulty": "hard"
     },
     {
       "word": "Gamberi rossi",
-      "hint": "Cena di porto",
+      "hint": "Mazara",
       "difficulty": "hard"
     }
   ]

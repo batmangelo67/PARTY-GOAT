@@ -11,227 +11,207 @@
   "items": [
     {
       "word": "Esame",
-      "hint": "Notti in bianco",
+      "hint": "Voto",
       "difficulty": "easy"
     },
     {
       "word": "Erasmus",
-      "hint": "Lingua straniera",
+      "hint": "Estero",
       "difficulty": "easy"
     },
     {
       "word": "Aula",
-      "hint": "Prima fila",
+      "hint": "Banchi",
       "difficulty": "easy"
     },
     {
       "word": "Biblioteca",
-      "hint": "Giacca sulla sedia",
+      "hint": "Silenzio",
       "difficulty": "easy"
     },
     {
       "word": "Dispensa",
-      "hint": "Pdf condiviso",
+      "hint": "Riassunto",
       "difficulty": "easy"
     },
     {
       "word": "Libretto",
-      "hint": "Mamma che controlla",
+      "hint": "Voti",
       "difficulty": "easy"
     },
     {
       "word": "Mensa",
-      "hint": "Coda alle dodici",
+      "hint": "Vassoio",
       "difficulty": "easy"
     },
     {
       "word": "Appunti",
-      "hint": "Foto alla lavagna",
+      "hint": "Quaderno",
       "difficulty": "easy"
     },
     {
       "word": "Sessione",
-      "hint": "Estate rovinata",
+      "hint": "Esami a raffica",
       "difficulty": "easy"
     },
     {
       "word": "Tesi",
-      "hint": "Notti al computer",
+      "hint": "Laurea",
       "difficulty": "easy"
     },
     {
       "word": "Lezione",
-      "hint": "Professore monotono",
+      "hint": "Professore",
       "difficulty": "easy"
     },
     {
       "word": "Caffettiera",
-      "hint": "Sveglia alle sette",
+      "hint": "Moka",
       "difficulty": "easy"
     },
     {
       "word": "Aperitivo",
-      "hint": "Giovedì sera",
+      "hint": "Spritz",
       "difficulty": "easy"
     },
     {
       "word": "Matricola",
-      "hint": "Giorno dell'iscrizione",
+      "hint": "Primo anno",
       "difficulty": "easy"
     },
     {
       "word": "Fuorisede",
-      "hint": "Frigo quasi vuoto",
+      "hint": "Lontano da casa",
       "difficulty": "medium"
     },
     {
       "word": "Borsa di studio",
-      "hint": "Attesa dell'esito",
+      "hint": "Merito",
       "difficulty": "medium"
     },
     {
       "word": "Colloquio",
-      "hint": "Stretta di mano",
+      "hint": "Lavoro",
       "difficulty": "medium"
     },
     {
       "word": "Stage",
-      "hint": "Speranza di assunzione",
+      "hint": "Tirocinio",
       "difficulty": "medium"
     },
     {
       "word": "Crediti",
-      "hint": "Lista di esami",
+      "hint": "CFU",
       "difficulty": "medium"
     },
     {
       "word": "Piano di studio",
-      "hint": "Modulo da firmare",
+      "hint": "Corsi",
       "difficulty": "medium"
     },
     {
       "word": "Ricevimento",
-      "hint": "Attesa in corridoio",
+      "hint": "Ufficio del prof",
       "difficulty": "medium"
     },
     {
       "word": "Seminario",
-      "hint": "Pubblico addormentato",
+      "hint": "Ospite",
       "difficulty": "medium"
     },
     {
       "word": "Procrastinare",
-      "hint": "Tutto all'ultimo",
+      "hint": "Rimandare",
       "difficulty": "medium"
     },
     {
       "word": "Dottorato",
-      "hint": "Anni di ricerca",
+      "hint": "Ricerca",
       "difficulty": "medium"
     },
     {
       "word": "Fotocopie",
-      "hint": "Scanner rotto",
+      "hint": "Copisteria",
       "difficulty": "medium"
     },
     {
       "word": "Tutor",
-      "hint": "Consigli non richiesti",
+      "hint": "Aiuto",
       "difficulty": "medium"
     },
     {
       "word": "Pendolare",
-      "hint": "Ritardo cronico",
+      "hint": "Treno",
       "difficulty": "medium"
     },
     {
       "word": "Affitto",
-      "hint": "Piatti nel lavandino",
+      "hint": "Stanza",
       "difficulty": "medium"
     },
     {
       "word": "Orario",
-      "hint": "Sveglia lunedì",
+      "hint": "Calendario",
       "difficulty": "medium"
     },
     {
       "word": "Gruppo WhatsApp",
-      "hint": "Messaggi a mezzanotte",
+      "hint": "Chat",
       "difficulty": "medium"
     },
     {
       "word": "Nottata",
-      "hint": "Alba sui libri",
+      "hint": "Sveglio",
       "difficulty": "medium"
     },
     {
       "word": "Cineforum",
-      "hint": "Popcorn e discussione",
+      "hint": "Film",
       "difficulty": "medium"
     },
     {
-      "word": "Propedeutica",
-      "hint": "Scalini da salire",
-      "difficulty": "hard"
-    },
-    {
       "word": "Fuoricorso",
-      "hint": "Tempo che scorre",
+      "hint": "In ritardo",
       "difficulty": "hard"
     },
     {
       "word": "Tesina",
-      "hint": "Collage di idee",
+      "hint": "Ricerca breve",
       "difficulty": "hard"
     },
     {
       "word": "Triennale",
-      "hint": "Prima tappa",
+      "hint": "Tre anni",
       "difficulty": "hard"
     },
     {
       "word": "Magistrale",
-      "hint": "Ancora un giro",
+      "hint": "Due anni",
       "difficulty": "hard"
     },
     {
       "word": "Relatore",
-      "hint": "Ultimo parere",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Controrelatore",
-      "hint": "Secondo giudizio",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Sbarramento",
-      "hint": "Corsa a ostacoli",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Cineteca",
-      "hint": "Pomeriggio di pioggia",
+      "hint": "Tesi",
       "difficulty": "hard"
     },
     {
       "word": "Dormitorio",
-      "hint": "Vicini rumorosi",
+      "hint": "Studentato",
       "difficulty": "easy"
     },
     {
       "word": "Laboratorio",
-      "hint": "Esperimento fallito",
+      "hint": "Esperimenti",
       "difficulty": "medium"
     },
     {
       "word": "Calcolatrice",
-      "hint": "Conti all'ultimo",
+      "hint": "Conti",
       "difficulty": "easy"
     },
     {
       "word": "Pausa caffè",
-      "hint": "Corsa tra lezioni",
+      "hint": "Macchinetta",
       "difficulty": "easy"
     }
   ]

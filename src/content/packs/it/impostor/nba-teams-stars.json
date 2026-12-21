@@ -12,227 +12,227 @@
   "items": [
     {
       "word": "Lakers",
-      "hint": "Passerelle vip",
+      "hint": "Los Angeles",
       "difficulty": "easy"
     },
     {
       "word": "Celtics",
-      "hint": "Bandiere al soffitto",
+      "hint": "Boston",
       "difficulty": "easy"
     },
     {
       "word": "Bulls",
-      "hint": "Ruggito in arena",
+      "hint": "Chicago",
       "difficulty": "easy"
     },
     {
       "word": "Warriors",
-      "hint": "Tiro da lontano",
+      "hint": "San Francisco",
       "difficulty": "easy"
     },
     {
       "word": "Knicks",
-      "hint": "Tifosi in delirio",
+      "hint": "New York",
       "difficulty": "easy"
     },
     {
       "word": "Heat",
-      "hint": "Afa d'estate",
+      "hint": "Miami",
       "difficulty": "easy"
     },
     {
       "word": "Spurs",
-      "hint": "Pazienza e metodo",
+      "hint": "Texas",
       "difficulty": "easy"
     },
     {
       "word": "Nets",
-      "hint": "Quartiere in festa",
+      "hint": "Brooklyn",
       "difficulty": "easy"
     },
     {
       "word": "Rockets",
-      "hint": "Corsa al cielo",
+      "hint": "Houston",
       "difficulty": "easy"
     },
     {
       "word": "Mavericks",
-      "hint": "Stivali e cappelli",
+      "hint": "Dallas",
       "difficulty": "easy"
     },
     {
       "word": "Raptors",
-      "hint": "Caccia notturna",
+      "hint": "Canada",
       "difficulty": "easy"
     },
     {
       "word": "Bucks",
-      "hint": "Tifosi in corsa",
+      "hint": "Milwaukee",
       "difficulty": "easy"
     },
     {
       "word": "76ers",
-      "hint": "Pazienza e sogni",
+      "hint": "Philadelphia",
       "difficulty": "easy"
     },
     {
       "word": "Clippers",
-      "hint": "Tramonto sull'oceano",
+      "hint": "California",
       "difficulty": "easy"
     },
     {
       "word": "Suns",
-      "hint": "Caldo di luglio",
+      "hint": "Arizona",
       "difficulty": "easy"
     },
     {
       "word": "Nuggets",
-      "hint": "Vette innevate",
+      "hint": "Denver",
       "difficulty": "easy"
     },
     {
       "word": "Pistons",
-      "hint": "Lavoro in fabbrica",
+      "hint": "Detroit",
       "difficulty": "easy"
     },
     {
       "word": "LeBron James",
-      "hint": "Sempre in finale",
+      "hint": "Il Prescelto",
       "difficulty": "medium"
     },
     {
       "word": "Michael Jordan",
-      "hint": "Pomeriggi da golf",
+      "hint": "Numero 23",
       "difficulty": "medium"
     },
     {
       "word": "Stephen Curry",
-      "hint": "Tiro da centrocampo",
+      "hint": "Tiro da tre",
       "difficulty": "medium"
     },
     {
       "word": "Kobe Bryant",
-      "hint": "Ore di palestra",
+      "hint": "Mamba",
       "difficulty": "medium"
     },
     {
       "word": "Shaquille O'Neal",
-      "hint": "Gioco di potenza",
+      "hint": "Gigante",
       "difficulty": "medium"
     },
     {
       "word": "Magic Johnson",
-      "hint": "Sorriso contagioso",
+      "hint": "Sorriso",
       "difficulty": "medium"
     },
     {
       "word": "Larry Bird",
-      "hint": "Allenamento all'alba",
+      "hint": "Bianco e verde",
       "difficulty": "medium"
     },
     {
       "word": "Kareem Abdul-Jabbar",
-      "hint": "Pazienza infinita",
+      "hint": "Gancio cielo",
       "difficulty": "medium"
     },
     {
       "word": "Wilt Chamberlain",
-      "hint": "Sfida ai numeri",
+      "hint": "100 punti",
       "difficulty": "medium"
     },
     {
       "word": "Bill Russell",
-      "hint": "Maestro di rimbalzi",
+      "hint": "Undici anelli",
       "difficulty": "medium"
     },
     {
       "word": "Dirk Nowitzki",
-      "hint": "Sorriso sereno",
+      "hint": "Germania",
       "difficulty": "medium"
     },
     {
       "word": "Giannis Antetokounmpo",
-      "hint": "Ali e slancio",
+      "hint": "Greco",
       "difficulty": "medium"
     },
     {
       "word": "Nikola Jokić",
-      "hint": "Ritmo sicuro",
+      "hint": "Serbo",
       "difficulty": "medium"
     },
     {
       "word": "Kevin Durant",
-      "hint": "Tiro di precisione",
+      "hint": "Realizzatore",
       "difficulty": "medium"
     },
     {
       "word": "Tim Duncan",
-      "hint": "Mai appariscente",
+      "hint": "Fondamentali",
       "difficulty": "medium"
     },
     {
       "word": "Kawhi Leonard",
-      "hint": "Lavoro in silenzio",
+      "hint": "Silenzioso",
       "difficulty": "medium"
     },
     {
       "word": "Yao Ming",
-      "hint": "Sorriso largo",
+      "hint": "Cina",
       "difficulty": "medium"
     },
     {
       "word": "Dennis Rodman",
-      "hint": "Rimbalzi a raffica",
+      "hint": "Capelli colorati",
       "difficulty": "medium"
     },
     {
       "word": "Schiacciata",
-      "hint": "Pugno sul ferro",
+      "hint": "Canestro",
       "difficulty": "hard"
     },
     {
       "word": "Tripla",
-      "hint": "Dal palleggio",
+      "hint": "Tre punti",
       "difficulty": "hard"
     },
     {
       "word": "Tiro libero",
-      "hint": "Silenzio in palestra",
+      "hint": "Lunetta",
       "difficulty": "hard"
     },
     {
       "word": "Stoppata",
-      "hint": "Grido dagli spalti",
+      "hint": "Difesa",
       "difficulty": "hard"
     },
     {
       "word": "Pick and roll",
-      "hint": "Coppia in movimento",
+      "hint": "Blocco",
       "difficulty": "hard"
     },
     {
       "word": "Draft",
-      "hint": "Notte di giugno",
+      "hint": "Scelte",
       "difficulty": "hard"
     },
     {
       "word": "Playoff",
-      "hint": "Tensione in primavera",
+      "hint": "Post-stagione",
       "difficulty": "hard"
     },
     {
       "word": "All-Star",
-      "hint": "Serata di festa",
+      "hint": "Partita delle stelle",
       "difficulty": "hard"
     },
     {
       "word": "Triple-double",
-      "hint": "Partita completa",
+      "hint": "Statistiche",
       "difficulty": "hard"
     },
     {
       "word": "Thunder",
-      "hint": "Pomeriggi di fuoco",
+      "hint": "Oklahoma",
       "difficulty": "easy"
     }
   ]

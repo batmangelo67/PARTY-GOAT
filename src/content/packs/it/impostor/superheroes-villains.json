@@ -11,227 +11,212 @@
   "items": [
     {
       "word": "Superman",
-      "hint": "Ritorno a casa",
+      "hint": "Kryptonite",
       "difficulty": "easy"
     },
     {
       "word": "Batman",
-      "hint": "Notte di pioggia",
+      "hint": "Gotham",
       "difficulty": "easy"
     },
     {
       "word": "Spider-Man",
-      "hint": "Vita da liceale",
+      "hint": "Ragnatela",
       "difficulty": "easy"
     },
     {
       "word": "Hulk",
-      "hint": "Scatto d'ira",
+      "hint": "Verde",
       "difficulty": "easy"
     },
     {
       "word": "Iron Man",
-      "hint": "Ego ingombrante",
+      "hint": "Armatura",
       "difficulty": "easy"
     },
     {
       "word": "Joker",
-      "hint": "Sorriso impazzito",
+      "hint": "Sorriso",
       "difficulty": "easy"
     },
     {
       "word": "Wonder Woman",
-      "hint": "Giustizia senza confini",
+      "hint": "Amazzone",
       "difficulty": "easy"
     },
     {
       "word": "Capitan America",
-      "hint": "Nostalgia d'epoca",
+      "hint": "Scudo",
       "difficulty": "easy"
     },
     {
       "word": "Aquaman",
-      "hint": "Vita sott'acqua",
+      "hint": "Oceano",
       "difficulty": "easy"
     },
     {
       "word": "Harley Quinn",
-      "hint": "Amore pazzo",
+      "hint": "Mazza",
       "difficulty": "easy"
     },
     {
       "word": "Catwoman",
-      "hint": "Gioielli rubati",
+      "hint": "Frusta",
       "difficulty": "easy"
     },
     {
       "word": "Diabolik",
-      "hint": "Furto perfetto",
+      "hint": "Eva Kant",
       "difficulty": "easy"
     },
     {
       "word": "Zagor",
-      "hint": "Notte nel bosco",
+      "hint": "Darkwood",
       "difficulty": "easy"
     },
     {
       "word": "Deadpool",
-      "hint": "Umorismo scomodo",
+      "hint": "Rosso",
       "difficulty": "medium"
     },
     {
       "word": "Flash",
-      "hint": "Sempre di fretta",
+      "hint": "Velocità",
       "difficulty": "medium"
     },
     {
       "word": "Wolverine",
-      "hint": "Rissa al bar",
+      "hint": "Artigli",
       "difficulty": "medium"
     },
     {
       "word": "Black Panther",
-      "hint": "Rito di passaggio",
+      "hint": "Wakanda",
       "difficulty": "medium"
     },
     {
       "word": "Daredevil",
-      "hint": "Avvocato di giorno",
+      "hint": "Cieco",
       "difficulty": "medium"
     },
     {
       "word": "Venom",
-      "hint": "Ospite sgradito",
+      "hint": "Simbionte",
       "difficulty": "medium"
     },
     {
       "word": "Doctor Strange",
-      "hint": "Sogni lucidi",
+      "hint": "Magia",
       "difficulty": "medium"
     },
     {
       "word": "Loki",
-      "hint": "Sguardo ambiguo",
+      "hint": "Inganno",
       "difficulty": "medium"
     },
     {
       "word": "Thanos",
-      "hint": "Lunga pazienza",
+      "hint": "Gemme",
       "difficulty": "medium"
     },
     {
       "word": "Lex Luthor",
-      "hint": "Cattivo in giacca",
+      "hint": "Calvo",
       "difficulty": "medium"
     },
     {
       "word": "Green Lantern",
-      "hint": "Pattuglia cosmica",
+      "hint": "Anello",
       "difficulty": "medium"
     },
     {
       "word": "Tex Willer",
-      "hint": "Lunga cavalcata",
+      "hint": "Ranger",
       "difficulty": "medium"
     },
     {
       "word": "Dylan Dog",
-      "hint": "Incubi notturni",
+      "hint": "Indagatore dell'incubo",
       "difficulty": "medium"
     },
     {
       "word": "Ultron",
-      "hint": "Creatura ribelle",
+      "hint": "Intelligenza artificiale",
       "difficulty": "medium"
     },
     {
       "word": "Robin",
-      "hint": "Fedele compagno",
+      "hint": "Spalla",
       "difficulty": "medium"
     },
     {
       "word": "Ghost Rider",
-      "hint": "Patto oscuro",
+      "hint": "Teschio fiammeggiante",
       "difficulty": "medium"
     },
     {
       "word": "Silver Surfer",
-      "hint": "Malinconia spaziale",
+      "hint": "Tavola",
       "difficulty": "medium"
     },
     {
       "word": "Mystique",
-      "hint": "Gioco di identità",
+      "hint": "Pelle blu",
       "difficulty": "medium"
     },
     {
       "word": "Star-Lord",
-      "hint": "Galassia di amici",
+      "hint": "Guardiani",
       "difficulty": "medium"
     },
     {
-      "word": "Sinestro",
-      "hint": "Ex eroe caduto",
-      "difficulty": "hard"
-    },
-    {
       "word": "Gambit",
-      "hint": "Fascino da giocatore",
+      "hint": "Carte",
       "difficulty": "hard"
     },
     {
       "word": "Mister Fantastic",
-      "hint": "Scienziato distratto",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Aquila Nera",
-      "hint": "Vecchie leggende",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Booster Gold",
-      "hint": "Ansia di gloria",
+      "hint": "Elastico",
       "difficulty": "hard"
     },
     {
       "word": "Hawkeye",
-      "hint": "Ragazzo di provincia",
+      "hint": "Arco",
       "difficulty": "hard"
     },
     {
       "word": "Ra's al Ghul",
-      "hint": "Ecologia estrema",
+      "hint": "Lega degli Assassini",
       "difficulty": "hard"
     },
     {
       "word": "Scarlet Witch",
-      "hint": "Dolore e magia",
+      "hint": "Rosso",
       "difficulty": "hard"
     },
     {
       "word": "Jessica Jones",
-      "hint": "Detective malconcia",
+      "hint": "Investigatrice",
       "difficulty": "hard"
     },
     {
       "word": "Kick-Ass",
-      "hint": "Coraggio improvvisato",
+      "hint": "Ragazzino",
       "difficulty": "hard"
     },
     {
       "word": "Ant-Man",
-      "hint": "Piccola grande impresa",
+      "hint": "Formica",
       "difficulty": "medium"
     },
     {
       "word": "Supergirl",
-      "hint": "Eroina tardiva",
+      "hint": "Cugina",
       "difficulty": "medium"
     },
     {
       "word": "Spawn",
-      "hint": "Anni novanta",
+      "hint": "Inferno",
       "difficulty": "hard"
     }
   ]

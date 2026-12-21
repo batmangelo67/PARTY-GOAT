@@ -11,227 +11,187 @@
   "items": [
     {
       "word": "Leone",
-      "hint": "Pigro pomeriggio",
+      "hint": "Savana",
       "difficulty": "easy"
     },
     {
       "word": "Elefante",
-      "hint": "Circo antico",
+      "hint": "Proboscide",
       "difficulty": "easy"
     },
     {
       "word": "Giraffa",
-      "hint": "Foto in safari",
+      "hint": "Collo lungo",
       "difficulty": "easy"
     },
     {
       "word": "Delfino",
-      "hint": "Estate sul molo",
+      "hint": "Intelligente",
       "difficulty": "easy"
     },
     {
       "word": "Pinguino",
-      "hint": "Serata di gala",
+      "hint": "Polo Sud",
       "difficulty": "easy"
     },
     {
       "word": "Panda",
-      "hint": "Peluche in camera",
+      "hint": "Bambù",
       "difficulty": "easy"
     },
     {
       "word": "Orso",
-      "hint": "Gita in montagna",
+      "hint": "Letargo",
       "difficulty": "easy"
     },
     {
       "word": "Lupo",
-      "hint": "Notte di paura",
+      "hint": "Ululato",
       "difficulty": "easy"
     },
     {
       "word": "Aquila",
-      "hint": "Stemma di famiglia",
+      "hint": "Rapace",
       "difficulty": "easy"
     },
     {
       "word": "Serpente",
-      "hint": "Giardino di casa",
+      "hint": "Veleno",
       "difficulty": "easy"
     },
     {
       "word": "Coccodrillo",
-      "hint": "Palude di notte",
+      "hint": "Palude",
       "difficulty": "easy"
     },
     {
       "word": "Zebra",
-      "hint": "Documentario in TV",
+      "hint": "Strisce",
       "difficulty": "easy"
     },
     {
       "word": "Canguro",
-      "hint": "Fuga improvvisa",
+      "hint": "Australia",
       "difficulty": "easy"
     },
     {
       "word": "Koala",
-      "hint": "Foto da cartolina",
+      "hint": "Eucalipto",
       "difficulty": "easy"
     },
     {
       "word": "Tigre",
-      "hint": "Zampe silenziose",
+      "hint": "Felino",
       "difficulty": "easy"
     },
     {
       "word": "Scimmia",
-      "hint": "Smorfie alla foto",
+      "hint": "Banane",
       "difficulty": "easy"
     },
     {
       "word": "Balena",
-      "hint": "Gita in barca",
+      "hint": "Oceano",
       "difficulty": "easy"
     },
     {
       "word": "Volpe",
-      "hint": "Fiaba della buonanotte",
+      "hint": "Furba",
       "difficulty": "easy"
     },
     {
       "word": "Gufo",
-      "hint": "Notte in biblioteca",
+      "hint": "Notte",
       "difficulty": "medium"
     },
     {
       "word": "Cinghiale",
-      "hint": "Passeggiata nel bosco",
+      "hint": "Bosco",
       "difficulty": "medium"
     },
     {
       "word": "Cervo",
-      "hint": "Luce del mattino",
+      "hint": "Corna",
       "difficulty": "medium"
     },
     {
       "word": "Pipistrello",
-      "hint": "Soffitto della cantina",
+      "hint": "Grotte",
       "difficulty": "medium"
     },
     {
       "word": "Procione",
-      "hint": "Sgattaiolare di notte",
+      "hint": "Mascherina",
       "difficulty": "medium"
     },
     {
       "word": "Castoro",
-      "hint": "Lavoro di squadra",
+      "hint": "Dighe",
       "difficulty": "medium"
     },
     {
       "word": "Ghepardo",
-      "hint": "Caccia all'alba",
+      "hint": "Velocità",
       "difficulty": "medium"
     },
     {
       "word": "Gorilla",
-      "hint": "Sguardo serio",
+      "hint": "Giungla",
       "difficulty": "medium"
     },
     {
       "word": "Ippopotamo",
-      "hint": "Piscina d'estate",
+      "hint": "Fiume",
       "difficulty": "medium"
     },
     {
       "word": "Rinoceronte",
-      "hint": "Testa dura",
+      "hint": "Corno",
       "difficulty": "medium"
     },
     {
       "word": "Ornitorinco",
-      "hint": "Animale da quiz",
+      "hint": "Strano",
       "difficulty": "medium"
     },
     {
       "word": "Lontra",
-      "hint": "Relax sul fiume",
+      "hint": "Acqua dolce",
       "difficulty": "medium"
     },
     {
       "word": "Riccio",
-      "hint": "Notte in giardino",
+      "hint": "Spine",
       "difficulty": "medium"
     },
     {
       "word": "Lince",
-      "hint": "Caccia notturna",
+      "hint": "Orecchie a punta",
       "difficulty": "medium"
     },
     {
       "word": "Furetto",
-      "hint": "Gioco in tunnel",
+      "hint": "Animale domestico",
       "difficulty": "medium"
     },
     {
       "word": "Foca",
-      "hint": "Applausi in spiaggia",
+      "hint": "Ghiaccio",
       "difficulty": "medium"
     },
     {
       "word": "Bisonte",
-      "hint": "Strada polverosa",
+      "hint": "Prateria",
       "difficulty": "medium"
     },
     {
       "word": "Alce",
-      "hint": "Cartolina di Natale",
+      "hint": "Nord",
       "difficulty": "medium"
     },
     {
-      "word": "Okapi",
-      "hint": "Tesoro nascosto",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Tapiro",
-      "hint": "Notte di pioggia",
-      "difficulty": "hard"
-    },
-    {
       "word": "Suricata",
-      "hint": "Guardia del corpo",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Dugongo",
-      "hint": "Leggenda dei marinai",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Narvalo",
-      "hint": "Nuoto sotto ghiaccio",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Ocelot",
-      "hint": "Pelliccia di lusso",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Quokka",
-      "hint": "Influencer in vacanza",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Pangolino",
-      "hint": "Pasto notturno",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Vombato",
-      "hint": "Mezzanotte in fattoria",
+      "hint": "Deserto",
       "difficulty": "hard"
     }
   ]

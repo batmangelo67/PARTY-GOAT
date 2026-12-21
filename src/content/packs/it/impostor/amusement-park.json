@@ -11,227 +11,192 @@
   "items": [
     {
       "word": "Montagne russe",
-      "hint": "Gita tra amici",
+      "hint": "Giri della morte",
       "difficulty": "easy"
     },
     {
       "word": "Ruota panoramica",
-      "hint": "Sera sulla città",
+      "hint": "Panorama",
       "difficulty": "easy"
     },
     {
       "word": "Autoscontro",
-      "hint": "Primo appuntamento",
+      "hint": "Scontri",
       "difficulty": "easy"
     },
     {
       "word": "Zucchero filato",
-      "hint": "Dita colorate",
+      "hint": "Rosa e soffice",
       "difficulty": "easy"
     },
     {
       "word": "Tiro al bersaglio",
-      "hint": "Gara di mira",
+      "hint": "Peluche in premio",
       "difficulty": "easy"
     },
     {
       "word": "Giostra",
-      "hint": "Bambini col gelato",
+      "hint": "Cavallini",
       "difficulty": "easy"
     },
     {
       "word": "Casa stregata",
-      "hint": "Pelle d'oca",
+      "hint": "Fantasmi",
       "difficulty": "easy"
     },
     {
       "word": "Tazze rotanti",
-      "hint": "Pancia piena",
+      "hint": "Girare",
       "difficulty": "easy"
     },
     {
       "word": "Castello gonfiabile",
-      "hint": "Festa di compleanno",
+      "hint": "Saltare",
       "difficulty": "easy"
     },
     {
       "word": "Barca vichinga",
-      "hint": "Mal di mare",
+      "hint": "Dondolare",
       "difficulty": "easy"
     },
     {
       "word": "Torre della caduta",
-      "hint": "Coraggio da mostrare",
+      "hint": "Vuoto nello stomaco",
       "difficulty": "easy"
     },
     {
       "word": "Pop-corn",
-      "hint": "Sacchetto caldo",
+      "hint": "Snack",
       "difficulty": "easy"
     },
     {
       "word": "Mini golf",
-      "hint": "Pomeriggio pigro",
+      "hint": "Buche",
       "difficulty": "easy"
     },
     {
       "word": "Biglietto d'ingresso",
-      "hint": "Sabato affollato",
+      "hint": "Cassa",
       "difficulty": "easy"
     },
     {
       "word": "Bungee jumping",
-      "hint": "Adrenalina pura",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Cuccagna",
-      "hint": "Risate in piazza",
+      "hint": "Elastico",
       "difficulty": "easy"
     },
     {
       "word": "Bruco",
-      "hint": "Giro a sorpresa",
+      "hint": "Bambini piccoli",
       "difficulty": "medium"
     },
     {
       "word": "Barche a pedali",
-      "hint": "Gita sul fiume",
+      "hint": "Laghetto",
       "difficulty": "medium"
     },
     {
       "word": "Scivolo d'acqua",
-      "hint": "Costume bagnato",
+      "hint": "Splash",
       "difficulty": "medium"
     },
     {
       "word": "Labirinto di specchi",
-      "hint": "Passi incerti",
+      "hint": "Riflessi",
       "difficulty": "medium"
     },
     {
       "word": "Treno fantasma",
-      "hint": "Sussurri nel buio",
+      "hint": "Buio",
       "difficulty": "medium"
     },
     {
       "word": "Ruota della fortuna",
-      "hint": "Soldi in tasca",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Far West",
-      "hint": "Duelli per gioco",
+      "hint": "Premi",
       "difficulty": "medium"
     },
     {
       "word": "Tirolese",
-      "hint": "Cielo e bosco",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Ciclone",
-      "hint": "Capelli arruffati",
+      "hint": "Imbragatura",
       "difficulty": "medium"
     },
     {
       "word": "Laser tag",
-      "hint": "Giochi di squadra",
+      "hint": "Squadre",
       "difficulty": "medium"
     },
     {
       "word": "Pesca dei peluche",
-      "hint": "Monete finite",
+      "hint": "Pinza",
       "difficulty": "medium"
     },
     {
       "word": "Trampolini",
-      "hint": "Atterraggio morbido",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Cavalcata",
-      "hint": "Sole sui campi",
+      "hint": "Salti",
       "difficulty": "medium"
     },
     {
       "word": "Rafting",
-      "hint": "Gruppo di amici",
+      "hint": "Rapide",
       "difficulty": "medium"
     },
     {
       "word": "Bumper boat",
-      "hint": "Ragazzi scatenati",
+      "hint": "Acqua",
       "difficulty": "medium"
     },
     {
       "word": "Ponte tibetano",
-      "hint": "Passo leggero",
+      "hint": "Vertigini",
       "difficulty": "medium"
     },
     {
       "word": "Autodromo per bambini",
-      "hint": "Primo guidatore",
+      "hint": "Macchinine",
       "difficulty": "hard"
     },
     {
       "word": "Vagoncino minerario",
-      "hint": "Sottoterra",
+      "hint": "Miniera",
       "difficulty": "hard"
     },
     {
       "word": "Pista di ghiaccio",
-      "hint": "Caduta a sorpresa",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Teatro dei mostri",
-      "hint": "Brividi da palcoscenico",
+      "hint": "Pattini",
       "difficulty": "hard"
     },
     {
       "word": "Giro in gondola",
-      "hint": "Lentezza serale",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Pesca miracolosa",
-      "hint": "Mano fortunata",
+      "hint": "Venezia",
       "difficulty": "hard"
     },
     {
       "word": "Cinema 4D",
-      "hint": "Sorpresa in sala",
+      "hint": "Effetti speciali",
       "difficulty": "hard"
     },
     {
       "word": "Sala giochi",
-      "hint": "Luci lampeggianti",
+      "hint": "Gettoni",
       "difficulty": "hard"
     },
     {
       "word": "Tappeto volante",
-      "hint": "Viaggio in aria",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Tiro alla fune",
-      "hint": "Squadre rivali",
+      "hint": "Su e giù",
       "difficulty": "easy"
     },
     {
       "word": "Simulatore di volo",
-      "hint": "Cabina che vibra",
+      "hint": "Pilota",
       "difficulty": "medium"
     },
     {
       "word": "Parete di arrampicata",
-      "hint": "Gambe stanche",
+      "hint": "Appigli",
       "difficulty": "medium"
     },
     {
       "word": "Calcinculo",
-      "hint": "Giro di testa",
+      "hint": "Seggiolini volanti",
       "difficulty": "hard"
     }
   ]

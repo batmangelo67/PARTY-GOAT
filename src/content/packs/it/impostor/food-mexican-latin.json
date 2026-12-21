@@ -11,227 +11,172 @@
   "items": [
     {
       "word": "Guacamole",
-      "hint": "Festa in terrazza",
+      "hint": "Avocado",
       "difficulty": "easy"
     },
     {
       "word": "Quesadilla",
-      "hint": "Cena in piedi",
+      "hint": "Formaggio",
       "difficulty": "easy"
     },
     {
       "word": "Fajitas",
-      "hint": "Serata al ristorante",
+      "hint": "Sfrigolanti",
       "difficulty": "easy"
     },
     {
       "word": "Salsa",
-      "hint": "Festa di quartiere",
+      "hint": "Pomodoro piccante",
       "difficulty": "easy"
     },
     {
       "word": "Chili con carne",
-      "hint": "Serata fredda",
+      "hint": "Fagioli",
       "difficulty": "easy"
     },
     {
       "word": "Ceviche",
-      "hint": "Caldo di agosto",
+      "hint": "Pesce marinato",
       "difficulty": "easy"
     },
     {
       "word": "Empanadas",
-      "hint": "Pausa da lavoro",
+      "hint": "Ripiene",
       "difficulty": "easy"
     },
     {
       "word": "Asado",
-      "hint": "Domenica di festa",
+      "hint": "Argentina",
       "difficulty": "easy"
     },
     {
       "word": "Tostadas",
-      "hint": "Spuntino croccante",
+      "hint": "Croccanti",
       "difficulty": "easy"
     },
     {
       "word": "Chorizo",
-      "hint": "Pausa al bar",
+      "hint": "Salsiccia",
       "difficulty": "easy"
     },
     {
       "word": "Tortilla chips",
-      "hint": "Serata in pigiama",
+      "hint": "Triangoli",
       "difficulty": "easy"
     },
     {
       "word": "Pico de gallo",
-      "hint": "Tavola d'estate",
+      "hint": "Cipolla e pomodoro",
       "difficulty": "easy"
     },
     {
       "word": "Enchiladas",
-      "hint": "Cena in famiglia",
+      "hint": "Forno",
       "difficulty": "easy"
     },
     {
       "word": "Elote",
-      "hint": "Passeggiata in centro",
+      "hint": "Pannocchia",
       "difficulty": "easy"
     },
     {
       "word": "Huevos rancheros",
-      "hint": "Dopo la festa",
+      "hint": "Uova",
       "difficulty": "easy"
     },
     {
       "word": "Pão de queijo",
-      "hint": "Merenda del pomeriggio",
+      "hint": "Brasile",
       "difficulty": "easy"
     },
     {
       "word": "Choripan",
-      "hint": "Festa in cortile",
+      "hint": "Panino argentino",
       "difficulty": "easy"
     },
     {
       "word": "Tacos al pastor",
-      "hint": "Notte in città",
+      "hint": "Maiale",
       "difficulty": "easy"
     },
     {
       "word": "Pozole",
-      "hint": "Pranzo di Natale",
+      "hint": "Mais",
       "difficulty": "medium"
     },
     {
       "word": "Tamales",
-      "hint": "Lunga preparazione",
+      "hint": "Foglie di mais",
       "difficulty": "medium"
     },
     {
       "word": "Mole poblano",
-      "hint": "Cena speciale",
+      "hint": "Cioccolato",
       "difficulty": "medium"
     },
     {
       "word": "Chimichanga",
-      "hint": "Notte di festa",
+      "hint": "Fritto",
       "difficulty": "medium"
     },
     {
       "word": "Carnitas",
-      "hint": "Festa di famiglia",
+      "hint": "Maiale sfilacciato",
       "difficulty": "medium"
     },
     {
       "word": "Arepa",
-      "hint": "Colazione di fretta",
+      "hint": "Venezuela",
       "difficulty": "medium"
     },
     {
       "word": "Feijoada",
-      "hint": "Sabato in famiglia",
+      "hint": "Fagioli neri",
       "difficulty": "medium"
     },
     {
       "word": "Ropa vieja",
-      "hint": "Avanzi di ieri",
+      "hint": "Cuba",
       "difficulty": "medium"
     },
     {
       "word": "Chiles rellenos",
-      "hint": "Serata piccante",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Gallo pinto",
-      "hint": "Mattina di campagna",
+      "hint": "Peperoni",
       "difficulty": "medium"
     },
     {
       "word": "Churrasco",
-      "hint": "Grigliata d'estate",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Sancocho",
-      "hint": "Giorno di pioggia",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Pan de yuca",
-      "hint": "Spuntino del mattino",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Ajiaco",
-      "hint": "Zuppa d'inverno",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Picadillo",
-      "hint": "Cena quotidiana",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Pabellón criollo",
-      "hint": "Pranzo del venerdì",
+      "hint": "Brace",
       "difficulty": "medium"
     },
     {
       "word": "Cochinita pibil",
-      "hint": "Cena di nozze",
+      "hint": "Yucatán",
       "difficulty": "medium"
     },
     {
       "word": "Pupusas",
-      "hint": "Pausa del mercato",
+      "hint": "El Salvador",
       "difficulty": "medium"
     },
     {
       "word": "Chilaquiles",
-      "hint": "Mattina di sole",
+      "hint": "Colazione",
       "difficulty": "hard"
     },
     {
       "word": "Lomo saltado",
-      "hint": "Cena con amici",
+      "hint": "Perù",
       "difficulty": "hard"
     },
     {
       "word": "Frijoles refritos",
-      "hint": "Contorno di famiglia",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Tlayuda",
-      "hint": "Spuntino al mercato",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Nopales",
-      "hint": "Dieta leggera",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Bandeja paisa",
-      "hint": "Pranzo abbondante",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Pastel de choclo",
-      "hint": "Pranzo in campagna",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Caldo de res",
-      "hint": "Pranzo di famiglia",
+      "hint": "Purè di fagioli",
       "difficulty": "hard"
     },
     {
       "word": "Chicharrón",
-      "hint": "Spuntino da birra",
+      "hint": "Cotenna",
       "difficulty": "hard"
     }
   ]

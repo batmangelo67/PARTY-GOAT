@@ -11,227 +11,212 @@
   "items": [
     {
       "word": "Ibiza",
-      "hint": "Notte fino all'alba",
+      "hint": "Discoteche",
       "difficulty": "easy"
     },
     {
       "word": "Mykonos",
-      "hint": "Ferie tra amici",
+      "hint": "Mulini",
       "difficulty": "easy"
     },
     {
       "word": "Santorini",
-      "hint": "Foto da postare",
+      "hint": "Case bianche",
       "difficulty": "easy"
     },
     {
       "word": "Maldive",
-      "hint": "Fuga romantica",
+      "hint": "Atollo",
       "difficulty": "easy"
     },
     {
       "word": "Disneyland",
-      "hint": "Code interminabili",
+      "hint": "Topolino",
       "difficulty": "easy"
     },
     {
       "word": "Portofino",
-      "hint": "Aperitivo sul molo",
+      "hint": "Liguria",
       "difficulty": "easy"
     },
     {
       "word": "Capri",
-      "hint": "Gita in barca",
+      "hint": "Faraglioni",
       "difficulty": "easy"
     },
     {
       "word": "Positano",
-      "hint": "Terrazze in salita",
+      "hint": "Costiera amalfitana",
       "difficulty": "easy"
     },
     {
       "word": "Taormina",
-      "hint": "Serate estive",
+      "hint": "Teatro greco",
       "difficulty": "easy"
     },
     {
       "word": "Cancún",
-      "hint": "Festa senza fine",
+      "hint": "Messico",
       "difficulty": "easy"
     },
     {
       "word": "Sharm el-Sheikh",
-      "hint": "Snorkeling al mattino",
+      "hint": "Mar Rosso",
       "difficulty": "easy"
     },
     {
       "word": "Club Med",
-      "hint": "Tutto incluso",
+      "hint": "Villaggio",
       "difficulty": "easy"
     },
     {
       "word": "Jesolo",
-      "hint": "Ombrellone affollato",
+      "hint": "Adriatico",
       "difficulty": "easy"
     },
     {
       "word": "Mallorca",
-      "hint": "Ragazzi in vacanza",
+      "hint": "Baleari",
       "difficulty": "easy"
     },
     {
       "word": "Bora Bora",
-      "hint": "Anniversario speciale",
+      "hint": "Polinesia",
       "difficulty": "easy"
     },
     {
       "word": "Phuket",
-      "hint": "Mercato notturno",
+      "hint": "Thailandia",
       "difficulty": "easy"
     },
     {
       "word": "Tropea",
-      "hint": "Scogliera a picco",
+      "hint": "Calabria",
       "difficulty": "easy"
     },
     {
       "word": "Aruba",
-      "hint": "Vacanza senza pensieri",
+      "hint": "Caraibi",
       "difficulty": "easy"
     },
     {
       "word": "Lago di Como",
-      "hint": "Gita in battello",
+      "hint": "Ville",
       "difficulty": "medium"
     },
     {
       "word": "Ischia",
-      "hint": "Giornate a mollo",
+      "hint": "Terme",
       "difficulty": "medium"
     },
     {
       "word": "Hurghada",
-      "hint": "Sabbia e piscina",
+      "hint": "Egitto",
       "difficulty": "medium"
     },
     {
       "word": "Punta Cana",
-      "hint": "Cocktail in piscina",
+      "hint": "Repubblica Dominicana",
       "difficulty": "medium"
     },
     {
       "word": "Zanzibar",
-      "hint": "Mare turchese",
+      "hint": "Tanzania",
       "difficulty": "medium"
     },
     {
       "word": "Rodi",
-      "hint": "Ruderi antichi",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Hvar",
-      "hint": "Vita da barca",
+      "hint": "Grecia",
       "difficulty": "medium"
     },
     {
       "word": "Bibione",
-      "hint": "Campeggio in famiglia",
+      "hint": "Veneto",
       "difficulty": "medium"
     },
     {
       "word": "Algarve",
-      "hint": "Scogliere e vento",
+      "hint": "Portogallo",
       "difficulty": "medium"
     },
     {
       "word": "Tenerife",
-      "hint": "Vacanza di primavera",
+      "hint": "Canarie",
       "difficulty": "medium"
     },
     {
       "word": "Tulum",
-      "hint": "Yoga sulla spiaggia",
+      "hint": "Rovine maya",
       "difficulty": "medium"
     },
     {
       "word": "Chamonix",
-      "hint": "Vacanza invernale",
+      "hint": "Francia",
       "difficulty": "medium"
     },
     {
       "word": "Cervinia",
-      "hint": "Settimana bianca",
+      "hint": "Sci",
       "difficulty": "medium"
     },
     {
       "word": "Lapponia",
-      "hint": "Notte senza fine",
+      "hint": "Babbo Natale",
       "difficulty": "medium"
     },
     {
       "word": "Saint-Tropez",
-      "hint": "Yacht e champagne",
+      "hint": "Costa Azzurra",
       "difficulty": "medium"
     },
     {
       "word": "Cefalonia",
-      "hint": "Acqua limpidissima",
+      "hint": "Isola greca",
       "difficulty": "medium"
     },
     {
       "word": "Corfù",
-      "hint": "Mare e silenzi",
+      "hint": "Ionio",
       "difficulty": "medium"
     },
     {
       "word": "Madeira",
-      "hint": "Fiori ovunque",
+      "hint": "Atlantico",
       "difficulty": "hard"
     },
     {
       "word": "Cinque Terre",
-      "hint": "Treno lento",
+      "hint": "Borghi colorati",
       "difficulty": "hard"
     },
     {
       "word": "Costa Smeralda",
-      "hint": "Villa sul mare",
+      "hint": "Sardegna",
       "difficulty": "hard"
     },
     {
       "word": "Gardaland",
-      "hint": "Urla di gioia",
+      "hint": "Parco giochi",
       "difficulty": "hard"
     },
     {
       "word": "Ko Samui",
-      "hint": "Festa sulla spiaggia",
+      "hint": "Isola thai",
       "difficulty": "hard"
     },
     {
       "word": "Creta",
-      "hint": "Gita nel passato",
+      "hint": "Minotauro",
       "difficulty": "hard"
     },
     {
       "word": "Zacinto",
-      "hint": "Scogliere di notte",
+      "hint": "Spiaggia del relitto",
       "difficulty": "hard"
     },
     {
       "word": "Lanzarote",
-      "hint": "Paesaggio lunare",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Ayia Napa",
-      "hint": "Vacanza degli universitari",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Kos",
-      "hint": "Taverna sul mare",
+      "hint": "Vulcani",
       "difficulty": "hard"
     }
   ]

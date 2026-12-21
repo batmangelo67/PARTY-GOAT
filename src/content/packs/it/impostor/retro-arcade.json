@@ -11,227 +11,187 @@
   "items": [
     {
       "word": "Pong",
-      "hint": "Sfida tra fratelli",
+      "hint": "Racchette",
       "difficulty": "easy"
     },
     {
       "word": "Space Invaders",
-      "hint": "Pausa merenda",
+      "hint": "Alieni",
       "difficulty": "easy"
     },
     {
       "word": "Pac-Man",
-      "hint": "Cena in ritardo",
+      "hint": "Fantasmi",
       "difficulty": "easy"
     },
     {
       "word": "Tetris",
-      "hint": "Valigia da chiudere",
+      "hint": "Blocchi",
       "difficulty": "easy"
     },
     {
       "word": "Donkey Kong",
-      "hint": "Prima cotta",
+      "hint": "Barili",
       "difficulty": "easy"
     },
     {
       "word": "Asteroids",
-      "hint": "Serata in campeggio",
+      "hint": "Astronave",
       "difficulty": "easy"
     },
     {
       "word": "Frogger",
-      "hint": "Corsa al bus",
+      "hint": "Rana",
       "difficulty": "easy"
     },
     {
       "word": "Galaga",
-      "hint": "Sabato di luglio",
+      "hint": "Sparatutto",
       "difficulty": "easy"
     },
     {
       "word": "Breakout",
-      "hint": "Pomeriggio di scuola",
+      "hint": "Mattoncini",
       "difficulty": "easy"
     },
     {
       "word": "Q*bert",
-      "hint": "Giornata storta",
+      "hint": "Piramide",
       "difficulty": "easy"
     },
     {
       "word": "Centipede",
-      "hint": "Coda alla posta",
+      "hint": "Insetti",
       "difficulty": "easy"
     },
     {
       "word": "Pitfall",
-      "hint": "Avventura al parco",
+      "hint": "Giungla",
       "difficulty": "easy"
     },
     {
       "word": "Dig Dug",
-      "hint": "Sabbia nei sandali",
+      "hint": "Scavare",
       "difficulty": "easy"
     },
     {
       "word": "Defender",
-      "hint": "Sveglio di notte",
+      "hint": "Difesa",
       "difficulty": "easy"
     },
     {
       "word": "Joust",
-      "hint": "Scommessa tra amici",
+      "hint": "Struzzi",
       "difficulty": "easy"
     },
     {
       "word": "Gradius",
-      "hint": "Libretto d'istruzioni",
+      "hint": "Navicella",
       "difficulty": "easy"
     },
     {
       "word": "Bomberman",
-      "hint": "Fuochi di Capodanno",
+      "hint": "Bombe",
       "difficulty": "easy"
     },
     {
       "word": "Lemmings",
-      "hint": "Gita di classe",
+      "hint": "Creaturine",
       "difficulty": "easy"
     },
     {
       "word": "Game Boy",
-      "hint": "Viaggi in treno",
+      "hint": "Portatile",
       "difficulty": "medium"
     },
     {
       "word": "Atari 2600",
-      "hint": "Salotto anni ottanta",
+      "hint": "Joystick",
       "difficulty": "medium"
     },
     {
       "word": "Mega Drive",
-      "hint": "Cena di famiglia",
+      "hint": "Sega",
       "difficulty": "medium"
     },
     {
       "word": "Commodore 64",
-      "hint": "Lezione di informatica",
+      "hint": "Cassette",
       "difficulty": "medium"
     },
     {
       "word": "Nintendo 64",
-      "hint": "Regalo di Natale",
+      "hint": "Console",
       "difficulty": "medium"
     },
     {
       "word": "Dreamcast",
-      "hint": "Cassetto dei ricordi",
+      "hint": "Ultima console",
       "difficulty": "medium"
     },
     {
       "word": "Cartuccia",
-      "hint": "Rito scaramantico",
+      "hint": "Soffiare",
       "difficulty": "medium"
     },
     {
       "word": "Double Dragon",
-      "hint": "Brutto mercoledì",
+      "hint": "Picchiaduro",
       "difficulty": "medium"
     },
     {
       "word": "Prince of Persia",
-      "hint": "Corsa a perdifiato",
+      "hint": "Trappole",
       "difficulty": "medium"
     },
     {
       "word": "Metroid",
-      "hint": "Missione notturna",
+      "hint": "Samus",
       "difficulty": "medium"
     },
     {
       "word": "Castlevania",
-      "hint": "Brivido d'ottobre",
+      "hint": "Vampiri",
       "difficulty": "medium"
     },
     {
       "word": "Bubble Bobble",
-      "hint": "Giochi d'infanzia",
+      "hint": "Draghetti",
       "difficulty": "medium"
     },
     {
       "word": "Rampage",
-      "hint": "Serata sbagliata",
+      "hint": "Mostri giganti",
       "difficulty": "medium"
     },
     {
       "word": "Paperboy",
-      "hint": "Sveglia all'alba",
+      "hint": "Giornali",
       "difficulty": "medium"
     },
     {
       "word": "Arkanoid",
-      "hint": "Gara di riflessi",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Lode Runner",
-      "hint": "Compito in classe",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Spy Hunter",
-      "hint": "Notte di pioggia",
+      "hint": "Rimbalzi",
       "difficulty": "medium"
     },
     {
       "word": "ZX Spectrum",
-      "hint": "Ore di caricamento",
+      "hint": "Computer",
       "difficulty": "medium"
     },
     {
       "word": "Missile Command",
-      "hint": "Prova antincendio",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Zaxxon",
-      "hint": "Gara a ostacoli",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Berzerk",
-      "hint": "Rimprovero del capo",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Gauntlet",
-      "hint": "Sala d'aspetto",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Robotron",
-      "hint": "Turno in fabbrica",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Tempest",
-      "hint": "Notte in barca",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Kaboom!",
-      "hint": "Piccolo incidente",
+      "hint": "Città",
       "difficulty": "hard"
     },
     {
       "word": "Lunar Lander",
-      "hint": "Sogno di bambino",
+      "hint": "Atterraggio",
       "difficulty": "hard"
     },
     {
       "word": "Ghosts 'n Goblins",
-      "hint": "Ore di fatica",
+      "hint": "Cavaliere",
       "difficulty": "hard"
     }
   ]

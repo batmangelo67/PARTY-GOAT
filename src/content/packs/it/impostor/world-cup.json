@@ -12,212 +12,192 @@
   "items": [
     {
       "word": "Italia",
-      "hint": "Brividi da stadio",
+      "hint": "Azzurri",
       "difficulty": "easy"
     },
     {
       "word": "Brasile",
-      "hint": "Gioco di gioia",
+      "hint": "Verdeoro",
       "difficulty": "easy"
     },
     {
       "word": "Argentina",
-      "hint": "Passione infinita",
+      "hint": "Albiceleste",
       "difficulty": "easy"
     },
     {
       "word": "Germania",
-      "hint": "Sfida storica",
+      "hint": "Mannschaft",
       "difficulty": "easy"
     },
     {
       "word": "Francia",
-      "hint": "Giovani talenti",
+      "hint": "Bleus",
       "difficulty": "easy"
     },
     {
       "word": "Spagna",
-      "hint": "Ritmo dell'estate",
+      "hint": "Furie rosse",
       "difficulty": "easy"
     },
     {
       "word": "Inghilterra",
-      "hint": "Attesa infinita",
+      "hint": "Tre leoni",
       "difficulty": "easy"
     },
     {
       "word": "Olanda",
-      "hint": "Sfortuna in finale",
+      "hint": "Arancione",
       "difficulty": "easy"
     },
     {
       "word": "Uruguay",
-      "hint": "Storia di pionieri",
+      "hint": "Celeste",
       "difficulty": "easy"
     },
     {
       "word": "Portogallo",
-      "hint": "Nostalgia del mare",
+      "hint": "Lusitani",
       "difficulty": "easy"
     },
     {
       "word": "Camerun",
-      "hint": "Grinta da outsider",
+      "hint": "Leoni indomabili",
       "difficulty": "easy"
     },
     {
       "word": "Stati Uniti",
-      "hint": "Calcio in crescita",
+      "hint": "America",
       "difficulty": "easy"
     },
     {
       "word": "Giappone",
-      "hint": "Piccolo ma prezioso",
+      "hint": "Samurai blu",
       "difficulty": "easy"
     },
     {
       "word": "Corea del Sud",
-      "hint": "Gruppo di ferro",
+      "hint": "Asia",
       "difficulty": "easy"
     },
     {
       "word": "Marocco",
-      "hint": "Squadra da seguire",
+      "hint": "Africa",
       "difficulty": "easy"
     },
     {
       "word": "Nigeria",
-      "hint": "Gioia contagiosa",
+      "hint": "Super Eagles",
       "difficulty": "easy"
     },
     {
       "word": "Messico",
-      "hint": "Serata calda",
+      "hint": "Sombrero",
       "difficulty": "easy"
     },
     {
       "word": "Croazia",
-      "hint": "Piccola grande squadra",
+      "hint": "Scacchi",
       "difficulty": "easy"
     },
     {
       "word": "Maracanã",
-      "hint": "Mare di gente",
+      "hint": "Rio",
       "difficulty": "medium"
     },
     {
       "word": "Mondiale 1982",
-      "hint": "Brividi d'estate",
+      "hint": "Spagna",
       "difficulty": "medium"
     },
     {
       "word": "Zico",
-      "hint": "Anni di magia",
+      "hint": "Udinese",
       "difficulty": "medium"
     },
     {
       "word": "Klinsmann",
-      "hint": "Idee nuove",
+      "hint": "Germania",
       "difficulty": "medium"
     },
     {
       "word": "Beckenbauer",
-      "hint": "Stile e pazienza",
+      "hint": "Kaiser",
       "difficulty": "medium"
     },
     {
       "word": "Platini",
-      "hint": "Lento e sicuro",
+      "hint": "Juventus",
       "difficulty": "medium"
     },
     {
       "word": "Cannavaro",
-      "hint": "Ritmo e disciplina",
+      "hint": "Capitano 2006",
       "difficulty": "medium"
     },
     {
       "word": "Klose",
-      "hint": "Freddo sotto porta",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Hagi",
-      "hint": "Piedi di velluto",
+      "hint": "Record di gol",
       "difficulty": "medium"
     },
     {
       "word": "Gerd Müller",
-      "hint": "Gol da area",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Jules Rimet",
-      "hint": "Dietro le quinte",
+      "hint": "Bomber",
       "difficulty": "medium"
     },
     {
       "word": "Doha",
-      "hint": "Mondiali in autunno",
+      "hint": "Qatar",
       "difficulty": "medium"
     },
     {
       "word": "Vuvuzela",
-      "hint": "Mal d'orecchie",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Telstar",
-      "hint": "Vecchio pallone",
+      "hint": "Sudafrica",
       "difficulty": "medium"
     },
     {
       "word": "Wembley",
-      "hint": "Ricordi di bambino",
+      "hint": "Londra",
       "difficulty": "medium"
     },
     {
       "word": "Azzurri",
-      "hint": "Squadra di famiglia",
+      "hint": "Italia",
       "difficulty": "medium"
     },
     {
       "word": "Gigi Riva",
-      "hint": "Eroe di sempre",
+      "hint": "Cagliari",
       "difficulty": "medium"
     },
     {
       "word": "Matthäus",
-      "hint": "Anni novanta",
+      "hint": "Mediano",
       "difficulty": "medium"
     },
     {
       "word": "Girone",
-      "hint": "Fasi iniziali",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Mondiale 1930",
-      "hint": "Primo viaggio",
+      "hint": "Gruppo",
       "difficulty": "hard"
     },
     {
       "word": "Commissario tecnico",
-      "hint": "Decisioni all'ultimo",
+      "hint": "Allenatore",
       "difficulty": "hard"
     },
     {
       "word": "Scarpa d'oro",
-      "hint": "Gol a valanga",
+      "hint": "Capocannoniere",
       "difficulty": "hard"
     },
     {
       "word": "Finale 1994",
-      "hint": "Lacrime d'estate",
+      "hint": "Pasadena",
       "difficulty": "hard"
     },
     {
       "word": "Supplementari",
-      "hint": "Stanchezza infinita",
+      "hint": "Trenta minuti",
       "difficulty": "hard"
     },
     {
@@ -227,12 +207,12 @@
     },
     {
       "word": "Quattro stelle",
-      "hint": "Tanti anni dopo",
+      "hint": "Titoli",
       "difficulty": "hard"
     },
     {
       "word": "Mascotte",
-      "hint": "Regalo ai bambini",
+      "hint": "Pupazzo",
       "difficulty": "hard"
     }
   ]

@@ -11,227 +11,227 @@
   "items": [
     {
       "word": "Zumba",
-      "hint": "Festa in palestra",
+      "hint": "Ballo",
       "difficulty": "easy"
     },
     {
       "word": "Pilates",
-      "hint": "Respirazione lenta",
+      "hint": "Core",
       "difficulty": "easy"
     },
     {
       "word": "Spinning",
-      "hint": "Musica a palla",
+      "hint": "Bici",
       "difficulty": "easy"
     },
     {
       "word": "Stretching",
-      "hint": "Mattina di pigrizia",
+      "hint": "Allungamento",
       "difficulty": "easy"
     },
     {
       "word": "Riscaldamento",
-      "hint": "Prima di iniziare",
+      "hint": "Inizio",
       "difficulty": "easy"
     },
     {
       "word": "Cardio",
-      "hint": "Fiato corto",
+      "hint": "Corsa",
       "difficulty": "easy"
     },
     {
       "word": "Addominali",
-      "hint": "Estate in arrivo",
+      "hint": "Pancia",
       "difficulty": "easy"
     },
     {
       "word": "Flessioni",
-      "hint": "Allenamento a casa",
+      "hint": "Braccia",
       "difficulty": "easy"
     },
     {
       "word": "Bodybuilding",
-      "hint": "Specchio e fatica",
+      "hint": "Muscoli",
       "difficulty": "easy"
     },
     {
       "word": "Personal trainer",
-      "hint": "Sveglia alle sei",
+      "hint": "Allenatore",
       "difficulty": "easy"
     },
     {
       "word": "Proteine",
-      "hint": "Dopo l'allenamento",
+      "hint": "Frullato",
       "difficulty": "easy"
     },
     {
       "word": "Sudore",
-      "hint": "Giornata calda",
+      "hint": "Asciugamano",
       "difficulty": "easy"
     },
     {
       "word": "Sala pesi",
-      "hint": "Orario di punta",
+      "hint": "Bilancieri",
       "difficulty": "easy"
     },
     {
       "word": "Abbonamento",
-      "hint": "Propositi di gennaio",
+      "hint": "Mensile",
       "difficulty": "easy"
     },
     {
       "word": "Step aerobica",
-      "hint": "Tuta anni Ottanta",
+      "hint": "Gradino",
       "difficulty": "easy"
     },
     {
       "word": "Crunch",
-      "hint": "Ultimo esercizio",
+      "hint": "Tappetino",
       "difficulty": "easy"
     },
     {
       "word": "Scheda di allenamento",
-      "hint": "Lista della spesa",
+      "hint": "Esercizi",
       "difficulty": "easy"
     },
     {
       "word": "Pausa",
-      "hint": "Fiato per ripartire",
+      "hint": "Recupero",
       "difficulty": "easy"
     },
     {
       "word": "Massa muscolare",
-      "hint": "Mesi di fatica",
+      "hint": "Volume",
       "difficulty": "easy"
     },
     {
       "word": "Sprint",
-      "hint": "Inseguire il treno",
+      "hint": "Velocità",
       "difficulty": "easy"
     },
     {
       "word": "Squat",
-      "hint": "Gambe in fiamme",
+      "hint": "Gambe",
       "difficulty": "medium"
     },
     {
       "word": "Plank",
-      "hint": "Statua vivente",
+      "hint": "Immobile",
       "difficulty": "medium"
     },
     {
       "word": "Burpees",
-      "hint": "Lamento urlato",
+      "hint": "Faticosi",
       "difficulty": "medium"
     },
     {
       "word": "Defaticamento",
-      "hint": "Ultimi minuti",
+      "hint": "Fine",
       "difficulty": "medium"
     },
     {
       "word": "Affondi",
-      "hint": "Gambe tremanti",
+      "hint": "Passi",
       "difficulty": "medium"
     },
     {
       "word": "Trazioni",
-      "hint": "Braccia stanche",
+      "hint": "Sbarra",
       "difficulty": "medium"
     },
     {
       "word": "Shaker",
-      "hint": "Borraccia piena",
+      "hint": "Polvere",
       "difficulty": "medium"
     },
     {
       "word": "Dieta chetogenica",
-      "hint": "Niente pasta",
+      "hint": "Niente carboidrati",
       "difficulty": "medium"
     },
     {
       "word": "Spogliatoio",
-      "hint": "Chiacchiere",
+      "hint": "Armadietti",
       "difficulty": "medium"
     },
     {
       "word": "Ripetizioni",
-      "hint": "Un altro ancora",
+      "hint": "Contare",
       "difficulty": "medium"
     },
     {
       "word": "Serie",
-      "hint": "Ancora un po'",
+      "hint": "Set",
       "difficulty": "medium"
     },
     {
       "word": "Jumping jack",
-      "hint": "Salti a ritmo",
+      "hint": "Saltelli",
       "difficulty": "medium"
     },
     {
       "word": "Mountain climber",
-      "hint": "Ritmo sulle mani",
+      "hint": "Ginocchia al petto",
       "difficulty": "medium"
     },
     {
       "word": "Stacco da terra",
-      "hint": "Peso sollevato",
+      "hint": "Bilanciere",
       "difficulty": "medium"
     },
     {
       "word": "Carico di carboidrati",
-      "hint": "Vigilia della gara",
+      "hint": "Pasta",
       "difficulty": "medium"
     },
     {
       "word": "Massaggio sportivo",
-      "hint": "Dolori postumi",
+      "hint": "Fisioterapista",
       "difficulty": "medium"
     },
     {
       "word": "Ginnastica posturale",
-      "hint": "Scrivania e pausa",
+      "hint": "Schiena",
       "difficulty": "medium"
     },
     {
       "word": "Pre-allenamento",
-      "hint": "Prima di entrare",
+      "hint": "Caffeina",
       "difficulty": "medium"
     },
     {
       "word": "Crossfit",
-      "hint": "Sfida tra sconosciuti",
+      "hint": "Box",
       "difficulty": "hard"
     },
     {
       "word": "HIIT",
-      "hint": "Cuore impazzito",
+      "hint": "Intervalli",
       "difficulty": "hard"
     },
     {
       "word": "Carico massimale",
-      "hint": "Limite da superare",
+      "hint": "Record",
       "difficulty": "hard"
     },
     {
       "word": "Tabata",
-      "hint": "Cronometro in mano",
+      "hint": "Venti secondi",
       "difficulty": "hard"
     },
     {
       "word": "Ponte glutei",
-      "hint": "Schiena al suolo",
+      "hint": "Sedere",
       "difficulty": "hard"
     },
     {
       "word": "Foam roller",
-      "hint": "Massaggio casalingo",
+      "hint": "Rullo",
       "difficulty": "hard"
     },
     {
       "word": "Circuit training",
-      "hint": "Ritmo da allenatore",
+      "hint": "Stazioni",
       "difficulty": "hard"
     }
   ]
