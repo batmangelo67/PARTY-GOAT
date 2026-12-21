@@ -34,6 +34,22 @@ function installProbes(): void {
   };
   Object.defineProperty(navigator, "wakeLock", { value: fakeWakeLock, configurable: true });
 
+  // Keeps test runs silent: whatever is wired to the speakers goes through a zero-volume node instead.
+  const silencers = new WeakMap<BaseAudioContext, GainNode>();
+  const originalConnect = AudioNode.prototype.connect as (this: AudioNode, ...args: unknown[]) => unknown;
+  AudioNode.prototype.connect = function mutedConnect(this: AudioNode, target: unknown, ...rest: unknown[]) {
+    if (!(target instanceof AudioDestinationNode)) return originalConnect.call(this, target, ...rest);
+    let silencer = silencers.get(this.context);
+    if (!silencer) {
+      silencer = this.context.createGain();
+      silencer.gain.value = 0;
+      originalConnect.call(silencer, target);
+      silencers.set(this.context, silencer);
+    }
+    originalConnect.call(this, silencer, ...rest);
+    return target;
+  } as typeof AudioNode.prototype.connect;
+
   const AudioContextClass = window.AudioContext ?? (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;
   if (AudioContextClass) {
     const countVoice = () => {
