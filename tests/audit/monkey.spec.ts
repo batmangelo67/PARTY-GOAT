@@ -1,5 +1,6 @@
 import { test } from "@playwright/test";
-import { PLAYER_NAMES, Session, addPlayers, gotoHome, openGame, settle, writeJson } from "./lib/driver";
+import { PLAYER_NAMES, Session, addPlayers, expectNoFindings, gotoHome, openGame, settle, writeJson } from "./lib/driver";
+import { errorFindings } from "./lib/findings";
 import { AUDIT_GAMES } from "./lib/games";
 import { langOf, tr } from "./lib/i18n";
 import { instrument } from "./lib/instrument";
@@ -84,5 +85,6 @@ for (const game of AUDIT_GAMES) {
       await page.waitForTimeout(40);
     }
     writeJson(`${info.project.name}/monkey-${game.id}.json`, { project: info.project.name, game: game.id, seed, steps: STEPS, reentries, anomalies: [...new Set(anomalies)].slice(0, 30), errors });
+    expectNoFindings([...new Set(anomalies), ...errorFindings(errors)]);
   });
 }

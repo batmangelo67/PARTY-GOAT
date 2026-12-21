@@ -1,5 +1,6 @@
 import { test } from "@playwright/test";
-import { Session, gotoHome, settle, writeJson } from "./lib/driver";
+import { Session, expectNoFindings, gotoHome, settle, writeJson } from "./lib/driver";
+import { errorFindings, screenFindings } from "./lib/findings";
 import { langOf } from "./lib/i18n";
 import { instrument } from "./lib/instrument";
 
@@ -46,4 +47,5 @@ test("other screens", async ({ page }, info) => {
     }
   }
   writeJson(`${info.project.name}/screens.json`, { project: info.project.name, screens: [...session.screens.values()], errors });
+  expectNoFindings([...screenFindings(session.screens.values()), ...errorFindings(errors)]);
 });

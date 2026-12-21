@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import type { Page } from "@playwright/test";
+import { expect, type Page } from "@playwright/test";
 import type { MessageKey } from "../../../src/i18n/en";
 import { tr, type Lang } from "./i18n";
 import { checkLayout, type LayoutIssue } from "./layout";
@@ -242,6 +242,11 @@ export async function driveUntil(session: Session, done: () => Promise<boolean>,
     await doAction(session, pick, step);
   }
   return done();
+}
+
+// Fails the test with every problem in the message. Call it after writeJson, so the data survives.
+export function expectNoFindings(findings: readonly string[]): void {
+  expect(findings, "problems found by the audit").toEqual([]);
 }
 
 export function writeJson(file: string, data: unknown): void {

@@ -50,7 +50,7 @@ Other commands:
 | `npm test` | Runs all unit tests |
 | `npm run validate:packs` | Validates every content pack against the schema |
 | `npm run make:icons` | Redraws the app icons in `public/` from the mascot (uses the Playwright Chromium) |
-| `npm run audit` | Builds and runs the UX audit (Playwright, WebKit + Chromium, 3 iPhone sizes, EN + IT) |
+| `npm run audit` | Builds and runs the UX audit (Playwright, WebKit + Chromium, 3 iPhone sizes, EN + IT); fails on any problem it finds |
 | `npm run audit:report -- <label>` | Summarises an audit run into `docs/audit/summary-<label>.md` |
 
 The audit needs the browsers once: `npx playwright install webkit chromium`. Set `AUDIT_LABEL=<label>` to keep a run apart (`docs/audit/runs/<label>/`, ignored by git). Results and findings live in `docs/UX-AUDIT.md`.

@@ -7,6 +7,7 @@ import {
   Session,
   addPlayers,
   doAction,
+  expectNoFindings,
   gotoHome,
   openGame,
   pickNextAction,
@@ -15,6 +16,7 @@ import {
   settle,
   writeJson,
 } from "./lib/driver";
+import { errorFindings, exitFindings } from "./lib/findings";
 import { AUDIT_GAMES } from "./lib/games";
 import { langOf, tr, type Lang } from "./lib/i18n";
 import { instrument, readProbe, setVisibility } from "./lib/instrument";
@@ -117,9 +119,7 @@ for (const game of AUDIT_GAMES) {
     // 4. Background + return while a timer, fuse or turn is running.
     session = await newGameSession(page, lang, project, game.id);
     await advance(session, game.id === "bomb" ? 1 : game.id === "forbidden-words" ? 1 : 0);
-    const timerBefore = await page.locator("[role=timer]").first().textContent({ timeout: 500 }).catch(() => null);
-    const voicesBefore = (await readProbe(page)).voices;
-    await setVisibility(page, "hidden");
+    const { voices: voicesBefore, timer: timerBefore } = await setVisibility(page, "hidden");
     await page.clock.fastForward("01:00");
     const voicesWhileHidden = (await readProbe(page)).voices - voicesBefore;
     await setVisibility(page, "visible");
@@ -160,6 +160,8 @@ for (const game of AUDIT_GAMES) {
     await page.waitForTimeout(800);
     const reload = { landedOn: new URL(page.url()).hash, screen: (await bodyText(page)).slice(0, 80) };
 
-    writeJson(`${project}/exits-${game.id}.json`, { project, game: game.id, screens, back, reload, background, leak, landscape, errors });
+    const record = { project, game: game.id, screens, back, reload, background, leak, landscape, errors };
+    writeJson(`${project}/exits-${game.id}.json`, record);
+    expectNoFindings([...exitFindings(record), ...errorFindings(errors)]);
   });
 }

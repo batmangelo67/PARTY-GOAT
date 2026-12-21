@@ -80,10 +80,16 @@ export async function readProbe(page: Page): Promise<ProbeState> {
 }
 
 // Simulates the app going to the background and back (home button, lock screen, app switcher).
-export async function setVisibility(page: Page, state: "hidden" | "visible"): Promise<void> {
-  await page.evaluate((next) => {
+// Returns the sound count and timer text from the same instant, so a running tick can't slip in between.
+export async function setVisibility(page: Page, state: "hidden" | "visible"): Promise<{ voices: number; timer: string | null }> {
+  return page.evaluate((next) => {
+    const before = {
+      voices: (window as unknown as { __audit: ProbeState }).__audit.voices,
+      timer: document.querySelector("[role=timer]")?.textContent ?? null,
+    };
     Object.defineProperty(document, "visibilityState", { value: next, configurable: true });
     Object.defineProperty(document, "hidden", { value: next === "hidden", configurable: true });
     document.dispatchEvent(new Event("visibilitychange"));
+    return before;
   }, state);
 }

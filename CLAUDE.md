@@ -8,7 +8,7 @@ Installed on iPhone from Safari, hosted on Vercel. No backend, accounts, analyti
 - `npm run dev`: local app. `npm run build`: also run it after touching config, dependencies or the PWA setup.
 - `npm run validate:packs`: only the pack tests.
 - `npm run audit -- --project=webkit-se-en`: plays every game in a real browser, 2-3 min per project. Run it after changing flow, navigation or layout.
-  A pass only means the games could be played: problems are recorded, not asserted. Read them with `npm run audit:report -- latest`.
+  It fails on layout, exit, wake lock, sound, memory, offline and error problems. Summarise a run with `npm run audit:report -- latest`.
 
 Merging to `main` deploys the live app. Work on a branch and open a PR; a hook blocks Claude's direct pushes to `main`.
 
