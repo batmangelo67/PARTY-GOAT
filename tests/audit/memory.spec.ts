@@ -1,5 +1,6 @@
 import { test } from "@playwright/test";
-import { PLAYER_NAMES, Session, addPlayers, gotoHome, openGame, settle, writeJson } from "./lib/driver";
+import { PLAYER_NAMES, Session, addPlayers, expectNoFindings, gotoHome, openGame, settle, writeJson } from "./lib/driver";
+import { failedChecks } from "./lib/findings";
 import { AUDIT_GAMES } from "./lib/games";
 import { langOf } from "./lib/i18n";
 import { instrument } from "./lib/instrument";
@@ -56,6 +57,8 @@ for (const game of AUDIT_GAMES) {
     if (await lastRadio.isVisible().catch(() => false)) await lastRadio.click();
     const firstSwitch = page.locator("main [role=switch]").first();
     if (await firstSwitch.isVisible().catch(() => false)) await firstSwitch.click();
+    // Not every setup screen lists the players, so compare with what was there.
+    const playersBefore = await page.locator("main li input, main [data-player-name]").count();
     const before = await snapshotSetup(page);
     before.packs = await togglePack(page, game.id);
 
@@ -67,14 +70,15 @@ for (const game of AUDIT_GAMES) {
     const after = await snapshotSetup(page);
     after.packs = await readPacks(page, game.id);
     const playersKept = await page.locator("main li input, main [data-player-name]").count();
-    writeJson(`${info.project.name}/memory-${game.id}.json`, {
-      project: info.project.name,
-      game: game.id,
-      optionsKept: JSON.stringify(before.radios) === JSON.stringify(after.radios) && JSON.stringify(before.switches) === JSON.stringify(after.switches),
-      packsKept: before.packs === after.packs,
-      before,
-      after,
-      playersKept,
-    });
+    const optionsKept = JSON.stringify(before.radios) === JSON.stringify(after.radios) && JSON.stringify(before.switches) === JSON.stringify(after.switches);
+    const packsKept = before.packs === after.packs;
+    writeJson(`${info.project.name}/memory-${game.id}.json`, { project: info.project.name, game: game.id, optionsKept, packsKept, before, after, playersBefore, playersKept });
+    expectNoFindings(
+      failedChecks([
+        [!optionsKept, "options were forgotten after a relaunch"],
+        [!packsKept, "the pack choice was forgotten after a relaunch"],
+        [playersKept !== playersBefore, `${playersBefore} players before the relaunch, ${playersKept} after`],
+      ]),
+    );
   });
 }

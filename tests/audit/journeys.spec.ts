@@ -1,15 +1,17 @@
-import { expect, test } from "@playwright/test";
+import { test } from "@playwright/test";
 import {
   PLAYER_NAMES,
   Session,
   addPlayers,
   driveUntil,
+  expectNoFindings,
   gotoHome,
   openGame,
   resultReached,
   settle,
   writeJson,
 } from "./lib/driver";
+import { errorFindings, failedChecks, screenFindings } from "./lib/findings";
 import { AUDIT_GAMES, type AuditGame } from "./lib/games";
 import { langOf } from "./lib/i18n";
 import { instrument, readProbe } from "./lib/instrument";
@@ -73,7 +75,7 @@ for (const game of AUDIT_GAMES) {
     // Relaunch: a new page in the same browser profile, like reopening the Home Screen app after
     // iOS evicted it. Only what the app stored survives.
     const app = await page.context().newPage();
-    await instrument(app);
+    const appErrors = await instrument(app);
     await page.close();
     await gotoHome(app);
     const repeat = new Session(app, lang, info.project.name, `repeat-${game.id}`, { shots: false, layout: false });
@@ -113,9 +115,18 @@ for (const game of AUDIT_GAMES) {
       wakeLockActiveAtHome: probe.activeLocks,
       steps: first.steps,
       screens: [...first.screens.values()],
-      errors,
+      errors: { console: [...errors.console, ...appErrors.console], page: [...errors.page, ...appErrors.page] },
     };
     writeJson(`${info.project.name}/journey-${game.id}.json`, result);
-    expect.soft(reached, "round reached a result").toBe(true);
+    expectNoFindings([
+      ...failedChecks([
+        [!reached, "the round never reached a result"],
+        [playAgainTaps === null, "no way to play again after the round"],
+        [!repeatReachedPlay, "after a relaunch, Start did not reach the game"],
+        [probe.activeLocks > 0, `${probe.activeLocks} wake locks still held on home`],
+      ]),
+      ...screenFindings(first.screens.values()),
+      ...errorFindings(result.errors),
+    ]);
   });
 }

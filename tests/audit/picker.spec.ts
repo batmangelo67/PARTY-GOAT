@@ -1,5 +1,6 @@
 import { test } from "@playwright/test";
-import { PLAYER_NAMES, Session, addPlayers, gotoHome, openGame, settle, writeJson } from "./lib/driver";
+import { PLAYER_NAMES, Session, addPlayers, expectNoFindings, gotoHome, openGame, settle, writeJson } from "./lib/driver";
+import { errorFindings } from "./lib/findings";
 import { langOf } from "./lib/i18n";
 import { instrument } from "./lib/instrument";
 import { startFromSetup } from "./lib/start";
@@ -15,7 +16,7 @@ async function checkboxes(page: import("@playwright/test").Page) {
 
 test("picker effort", async ({ page }, info) => {
   const lang = langOf(info.project.name);
-  await instrument(page);
+  const errors = await instrument(page);
   await gotoHome(page);
   const session = new Session(page, lang, info.project.name, "picker", { shots: false, layout: false });
   await openGame(session, GAME);
@@ -66,4 +67,5 @@ test("picker effort", async ({ page }, info) => {
   const allPacksTaps = session.taps - startAll;
 
   writeJson(`${info.project.name}/picker.json`, { project: info.project.name, newPicker, packsListed: total, target, onePackTaps, allPacksTaps });
+  expectNoFindings(errorFindings(errors));
 });

@@ -2,7 +2,8 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { test } from "@playwright/test";
-import { PLAYER_NAMES, Session, addPlayers, gotoHome, openGame, writeJson } from "./lib/driver";
+import { PLAYER_NAMES, Session, addPlayers, expectNoFindings, gotoHome, openGame, writeJson } from "./lib/driver";
+import { errorFindings, failedChecks } from "./lib/findings";
 import { langOf } from "./lib/i18n";
 import { instrument } from "./lib/instrument";
 import { startFromSetup } from "./lib/start";
@@ -67,7 +68,8 @@ test("first load and offline", async ({ page, context, browserName }, info) => {
     await context.setOffline(true);
     try {
       await page.reload();
-      await gotoHome(page);
+      // No second navigation here: it would cancel the 3D art still loading and log a false error.
+      await page.locator('a[href="#/play/impostor/setup"]').waitFor({ timeout: 20_000 });
       const session = new Session(page, lang, info.project.name, "offline", { shots: false, layout: false });
       await openGame(session, "impostor");
       await addPlayers(session, PLAYER_NAMES);
@@ -86,4 +88,12 @@ test("first load and offline", async ({ page, context, browserName }, info) => {
   }
 
   writeJson(`${info.project.name}/offline-perf.json`, { project: info.project.name, sizes: buildSizes(), homeVisibleMs, throttledHomeVisibleMs: throttled, timing, swReady, offline, errors });
+  expectNoFindings([
+    ...failedChecks([
+      [swReady !== "ready", `the service worker was not ready (${swReady}), so offline could not work`],
+      [offline.tested === true && offline.homeLoads !== true, `offline, the app did not load: ${String(offline.error)}`],
+      [offline.homeLoads === true && offline.reachedPlay !== true, "offline, Impostor did not start"],
+    ]),
+    ...errorFindings(errors),
+  ]);
 });

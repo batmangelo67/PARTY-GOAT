@@ -50,6 +50,8 @@ function chromiumProject(lang: LocaleKey) {
 
 export default defineConfig({
   testDir: ".",
+  // *.test.ts files under lib/ are vitest unit tests.
+  testMatch: "*.spec.ts",
   outputDir: `../../docs/audit/runs/test-output-${process.env.AUDIT_LABEL ?? "latest"}`,
   timeout: 240_000,
   fullyParallel: true,

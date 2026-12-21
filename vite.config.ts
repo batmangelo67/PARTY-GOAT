@@ -43,7 +43,7 @@ export default defineConfig({
   ],
   test: {
     environment: "node",
-    include: ["src/**/*.test.ts"],
+    include: ["src/**/*.test.ts", "tests/audit/lib/**/*.test.ts"],
     // The module cache keeps stale import.meta.glob results, so new pack files would go unvalidated.
     fsModuleCache: false,
   },
