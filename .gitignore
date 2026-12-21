@@ -8,8 +8,10 @@ coverage/
 .DS_Store
 .vercel/
 
-# Claude / claude-flow / ruflo tooling (not part of the app)
-.claude/
+# Claude / claude-flow / ruflo tooling (only the shared settings and hooks are tracked)
+.claude/*
+!.claude/settings.json
+!.claude/hooks/
 .claude-flow/
 .swarm/
 .hive-mind/
@@ -21,4 +23,5 @@ ruvector.db
 
 # Audit harness raw output (curated evidence lives in docs/audit/)
 docs/audit/runs/
+docs/audit/*-latest.*
 dist-next/

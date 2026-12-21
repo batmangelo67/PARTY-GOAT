@@ -18,8 +18,8 @@ The app name lives in one constant: `APP_NAME` in `src/app/constants.ts`.
 ## How it plays
 
 - **Play again in one tap.** Home shows a card for the last game: same players, packs and options, straight to the first card.
-- **Short setup.** Players as one row once they're in, packs as one row ("Mix of all 14 packs"), the option that matters, the rest under *More options*. Every game remembers its options and packs.
-- **Pack picker.** Search, *Mix everything*, *Surprise me*, *Clear*, Recent and Starred shortcuts, language and spice chips, *+ New pack* for your own.
+- **Short setup.** Players as one row once they're in, packs as one row ("Suggested mix · 5 packs"), the option that matters, the rest under *More options*. Every game remembers its options and packs.
+- **Pack picker.** Up to 5 packs per game: search, topic chips, *Surprise me*, *Clear*, a star per pack, language and spice chips, *+ New pack* for your own.
 - **Leave any time.** ✕ in the top corner of every game screen. If a round would be lost it pauses first (Keep playing, Change setup, Home). The iPhone back swipe does the same, and locking the phone pauses timers, the bomb and turns.
 
 Packs can also be browsed, created, edited, imported and exported from the **Packs** screen (home or Settings).
@@ -27,7 +27,7 @@ Look and feel (mascot, colours, motion) are described in `docs/DESIGN.md`.
 
 ## Run locally
 
-You need [Node.js](https://nodejs.org) 20 or newer.
+You need [Node.js](https://nodejs.org) 22.22 or newer.
 
 ```bash
 npm install
@@ -45,6 +45,7 @@ Other commands:
 |---|---|
 | `npm run build` | Production build into `dist/` (includes the service worker) |
 | `npm run preview` | Serves the production build locally, to test offline mode |
+| `npm run check` | Types, unit tests and pack validation in one go (about 5 seconds) |
 | `npm run typecheck` | Checks TypeScript types |
 | `npm test` | Runs all unit tests |
 | `npm run validate:packs` | Validates every content pack against the schema |
@@ -67,38 +68,25 @@ Install on iPhone: open the Vercel URL in Safari, tap **Share → Add to Home Sc
 
 ## Add a content pack
 
-1. Create `src/content/packs/<lang>/<slug>.json`, where `<lang>` is `en` or `it`. The `id` must be `<lang>-<slug>`.
-2. Use one of the existing kinds:
+1. Create `src/content/packs/<lang>/<game>/<slug>.json`, where `<lang>` is `en` or `it` and `<game>` is the game's id (its folder name in `src/games/`). The pack `id` must be `<lang>-<game>-<slug>`.
+2. Fill it in, for example:
 
 ```json
 {
-  "id": "en-sports",
-  "title": "Sports",
-  "language": "en",
-  "spice": 0,
-  "kind": "words",
-  "games": ["impostor"],
-  "items": [{ "word": "Tennis", "hint": "Racket" }]
-}
-```
-
-```json
-{
-  "id": "en-travel",
-  "title": "Travel",
+  "id": "en-whos-the-liar-pets",
+  "title": "Pets",
   "language": "en",
   "spice": 0,
   "kind": "question-pairs",
   "games": ["whos-the-liar"],
-  "items": [{ "question": "Where would you go on honeymoon?", "liarQuestion": "Where would you go on a work trip?" }]
+  "group": "general",
+  "items": [{ "question": "What would you name a dog?", "liarQuestion": "What would you name a boat?" }]
 }
 ```
 
-A third kind, `prompts`, holds cards like `{ "text": "Never have I ever ..." }` for Never have I ever.
+3. Run `npm run validate:packs`. A broken pack fails with the file name and the bad field. Packs need at least 25 items.
 
-3. Run `npm run validate:packs`. A broken pack fails the tests with the file name and the bad field.
-
-`spice` goes from 0 (clean) to 3; packs above the spice limit (default 1, "Cheeky") stay hidden until the limit is raised in the picker or Settings. Hints are 1 to 3 words and must not contain the word. Item IDs are generated automatically. See `docs/CONTENT.md` for the full authoring rules.
+`spice` goes from 0 (clean) to 3; packs above the spice limit (default 1, "Cheeky") stay hidden until the limit is raised in the picker or Settings. The item shape of each kind and the authoring rules are in `docs/CONTENT.md`; which packs exist and how big they should be is in `docs/TAXONOMY.md`.
 
 ## Add a game
 
@@ -111,6 +99,9 @@ export const myGame: GameDefinition = {
   id: MY_GAME_ID,
   nameKey: "myGame.name",
   descriptionKey: "myGame.description",
+  taglineKey: "myGame.tagline",
+  ruleKeys: ["myGame.rules.1", "myGame.rules.2"],
+  minPlayers: MIN_PLAYERS,
   accent: MY_GAME_ACCENT,
   Glyph: MyGameGlyph,
   acceptsKinds: ["words"],
@@ -124,7 +115,7 @@ export const myGame: GameDefinition = {
 5. Add its text to `src/i18n/en.ts` and `src/i18n/it.ts` (a missing Italian key is a type error).
 6. Reuse the engine in `src/engine/`: `SetupLayout` and `SetupPlayers` for setup, `PassPhone`, `Timer`, `Voting`, `RoundResult`, `drawItem` (no-repeat picks), `random.ts`, and the hidden-role helpers in `roles.ts`. Mark result screens with `<Screen settled>` so leaving them never asks for a confirm; the exit button, pause menu and back-gesture handling come for free.
 
-A new pack kind goes into the union in `src/content/schema.ts`, plus a case in `itemKey` in `src/content/items.ts`.
+A new pack kind goes into the union in `src/content/schema.ts`, plus a case in each place listed in the comment in that file.
 
 ## Project layout
 

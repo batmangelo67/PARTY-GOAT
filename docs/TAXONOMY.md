@@ -4,6 +4,8 @@ Source of truth for WHAT packs exist, how they are organised, and what each game
 Read it when generating content, changing the schema, or building the pack picker.
 `docs/CONTENT.md` covers pack JSON mechanics. Where the two disagree, THIS file wins (see "Changes to existing docs").
 
+"Taboom" below is the game shipped as **Forbidden words** (id `forbidden-words`).
+
 Legend: ➕ = added suggestion (strike what you don't want). 🇮🇹 = Italian-specific content.
 
 ## 1. Model

@@ -9,7 +9,7 @@ Update the Status column at the end of every stage.
 |---|---|---|
 | 1 | Scaffold, PWA, i18n, storage, schema, loader, shared engine | done |
 | 2 | Impostor (clue modes) + Who's the Liar + starter EN/IT packs | done |
-| 3 | Custom pack editor, pack browser, import/export, bulk packs | done (bulk packs still to generate) |
+| 3 | Custom pack editor, pack browser, import/export, bulk packs | done (bulk packs came with stage 10) |
 | 4 | Who's got the bomb, Never have I ever | done |
 | 5 | Truth or dare, Most likely to, 10/10 but... | done |
 | 6 | Forbidden words, Mind match | done |
@@ -77,8 +77,18 @@ Update the Status column at the end of every stage.
 **Circa** (numeric): everyone secretly enters a number, closest wins. **Circa Impostor** (a setup toggle on the same game): one player gets the decoy question and must bluff, then the group discusses and votes; only items with a decoy are used. Needs verified answers.
 
 ## Shared engine contract
-Every game exports `{ id, nameKey, descriptionKey, taglineKey, ruleKeys, minPlayers, icon, acceptsKinds, SetupScreen, PlayScreen }` and is registered in one registry file. Games reuse: players, PassPhone, Timer, Voting, random, history, content picker. If a game needs something new in the engine, add it generically, not per game.
+Every game exports a `GameDefinition` (`src/games/types.ts`) and is registered in `src/games/registry.ts`. Games reuse: players, PassPhone, Timer, Voting, random, history, content picker. If a game needs something new in the engine, add it generically, not per game.
 
 ## Next up
-All twelve stages are done. Latest content pass: the 13 sexual Adults packs per language (EN + IT) were rewritten as explicit 21+ (swearing, sex acts, toys, porn terms), with the limits listed in `docs/TAXONOMY.md`. Open items:
-- Deferred from the UX audit (details in `docs/UX-AUDIT.md`): a smaller shared vendor chunk.
+All twelve stages are done. Open work, most valuable first. Remove an item when it ships.
+
+1. **Make `npm run audit` fail on what it finds.** It records layout, exit, wake lock, sound and offline results, but almost nothing asserts them, so it prints "passed" with problems in the data. Done when recorded issues fail the run and a deliberately broken screen has been seen failing.
+2. **Clipped text on the iPhone SE** (audit run, 2026-12-21): the Truth or dare "1 done · 0 skipped" line (EN), the title of the Amusement Park pack on its detail screen (EN), and the name "Alessandra" in Circa (IT).
+3. **Packs under their size in `docs/TAXONOMY.md`:** 32 Impostor packs under 40 items, 12 Never have I ever packs under 40, 18 Bomb packs under 60. All pass the 25-item floor. Grow them, or lower the targets.
+4. **Real iPhone checklist.** The audit can't cover the on-screen keyboard, safe areas on notched phones or the back swipe in the installed app.
+5. Split the shared vendor chunk (React, router, zod) for a faster first load. Low value: it is cached after the first visit.
+6. **Moderate `npm audit` warnings** in `vite-plugin-pwa` (through `workbox-build`, `glob`, `minimatch`). They only run while building, on our own files. The offered fix is a downgrade, so wait for a new release.
+
+### Needs a decision
+- **Default spice limit.** The code, the README and the decision above say 1 ("Cheeky"). `docs/TAXONOMY.md` (sections 1 and 6) and `docs/CONTENT.md` say every level is shown by default. The code stands until this is decided; then correct the losing side.
+- **Checks before deploy.** Vercel builds `main` with `npm run build`, which doesn't check types or run tests, so a broken pack or a type error can reach the live app.
