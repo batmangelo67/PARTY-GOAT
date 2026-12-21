@@ -12,7 +12,7 @@ function PodiumStep({ row }: { row: ScoreRow }) {
     <li className="flex min-w-0 flex-1 flex-col items-center">
       <PlayerAvatar player={row} size={winner ? 64 : 48} className={winner ? "ring-4 ring-accent" : ""} />
       <span className="mt-2 w-full truncate text-center font-black">{row.name}</span>
-      <span className="mb-2 w-full truncate text-center text-sm text-muted">{row.value}</span>
+      <span className="mb-2 w-full break-words text-center text-sm leading-tight text-muted">{row.value}</span>
       <span
         style={{ animationDelay: `${RISE_DELAY_MS[row.rank] ?? 0}ms` }}
         className={`rise grid w-full place-items-start justify-center rounded-t-2xl pt-2 text-3xl font-black tabular-nums ${STEP_HEIGHTS[row.rank] ?? "h-14"} ${

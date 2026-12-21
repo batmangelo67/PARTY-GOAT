@@ -23,9 +23,10 @@ export function ScoreList({ rows }: { rows: readonly ScoreRow[] }) {
         >
           <span className="w-5 text-sm font-bold tabular-nums text-muted">{row.rank}</span>
           {row.color !== undefined && <PlayerAvatar player={row} size={28} />}
-          <span className="flex-1 truncate font-bold">{row.name}</span>
+          {/* Long names and values wrap; the name never gets narrower than an ordinary first name. */}
+          <span className="min-w-[6.5rem] grow break-words py-1 font-bold">{row.name}</span>
           {row.gained && <span className="pop-in font-black text-accent">{row.gained}</span>}
-          <span className="text-right tabular-nums text-muted">{row.value}</span>
+          <span className="min-w-0 text-right tabular-nums text-muted">{row.value}</span>
         </li>
       ))}
     </ol>

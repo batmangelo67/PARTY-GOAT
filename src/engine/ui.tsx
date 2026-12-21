@@ -49,7 +49,7 @@ export function Screen({ title, backTo, onBack, footer, settled = false, childre
             )
           )}
           {identity && <GameBadge game={identity} size={32} />}
-          <h1 className="truncate text-2xl font-black tracking-tight">{title}</h1>
+          <h1 className="line-clamp-2 min-w-0 break-words text-2xl font-black leading-tight tracking-tight">{title}</h1>
         </header>
       )}
       <main className={`fade-in px-safe flex-1 overflow-y-auto overscroll-contain pb-6 ${hasHeader ? "" : "pt-safe"}`}>{children}</main>
