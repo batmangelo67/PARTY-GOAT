@@ -8,14 +8,14 @@
   "group": "themes",
   "items": [
     { "question": "In quale città italiana andresti per un weekend?", "liarQuestion": "In quale città europea andresti per un weekend?" },
-    { "question": "Quanti giorni ti bastano per una vacanza ideale?", "liarQuestion": "Quanti giorni ti servono per imparare le basi di una lingua?" },
+    { "question": "Quanti giorni ti bastano per una vacanza ideale?", "liarQuestion": "Quanti giorni ti bastano per visitare bene una città?" },
     { "question": "Qual è il mezzo di trasporto che preferisci in viaggio?", "liarQuestion": "Qual è il mezzo di trasporto che eviteresti sempre?" },
-    { "question": "Quante valigie porti in una vacanza di una settimana?", "liarQuestion": "Quante ore di aereo sopporteresti senza impazzire?" },
+    { "question": "Quante valigie porti in una vacanza di una settimana?", "liarQuestion": "Quante paia di scarpe porti in una vacanza di una settimana?" },
     { "question": "Quale paese asiatico vorresti visitare?", "liarQuestion": "Quale paese africano vorresti visitare?" },
     { "question": "Qual è il souvenir che compri sempre?", "liarQuestion": "Qual è il souvenir che regaleresti a un amico?" },
     { "question": "Quale isola italiana ti piacerebbe vedere?", "liarQuestion": "Quale lago italiano ti piacerebbe vedere?" },
     { "question": "Dove andresti in gita di un giorno dalla tua città?", "liarQuestion": "Dove andresti in gita di un giorno con gli amici?" },
-    { "question": "Qual è il posto più brutto dove hai dormito in viaggio?", "liarQuestion": "Qual è il posto più bello dove hai dormito in viaggio?" },
+    { "question": "Qual è il posto più brutto dove hai dormito in viaggio?", "liarQuestion": "Qual è il posto più strano dove hai dormito in viaggio?" },
     { "question": "Quale stazione ferroviaria ti sembra la più caotica?", "liarQuestion": "Quale stazione ferroviaria ti sembra la più bella?" },
     { "question": "Quante lingue straniere parli, anche solo un po'?", "liarQuestion": "Quante lingue straniere vorresti parlare bene?" },
     { "question": "Qual è il tuo modo preferito di spostarti in città?", "liarQuestion": "Qual è il tuo modo preferito di viaggiare con gli amici?" },
@@ -34,7 +34,7 @@
     { "question": "Quale parola straniera usi più spesso in vacanza?", "liarQuestion": "Quale gesto usi più spesso per farti capire all'estero?" },
     { "question": "Qual è il viaggio in treno più bello che hai fatto?", "liarQuestion": "Qual è la strada più bella che hai percorso in auto?" },
     { "question": "In quale mese dell'anno ti piace viaggiare di più?", "liarQuestion": "In quale mese dell'anno ti piace restare a casa?" },
-    { "question": "Quanti giorni hai passato in vacanza l'anno scorso?", "liarQuestion": "Quanti giorni hai passato in ufficio l'anno scorso?" },
+    { "question": "Quanti giorni hai passato in vacanza l'anno scorso?", "liarQuestion": "Quanti giorni hai passato al mare l'anno scorso?" },
     { "question": "Quale notte in viaggio ti ha fatto ridere di più?", "liarQuestion": "Quale notte in viaggio ti ha fatto preoccupare di più?" },
     { "question": "Qual è la qualità più importante in un compagno di viaggio?", "liarQuestion": "Qual è il difetto più fastidioso in un compagno di viaggio?" }
   ]

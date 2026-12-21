@@ -34,7 +34,7 @@
     { "question": "Quale amico è il più affidabile per un passaggio in macchina?", "liarQuestion": "Quale amico è il più affidabile per un consiglio?" },
     { "question": "Qual è il posto più imbarazzante dove vi siete incontrati per caso?", "liarQuestion": "Qual è il posto più bello dove vi siete ritrovati?" },
     { "question": "Chi nel gruppo finisce sempre per cantare alle feste?", "liarQuestion": "Chi nel gruppo finisce sempre per ballare alle feste?" },
-    { "question": "Quanti giorni di ferie prendereste per un viaggio di gruppo?", "liarQuestion": "Quanti euro mettereste da parte per un viaggio di gruppo?" },
+    { "question": "Quanti giorni di ferie prendereste per un viaggio di gruppo?", "liarQuestion": "Quanti giorni dovrebbe durare il viaggio di gruppo perfetto?" },
     { "question": "Qual è la cosa che nessuno del gruppo sa fare?", "liarQuestion": "Qual è la cosa che tutti nel gruppo sanno fare?" },
     { "question": "Chi nel gruppo ha più fortuna in amore?", "liarQuestion": "Chi nel gruppo ha più fortuna al gioco?" }
   ]

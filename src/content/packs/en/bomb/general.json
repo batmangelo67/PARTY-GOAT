@@ -8,7 +8,6 @@
   "group": "general",
   "items": [
     { "text": "Things found in a bathroom", "examples": ["Toothbrush", "Shower gel", "Bath mat", "Plunger", "Hairdryer"] },
-    { "text": "Red fruits and vegetables", "examples": ["Strawberry", "Tomato", "Cherry", "Red pepper", "Radish", "Raspberry"] },
     { "text": "European capitals", "examples": ["Paris", "Lisbon", "Vienna", "Oslo", "Athens", "Prague"] },
     { "text": "Things made of wood", "examples": ["Chair", "Pencil", "Violin", "Chopping board", "Ladder", "Clothes peg"] },
     { "text": "Things you can plug in", "examples": ["Toaster", "Kettle", "Lamp", "Laptop", "Fridge", "Phone charger"] },
@@ -20,7 +19,6 @@
     { "text": "Things in a kitchen drawer", "examples": ["Corkscrew", "Tea towel", "Whisk", "Ladle", "Tin opener", "Garlic press"] },
     { "text": "Things with teeth", "examples": ["Comb", "Saw", "Zip", "Gear wheel", "Shark", "Crocodile"] },
     { "text": "Things with a tail", "examples": ["Kite", "Comet", "Monkey", "Mouse", "Peacock", "Tadpole"] },
-    { "text": "Things that are round", "examples": ["Coin", "Pizza", "Wheel", "Orange", "Bagel", "Button"] },
     { "text": "Things you can fold", "examples": ["Napkin", "Map", "Laundry", "Newspaper", "Deckchair", "Paper plane"] },
     { "text": "Things sold in a bakery", "examples": ["Croissant", "Baguette", "Muffin", "Eclair", "Focaccia", "Doughnut"] },
     { "text": "Things you wear on your head", "examples": ["Hat", "Beanie", "Helmet", "Tiara", "Headband", "Bandana"] },
@@ -38,13 +36,11 @@
     { "text": "Things you find on a beach", "examples": ["Seaweed", "Seashell", "Sandcastle", "Lifeguard", "Sunbed", "Driftwood"] },
     { "text": "Things you pack for a holiday", "examples": ["Sunscreen", "Passport", "Swimsuit", "Sunglasses", "Travel pillow", "Flip-flops"] },
     { "text": "Things in a toolbox", "examples": ["Hammer", "Spanner", "Screwdriver", "Tape measure", "Pliers", "Spirit level"] },
-    { "text": "Things that are yellow", "examples": ["Banana", "Lemon", "Sunflower", "Taxi", "Canary", "Rubber duck"] },
     { "text": "Things that float", "examples": ["Cork", "Lilo", "Balloon", "Feather", "Canoe", "Ice cube"] },
     { "text": "Things with stripes", "examples": ["Zebra", "Barcode", "Bumblebee", "Candy cane", "Tiger", "Deckchair"] },
     { "text": "Things in a fridge", "examples": ["Milk", "Butter", "Eggs", "Ketchup", "Yoghurt", "Leftovers"] },
     { "text": "Things on a farm", "examples": ["Tractor", "Cow", "Hay bale", "Scarecrow", "Goat", "Barn"] },
     { "text": "Things you do before bed", "examples": ["Brush your teeth", "Read a book", "Set an alarm", "Have a shower", "Check your phone", "Put on pyjamas"] },
-    { "text": "Musical instruments with strings", "examples": ["Guitar", "Harp", "Cello", "Ukulele", "Banjo", "Sitar"] },
     { "text": "Things that are sharp", "examples": ["Knife", "Needle", "Thorn", "Razor", "Axe", "Pin"] },
     { "text": "Rivers of the world", "examples": ["Nile", "Amazon", "Danube", "Thames", "Mississippi", "Ganges"] },
     { "text": "Famous bridges", "examples": ["Golden Gate", "Tower Bridge", "Rialto Bridge", "Brooklyn Bridge", "Charles Bridge", "Millau Viaduct"] },
@@ -71,11 +67,7 @@
     { "text": "Things in a library", "examples": ["Bookshelf", "Librarian", "Reading room", "Bookmark", "Encyclopedia", "Returns desk"] },
     { "text": "Sweet things", "examples": ["Chocolate", "Honey", "Caramel", "Candy floss", "Marshmallow", "Toffee"] },
     { "text": "Things you can swim in", "examples": ["Pool", "Lake", "Sea", "River", "Hot tub", "Lagoon"] },
-    { "text": "Things with a spine", "examples": ["Book", "Hedgehog", "Shark", "Sea urchin", "Frog", "Human"] },
     { "text": "Things with a zip", "examples": ["Jacket", "Tent", "Hoodie", "Suitcase", "Wetsuit", "Sleeping bag"] },
-    { "text": "Things that are blue", "examples": ["Sky", "Sapphire", "Blueberry", "Denim", "Blue whale", "Ocean"] },
-    { "text": "Things with a sail", "examples": ["Yacht", "Dinghy", "Windsurfer", "Catamaran", "Schooner", "Dhow"] },
-    { "text": "Things that are green", "examples": ["Grass", "Frog", "Lime", "Broccoli", "Emerald", "Pea"] },
     { "text": "Things you can climb", "examples": ["Tree", "Ladder", "Mountain", "Rock wall", "Rope", "Scaffolding"] }
   ]
 }

@@ -16,7 +16,7 @@
     { "question": "Quante volte a settimana mangi la pasta?", "liarQuestion": "Quante volte a settimana mangi la pizza?" },
     { "question": "Qual è il cibo da strada che mangeresti a occhi chiusi?", "liarQuestion": "Qual è il cibo da strada che eviteresti sempre?" },
     { "question": "Qual è il sapore che non sopporti proprio?", "liarQuestion": "Qual è il sapore che ti ricorda l'infanzia?" },
-    { "question": "Quanti minuti impieghi a mangiare un panino?", "liarQuestion": "Quanti minuti impieghi a fare la spesa?" },
+    { "question": "Quanti minuti impieghi a mangiare un panino?", "liarQuestion": "Quanti minuti impieghi a mangiare un piatto di pasta?" },
     { "question": "Quale verdura mangeresti anche a colazione?", "liarQuestion": "Quale frutta mangeresti anche a cena?" },
     { "question": "Qual è il pasto che non salteresti mai?", "liarQuestion": "Qual è lo spuntino che non salteresti mai?" },
     { "question": "Quale vino porteresti a una cena tra amici?", "liarQuestion": "Quale birra porteresti a una grigliata tra amici?" },

@@ -180,16 +180,6 @@
       ]
     },
     {
-      "text": "Verdure d'inverno",
-      "examples": [
-        "Cavolo nero",
-        "Broccoli",
-        "Zucca",
-        "Carciofo",
-        "Finocchio"
-      ]
-    },
-    {
       "text": "Accessori moda",
       "examples": [
         "Cintura",
@@ -350,16 +340,6 @@
       ]
     },
     {
-      "text": "Stili di barba",
-      "examples": [
-        "Pizzetto",
-        "Barba di tre giorni",
-        "Baffi",
-        "Barba a pizzo",
-        "Barbetta"
-      ]
-    },
-    {
       "text": "Mobili di casa",
       "examples": [
         "Divano",
@@ -367,16 +347,6 @@
         "Comodino",
         "Poltrona",
         "Tavolino"
-      ]
-    },
-    {
-      "text": "Tipi di appartamento",
-      "examples": [
-        "Monolocale",
-        "Bilocale",
-        "Trilocale",
-        "Attico",
-        "Mansarda"
       ]
     },
     {
@@ -490,26 +460,6 @@
       ]
     },
     {
-      "text": "Cose da fare in palestra per la schiena",
-      "examples": [
-        "Rematore",
-        "Lat machine",
-        "Hyperextension",
-        "Pulley",
-        "Good morning"
-      ]
-    },
-    {
-      "text": "Tipi di tatuaggi",
-      "examples": [
-        "Tribale",
-        "Old school",
-        "Minimal",
-        "Realistico",
-        "Acquerello"
-      ]
-    },
-    {
       "text": "Cose che si comprano in farmacia",
       "examples": [
         "Cerotti",
@@ -520,16 +470,6 @@
       ]
     },
     {
-      "text": "Cose che si piegano con cura",
-      "examples": [
-        "Magliette",
-        "Jeans",
-        "Asciugamani",
-        "Lenzuola",
-        "Pigiama"
-      ]
-    },
-    {
       "text": "Mete per la luna di miele",
       "examples": [
         "Maldive",
@@ -537,16 +477,6 @@
         "Bali",
         "Islanda",
         "Polinesia"
-      ]
-    },
-    {
-      "text": "Animali da compagnia esotici",
-      "examples": [
-        "Pappagallo",
-        "Serpente",
-        "Furetto",
-        "Porcellino d'India",
-        "Scoiattolo"
       ]
     },
     {
@@ -650,16 +580,6 @@
       ]
     },
     {
-      "text": "Tendenze di abbigliamento",
-      "examples": [
-        "Oversize",
-        "Cargo",
-        "Pantaloni a palazzo",
-        "Tuta",
-        "Canotta"
-      ]
-    },
-    {
       "text": "Cose da regalare a San Valentino",
       "examples": [
         "Cioccolatini",
@@ -677,16 +597,6 @@
         "Ravioli",
         "Gnocchi",
         "Maltagliati"
-      ]
-    },
-    {
-      "text": "Profumi di moda",
-      "examples": [
-        "Acqua di Gio",
-        "Chanel N°5",
-        "Light Blue",
-        "Miss Dior",
-        "Black Opium"
       ]
     },
     {

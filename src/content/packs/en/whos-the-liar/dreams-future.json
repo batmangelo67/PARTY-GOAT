@@ -35,7 +35,7 @@
     { "question": "What will you miss most about being young?", "liarQuestion": "What will you miss most about being a student?" },
     { "question": "What would you change about the future if you could?", "liarQuestion": "What would you change about your home town if you could?" },
     { "question": "How many hours a day would you love to work?", "liarQuestion": "How many hours a day would you love to read?" },
-    { "question": "What's the best piece of advice you would give your younger self?", "liarQuestion": "What's the worst piece of advice you would give your younger self?" },
+    { "question": "What's the best piece of advice you would give your younger self?", "liarQuestion": "What advice would you give a friend starting their first job?" },
     { "question": "What's the one place you'd like to live in when you're old?", "liarQuestion": "What's the one place you'd like to live in for a single summer?" }
   ]
 }
