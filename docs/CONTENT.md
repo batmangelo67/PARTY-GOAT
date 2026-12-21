@@ -43,7 +43,7 @@ Adding a kind = new zod schema in the union + loader support + tests. Don't chan
 **words**
 - The pack title is the category. Every item fits it clearly.
 - `hint`: 1-3 words that point to a zone of 3+ words, not to the word itself (Lion -> "Savanna", Pizza -> "Oven"). Obvious once you know the word; no riddles or trivia. Full rules in `docs/TAXONOMY.md` ("Impostor word rules" and "Impostor hint rules").
-- `difficulty` on every builtin word, about 40% easy, 40% medium, 20% hard. 40+ items per pack, no duplicates, no word in two packs of the same language.
+- `difficulty` on every builtin word, about 40% easy, 40% medium, 20% hard. No duplicates, no word in two packs of the same language.
 
 **question-pairs**
 - Both questions must be answerable with similar-looking answers (same answer type: number, name, short phrase).
@@ -60,12 +60,13 @@ Adding a kind = new zod schema in the union + loader support + tests. Don't chan
 **prompts**
 - `text` is the full card as it is read aloud (for Never have I ever, include the "Never have I ever" / "Non ho mai" opening).
 - 3-200 characters. `type` is only for Truth or dare (`truth` or `dare`); leave it out otherwise.
-- 40+ items per pack. Put the cheekier cards in a separate pack with a higher `spice`.
+- Put the cheekier cards in a separate pack with a higher `spice`.
 
 **cards**
 - 4-5 banned words per builtin target word (the schema allows 3-6). Banned words must be the most obvious clues, not random, and must not contain the target word.
 
 **General**
+- Pack sizes per game are in `docs/TAXONOMY.md` section 5; the tests only enforce the floor of 25 items.
 - Clean fun by default. Nothing demeaning, no real private individuals, no slurs, no political or religious baiting.
 - Original content only. Never copy lists from other apps or sites.
 - No duplicates within a pack. Avoid near-duplicates across packs of the same language.
@@ -89,7 +90,7 @@ Adding a kind = new zod schema in the union + loader support + tests. Don't chan
 - Import (`src/content/pack-import.ts`): one pack object or an array, each validated with zod. Invalid entries are rejected with a reason; the rest are saved in one IndexedDB transaction. On id clash the user picks overwrite (custom only), keep both (new id) or skip. Imported packs always become `source: "custom"`.
 
 ## Tests that must exist
-- Every builtin pack validates (vitest, so a bad pack fails CI).
+- Every builtin pack validates (vitest, so a bad pack fails `npm run check`).
 - No duplicate pack ids, no duplicate items in a pack.
 - `words` hints never contain their own word.
 - `cards`: 4-5 banned words, none containing the target word. `numeric`: every builtin item has a decoy.

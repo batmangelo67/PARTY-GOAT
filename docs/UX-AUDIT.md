@@ -1,5 +1,8 @@
 # PARTY GOAT: UX audit
 
+> A record of the October 2026 audit, not a to-do list. Several items marked "Deferred" below have since been built.
+> What is still open is in `docs/ROADMAP.md` ("Next up").
+
 Audit of the whole app (10 games) before the flow, exit and visual work. Findings are ranked by severity,
 each with evidence and a proposed fix. Raw numbers per device are in `docs/audit/summary-before.md`
 and `docs/audit/results-before.json`; screenshots in `docs/audit/evidence/before/`.
