@@ -1,6 +1,6 @@
 {
   "id": "en-impostor-bedroom-items",
-  "title": "Secret Bedroom Items & Accessories",
+  "title": "Sex Toys & Bedroom Kit",
   "language": "en",
   "spice": 3,
   "kind": "words",
@@ -9,50 +9,230 @@
   ],
   "group": "adults",
   "items": [
-    { "word": "Silk sheets", "hint": "Luxury bedding", "difficulty": "easy" },
-    { "word": "Scented candle", "hint": "Candlelight", "difficulty": "easy" },
-    { "word": "Massage oil", "hint": "Relaxation", "difficulty": "medium" },
-    { "word": "Rose petals", "hint": "Romance", "difficulty": "easy" },
-    { "word": "Dimmer switch", "hint": "Lights low", "difficulty": "easy" },
-    { "word": "Satin pillowcase", "hint": "Silky", "difficulty": "easy" },
-    { "word": "Feather boa", "hint": "Carnival parade", "difficulty": "medium" },
-    { "word": "Bubble bath", "hint": "Relaxing Sunday", "difficulty": "easy" },
-    { "word": "Whipped cream", "hint": "Sweet treats", "difficulty": "medium" },
-    { "word": "Eye mask", "hint": "Sleep", "difficulty": "easy" },
-    { "word": "Lava lamp", "hint": "Seventies", "difficulty": "medium" },
-    { "word": "Satin robe", "hint": "Luxury spa", "difficulty": "medium" },
-    { "word": "Bedside lamp", "hint": "Midnight book", "difficulty": "medium" },
-    { "word": "Ice cube tray", "hint": "Ice", "difficulty": "medium" },
-    { "word": "Body glitter", "hint": "Sparkle", "difficulty": "hard" },
-    { "word": "Velvet ribbon", "hint": "Tying", "difficulty": "medium" },
-    { "word": "Mood lighting", "hint": "Atmosphere", "difficulty": "hard" },
-    { "word": "Fuzzy slippers", "hint": "Cosy", "difficulty": "easy" },
-    { "word": "Champagne flutes", "hint": "Celebration dinner", "difficulty": "hard" },
-    { "word": "Lingerie", "hint": "Lace", "difficulty": "medium" },
-    { "word": "Chocolate sauce", "hint": "Dessert table", "difficulty": "easy" },
-    { "word": "Fairy lights", "hint": "Festive window", "difficulty": "easy" },
-    { "word": "Playing cards", "hint": "Games", "difficulty": "medium" },
-    { "word": "Throw pillows", "hint": "Home makeover", "difficulty": "easy" },
-    { "word": "Silk scarf", "hint": "Vintage glamour", "difficulty": "hard" },
-    { "word": "Heart-shaped pillow", "hint": "Love notes", "difficulty": "medium" },
-    { "word": "Hot water bottle", "hint": "Cold feet", "difficulty": "easy" },
-    { "word": "Alarm clock", "hint": "Bedside", "difficulty": "easy" },
-    { "word": "Silk pyjamas", "hint": "Nightwear", "difficulty": "hard" },
-    { "word": "Ceiling mirror", "hint": "Dodgy hotel", "difficulty": "hard" },
-    { "word": "Chocolate box", "hint": "Secret admirer", "difficulty": "medium" },
-    { "word": "Incense sticks", "hint": "Scent", "difficulty": "easy" },
-    { "word": "Flower bouquet", "hint": "Romantic gift", "difficulty": "easy" },
-    { "word": "Wine glasses", "hint": "Vineyard visit", "difficulty": "medium" },
-    { "word": "Duvet", "hint": "Bed", "difficulty": "medium" },
-    { "word": "Strawberries", "hint": "Summer picnic", "difficulty": "easy" },
-    { "word": "Bluetooth speaker", "hint": "Music", "difficulty": "medium" },
-    { "word": "Four-poster bed", "hint": "Luxury hotel", "difficulty": "hard" },
-    { "word": "Candle snuffer", "hint": "Candles", "difficulty": "medium" },
-    { "word": "Makeup wipes", "hint": "Morning after", "difficulty": "medium" },
-    { "word": "Hair straighteners", "hint": "Big night prep", "difficulty": "easy" },
-    { "word": "Hairbrush", "hint": "Dressing table", "difficulty": "medium" },
-    { "word": "Makeup mirror", "hint": "Reflection", "difficulty": "hard" },
-    { "word": "Bed socks", "hint": "Chilly night", "difficulty": "easy" },
-    { "word": "Oil burner", "hint": "Aromatherapy", "difficulty": "hard" }
+    {
+      "word": "Vibrator",
+      "hint": "Buzzing",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Dildo",
+      "hint": "Toy drawer",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Butt plug",
+      "hint": "Back door",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Strap-on",
+      "hint": "Harness",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Cock ring",
+      "hint": "Stamina",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Pocket pussy",
+      "hint": "Solo fun",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Lube",
+      "hint": "Slippery",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Condom",
+      "hint": "Protection",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Fluffy handcuffs",
+      "hint": "Restraints",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Blindfold",
+      "hint": "Can't see",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Ball gag",
+      "hint": "Silence",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Whip",
+      "hint": "Leather",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Riding crop",
+      "hint": "Leather",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Paddle",
+      "hint": "Spanking",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Nipple clamps",
+      "hint": "Pinch",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Love egg",
+      "hint": "Remote control",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Wand massager",
+      "hint": "Buzzing",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Shibari ropes",
+      "hint": "Knots",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Lingerie",
+      "hint": "Lace",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Stockings",
+      "hint": "Garter",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Thong",
+      "hint": "Underwear",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Crotchless knickers",
+      "hint": "Lingerie drawer",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Edible underwear",
+      "hint": "Candy",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Massage oil",
+      "hint": "Slippery",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Body paint",
+      "hint": "Messy fun",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Feather tickler",
+      "hint": "Tease",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Sex swing",
+      "hint": "Ceiling hook",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Latex suit",
+      "hint": "Fetish wear",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Collar and leash",
+      "hint": "Pet play",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Nurse costume",
+      "hint": "Role play",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Police costume",
+      "hint": "Role play",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Ceiling mirror",
+      "hint": "Watching",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Sex dice",
+      "hint": "Bedroom games",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Kama Sutra",
+      "hint": "Positions book",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Hot wax candle",
+      "hint": "Hot drip",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Porn magazine",
+      "hint": "Old school",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Chastity cage",
+      "hint": "Locked",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Penis pump",
+      "hint": "Bigger",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Nipple tassels",
+      "hint": "Burlesque",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Stripper pole",
+      "hint": "Dancing",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Bed restraints",
+      "hint": "Bed posts",
+      "difficulty": "medium"
+    },
+    {
+      "word": "Spreader bar",
+      "hint": "Restraints",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Gimp mask",
+      "hint": "Fetish wear",
+      "difficulty": "hard"
+    },
+    {
+      "word": "Silk sheets",
+      "hint": "Luxury bedding",
+      "difficulty": "easy"
+    },
+    {
+      "word": "Bunny ears",
+      "hint": "Role play",
+      "difficulty": "easy"
+    }
   ]
 }

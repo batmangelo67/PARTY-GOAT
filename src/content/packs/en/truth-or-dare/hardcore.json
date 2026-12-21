@@ -1,6 +1,6 @@
 {
   "id": "en-truth-or-dare-hardcore",
-  "title": "Hardcore Spicy",
+  "title": "Hardcore 21+",
   "language": "en",
   "spice": 3,
   "kind": "prompts",
@@ -10,11 +10,11 @@
   "group": "adults",
   "items": [
     {
-      "text": "Describe the best sex of your life in three sentences.",
+      "text": "Describe the best sex of your life in three sentences, no skipping the details.",
       "type": "truth"
     },
     {
-      "text": "What is the kinkiest thing you have ever done?",
+      "text": "What is the kinkiest thing you have ever done in bed?",
       "type": "truth"
     },
     {
@@ -30,107 +30,135 @@
       "type": "truth"
     },
     {
-      "text": "What is the strangest thing in your nightstand drawer?",
+      "text": "What is in your nightstand drawer right now? Every item.",
       "type": "truth"
     },
     {
-      "text": "What fantasy have you never told anyone?",
+      "text": "What is your exact body count? No rounding.",
       "type": "truth"
     },
     {
-      "text": "What is your number? Be honest.",
+      "text": "What porn category have you searched the most this year?",
       "type": "truth"
     },
     {
-      "text": "Have you ever had sex in public? Where, and did anyone see?",
+      "text": "What is the filthiest thing you have ever said during sex?",
       "type": "truth"
     },
     {
-      "text": "Have you ever swapped nudes with someone you worked with?",
+      "text": "Spit or swallow?",
       "type": "truth"
     },
     {
-      "text": "What is your biggest turn-on, and what is your biggest ick?",
+      "text": "Have you ever tried anal? Rate it out of ten.",
       "type": "truth"
     },
     {
-      "text": "What is the wildest thing you have tried in bed that you would happily do again?",
+      "text": "What is the fastest you have ever cum, and what happened?",
       "type": "truth"
     },
     {
-      "text": "Have you ever had sex while high? How was it?",
+      "text": "What is your favourite position and why does it work for you?",
       "type": "truth"
     },
     {
-      "text": "What is the strongest drug you have ever tried?",
+      "text": "Who here would you fuck if nobody would ever find out?",
       "type": "truth"
     },
     {
-      "text": "Have you ever bought or sold drugs?",
+      "text": "What is the most embarrassing thing that has happened to you mid-sex?",
       "type": "truth"
     },
     {
-      "text": "What is the worst thing you have done while blackout drunk or high?",
+      "text": "Have you ever faked it? With who, and how did you sell it?",
       "type": "truth"
     },
     {
-      "text": "Have you ever hooked up with someone only because you were both drunk or high?",
+      "text": "Describe your perfect blowjob or oral session in detail.",
       "type": "truth"
     },
     {
-      "text": "Which drug are you most curious about trying?",
+      "text": "What is a kink you have never told a partner about?",
       "type": "truth"
     },
     {
-      "text": "Have you ever hooked up with someone who was in a relationship?",
+      "text": "Where is the riskiest place you have ever had sex?",
       "type": "truth"
     },
     {
-      "text": "What is the sketchiest place you have woken up?",
+      "text": "What is the dirtiest text you have sent this month? Read it out.",
       "type": "truth"
     },
     {
-      "text": "Have you ever been to a sex club, or would you go?",
+      "text": "Dom or sub? Prove it with an example.",
       "type": "truth"
     },
     {
-      "text": "Have you ever paid for adult content or a subscription?",
+      "text": "Have you ever had sex with someone whose name you never learned?",
       "type": "truth"
     },
     {
-      "text": "Have you ever used a toy with a partner? How did it go?",
+      "text": "What sex toy do you own that would shock your parents most?",
       "type": "truth"
     },
     {
-      "text": "What is the weirdest place you have ever done it?",
+      "text": "What is the weirdest thing someone asked you to do in bed?",
       "type": "truth"
     },
     {
-      "text": "Rank everyone at this table by who would be best in bed. No dodging.",
+      "text": "Have you ever been with someone of the same sex? Would you?",
       "type": "truth"
     },
     {
-      "text": "What is the most embarrassing thing that has happened in bed?",
+      "text": "How often do you masturbate in a normal week?",
       "type": "truth"
     },
     {
-      "text": "What is your most expensive night out, and what happened that night?",
+      "text": "What is the longest session you have ever had, in hours?",
       "type": "truth"
     },
     {
-      "text": "Have you ever done something on a trip, drug or otherwise, that you cannot tell your parents?",
+      "text": "Who was your worst lay ever, and what went wrong?",
       "type": "truth"
     },
     {
-      "text": "Have you ever cheated, or been cheated on? What happened?",
+      "text": "Have you ever had sex with an ex while dating someone new?",
       "type": "truth"
     },
     {
-      "text": "What is one rule you swear you would break for the right person tonight?",
+      "text": "What do you think about while you touch yourself?",
       "type": "truth"
     },
     {
-      "text": "Kiss the player the group picks: cheek, neck or lips, your choice.",
+      "text": "Have you ever done it on camera? Where is the video now?",
+      "type": "truth"
+    },
+    {
+      "text": "What body part of the person on your left do you like most?",
+      "type": "truth"
+    },
+    {
+      "text": "What is the most people you have hooked up with in one night?",
+      "type": "truth"
+    },
+    {
+      "text": "Have you ever been to a sex club, swingers party or orgy? Tell us.",
+      "type": "truth"
+    },
+    {
+      "text": "What is one thing you want to try in bed before you die?",
+      "type": "truth"
+    },
+    {
+      "text": "Which player here has the best ass? Point.",
+      "type": "truth"
+    },
+    {
+      "text": "Who here do you think is the best kisser? Have you checked?",
+      "type": "truth"
+    },
+    {
+      "text": "Kiss a willing player the group picks: cheek, neck or lips, your choice. Or drink twice.",
       "type": "dare"
     },
     {
@@ -138,23 +166,23 @@
       "type": "dare"
     },
     {
-      "text": "Describe your ideal hookup in vivid detail for 30 seconds.",
+      "text": "Describe your ideal hookup in filthy detail for 30 seconds.",
       "type": "dare"
     },
     {
-      "text": "Do a sexy dance for 20 seconds to a song the group chooses.",
+      "text": "Give a willing player a 20-second lap dance to a song the group picks.",
       "type": "dare"
     },
     {
-      "text": "Whisper your wildest fantasy into someone's ear. Or drink twice.",
+      "text": "Whisper your wildest fantasy into a willing player's ear. Or drink twice.",
       "type": "dare"
     },
     {
-      "text": "Sit on a player's lap for the next three turns.",
+      "text": "Moan as loud as you can for ten seconds, like you mean it.",
       "type": "dare"
     },
     {
-      "text": "Down your drink while the group counts out loud.",
+      "text": "Fake the most dramatic orgasm you can for 15 seconds.",
       "type": "dare"
     },
     {
@@ -162,135 +190,99 @@
       "type": "dare"
     },
     {
-      "text": "Give the group's pick a 30-second back massage.",
+      "text": "Read out the last sexy message you sent, word for word. Or drink three times.",
       "type": "dare"
     },
     {
-      "text": "Let the group write a flirty message for your ex, then send it.",
+      "text": "Show the group the last thing you searched in incognito mode. Or drink three times.",
       "type": "dare"
     },
     {
-      "text": "Passionately kiss the back of your own hand for ten seconds, eyes closed.",
+      "text": "Demonstrate your favourite position with a pillow.",
       "type": "dare"
     },
     {
-      "text": "Read a nutrition label as if it were erotic fiction.",
+      "text": "Let the player on your right write a dirty word somewhere on your body with a pen.",
       "type": "dare"
     },
     {
-      "text": "Tell the player you would most want to spend a night with why, to their face.",
+      "text": "Talk dirty to a bottle of ketchup for 20 seconds.",
       "type": "dare"
     },
     {
-      "text": "Show the group your last three search suggestions, no editing.",
+      "text": "Suck on a finger of a willing player for five seconds. Or drink twice.",
       "type": "dare"
     },
     {
-      "text": "Lick a spoonful of sauce or cream off your finger as seductively as you can.",
+      "text": "Give a willing player a hickey on the arm. Or take a shot.",
       "type": "dare"
     },
     {
-      "text": "Give the player on your right a slow, intense compliment about their body.",
+      "text": "Do your best sexy striptease down to your underwear, or take two shots.",
       "type": "dare"
     },
     {
-      "text": "Do a two-minute lap dance on a chair, no touching, full performance.",
+      "text": "Act out how you give oral using a banana or a popsicle.",
       "type": "dare"
     },
     {
-      "text": "Choose a player and make up a steamy five-sentence story about the two of you.",
+      "text": "Let a willing player spank you once, as hard as you agree on.",
       "type": "dare"
     },
     {
-      "text": "Let the group choose a famous couple and moan their names, one after the other.",
+      "text": "Swap one item of clothing with a willing player of the group's choice.",
       "type": "dare"
     },
     {
-      "text": "Bite your lip and say a dirty pick-up line. Make someone blush or drink.",
+      "text": "Do ten seconds of sexy grinding on a willing player. Or drink twice.",
       "type": "dare"
     },
     {
-      "text": "Whisper the most shameful thing you have done high or drunk to the player on your left.",
+      "text": "Make out with your own hand for ten seconds while the group cheers.",
       "type": "dare"
     },
     {
-      "text": "Take a shot and tell everyone your first time. Details optional, drama required.",
+      "text": "Describe the last time you had sex like a sports commentator.",
       "type": "dare"
     },
     {
-      "text": "Do a striptease down to your socks, or take two shots instead.",
+      "text": "Kiss a willing player anywhere above the waist that the group picks.",
       "type": "dare"
     },
     {
-      "text": "Give a TED-style two-minute talk on why weed, or nothing, is the best date night.",
+      "text": "Pick a player you would hook up with and tell them why, looking them in the eyes.",
       "type": "dare"
     },
     {
-      "text": "Pick two players to swap seats and act out a movie love scene.",
+      "text": "Lick whipped cream or a drop of drink off a willing player's neck. Or take a shot.",
       "type": "dare"
     },
     {
-      "text": "Reveal your most unhinged hookup story. Name optional, details mandatory.",
+      "text": "Sit on a willing player's lap for the next three turns.",
       "type": "dare"
     },
     {
-      "text": "Hold hands with the player on your right and describe what you would do to them if alone.",
+      "text": "Do your best porn star intro to camera, name and all.",
       "type": "dare"
     },
     {
-      "text": "Give your best dirty talk for ten seconds to an imaginary partner.",
+      "text": "Blindfold yourself and guess which willing player is touching your hand.",
       "type": "dare"
     },
     {
-      "text": "Let the group dare you one more thing. You cannot refuse it.",
+      "text": "Show your best sex face for five seconds without laughing.",
       "type": "dare"
     },
     {
-      "text": "Open your camera roll and show the funniest photo from your last big night out.",
+      "text": "Let the group pick a dirty nickname for you that everyone uses until the end.",
       "type": "dare"
     },
     {
-      "text": "Choose a player to tell you what they find sexiest about you.",
+      "text": "Moan the name of the player opposite you three times. Or drink twice.",
       "type": "dare"
     },
     {
-      "text": "What is the most specific or unusual category in your recent adult-site search history?",
-      "type": "truth"
-    },
-    {
-      "text": "Have you ever used sex toys or handcuffs with someone? What was it like?",
-      "type": "truth"
-    },
-    {
-      "text": "What is a sexual fantasy or kink you have never told anyone in this room?",
-      "type": "truth"
-    },
-    {
-      "text": "Have you ever filmed a sex tape or taken explicit photos? Do they still exist?",
-      "type": "truth"
-    },
-    {
-      "text": "What is the wildest place you have ever had full sex?",
-      "type": "truth"
-    },
-    {
-      "text": "Demonstrate your favourite position using two pillows on the floor.",
-      "type": "dare"
-    },
-    {
-      "text": "Whisper a detailed, unfiltered dirty-talk sentence into the ear of the player on your left.",
-      "type": "dare"
-    },
-    {
-      "text": "Say out loud the most unusual category from your recent adult-site searches, or drink twice.",
-      "type": "dare"
-    },
-    {
-      "text": "Give a 30-second sensual neck kiss to the player you find most attractive here, if they agree.",
-      "type": "dare"
-    },
-    {
-      "text": "Let the group look through your incognito tab history or hidden photo album for 30 seconds.",
+      "text": "Do seven seconds in a dark room with a willing player of your choice.",
       "type": "dare"
     }
   ]

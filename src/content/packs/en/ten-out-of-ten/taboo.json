@@ -1,46 +1,118 @@
 {
   "id": "en-ten-out-of-ten-taboo",
-  "title": "Taboo",
+  "title": "Taboo 21+",
   "language": "en",
   "spice": 3,
   "kind": "prompts",
-  "games": ["ten-out-of-ten"],
+  "games": [
+    "ten-out-of-ten"
+  ],
   "group": "adults",
   "items": [
-    { "text": "has a secret ranking of every ex's worst habit" },
-    { "text": "still checks an ex's stories at 3am and calls it research" },
-    { "text": "keeps a red flags folder full of screenshots from dating apps" },
-    { "text": "kissed their best friend's sibling at a party and now avoids them" },
-    { "text": "lied about being vegan to win a second date" },
-    { "text": "faked a sprained ankle to get looked after by a crush" },
-    { "text": "has a saved message to an ex that is three years old and never sent" },
-    { "text": "danced on a table at a wedding and never used the number they got" },
-    { "text": "has been on three first dates in one weekend" },
-    { "text": "keeps two tabs open: how to get over someone and how to get back" },
-    { "text": "sent a love confession to the wrong person and is now dating them" },
-    { "text": "ranks old crushes by how fast they texted back" },
-    { "text": "has a bet with their flatmate on who lands a date first" },
-    { "text": "daydreams about a coworker during every team meeting" },
-    { "text": "once told a cute tourist they were single, and they were not" },
-    { "text": "keeps a list of excuses to leave a party with a crush" },
-    { "text": "wears an ex's hoodie around the flat and calls it laundry day" },
-    { "text": "has a secret crush on their best friend's ex" },
-    { "text": "swiped right on their boss and deleted the app in a panic" },
-    { "text": "waited outside a crush's building by coincidence for an hour" },
-    { "text": "faked a relationship for a wedding and now has to keep it up" },
-    { "text": "flirted with the DJ's cousin at a wedding they were not invited to" },
-    { "text": "has a playlist of every ex, sorted by heartbreak level" },
-    { "text": "stole the good seat at a party just to sit next to their crush" },
-    { "text": "still thinks about one kiss from a summer festival" },
-    { "text": "got dumped by text during a shared lunch" },
-    { "text": "told a date their name was someone else's and kept it going" },
-    { "text": "has a list of people they accidentally liked on Instagram" },
-    { "text": "planned a revenge glow-up for their ex's wedding" },
-    { "text": "pretends a dating profile is a joke, then checks the matches every hour" },
-    { "text": "tried to get back together with someone through the group chat" },
-    { "text": "has a breakup playlist for their best friend's breakup" },
-    { "text": "won a bet to text their crush at midnight and regretted it" },
-    { "text": "once hid in a cupboard to avoid a date they did not want" },
-    { "text": "calls their ex just a mistake every time someone asks about them" }
+    {
+      "text": "is perfect but still has every ex's nudes in a folder"
+    },
+    {
+      "text": "is the one but has slept with half your friend group"
+    },
+    {
+      "text": "is sweet as hell but watches porn at full volume"
+    },
+    {
+      "text": "has a great job but it's on a cam site"
+    },
+    {
+      "text": "is loyal but still sexts their ex for closure"
+    },
+    {
+      "text": "is a catch but has a body count over 200"
+    },
+    {
+      "text": "is perfect but their kink is being watched by their roommate"
+    },
+    {
+      "text": "is a great partner but needs a weekly free pass"
+    },
+    {
+      "text": "is amazing but their sex playlist is just their own voice"
+    },
+    {
+      "text": "is the dream but they film every hookup for their archive"
+    },
+    {
+      "text": "is hot but their OnlyFans is mostly feet"
+    },
+    {
+      "text": "is kind and funny but their dirty talk is about taxes"
+    },
+    {
+      "text": "is gorgeous but has a framed photo of their ex in the bedroom"
+    },
+    {
+      "text": "is smart and hot but only gets off in public places"
+    },
+    {
+      "text": "is perfect but asks you to call them daddy at Sunday lunch"
+    },
+    {
+      "text": "is the best date ever but invites their ex to the after party"
+    },
+    {
+      "text": "has a perfect body but shaves absolutely nothing, ever"
+    },
+    {
+      "text": "is great in bed but keeps a tally of positions on the wall"
+    },
+    {
+      "text": "is the one but has a secret second partner in another city"
+    },
+    {
+      "text": "is a 10 but fucked your cousin at your birthday party"
+    },
+    {
+      "text": "is lovely but always has a third person in mind"
+    },
+    {
+      "text": "has a great smile but sends you their porn recommendations daily"
+    },
+    {
+      "text": "is a dream partner but their safe word is your mum's name"
+    },
+    {
+      "text": "is loyal but swipes on dating apps to stay in practice"
+    },
+    {
+      "text": "is perfect but asks you to rate their nudes before they send them to others"
+    },
+    {
+      "text": "is funny but laughs every single time they cum"
+    },
+    {
+      "text": "is a catch but their ex still has a key and uses it"
+    },
+    {
+      "text": "has amazing taste but their fantasy is a clown costume"
+    },
+    {
+      "text": "is a 10 but only wants to hook up in their car"
+    },
+    {
+      "text": "is sweet but keeps a drawer of underwear from every hookup"
+    },
+    {
+      "text": "is great but had a threesome at their own engagement party"
+    },
+    {
+      "text": "is perfect but brings their mum on the honeymoon"
+    },
+    {
+      "text": "is generous but pays for everything with money from a sugar daddy"
+    },
+    {
+      "text": "is hot but their sex noises sound exactly like a goat"
+    },
+    {
+      "text": "is the one but they've been to every orgy in the city"
+    }
   ]
 }

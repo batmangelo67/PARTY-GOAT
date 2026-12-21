@@ -1,6 +1,6 @@
 {
   "id": "it-forbidden-words-spicy-taboo",
-  "title": "Piccante e proibito",
+  "title": "Piccante e proibito 21+",
   "language": "it",
   "spice": 3,
   "kind": "cards",
@@ -16,28 +16,25 @@
         "Lattice",
         "Sicuro",
         "Bustina"
-      ],
-      "difficulty": "easy"
+      ]
     },
     {
       "word": "Orgasmo",
       "banned": [
         "Piacere",
         "Culmine",
-        "Godere",
+        "Venire",
         "Gemito"
-      ],
-      "difficulty": "medium"
+      ]
     },
     {
-      "word": "Threesome",
+      "word": "Cosa a tre",
       "banned": [
         "Tre",
-        "Triangolo",
+        "Persone",
         "Letto",
-        "Trio"
-      ],
-      "difficulty": "easy"
+        "Gruppo"
+      ]
     },
     {
       "word": "Spogliarello",
@@ -45,443 +42,395 @@
         "Vestiti",
         "Palo",
         "Ballerina",
-        "Spogliarsi"
-      ],
-      "difficulty": "easy"
+        "Nudo"
+      ]
     },
     {
-      "word": "Postumi",
-      "banned": [
-        "Mal di testa",
-        "Mattina dopo",
-        "Aspirina",
-        "Pentimento"
-      ],
-      "difficulty": "easy"
-    },
-    {
-      "word": "Una botta e via",
+      "word": "Notte e via",
       "banned": [
         "Sconosciuto",
         "Mattina",
         "Locale",
         "Avventura"
-      ],
-      "difficulty": "medium"
+      ]
     },
     {
-      "word": "Lingerie",
+      "word": "Pompino",
       "banned": [
-        "Intimo",
-        "Pizzo",
-        "Reggiseno",
-        "Seta"
-      ],
-      "difficulty": "easy"
-    },
-    {
-      "word": "Succhiotto",
-      "banned": [
-        "Collo",
-        "Morso",
-        "Segno",
-        "Livido"
-      ],
-      "difficulty": "medium"
-    },
-    {
-      "word": "Manette",
-      "banned": [
-        "Polizia",
-        "Chiave",
-        "Polso",
-        "Kinky"
-      ],
-      "difficulty": "easy"
-    },
-    {
-      "word": "Preliminari",
-      "banned": [
-        "Prima",
-        "Riscaldamento",
-        "Provocare",
-        "Bacio"
-      ],
-      "difficulty": "medium"
+        "Orale",
+        "Bocca",
+        "Succhiare",
+        "Pene"
+      ]
     },
     {
       "word": "Vibratore",
       "banned": [
         "Giocattolo",
-        "Batteria",
-        "Vibrare",
+        "Batterie",
+        "Ronzio",
         "Piacere"
-      ],
-      "difficulty": "medium"
-    },
-    {
-      "word": "Canna",
-      "banned": [
-        "Erba",
-        "Cartina",
-        "Fumo",
-        "Marijuana"
-      ],
-      "difficulty": "easy"
-    },
-    {
-      "word": "Funghi allucinogeni",
-      "banned": [
-        "Trip",
-        "Psichedelico",
-        "Allucinazione",
-        "Viaggio"
-      ],
-      "difficulty": "medium"
-    },
-    {
-      "word": "Edible",
-      "banned": [
-        "Brownie",
-        "Cannabis",
-        "Gommosa",
-        "Fame chimica"
-      ],
-      "difficulty": "medium"
-    },
-    {
-      "word": "Blackout",
-      "banned": [
-        "Memoria",
-        "Ubriaco",
-        "Dimenticare",
-        "Notte"
-      ],
-      "difficulty": "easy"
-    },
-    {
-      "word": "Camminata della vergogna",
-      "banned": [
-        "Mattina",
-        "Tacchi",
-        "Vestiti",
-        "Casa"
-      ],
-      "difficulty": "medium"
-    },
-    {
-      "word": "Messaggino a tarda notte",
-      "banned": [
-        "Sera",
-        "Chat",
-        "Avventura",
-        "Sveglio"
-      ],
-      "difficulty": "medium"
-    },
-    {
-      "word": "Sexting",
-      "banned": [
-        "Telefono",
-        "Messaggio",
-        "Sporco",
-        "Foto"
-      ],
-      "difficulty": "easy"
-    },
-    {
-      "word": "Lap dance",
-      "banned": [
-        "Locale",
-        "Sedia",
-        "Mancia",
-        "Ballerina"
-      ],
-      "difficulty": "medium"
-    },
-    {
-      "word": "Night club",
-      "banned": [
-        "Palo",
-        "Ballerina",
-        "Mance",
-        "Neon"
-      ],
-      "difficulty": "medium"
-    },
-    {
-      "word": "Sedurre",
-      "banned": [
-        "Fascino",
-        "Tentare",
-        "Camera",
-        "Flirtare"
-      ],
-      "difficulty": "medium"
-    },
-    {
-      "word": "Kinky",
-      "banned": [
-        "Feticcio",
-        "Frusta",
-        "Pelle",
-        "Strano"
-      ],
-      "difficulty": "medium"
-    },
-    {
-      "word": "Gioco di ruolo",
-      "banned": [
-        "Costume",
-        "Fingere",
-        "Infermiera",
-        "Fantasia"
-      ],
-      "difficulty": "medium"
-    },
-    {
-      "word": "Afrodisiaco",
-      "banned": [
-        "Ostriche",
-        "Desiderio",
-        "Cibo",
-        "Eccitare"
-      ],
-      "difficulty": "hard"
-    },
-    {
-      "word": "Viagra",
-      "banned": [
-        "Pillola",
-        "Blu",
-        "Erezione",
-        "Farmaco"
-      ],
-      "difficulty": "medium"
+      ]
     },
     {
       "word": "Porno",
       "banned": [
-        "Adulti",
         "Video",
         "Sito",
-        "Esplicito"
-      ],
-      "difficulty": "easy"
-    },
-    {
-      "word": "Amici di letto",
-      "banned": [
-        "Casuale",
-        "Amico",
-        "Storia",
-        "Nessun impegno"
-      ],
-      "difficulty": "medium"
-    },
-    {
-      "word": "Ghosting",
-      "banned": [
-        "Sparire",
-        "Ignorare",
-        "Silenzio",
-        "Risposta"
-      ],
-      "difficulty": "easy"
-    },
-    {
-      "word": "Tradimento",
-      "banned": [
-        "Infedele",
-        "Partner",
-        "Relazione",
-        "Cornuto"
-      ],
-      "difficulty": "easy"
-    },
-    {
-      "word": "Tequila",
-      "banned": [
-        "Shot",
-        "Sale",
-        "Limone",
-        "Messico"
-      ],
-      "difficulty": "easy"
-    },
-    {
-      "word": "Festival",
-      "banned": [
-        "Tenda",
-        "Musica",
-        "Fango",
-        "Braccialetto"
-      ],
-      "difficulty": "easy"
-    },
-    {
-      "word": "Bong",
-      "banned": [
-        "Fumo",
-        "Acqua",
-        "Pipa",
-        "Erba"
-      ],
-      "difficulty": "medium"
-    },
-    {
-      "word": "Nudo",
-      "banned": [
-        "Spogliato",
-        "Vestiti",
-        "Scoperto",
-        "Pelle"
-      ],
-      "difficulty": "easy"
-    },
-    {
-      "word": "Massaggio",
-      "banned": [
-        "Olio",
-        "Mani",
-        "Spa",
-        "Schiena"
-      ],
-      "difficulty": "easy"
-    },
-    {
-      "word": "Sugar daddy",
-      "banned": [
-        "Ricco",
-        "Regali",
-        "Anziano",
-        "Soldi"
-      ],
-      "difficulty": "medium"
-    },
-    {
-      "word": "Cocaina",
-      "banned": [
-        "Bianca",
-        "Polvere",
-        "Naso",
-        "Striscia"
-      ],
-      "difficulty": "medium"
-    },
-    {
-      "word": "Ecstasy",
-      "banned": [
-        "MDMA",
-        "Pasticca",
-        "Rave",
-        "Molly"
-      ],
-      "difficulty": "medium"
-    },
-    {
-      "word": "Dominatrice",
-      "banned": [
-        "Frusta",
-        "Pelle",
-        "Capo",
-        "Tacchi"
-      ],
-      "difficulty": "hard"
-    },
-    {
-      "word": "Rimorchio",
-      "banned": [
-        "Locale",
-        "Sconosciuto",
-        "Serata",
-        "Attaccare bottone"
-      ],
-      "difficulty": "easy"
-    },
-    {
-      "word": "Coccole",
-      "banned": [
-        "Abbraccio",
-        "Coperta",
-        "Letto",
-        "Tenerezza"
-      ],
-      "difficulty": "easy"
-    },
-    {
-      "word": "Safe word",
-      "banned": [
-        "Stop",
-        "Kinky",
-        "Segnale",
-        "Regola"
-      ],
-      "difficulty": "hard"
-    },
-    {
-      "word": "Pole dance",
-      "banned": [
-        "Palo",
-        "Locale",
-        "Giro",
-        "Fitness"
-      ],
-      "difficulty": "medium"
-    },
-    {
-      "word": "Comodino",
-      "banned": [
-        "Letto",
-        "Cassetto",
-        "Lampada",
-        "Tavolino"
-      ],
-      "difficulty": "easy"
-    },
-    {
-      "word": "Sex toy",
-      "banned": [
-        "Vibratore",
-        "Dildo",
-        "Letto",
-        "Pila",
-        "Piacere"
-      ],
-      "difficulty": "medium"
-    },
-    {
-      "word": "OnlyFans",
-      "banned": [
-        "Abbonamento",
-        "Nudo",
-        "Cam",
-        "Soldi",
-        "Sito"
-      ],
-      "difficulty": "medium"
+        "Adulti",
+        "Guardare"
+      ]
     },
     {
       "word": "Pecorina",
       "banned": [
         "Posizione",
         "Dietro",
-        "Sesso",
-        "Schiena",
+        "Ginocchia",
         "Cane"
-      ],
-      "difficulty": "medium"
+      ]
     },
     {
-      "word": "Gola profonda",
+      "word": "Missionaria",
       "banned": [
-        "Orale",
+        "Posizione",
+        "Sopra",
+        "Classica",
+        "Noiosa"
+      ]
+    },
+    {
+      "word": "Manette",
+      "banned": [
+        "Polizia",
+        "Polsi",
+        "Legato",
+        "Chiavi"
+      ]
+    },
+    {
+      "word": "Lubrificante",
+      "banned": [
+        "Scivoloso",
+        "Gel",
+        "Bagnato",
+        "Flacone"
+      ]
+    },
+    {
+      "word": "Nudo",
+      "banned": [
+        "Foto",
+        "Mandare",
+        "Telefono",
+        "Vestiti"
+      ]
+    },
+    {
+      "word": "Succhiotto",
+      "banned": [
+        "Collo",
+        "Livido",
         "Bocca",
+        "Segno"
+      ]
+    },
+    {
+      "word": "Lap dance",
+      "banned": [
+        "Strip club",
+        "Sedia",
+        "Strusciare",
+        "Soldi"
+      ]
+    },
+    {
+      "word": "Sveltina",
+      "banned": [
+        "Veloce",
+        "Minuti",
+        "Fretta",
+        "Breve"
+      ]
+    },
+    {
+      "word": "Sculacciata",
+      "banned": [
+        "Mano",
+        "Sedere",
+        "Schiaffo",
+        "Cattivo"
+      ]
+    },
+    {
+      "word": "Orgia",
+      "banned": [
+        "Gruppo",
+        "Tante",
+        "Persone",
+        "Festa"
+      ]
+    },
+    {
+      "word": "Trombamico",
+      "banned": [
+        "Amico",
         "Sesso",
-        "Soffocare",
-        "Gola"
-      ],
-      "difficulty": "hard"
+        "Impegno",
+        "Scopare"
+      ]
+    },
+    {
+      "word": "Sega",
+      "banned": [
+        "Mano",
+        "Pene",
+        "Da solo",
+        "Masturbarsi"
+      ]
+    },
+    {
+      "word": "Ditalino",
+      "banned": [
+        "Dita",
+        "Mano",
+        "Vagina",
+        "Toccarsi"
+      ]
+    },
+    {
+      "word": "Video hot",
+      "banned": [
+        "Telecamera",
+        "Filmare",
+        "Girare",
+        "Sesso"
+      ]
+    },
+    {
+      "word": "Webcam",
+      "banned": [
+        "Diretta",
+        "Online",
+        "Mance",
+        "Spogliarsi"
+      ]
+    },
+    {
+      "word": "Feticismo",
+      "banned": [
+        "Piedi",
+        "Strano",
+        "Eccitare",
+        "Kink"
+      ]
+    },
+    {
+      "word": "Perizoma",
+      "banned": [
+        "Mutande",
+        "Filo",
+        "Sedere",
+        "Intimo"
+      ]
+    },
+    {
+      "word": "Lingerie",
+      "banned": [
+        "Pizzo",
+        "Reggiseno",
+        "Sexy",
+        "Intimo"
+      ]
+    },
+    {
+      "word": "Strip club",
+      "banned": [
+        "Palo",
+        "Ballerina",
+        "Soldi",
+        "Addio al celibato"
+      ]
+    },
+    {
+      "word": "Postumi",
+      "banned": [
+        "Sbornia",
+        "Mal di testa",
+        "Mattina",
+        "Bere"
+      ]
+    },
+    {
+      "word": "Verginità",
+      "banned": [
+        "Prima volta",
+        "Mai",
+        "Perdere",
+        "Puro"
+      ]
+    },
+    {
+      "word": "Sugar daddy",
+      "banned": [
+        "Ricco",
+        "Vecchio",
+        "Soldi",
+        "Regali"
+      ]
+    },
+    {
+      "word": "Scambisti",
+      "banned": [
+        "Coppie",
+        "Scambio",
+        "Privé",
+        "Partner"
+      ]
+    },
+    {
+      "word": "Sexting",
+      "banned": [
+        "Messaggi",
+        "Telefono",
+        "Spinto",
+        "Chat"
+      ]
+    },
+    {
+      "word": "Benda",
+      "banned": [
+        "Occhi",
+        "Coprire",
+        "Buio",
+        "Vedere"
+      ]
+    },
+    {
+      "word": "Tette",
+      "banned": [
+        "Seno",
+        "Reggiseno",
+        "Poppe",
+        "Petto"
+      ]
+    },
+    {
+      "word": "Cazzo",
+      "banned": [
+        "Pene",
+        "Uccello",
+        "Parolaccia",
+        "Maschio"
+      ]
+    },
+    {
+      "word": "Culo",
+      "banned": [
+        "Sedere",
+        "Chiappe",
+        "Fortuna",
+        "Dietro"
+      ]
+    },
+    {
+      "word": "Alzabandiera",
+      "banned": [
+        "Mattina",
+        "Erezione",
+        "Duro",
+        "Sveglia"
+      ]
+    },
+    {
+      "word": "Limonare",
+      "banned": [
+        "Bacio",
+        "Lingua",
+        "Pomiciare",
+        "Divano"
+      ]
+    },
+    {
+      "word": "Bagno nudi",
+      "banned": [
+        "Nudi",
+        "Nuotare",
+        "Mare",
+        "Notte"
+      ]
+    },
+    {
+      "word": "Addio al celibato",
+      "banned": [
+        "Sposo",
+        "Amici",
+        "Spogliarellista",
+        "Matrimonio"
+      ]
+    },
+    {
+      "word": "Parola di sicurezza",
+      "banned": [
+        "Stop",
+        "Sadomaso",
+        "Dire",
+        "Basta"
+      ]
+    },
+    {
+      "word": "OnlyFans",
+      "banned": [
+        "Abbonamento",
+        "Contenuti",
+        "Creator",
+        "Pagare"
+      ]
+    },
+    {
+      "word": "Cornuto",
+      "banned": [
+        "Tradito",
+        "Corna",
+        "Partner",
+        "Moglie"
+      ]
+    },
+    {
+      "word": "Vaffanculo",
+      "banned": [
+        "Insulto",
+        "Andare",
+        "Parolaccia",
+        "Dito medio"
+      ]
+    },
+    {
+      "word": "Privé",
+      "banned": [
+        "Discoteca",
+        "Scambisti",
+        "Stanza",
+        "Riservato"
+      ]
+    },
+    {
+      "word": "Pornostar",
+      "banned": [
+        "Attrice",
+        "Film",
+        "Hard",
+        "Famosa"
+      ]
+    },
+    {
+      "word": "Gemito",
+      "banned": [
+        "Verso",
+        "Piacere",
+        "Sospiro",
+        "Rumore"
+      ]
     }
   ]
 }

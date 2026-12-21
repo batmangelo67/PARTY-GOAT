@@ -1,46 +1,118 @@
 {
   "id": "it-ten-out-of-ten-taboo",
-  "title": "Tabù",
+  "title": "Tabù 21+",
   "language": "it",
   "spice": 3,
   "kind": "prompts",
-  "games": ["ten-out-of-ten"],
+  "games": [
+    "ten-out-of-ten"
+  ],
   "group": "adults",
   "items": [
-    { "text": "ha un'app segreta per tenere il conto delle cotte" },
-    { "text": "ha finto una malattia per non andare al matrimonio dell'ex" },
-    { "text": "ha avuto una storia con il collega di un amico e lo nasconde ancora" },
-    { "text": "ha fatto una scommessa su chi si sarebbe messo con chi per primo" },
-    { "text": "ha mentito ai genitori per tre mesi su dove dormiva" },
-    { "text": "ha un ex che ora è il miglior amico del partner" },
-    { "text": "ha un segreto di famiglia che non dirà nemmeno sotto tortura" },
-    { "text": "ha ricevuto una foto imbarazzante e l'ha salvata come sfondo" },
-    { "text": "ha fatto una lista di tutte le persone che ha illuso" },
-    { "text": "ha origliato una conversazione privata e l'ha raccontata a tutti" },
-    { "text": "ha confessato al migliore amico di avere una cotta per la sua ragazza" },
-    { "text": "ha una foto compromettente del capo nel telefono" },
-    { "text": "ha detto a tutti di aver fatto il bagno nel Tevere in pieno inverno" },
-    { "text": "ha bevuto così tanto a un addio al celibato da non ricordare nulla" },
-    { "text": "ha provato a baciare il migliore amico alla festa e ha negato tutto" },
-    { "text": "ha un ex che controlla ancora ogni sua storia su Instagram" },
-    { "text": "ha ballato il trenino a una festa di fidanzamento senza invito" },
-    { "text": "ha tradito il fantacalcio del gruppo con un'altra lega" },
-    { "text": "ha chiesto il numero della sorella del migliore amico senza dirlo a nessuno" },
-    { "text": "ha fatto una scenata di gelosia al matrimonio di un amico" },
-    { "text": "ha fatto finta di essere single per tutta la vacanza in Grecia" },
-    { "text": "ha un calendario con le persone che non vuole rivedere mai più" },
-    { "text": "ha scritto a una cotta usando l'account del fratello" },
-    { "text": "ha vinto una scommessa e non ha mai pagato il premio" },
-    { "text": "ha fatto una battuta su un amico durante il discorso di laurea di un altro" },
-    { "text": "ha inventato una laurea per impressionare la famiglia del ragazzo" },
-    { "text": "ha scritto un messaggio d'addio di cinque pagine" },
-    { "text": "ha dimenticato il compleanno del partner e ha fatto finta di niente" },
-    { "text": "ha raccontato un segreto del gruppo nel gruppo sbagliato" },
-    { "text": "ha tenuto il broncio per una settimana per una partita a carte" },
-    { "text": "ha un dossier su tutti i partner dei suoi amici" },
-    { "text": "ha pianto alla fine di una partita di calcetto e nessuno lo sa" },
-    { "text": "ha provato a sedurre il cameriere per avere il dolce gratis" },
-    { "text": "ha un ex con cui condivide ancora un gruppo di chat" },
-    { "text": "ha detto che il suo ristorante preferito era chiuso per evitare l'ex" }
+    {
+      "text": "è perfetto ma ha ancora i nudi di ogni ex in una cartella"
+    },
+    {
+      "text": "è la persona giusta ma è andato a letto con metà della tua compagnia"
+    },
+    {
+      "text": "è dolcissimo ma guarda i porno a volume massimo"
+    },
+    {
+      "text": "ha un lavoro fisso ma è su un sito di webcam"
+    },
+    {
+      "text": "è fedele ma fa ancora sexting con l'ex per chiudere il cerchio"
+    },
+    {
+      "text": "è un partito ma ha più di 200 partner alle spalle"
+    },
+    {
+      "text": "è perfetto ma il suo kink è farsi guardare dal coinquilino"
+    },
+    {
+      "text": "è il partner ideale ma vuole un pass libero a settimana"
+    },
+    {
+      "text": "è un sogno ma filma ogni scopata per il suo archivio"
+    },
+    {
+      "text": "è bellissimo ma il suo OnlyFans è solo piedi"
+    },
+    {
+      "text": "è simpatico ma il suo dirty talk parla di dichiarazione dei redditi"
+    },
+    {
+      "text": "è stupendo ma tiene una foto dell'ex incorniciata in camera"
+    },
+    {
+      "text": "è intelligente e figo ma si eccita solo nei posti pubblici"
+    },
+    {
+      "text": "è perfetto ma ti chiede di chiamarlo papi al pranzo di Natale"
+    },
+    {
+      "text": "è l'appuntamento migliore di sempre ma invita l'ex all'after"
+    },
+    {
+      "text": "ha un corpo perfetto ma non si depila niente, mai"
+    },
+    {
+      "text": "è un dio a letto ma segna le posizioni con una tacca sul muro"
+    },
+    {
+      "text": "è quello giusto ma ha un'altra relazione a Milano"
+    },
+    {
+      "text": "è un 10 ma si è fatto tua cugina alla tua festa di compleanno"
+    },
+    {
+      "text": "è adorabile ma ha sempre in mente una terza persona"
+    },
+    {
+      "text": "ha un sorriso stupendo ma ti manda consigli porno ogni giorno"
+    },
+    {
+      "text": "è il partner dei sogni ma la sua parola di sicurezza è il nome di tua madre"
+    },
+    {
+      "text": "è fedele ma usa le app di incontri per tenersi in allenamento"
+    },
+    {
+      "text": "è perfetto ma ti chiede di votare i nudi prima di mandarli ad altri"
+    },
+    {
+      "text": "è divertente ma ride ogni volta che viene"
+    },
+    {
+      "text": "è un partito ma l'ex ha ancora le chiavi e le usa"
+    },
+    {
+      "text": "ha un gusto raffinato ma la sua fantasia è il costume da clown"
+    },
+    {
+      "text": "è un 10 ma vuole scopare solo in macchina al parcheggio dell'Ikea"
+    },
+    {
+      "text": "è dolce ma tiene un cassetto di mutande di ogni avventura"
+    },
+    {
+      "text": "è perfetto ma ha fatto una cosa a tre alla sua festa di fidanzamento"
+    },
+    {
+      "text": "è il top ma porta sua madre in luna di miele"
+    },
+    {
+      "text": "è generoso ma paga tutto coi soldi di un sugar daddy"
+    },
+    {
+      "text": "è bollente ma a letto fa esattamente il verso di una capra"
+    },
+    {
+      "text": "è quello giusto ma è stato a tutte le orge della città"
+    },
+    {
+      "text": "è un amore ma fa sexting con tre persone durante la tua laurea"
+    }
   ]
 }
