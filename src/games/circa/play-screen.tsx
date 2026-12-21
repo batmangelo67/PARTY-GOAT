@@ -16,15 +16,16 @@ import { playCue } from "../../engine/sound";
 import { Timer } from "../../engine/timer";
 import { Button, Screen, Section } from "../../engine/ui";
 import { useRoundLoader } from "../../engine/use-round-loader";
+import { Verdict } from "../../engine/verdict";
 import { Voting } from "../../engine/voting";
 import { useLeaveGame } from "../../engine/use-leave-game";
 import { useT } from "../../i18n/use-t";
 import { CircaSecret } from "./circa-secret";
 import { useCircaConfig } from "./config-store";
 import { CIRCA_ID } from "./constants";
-import { buildCircaRound, closestPlayerIds, closestPoints, formatNumber, packsWithDecoys, rankGuesses, scoreImpostorRound } from "./logic";
+import { buildCircaRound, closestPlayerIds, closestPoints, formatAnswer, formatNumber, packsWithDecoys, rankGuesses, scoreImpostorRound } from "./logic";
 
-type Phase = "pass" | "reveal" | "discussion" | "vote" | "result";
+type Phase = "pass" | "reveal" | "discussion" | "vote" | "verdict" | "result";
 
 const SETUP_PATH = `/play/${CIRCA_ID}/setup`;
 
@@ -68,12 +69,16 @@ export function CircaPlayScreen() {
   };
 
   const onVote = (accused: string) => {
-    const points = scoreImpostorRound(round, playerIds, accused, ranks);
+    setAccusedId(accused);
+    setPhase("verdict");
+  };
+
+  const finishImpostor = () => {
+    const points = scoreImpostorRound(round, playerIds, accusedId, ranks);
     addPoints(points);
     setRoundPoints(points);
-    setAccusedId(accused);
     setPhase("result");
-    playCue(accused === round.impostorId ? "win" : "end");
+    playCue(accusedId === round.impostorId ? "win" : "end");
   };
 
   const playAgain = () => {
@@ -86,6 +91,7 @@ export function CircaPlayScreen() {
   const rankingRows = ranks.map((entry) => ({
     id: entry.playerId,
     name: nameOf(entry.playerId),
+    color: players.find((p) => p.id === entry.playerId)?.color ?? 0,
     rank: entry.rank,
     value: (
       <span>
@@ -131,9 +137,11 @@ export function CircaPlayScreen() {
       return <Timer seconds={config.minutes * 60} onFinish={() => setPhase("vote")} />;
     case "vote":
       return <Voting candidates={players} voterCount={players.length} onResult={onVote} />;
+    case "verdict":
+      return <Verdict player={players.find((p) => p.id === accusedId)} onDone={finishImpostor} />;
     case "result": {
       const winners = closestPlayerIds(ranks).map(nameOf);
-      const truth = `${show(round.item.answer)} ${round.item.unit}`;
+      const truth = formatAnswer(show(round.item.answer), round.item.unit);
       if (!config.impostor) {
         return (
           <RoundResult

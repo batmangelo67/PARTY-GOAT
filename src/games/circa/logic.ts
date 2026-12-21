@@ -67,6 +67,20 @@ export function scoreImpostorRound(round: CircaRound, playerIds: readonly string
   return mergePoints(scoreHiddenRoleRound({ playerIds, hiddenIds, accusedId }), closestPoints(crewRanks));
 }
 
+// Units that only name what the number is: "1967", not "1967 year".
+const SILENT_UNITS = new Set(["year", "anno", "count", "atomic number", "numero atomico"]);
+
+export function formatAnswer(value: string, unit: string): string {
+  if (SILENT_UNITS.has(unit.trim().toLowerCase())) return value;
+  return unit === "%" || unit.startsWith("°") ? `${value}${unit}` : `${value} ${unit}`;
+}
+
+// The iPhone number pad has no minus key, so the sign has its own button.
+export function toggleSign(text: string): string {
+  const trimmed = text.trim();
+  return trimmed.startsWith("-") ? trimmed.slice(1) : `-${trimmed}`;
+}
+
 export function formatNumber(value: number, language: Language): string {
   return new Intl.NumberFormat(language, { maximumFractionDigits: 3, useGrouping: false }).format(value);
 }

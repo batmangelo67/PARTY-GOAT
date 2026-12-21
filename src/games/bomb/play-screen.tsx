@@ -3,9 +3,14 @@ import { useRef, useState, type ButtonHTMLAttributes } from "react";
 import { Navigate } from "react-router";
 import { MIN_PLAYERS } from "../../app/constants";
 import { useSelectedPacks } from "../../content/use-selected-packs";
+import { FinalRanking, playerRow } from "../../engine/final-ranking";
+import { NightPoints } from "../../engine/night-points";
+import { winnerIds, winPoints } from "../../engine/night-scores";
+import { PlayerAvatar } from "../../engine/player-avatar";
 import { usePlayersStore } from "../../engine/players-store";
 import { randomInt } from "../../engine/random";
 import { ScoreList } from "../../engine/score-list";
+import { useScoreboardStore } from "../../engine/scoreboard-store";
 import { playCue, unlockAudio } from "../../engine/sound";
 import { Button, Screen, Section } from "../../engine/ui";
 import { useLeaveGame } from "../../engine/use-leave-game";
@@ -14,26 +19,30 @@ import { ThreeStage, type ArtLoader } from "../../art/three-stage";
 import type { BombArtParams } from "./bomb-art";
 import { BombVisual } from "./bomb-visual";
 
+import { useBombConfig } from "./config-store";
+import { BOMB_ID } from "./constants";
+import { useExplosionsStore } from "./explosions-store";
+import { rankExplosions, passBomb, pickCategory, startHolder, undoPass, type ExplosionRank, type Fuse, type HolderState } from "./logic";
+import { useFuse } from "./use-fuse";
+import { useFusePlanner } from "./use-fuse-planner";
+
 const loadBombArt: ArtLoader<BombArtParams> = () => import("./bomb-art").then((module) => module.buildBombArt);
 
-// The 3D bomb; the flat one shows while it loads or without WebGL.
+// The 3D bomb; the flat one shows while it loads or without WebGL. It takes the height left on the screen,
+// so a long category on a small phone shrinks the bomb instead of pushing it under the buttons.
 function Bomb({ beatMs, active }: BombArtParams) {
   return (
     <ThreeStage
       load={loadBombArt}
       params={{ beatMs, active }}
       cameraZ={6.4}
-      className="h-56 w-full"
+      className="max-h-56 min-h-24 w-full flex-1 basis-24"
       fallback={<BombVisual beatMs={beatMs} active={active} />}
     />
   );
 }
-import { useBombConfig } from "./config-store";
-import { BOMB_ID } from "./constants";
-import { useExplosionsStore } from "./explosions-store";
-import { explosionRanking, passBomb, pickCategory, startHolder, undoPass, type Fuse, type HolderState } from "./logic";
-import { useFuse } from "./use-fuse";
-import { useFusePlanner } from "./use-fuse-planner";
+
+const LONG_CATEGORY = 24;
 
 type Phase = "ready" | "running" | "exploded" | "over";
 
@@ -62,6 +71,8 @@ export function BombPlayScreen() {
   const [category, setCategory] = useState(() => (packs.length > 0 ? pickCategory(packs) : null));
   const [holder, setHolder] = useState<HolderState>(() => startHolder(randomInt(Math.max(players.length, 1))));
   const [fuse, setFuse] = useState<Fuse | null>(null);
+  const [finalRanking, setFinalRanking] = useState<ExplosionRank[]>([]);
+  const addPoints = useScoreboardStore((state) => state.addPoints);
   const [loserId, setLoserId] = useState("");
   const holderRef = useRef(holder);
   holderRef.current = holder;
@@ -105,22 +116,25 @@ export function BombPlayScreen() {
     setPhase("ready");
   };
 
-  const ranking = explosionRanking(players, explosions);
-  const rankingList = (
-    <ScoreList
-      rows={ranking.map((row) => ({
-        id: row.id,
-        name: row.name,
-        rank: ranking.findIndex((r) => r.explosions === row.explosions) + 1,
-        value: `💥 ${row.explosions}`,
-      }))}
-    />
-  );
+  // The tally moves into the final ranking and starts over, so the next game begins from zero.
+  const endGame = () => {
+    const ranking = rankExplosions(players, explosions);
+    playCue("win");
+    addPoints(winPoints(winnerIds(ranking)));
+    setFinalRanking(ranking);
+    resetExplosions();
+    setPhase("over");
+  };
 
+  const toRows = (ranking: ExplosionRank[]) =>
+    ranking.map((row) => ({ ...playerRow(row.player), rank: row.rank, value: `💥 ${row.explosions}` }));
+  const winners = finalRanking.filter((row) => winnerIds(finalRanking).includes(row.player.id)).map((row) => row.player.name);
+
+  const titleSize = category.title.length > LONG_CATEGORY ? "text-4xl" : "text-5xl";
   const categoryBlock = (
     <div className="text-center">
       <p className="text-sm font-bold uppercase tracking-widest text-muted">{t("bomb.play.category")}</p>
-      <p className="mt-1 break-words text-5xl font-black leading-tight tracking-tight text-accent">{category.title}</p>
+      <p className={`mt-1 break-words ${titleSize} font-black leading-tight tracking-tight text-accent`}>{category.title}</p>
       {config.showExample && category.example && <p className="mt-2 text-lg text-muted">{t("bomb.play.example", { word: category.example })}</p>}
     </div>
   );
@@ -170,7 +184,8 @@ export function BombPlayScreen() {
       >
         <div className="flex min-h-full flex-col items-center justify-center gap-3 py-2">
           {categoryBlock}
-          <p key={holder.index} className="pop-in text-center text-3xl font-black">
+          <p key={holder.index} className="pop-in flex items-center justify-center gap-3 text-center text-3xl font-black">
+            {players[holder.index] && <PlayerAvatar player={players[holder.index]!} size={44} />}
             {t("bomb.play.holder", { name: holderName })}
           </p>
           <Bomb beatMs={tickMs} active />
@@ -187,7 +202,7 @@ export function BombPlayScreen() {
           <div className="flex flex-col gap-2">
             <Button onClick={nextRound}>{t("bomb.boom.next")}</Button>
             <div className="grid grid-cols-2 gap-2">
-              <Button variant="secondary" onClick={() => setPhase("over")}>
+              <Button variant="secondary" onClick={endGame}>
                 {t("bomb.boom.end")}
               </Button>
               <Button variant="ghost" onClick={() => leave("setup")}>
@@ -201,7 +216,9 @@ export function BombPlayScreen() {
         <h1 className="pop-in pt-2 text-center text-5xl font-black leading-tight text-danger">
           {t("bomb.boom.title", { name: players.find((p) => p.id === loserId)?.name ?? "?" })}
         </h1>
-        <Section title={t("bomb.boom.scores")}>{rankingList}</Section>
+        <Section title={t("bomb.boom.scores")}>
+          <ScoreList rows={toRows(rankExplosions(players, explosions))} />
+        </Section>
       </Screen>
     );
   }
@@ -219,8 +236,13 @@ export function BombPlayScreen() {
     >
       <Celebration mood="party" />
       <h1 className="pt-2 text-center text-4xl font-black">{t("bomb.over.title")}</h1>
-      {ranking[0] && <p className="mt-2 text-xl font-bold text-accent">{t("bomb.over.winner", { name: ranking[0].name })}</p>}
-      <Section title={t("bomb.boom.scores")}>{rankingList}</Section>
+      <p className="mt-2 text-center text-xl font-bold text-accent">
+        {winners.length === 0 ? t("bomb.over.draw") : winners.length === 1 ? t("bomb.over.winner", { name: winners[0]! }) : t("bomb.over.winners", { names: winners.join(", ") })}
+      </p>
+      <NightPoints names={winners} />
+      <Section title={t("bomb.boom.scores")}>
+        <FinalRanking rows={toRows(finalRanking)} />
+      </Section>
     </Screen>
   );
 }

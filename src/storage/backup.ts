@@ -27,8 +27,15 @@ export const backupSchema = z.object({
   players: z.array(playerSchema),
   customPacks: z.array(packFileSchema),
   history: z.record(z.string(), z.array(z.string())),
+  // Game options, recents, starred packs and scores. Each store validates its own value when it loads.
+  extras: z.record(z.string(), z.unknown()).optional(),
 });
 export type Backup = z.infer<typeof backupSchema>;
+
+// Everything saved besides settings and players, which have their own checked fields.
+export function pickExtras(values: Readonly<Record<string, unknown>>): Record<string, unknown> {
+  return Object.fromEntries(Object.entries(values).filter(([key]) => key !== KV_SETTINGS && key !== KV_PLAYERS));
+}
 
 export function parseBackup(json: unknown): Backup {
   const result = backupSchema.safeParse(json);
@@ -42,12 +49,14 @@ export function parseBackup(json: unknown): Backup {
 
 export async function exportBackup(): Promise<Backup> {
   const db = await getDb();
-  const [settings, players, customPacks, historyKeys, historyValues] = await Promise.all([
+  const [settings, players, customPacks, historyKeys, historyValues, kvKeys, kvValues] = await Promise.all([
     db.get(STORE_KV, KV_SETTINGS),
     db.get(STORE_KV, KV_PLAYERS),
     db.getAll(STORE_CUSTOM_PACKS),
     db.getAllKeys(STORE_HISTORY),
     db.getAll(STORE_HISTORY),
+    db.getAllKeys(STORE_KV),
+    db.getAll(STORE_KV),
   ]);
   return parseBackup({
     app: BACKUP_APP_ID,
@@ -57,6 +66,7 @@ export async function exportBackup(): Promise<Backup> {
     players: players ?? [],
     customPacks,
     history: Object.fromEntries(historyKeys.map((key, i) => [key, historyValues[i] ?? []])),
+    extras: pickExtras(Object.fromEntries(kvKeys.map((key, i) => [key, kvValues[i]]))),
   });
 }
 
@@ -73,6 +83,7 @@ export async function restoreBackup(backup: Backup): Promise<void> {
     history.clear(),
     ...(backup.settings ? [kv.put(backup.settings, KV_SETTINGS)] : []),
     kv.put(backup.players, KV_PLAYERS),
+    ...Object.entries(pickExtras(backup.extras ?? {})).map(([key, value]) => kv.put(value, key)),
     ...backup.customPacks.map((pack) => packs.put({ ...pack, source: "custom" }, pack.id)),
     ...Object.entries(backup.history).map(([id, used]) => history.put(used, id)),
     tx.done,

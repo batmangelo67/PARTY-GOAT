@@ -3,7 +3,8 @@ import { useState } from "react";
 import { Navigate } from "react-router";
 import { useSelectedPacks } from "../../content/use-selected-packs";
 import { playCue } from "../../engine/sound";
-import { BigCard, Button, Notice, Screen, Section } from "../../engine/ui";
+import { Button, Notice, Screen, Section } from "../../engine/ui";
+import { PromptCardScreen } from "../../engine/prompt-card-screen";
 import { useCardDeck } from "../../engine/use-card-deck";
 import { useLeaveGame } from "../../engine/use-leave-game";
 import { useT } from "../../i18n/use-t";
@@ -21,7 +22,8 @@ export function TenPlayScreen() {
   const packs = useSelectedPacks(TEN_ID, "prompts", config.packIds);
   const valid = packs.length > 0;
 
-  const { cards, card, index, drawing, failure, forward, back } = useCardDeck(packs, valid);
+  const deck = useCardDeck(packs, valid);
+  const { cards, index, forward } = deck;
   const [ratings, setRatings] = useState<Ratings>({});
   const [ended, setEnded] = useState(false);
 
@@ -72,33 +74,8 @@ export function TenPlayScreen() {
   }
 
   return (
-    <Screen
-      title={card ? t("ten.play.card", { number: index + 1 }) : undefined}
-      footer={
-        <div className="flex flex-col gap-2">
-          <div className="grid grid-cols-[1fr_2fr] gap-2">
-            <Button variant="secondary" disabled={index === 0} onClick={back}>
-              {t("ten.play.back")}
-            </Button>
-            <Button disabled={drawing} onClick={() => void forward()}>
-              {t("ten.play.next")}
-            </Button>
-          </div>
-          <Button variant="ghost" onClick={() => (config.rate ? endGame() : leave("setup"))}>
-            {t("ten.play.end")}
-          </Button>
-        </div>
-      }
-    >
-      {failure && <Notice tone="error">❌ {failure}</Notice>}
-      {card ? (
-        <BigCard key={card.id} className="mt-2">
-          <p className="text-3xl font-black leading-tight">{card.text}</p>
-        </BigCard>
-      ) : (
-        !failure && <p className="py-20 text-center text-muted">{t("common.loading")}</p>
-      )}
-      {config.rate && card && (
+    <PromptCardScreen deck={deck} lead={t("ten.name")} labels={{ card: "ten.play.card", next: "ten.play.next", back: "ten.play.back", end: "ten.play.end" }} onEnd={() => (config.rate ? endGame() : leave("setup"))}>
+      {config.rate && (
         <Section title={t("ten.play.help")}>
           <div className="grid grid-cols-5 gap-2">
             {RATINGS.map((value) => {
@@ -123,6 +100,6 @@ export function TenPlayScreen() {
           </div>
         </Section>
       )}
-    </Screen>
+    </PromptCardScreen>
   );
 }

@@ -14,6 +14,7 @@ import { StarterScreen } from "../../engine/starter-screen";
 import { Timer } from "../../engine/timer";
 import { Button, Screen } from "../../engine/ui";
 import { useRoundLoader } from "../../engine/use-round-loader";
+import { Verdict } from "../../engine/verdict";
 import { Voting } from "../../engine/voting";
 import { useLeaveGame } from "../../engine/use-leave-game";
 import { useT } from "../../i18n/use-t";
@@ -22,7 +23,7 @@ import { LIAR_ID } from "./constants";
 import { LiarSecret } from "./liar-secret";
 import { buildLiarRound, cleanAnswer } from "./logic";
 
-type Phase = "pass" | "spoken" | "reveal" | "discussion" | "vote" | "result";
+type Phase = "pass" | "spoken" | "reveal" | "discussion" | "vote" | "verdict" | "result";
 
 const SETUP_PATH = `/play/${LIAR_ID}/setup`;
 
@@ -53,12 +54,16 @@ export function LiarPlayScreen() {
   const caught = isCaught({ hiddenIds: round.liarIds, accusedId });
 
   const onVote = (accused: string) => {
-    const points = scoreHiddenRoleRound({ playerIds: players.map((p) => p.id), hiddenIds: round.liarIds, accusedId: accused });
+    setAccusedId(accused);
+    setPhase("verdict");
+  };
+
+  const finish = () => {
+    const points = scoreHiddenRoleRound({ playerIds: players.map((p) => p.id), hiddenIds: round.liarIds, accusedId });
     addPoints(points);
     setRoundPoints(points);
-    setAccusedId(accused);
     setPhase("result");
-    playCue(round.liarIds.has(accused) ? "win" : "end");
+    playCue(caught ? "win" : "end");
   };
 
   const playAgain = () => {
@@ -122,6 +127,8 @@ export function LiarPlayScreen() {
       return <Timer seconds={config.minutes * 60} onFinish={() => setPhase("vote")} />;
     case "vote":
       return <Voting candidates={players} voterCount={players.length} onResult={onVote} />;
+    case "verdict":
+      return <Verdict player={players.find((p) => p.id === accusedId)} onDone={finish} />;
     case "result": {
       const liarNames = players.filter((p) => round.liarIds.has(p.id)).map((p) => p.name);
       return (

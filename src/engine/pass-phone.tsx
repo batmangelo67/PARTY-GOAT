@@ -1,5 +1,6 @@
 import { useState, type ReactNode } from "react";
 import { useT } from "../i18n/use-t";
+import { PlayerAvatar } from "./player-avatar";
 import type { Player } from "./players";
 import { playCue } from "./sound";
 import { BigCard, Button, Screen } from "./ui";
@@ -37,7 +38,8 @@ export function PassPhone({ players, renderSecret, canHide, onDone }: PassPhoneP
         <div key={player.id} className="pop-in flex h-full flex-col items-center justify-center gap-3 text-center">
           {progress}
           <p className="text-xl text-muted">{t("pass.passTo")}</p>
-          <p className="break-all text-6xl font-black tracking-tight text-accent">{player.name}</p>
+          <PlayerAvatar player={player} size={96} className="shadow-press" />
+          <p className="break-words text-6xl font-black tracking-tight">{player.name}</p>
           <p className="mt-4 text-muted">{t("pass.onlyYou", { name: player.name })}</p>
         </div>
       </Screen>

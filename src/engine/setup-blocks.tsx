@@ -3,6 +3,8 @@ import { Link } from "react-router";
 import { MIN_PLAYERS } from "../app/constants";
 import type { Pack } from "../content/schema";
 import { useT } from "../i18n/use-t";
+import { HowToPlayButton } from "./how-to-play";
+import { PlayerAvatar } from "./player-avatar";
 import { PlayerEditor } from "./player-editor";
 import { usePlayersStore } from "./players-store";
 import { StartFooter } from "./setup-fields";
@@ -37,8 +39,9 @@ export function SetupPlayers({ min = MIN_PLAYERS, hint }: { min?: number; hint?:
           className="flex min-h-tap w-full flex-wrap items-center gap-2 rounded-2xl bg-panel px-3 py-3 text-left active:bg-raised"
         >
           {players.map((player) => (
-            <span key={player.id} data-player-name="" className="rounded-full bg-raised px-3 py-1 font-bold">
-              {player.name}
+            <span key={player.id} className="flex items-center gap-2 rounded-full bg-raised py-1 pl-1 pr-3 font-bold">
+              <PlayerAvatar player={player} size={28} />
+              <span data-player-name="">{player.name}</span>
             </span>
           ))}
         </button>
@@ -115,6 +118,9 @@ export function SetupLayout({ title, gameId, problems, packs, isMix, onBeforeSta
       footer={<StartFooter problems={problems} packIds={packs.map((pack) => pack.id)} onBeforeStart={onBeforeStart} />}
     >
       <SetupHero />
+      <div className="flex justify-center">
+        <HowToPlayButton variant="link" />
+      </div>
       {players}
       <PackSummary gameId={gameId} packs={packs} isMix={isMix} />
       {children}

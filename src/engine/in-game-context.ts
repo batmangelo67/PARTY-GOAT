@@ -1,5 +1,6 @@
 import { createContext, useContext, type ComponentType } from "react";
 import type { ArtLoader } from "../art/three-stage";
+import type { MessageKey } from "../i18n/en";
 
 export interface InGameControls {
   requestExit: () => void;
@@ -13,6 +14,10 @@ export function useInGame(): InGameControls | null {
 }
 
 export interface GameIdentity {
+  nameKey: MessageKey;
+  descriptionKey: MessageKey;
+  // The rules, one short step each.
+  ruleKeys: readonly MessageKey[];
   accent: string;
   Glyph: ComponentType;
   loadArt?: ArtLoader<undefined>;

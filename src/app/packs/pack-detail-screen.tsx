@@ -2,6 +2,7 @@ import { useState } from "react";
 import { useNavigate, useParams } from "react-router";
 import { removeCustomPack, useContentStore } from "../../content/content-store";
 import { errorMessage, logError } from "../../engine/logger";
+import { ConfirmSheet } from "../../engine/sheet";
 import { Button, Notice, Screen, Section } from "../../engine/ui";
 import { findGame } from "../../games/registry";
 import { spiceKey } from "../../i18n/labels";
@@ -15,6 +16,7 @@ export function PackDetailScreen() {
   const { packId } = useParams();
   const pack = useContentStore((state) => state.packs.find((p) => p.id === packId));
   const [error, setError] = useState("");
+  const [confirming, setConfirming] = useState(false);
 
   if (!pack) {
     return (
@@ -39,7 +41,7 @@ export function PackDetailScreen() {
   };
 
   const deleteThis = async () => {
-    if (!window.confirm(t("pack.deleteConfirm", { title: pack.title }))) return;
+    setConfirming(false);
     try {
       await removeCustomPack(pack.id);
       navigate("/packs", { replace: true });
@@ -51,6 +53,11 @@ export function PackDetailScreen() {
 
   return (
     <Screen title={pack.title} backTo="/packs">
+      {confirming && (
+        <ConfirmSheet title={t("pack.delete")} confirmLabel={t("pack.delete")} onConfirm={() => void deleteThis()} onCancel={() => setConfirming(false)}>
+          {t("pack.deleteConfirm", { title: pack.title })}
+        </ConfirmSheet>
+      )}
       <p className="text-muted">
         {t(`kind.${pack.kind}`)} · {t("picker.items", { count: pack.items.length })} · {t(spiceKey(pack.spice))} ·{" "}
         {t(`language.${pack.language}`)} · {t(`source.${pack.source}`)}
@@ -74,7 +81,7 @@ export function PackDetailScreen() {
         </Button>
       </div>
       {pack.source === "custom" && (
-        <Button variant="ghost" className="mt-2 text-danger" onClick={deleteThis}>
+        <Button variant="ghost" className="mt-2 text-danger" onClick={() => setConfirming(true)}>
           {t("pack.delete")}
         </Button>
       )}

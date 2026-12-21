@@ -2,11 +2,11 @@ import { describe, expect, it } from "vitest";
 import { withItemIds } from "../../content/items";
 import type { PackOf } from "../../content/schema";
 import {
-  explosionRanking,
   hasExploded,
   passBomb,
   pickCategory,
   remainingMs,
+  rankExplosions,
   rollFuseMs,
   startHolder,
   tickIntervalMs,
@@ -88,7 +88,9 @@ describe("bomb categories and ranking", () => {
   });
 
   it("ranks fewest explosions first", () => {
-    const players = [{ id: "x" }, { id: "y" }, { id: "z" }];
-    expect(explosionRanking(players, { x: 2, z: 1 }).map((p) => p.id)).toEqual(["y", "z", "x"]);
+    const players = ["x", "y", "z", "w"].map((id) => ({ id, name: id }));
+    const ranking = rankExplosions(players, { x: 2, z: 1, w: 1 });
+    expect(ranking.map((row) => row.player.id)).toEqual(["y", "z", "w", "x"]);
+    expect(ranking.map((row) => row.rank)).toEqual([1, 2, 2, 4]);
   });
 });

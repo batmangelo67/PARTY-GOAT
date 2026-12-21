@@ -6,9 +6,13 @@ import { BigCard, Button, Notice, Screen } from "../../engine/ui";
 import { useT } from "../../i18n/use-t";
 import { TIMER_WARNING_SECONDS } from "../../app/constants";
 
+export type CardOutcome = "correct" | "skipped" | "banned";
+
 export interface TurnTally {
   correct: number;
   banned: number;
+  // Every card played this turn, for the recap.
+  cards: { word: string; outcome: CardOutcome }[];
 }
 
 interface TurnPlayProps {
@@ -23,7 +27,7 @@ export function TurnPlay({ seconds, firstCard, drawCard, onFinish }: TurnPlayPro
   const t = useT();
   const { secondsLeft } = useCountdown(seconds);
   const [card, setCard] = useState(firstCard);
-  const [tally, setTally] = useState<TurnTally>({ correct: 0, banned: 0 });
+  const [tally, setTally] = useState<TurnTally>({ correct: 0, banned: 0, cards: [] });
   const [drawing, setDrawing] = useState(false);
   const [failure, setFailure] = useState("");
   const finished = useRef(false);
@@ -35,8 +39,12 @@ export function TurnPlay({ seconds, firstCard, drawCard, onFinish }: TurnPlayPro
     onFinish(tally);
   }, [secondsLeft, tally, onFinish]);
 
-  const next = async (change: Partial<TurnTally>) => {
-    setTally((current) => ({ correct: current.correct + (change.correct ?? 0), banned: current.banned + (change.banned ?? 0) }));
+  const next = async (outcome: CardOutcome) => {
+    setTally((current) => ({
+      correct: current.correct + (outcome === "correct" ? 1 : 0),
+      banned: current.banned + (outcome === "banned" ? 1 : 0),
+      cards: [...current.cards, { word: card.word, outcome }],
+    }));
     setDrawing(true);
     try {
       setCard(await drawCard());
@@ -54,14 +62,14 @@ export function TurnPlay({ seconds, firstCard, drawCard, onFinish }: TurnPlayPro
       footer={
         <div className="flex flex-col gap-2">
           <div className="grid grid-cols-[1fr_2fr] gap-2">
-            <Button variant="secondary" disabled={drawing} onClick={() => void next({})}>
+            <Button variant="secondary" disabled={drawing} onClick={() => void next("skipped")}>
               {t("forbidden.play.skip")}
             </Button>
             <Button
               disabled={drawing}
               onClick={() => {
-                playCue("tap");
-                void next({ correct: 1 });
+                playCue("correct");
+                void next("correct");
               }}
             >
               {t("forbidden.play.correct")}
@@ -72,7 +80,7 @@ export function TurnPlay({ seconds, firstCard, drawCard, onFinish }: TurnPlayPro
             disabled={drawing}
             onClick={() => {
               playCue("tie");
-              void next({ banned: 1 });
+              void next("banned");
             }}
           >
             {t("forbidden.play.buzz")}
@@ -80,9 +88,12 @@ export function TurnPlay({ seconds, firstCard, drawCard, onFinish }: TurnPlayPro
         </div>
       }
     >
-      <p role="timer" className={`pt-4 text-center text-5xl font-black tabular-nums ${warning ? "pulse-warning" : ""}`}>
-        {formatClock(secondsLeft)}
-      </p>
+      <div className="relative flex items-center justify-center pt-2">
+        <p role="timer" className={`text-5xl font-black tabular-nums ${warning ? "pulse-warning" : ""}`}>
+          {formatClock(secondsLeft)}
+        </p>
+        <p className="absolute right-0 rounded-full bg-panel px-3 py-1 text-lg font-black tabular-nums text-accent">✓ {tally.correct}</p>
+      </div>
       {failure && <Notice tone="error">❌ {failure}</Notice>}
       <BigCard key={card.word} className="mt-4">
         <p className="break-words text-5xl font-black leading-tight text-accent">{card.word}</p>

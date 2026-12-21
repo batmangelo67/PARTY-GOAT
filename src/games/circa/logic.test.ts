@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { NumericItem, PackOf } from "../../content/schema";
-import { buildCircaRound, closestPoints, formatNumber, packsWithDecoys, questionFor, rankGuesses, scoreImpostorRound } from "./logic";
+import { buildCircaRound, closestPoints, formatAnswer, formatNumber, packsWithDecoys, questionFor, rankGuesses, scoreImpostorRound, toggleSign } from "./logic";
 
 const ids = ["a", "b", "c", "d"];
 const plain: NumericItem = { question: "How many bones?", answer: 206, unit: "bones" };
@@ -44,6 +44,20 @@ describe("circa: impostor", () => {
 });
 
 describe("circa: number format", () => {
+  it("shows the unit only when it says something", () => {
+    expect(formatAnswer("1967", "year")).toBe("1967");
+    expect(formatAnswer("1967", "anno")).toBe("1967");
+    expect(formatAnswer("206", "bones")).toBe("206 bones");
+    expect(formatAnswer("71", "%")).toBe("71%");
+    expect(formatAnswer("-89", "°C")).toBe("-89°C");
+  });
+
+  it("flips the sign of a typed number", () => {
+    expect(toggleSign("40")).toBe("-40");
+    expect(toggleSign("-40")).toBe("40");
+    expect(toggleSign("")).toBe("-");
+  });
+
   it("keeps years plain and trims long decimals", () => {
     expect(formatNumber(1889, "en")).toBe("1889");
     expect(formatNumber(3.14159, "en")).toBe("3.142");

@@ -3,6 +3,7 @@ import { useBlocker } from "react-router";
 import { Goat } from "../art/goat";
 import { useT } from "../i18n/use-t";
 import { closeMenu, exitNeedsConfirm, markProgress, openMenu, useGameSession } from "./game-session";
+import { HowToPlayButton } from "./how-to-play";
 import { InGameContext } from "./in-game-context";
 import { Button } from "./ui";
 import { useLeaveGame, type LeaveTarget } from "./use-leave-game";
@@ -96,6 +97,7 @@ function PauseMenu({ onResume, onLeave }: { onResume: () => void; onLeave: (targ
               {t("common.home")}
             </Button>
           </div>
+          <HowToPlayButton variant="button" />
         </div>
       </div>
     </div>

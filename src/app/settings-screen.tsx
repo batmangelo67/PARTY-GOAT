@@ -1,16 +1,17 @@
 import { useRef, useState, type ChangeEvent } from "react";
 import { useNavigate } from "react-router";
-import { hydrateContent } from "../content/content-store";
 import { errorMessage, logError } from "../engine/logger";
-import { hydratePlayers } from "../engine/players-store";
 import { Button, Notice, Screen, Section, Segmented, Toggle } from "../engine/ui";
+import { ConfirmSheet } from "../engine/sheet";
 import { LANGUAGES } from "../i18n/languages";
 import { SPICE_LEVELS, spiceKey } from "../i18n/labels";
 import { useT } from "../i18n/use-t";
 import { readBackupFile, restoreBackup, saveBackupFile } from "../storage/backup-file";
+import type { Backup } from "../storage/backup";
 import { clearHistory } from "../storage/history";
+import { hydrateAll } from "./bootstrap";
 import { APP_NAME } from "./constants";
-import { hydrateSettings, useSettingsStore } from "./settings-store";
+import { useSettingsStore } from "./settings-store";
 import { THEME_NAMES, THEMES } from "./themes";
 
 type Feedback = { tone: "info" | "error"; text: string } | null;
@@ -21,6 +22,7 @@ export function SettingsScreen() {
   const navigate = useNavigate();
   const fileInput = useRef<HTMLInputElement>(null);
   const [feedback, setFeedback] = useState<Feedback>(null);
+  const [pendingBackup, setPendingBackup] = useState<Backup | null>(null);
   const languageOptions = LANGUAGES.map((code) => ({ value: code, label: t(`language.${code}`) }));
 
   const exportData = async () => {
@@ -38,9 +40,18 @@ export function SettingsScreen() {
     if (!file) return;
     try {
       const backup = await readBackupFile(file);
-      if (!window.confirm(t("settings.importConfirm"))) return;
+      setPendingBackup(backup);
+    } catch (error) {
+      logError("Reading backup", error);
+      setFeedback({ tone: "error", text: t("settings.importError", { reason: errorMessage(error), app: APP_NAME }) });
+    }
+  };
+
+  const applyBackup = async (backup: Backup) => {
+    setPendingBackup(null);
+    try {
       await restoreBackup(backup);
-      await Promise.all([hydrateSettings(), hydratePlayers(), hydrateContent()]);
+      await hydrateAll();
       setFeedback({ tone: "info", text: t("settings.importSuccess") });
     } catch (error) {
       logError("Importing backup", error);
@@ -60,6 +71,16 @@ export function SettingsScreen() {
 
   return (
     <Screen title={t("settings.title")} backTo="/">
+      {pendingBackup && (
+        <ConfirmSheet
+          title={t("settings.import")}
+          confirmLabel={t("settings.importReplace")}
+          onConfirm={() => void applyBackup(pendingBackup)}
+          onCancel={() => setPendingBackup(null)}
+        >
+          {t("settings.importConfirm")}
+        </ConfirmSheet>
+      )}
       {feedback && (
         <div className="mt-2">
           <Notice tone={feedback.tone}>{feedback.text}</Notice>

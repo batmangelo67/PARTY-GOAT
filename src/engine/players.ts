@@ -4,6 +4,8 @@ import { MAX_PLAYER_NAME_LENGTH, MAX_PLAYERS } from "../app/constants";
 export const playerSchema = z.object({
   id: z.string().min(1),
   name: z.string().trim().min(1).max(MAX_PLAYER_NAME_LENGTH),
+  // Index into PLAYER_COLORS; missing on rosters saved before colours existed.
+  color: z.number().int().min(0).optional(),
 });
 export type Player = z.infer<typeof playerSchema>;
 

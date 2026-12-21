@@ -19,6 +19,7 @@ export function Scoreboard({ roundPoints }: { roundPoints?: Record<string, numbe
       rows={rows.map((row) => ({
         id: row.id,
         name: row.name,
+        color: row.color ?? 0,
         rank: rows.findIndex((other) => other.total === row.total) + 1,
         gained: row.gained > 0 ? `+${row.gained}` : undefined,
         value: t("scoreboard.points", { points: row.total }),

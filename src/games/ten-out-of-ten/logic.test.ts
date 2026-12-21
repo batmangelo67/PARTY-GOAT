@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { toggleRating, worstCards } from "./logic";
 
-const cards = ["a", "b", "c", "d"].map((id) => ({ id, text: `card ${id}` }));
+const cards = ["a", "b", "c", "d"].map((id) => ({ id, text: `card ${id}`, packTitle: "Pack" }));
 
 describe("10/10 but: ratings", () => {
   it("sets a rating, clamps it, and clears it when picked again", () => {
