@@ -18,7 +18,6 @@
     { "text": "Never have I ever been late for an exam" },
     { "text": "Never have I ever used a fake note to skip school" },
     { "text": "Never have I ever smuggled a snack into an exam hall" },
-    { "text": "Never have I ever had a crush on a classmate" },
     { "text": "Never have I ever cried over a grade" },
     { "text": "Never have I ever slept through an alarm for a seminar" },
     { "text": "Never have I ever been the teacher's pet" },
@@ -36,7 +35,6 @@
     { "text": "Never have I ever dropped a subject after the first week" },
     { "text": "Never have I ever won a scholarship" },
     { "text": "Never have I ever worn pyjamas to an online lecture" },
-    { "text": "Never have I ever pretended to know the answer in class" },
     { "text": "Never have I ever been on a school trip I still talk about" },
     { "text": "Never have I ever carved my name into a desk" },
     { "text": "Never have I ever packed a lunch every day for a whole term" },
@@ -45,12 +43,9 @@
     { "text": "Never have I ever been in a school play" },
     { "text": "Never have I ever got a detention" },
     { "text": "Never have I ever revised with a friend and got nothing done" },
-    { "text": "Never have I ever read the whole course syllabus" },
-    { "text": "Never have I ever carried my laptop to every single class" },
     { "text": "Never have I ever given a presentation that went completely wrong" },
     { "text": "Never have I ever won a prize at school" },
     { "text": "Never have I ever taken a gap year" },
-    { "text": "Never have I ever had a free period I used well" },
     { "text": "Never have I ever gone to school in another country" }
   ]
 }
