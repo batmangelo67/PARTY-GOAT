@@ -47,7 +47,8 @@
         "Nintendo Switch",
         "Game Boy",
         "Sega Mega Drive"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Giochi per il cellulare",
@@ -87,7 +88,8 @@
         "Apex Legends",
         "Free Fire",
         "Warzone"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Mascotte dei videogiochi",
@@ -97,7 +99,8 @@
         "Spyro",
         "Kirby",
         "Rayman"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Giochi indie famosi",
@@ -117,7 +120,8 @@
         "Picchiaduro",
         "Puzzle",
         "Survival horror"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Giochi di corse",
@@ -197,7 +201,8 @@
         "Star Fox",
         "F-Zero",
         "Animal Crossing"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Giochi di carte collezionabili",
@@ -207,7 +212,8 @@
         "Hearthstone",
         "Lorcana",
         "Digimon Card Game"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Periferiche per il gaming",
@@ -217,7 +223,8 @@
         "Cuffie",
         "Volante",
         "Webcam"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Arcade degli anni '80",
@@ -227,7 +234,8 @@
         "Frogger",
         "Galaga",
         "Asteroids"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Giochi puzzle",
@@ -247,7 +255,8 @@
         "Amiga",
         "NES",
         "Game Gear"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Giochi di sopravvivenza",
@@ -277,7 +286,8 @@
         "Night City",
         "Rapture",
         "Tamriel"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Cose da collezionare nei giochi",
@@ -307,7 +317,8 @@
         "Cavo di rete",
         "Cuffie",
         "Pizza"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Cattivi dei videogiochi",
@@ -357,7 +368,8 @@
         "Orco",
         "Slime",
         "Golem"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Power-up dei videogiochi",
@@ -367,7 +379,8 @@
         "Scudo",
         "Scarpe alate",
         "Moneta"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Mondi aperti famosi",
@@ -377,7 +390,8 @@
         "Horizon Zero Dawn",
         "Ghost of Tsushima",
         "The Witcher 3"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Concetti dei giochi di ruolo",
@@ -387,7 +401,8 @@
         "Inventario",
         "Mana",
         "Esperienza"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Giochi da giocare in cooperativa",

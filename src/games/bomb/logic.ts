@@ -1,14 +1,6 @@
-import type { PackOf } from "../../content/schema";
+import type { Difficulty, PackOf } from "../../content/schema";
 import { pick, randomInt } from "../../engine/random";
-
-export const FUSE_LENGTHS = ["short", "medium", "long"] as const;
-export type FuseLength = (typeof FUSE_LENGTHS)[number];
-
-export const FUSE_RANGES_SECONDS: Record<FuseLength, readonly [min: number, max: number]> = {
-  short: [15, 30],
-  medium: [25, 50],
-  long: [40, 70],
-};
+import type { FuseRange } from "./fuse-plan";
 
 export const CATEGORY_MODES = ["eachRound", "keep"] as const;
 export type CategoryMode = (typeof CATEGORY_MODES)[number];
@@ -16,8 +8,7 @@ export type CategoryMode = (typeof CATEGORY_MODES)[number];
 export const TICK_SLOWEST_MS = 1000;
 export const TICK_FASTEST_MS = 120;
 
-export function rollFuseMs(length: FuseLength): number {
-  const [min, max] = FUSE_RANGES_SECONDS[length];
+export function rollFuseMs([min, max]: FuseRange): number {
   return min * 1000 + randomInt((max - min) * 1000 + 1);
 }
 
@@ -63,18 +54,29 @@ export function undoPass(state: HolderState): HolderState {
   return { index: state.history[state.history.length - 1]!, history: state.history.slice(0, -1) };
 }
 
+// Word-rule categories ("words starting with SH") take longer to think of an answer for.
+export const WORD_RULES_GROUP = "word-rules";
+
 export interface Category {
   itemId: string;
   title: string;
   example?: string;
+  difficulty?: Difficulty;
+  wordRule: boolean;
 }
 
 // Each prompt is one category; skipping never lands on the same prompt when another exists.
 export function pickCategory(packs: readonly PackOf<"prompts">[], currentItemId?: string): Category {
-  const items = packs.flatMap((pack) => pack.items);
-  const others = items.filter((item) => item.id !== currentItemId);
-  const item = pick(others.length > 0 ? others : items);
-  return { itemId: item.id, title: item.text, example: item.examples ? pick(item.examples) : undefined };
+  const items = packs.flatMap((pack) => pack.items.map((item) => ({ item, wordRule: pack.group === WORD_RULES_GROUP })));
+  const others = items.filter(({ item }) => item.id !== currentItemId);
+  const { item, wordRule } = pick(others.length > 0 ? others : items);
+  return {
+    itemId: item.id,
+    title: item.text,
+    example: item.examples ? pick(item.examples) : undefined,
+    difficulty: item.difficulty,
+    wordRule,
+  };
 }
 
 export function explosionRanking<T extends { id: string }>(players: readonly T[], explosions: Readonly<Record<string, number>>) {

@@ -96,7 +96,8 @@
         "Slowly",
         "Gently",
         "Madly"
-      ]
+      ],
+      "difficulty": "easy"
     },
     {
       "text": "Words ending in -ABLE",
@@ -115,7 +116,8 @@
         "Ceiling",
         "Morning",
         "Painting"
-      ]
+      ],
+      "difficulty": "easy"
     },
     {
       "text": "Words ending in -MENT",
@@ -145,7 +147,8 @@
         "Playful",
         "Hopeful",
         "Useful"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Words ending in -EST",
@@ -165,7 +168,8 @@
         "Pianist",
         "Florist",
         "Cyclist"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Words ending in -OLOGY",
@@ -175,7 +179,8 @@
         "Psychology",
         "Zoology",
         "Ecology"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Words ending in -EN",
@@ -214,7 +219,8 @@
         "Storm",
         "Stick",
         "Street"
-      ]
+      ],
+      "difficulty": "easy"
     },
     {
       "text": "Words starting with BR",
@@ -324,7 +330,8 @@
         "Cotton",
         "Colour",
         "Corner"
-      ]
+      ],
+      "difficulty": "easy"
     },
     {
       "text": "Words starting with FL",
@@ -363,7 +370,8 @@
         "Secret",
         "Spirit",
         "Silent"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Words starting and ending with the same letter",
@@ -413,7 +421,8 @@
         "Elephant",
         "Restaurant",
         "Mantle"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Words containing ONE",
@@ -423,7 +432,8 @@
         "Phone",
         "Bone",
         "Stone"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Compound words with FIRE",
@@ -433,7 +443,8 @@
         "Firework",
         "Bonfire",
         "Wildfire"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Compound words with BOOK",
@@ -443,7 +454,8 @@
         "Textbook",
         "Cookbook",
         "Scrapbook"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Compound words with WATER",
@@ -453,7 +465,8 @@
         "Waterproof",
         "Watercolour",
         "Waterbed"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Compound words with HOUSE",
@@ -463,7 +476,8 @@
         "Doghouse",
         "Treehouse",
         "Houseboat"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Compound words with BALL",
@@ -473,7 +487,8 @@
         "Baseball",
         "Meatball",
         "Eyeball"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Compound words with HAND",
@@ -483,7 +498,8 @@
         "Handmade",
         "Handout",
         "Handrail"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Compound words with BACK",
@@ -493,7 +509,8 @@
         "Backbone",
         "Backdoor",
         "Backstage"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Compound words with SUN",
@@ -503,7 +520,8 @@
         "Sunburn",
         "Sundial",
         "Sunglasses"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Compound words with MAN",
@@ -513,7 +531,8 @@
         "Milkman",
         "Chairman",
         "Gentleman"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Words that rhyme with DAY",
@@ -533,7 +552,8 @@
         "Quilt",
         "Quick",
         "Quote"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Words starting with FR",

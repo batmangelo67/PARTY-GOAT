@@ -125,7 +125,8 @@
         "Bollocks",
         "Dickhead",
         "Bloody hell"
-      ]
+      ],
+      "difficulty": "easy"
     },
     {
       "text": "Things you shout when you stub your toe",
@@ -205,7 +206,8 @@
         "Slow down",
         "Not so fast",
         "Keep going"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Things you need for a dirty weekend",
@@ -326,7 +328,8 @@
         "VIP",
         "Tips",
         "Champagne room"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Things people sext",
@@ -494,7 +497,8 @@
         "Jägerbomb",
         "Vodka shot",
         "Mojito"
-      ]
+      ],
+      "difficulty": "easy"
     },
     {
       "text": "Drinking game punishments",
@@ -524,7 +528,8 @@
         "Gloves",
         "Stockings",
         "Hat"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Ways to describe a bad lay",
@@ -543,7 +548,8 @@
         "Romance",
         "Softcore",
         "Steamy drama"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Rude emoji",
@@ -553,7 +559,8 @@
         "Water drops",
         "Tongue",
         "Devil face"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Things you do on a sex cam",
@@ -563,7 +570,8 @@
         "Moan",
         "Read tips",
         "Use a toy"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Names for testicles",
@@ -573,7 +581,8 @@
         "Bollocks",
         "Family jewels",
         "Plums"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Insults for a bad driver",
@@ -593,7 +602,8 @@
         "Moans",
         "Budget",
         "Lies"
-      ]
+      ],
+      "difficulty": "hard"
     }
   ]
 }

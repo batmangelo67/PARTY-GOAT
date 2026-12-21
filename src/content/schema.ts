@@ -60,6 +60,7 @@ export const promptItemSchema = z.strictObject({
     .min(ITEM_LIMITS.minExamples)
     .max(ITEM_LIMITS.maxExamples)
     .optional(),
+  difficulty: z.enum(DIFFICULTIES).optional(),
 });
 
 export const cardItemSchema = z.strictObject({

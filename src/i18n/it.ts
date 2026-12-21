@@ -261,11 +261,7 @@ export const it: Messages = {
 
   "bomb.name": "Chi ha la bomba?",
   "bomb.description": "Di' qualcosa della categoria e passa il telefono. Guai a te se scoppia in mano tua.",
-  "bomb.setup.fuse": "Miccia",
-  "bomb.fuse.short": "Corta",
-  "bomb.fuse.medium": "Media",
-  "bomb.fuse.long": "Lunga",
-  "bomb.fuse.range": "Scoppia in un momento segreto tra {min} e {max} secondi.",
+  "bomb.fuse.auto": "La miccia si regola da sola: più lunga se siete in tanti e se la categoria è ampia.",
   "bomb.setup.categoryMode": "Categoria",
   "bomb.category.eachRound": "Nuova a ogni round",
   "bomb.category.keep": "Tienila",

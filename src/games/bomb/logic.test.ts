@@ -3,8 +3,6 @@ import { withItemIds } from "../../content/items";
 import type { PackOf } from "../../content/schema";
 import {
   explosionRanking,
-  FUSE_LENGTHS,
-  FUSE_RANGES_SECONDS,
   hasExploded,
   passBomb,
   pickCategory,
@@ -18,10 +16,10 @@ import {
 } from "./logic";
 
 describe("bomb fuse", () => {
-  it.each(FUSE_LENGTHS)("%s fuse always stays inside its range", (length) => {
-    const [min, max] = FUSE_RANGES_SECONDS[length];
+  it("a rolled fuse always stays inside its range", () => {
+    const [min, max] = [20, 45];
     for (let i = 0; i < 2000; i++) {
-      const fuse = rollFuseMs(length);
+      const fuse = rollFuseMs([min, max]);
       expect(fuse).toBeGreaterThanOrEqual(min * 1000);
       expect(fuse).toBeLessThanOrEqual(max * 1000);
     }
@@ -81,7 +79,7 @@ describe("bomb categories and ranking", () => {
     const current = pickCategory(packs);
     for (let i = 0; i < 50; i++) expect(pickCategory(packs, current.itemId).itemId).not.toBe(current.itemId);
     const only = pack("a");
-    expect(pickCategory([only], only.items[0]!.id)).toEqual({ itemId: only.items[0]!.id, title: "a prompt", example: undefined });
+    expect(pickCategory([only], only.items[0]!.id)).toEqual({ itemId: only.items[0]!.id, title: "a prompt", example: undefined, difficulty: undefined, wordRule: false });
   });
 
   it("shows one of the prompt's examples", () => {

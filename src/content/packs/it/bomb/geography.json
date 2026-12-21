@@ -51,7 +51,8 @@
         "Malta",
         "Minorca",
         "Ibiza"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Isole italiane",
@@ -62,7 +63,8 @@
         "Lampedusa",
         "Procida",
         "Pantelleria"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Capitali europee",
@@ -106,7 +108,8 @@
         "Kalahari",
         "Mojave",
         "Namib"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Mari del mondo",
@@ -117,7 +120,8 @@
         "Mar Morto",
         "Mar Baltico",
         "Mar dei Caraibi"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Città degli Stati Uniti",
@@ -128,7 +132,8 @@
         "Boston",
         "Seattle",
         "Houston"
-      ]
+      ],
+      "difficulty": "easy"
     },
     {
       "text": "Paesi sudamericani",
@@ -150,7 +155,8 @@
         "Danimarca",
         "Islanda",
         "Groenlandia"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Isole greche",
@@ -161,7 +167,8 @@
         "Creta",
         "Rodi",
         "Zante"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Strade famose del mondo",
@@ -172,7 +179,8 @@
         "Broadway",
         "Abbey Road",
         "Fifth Avenue"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Catene montuose",
@@ -205,7 +213,8 @@
         "Presolana",
         "Marmolada",
         "Pizzo Bernina"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Città francesi",
@@ -249,7 +258,8 @@
         "Ciad",
         "Superiore",
         "Ontario"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Città dell'Europa dell'Est",
@@ -271,7 +281,8 @@
         "Porto Rico",
         "Trinidad",
         "Bahamas"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Monumenti del mondo",
@@ -282,7 +293,8 @@
         "Petra",
         "Stonehenge",
         "Piramidi di Giza"
-      ]
+      ],
+      "difficulty": "easy"
     },
     {
       "text": "Città della Svizzera",
@@ -293,7 +305,8 @@
         "Berna",
         "Lugano",
         "Losanna"
-      ]
+      ],
+      "difficulty": "hard"
     }
   ]
 }
