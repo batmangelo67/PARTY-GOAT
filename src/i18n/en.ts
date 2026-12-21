@@ -259,11 +259,7 @@ export const en = {
 
   "bomb.name": "Who's got the bomb",
   "bomb.description": "Name something in the category and pass the phone. Don't be holding it when it blows.",
-  "bomb.setup.fuse": "Fuse",
-  "bomb.fuse.short": "Short",
-  "bomb.fuse.medium": "Medium",
-  "bomb.fuse.long": "Long",
-  "bomb.fuse.range": "Explodes at a secret moment between {min} and {max} seconds.",
+  "bomb.fuse.auto": "The fuse sets itself: longer with more players and with bigger categories.",
   "bomb.setup.categoryMode": "Category",
   "bomb.category.eachRound": "New each round",
   "bomb.category.keep": "Keep it",

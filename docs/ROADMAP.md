@@ -49,7 +49,7 @@ Update the Status column at the end of every stage.
 
 **Who's the Liar** (question-pairs): non-liars get question A, liar gets similar question B. Answers revealed side by side (typed) or said aloud (spoken). Discuss, vote, reveal both questions.
 
-**Who's got the bomb** (prompts, one prompt = one category, with 3-6 examples): a category appears, a hidden random timer runs (configurable range, e.g. 20-60s), players name an item and pass the phone. Whoever holds it at the explosion loses the round. Sound and flash instead of vibration.
+**Who's got the bomb** (prompts, one prompt = one category, with 3-6 examples): a category appears, a hidden random timer runs (set automatically from player count, category size and the group's own passing pace; `src/games/bomb/fuse-plan.ts`), players name an item and pass the phone. Whoever holds it at the explosion loses the round. Sound and flash instead of vibration.
 
 **Never have I ever** (prompts): prompt cards with spice filter. Optional "fingers" mode with per-player counters.
 

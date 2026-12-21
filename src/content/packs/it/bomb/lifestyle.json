@@ -17,7 +17,8 @@
         "Puma",
         "New Balance",
         "Converse"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Cose da bere all'aperitivo",
@@ -47,7 +48,8 @@
         "Armani",
         "Valentino",
         "Versace"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Snack da portare in auto",
@@ -87,7 +89,8 @@
         "Cinema",
         "Mercatino",
         "Pulizie di casa"
-      ]
+      ],
+      "difficulty": "easy"
     },
     {
       "text": "Piatti della domenica",
@@ -157,7 +160,8 @@
         "Ristretto",
         "Caffè d'orzo",
         "Marocchino"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Cibo da street food",
@@ -277,7 +281,8 @@
         "Detersivo",
         "Pasta",
         "Uova"
-      ]
+      ],
+      "difficulty": "easy"
     },
     {
       "text": "Accessori per il cellulare",
@@ -327,7 +332,8 @@
         "Levissima",
         "Uliveto",
         "Sant'Anna"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Stili di capelli",
@@ -377,7 +383,8 @@
         "Verde",
         "Chai",
         "Rooibos"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Tipi di vino",
@@ -427,7 +434,8 @@
         "Aperitivo",
         "Serata film",
         "Bowling"
-      ]
+      ],
+      "difficulty": "easy"
     },
     {
       "text": "Cose da fare in treno",
@@ -467,7 +475,8 @@
         "Vitamina C",
         "Sciroppo",
         "Termometro"
-      ]
+      ],
+      "difficulty": "easy"
     },
     {
       "text": "Mete per la luna di miele",
@@ -547,7 +556,8 @@
         "Cuffia",
         "Occhialini",
         "Accappatoio"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Parole del caffè al bar",
@@ -557,7 +567,8 @@
         "Deca",
         "Con panna",
         "Caldo"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Sport da fare all'aperto",
@@ -577,7 +588,8 @@
         "Figurine",
         "Monete",
         "Cartoline"
-      ]
+      ],
+      "difficulty": "easy"
     },
     {
       "text": "Cose da regalare a San Valentino",
@@ -597,7 +609,8 @@
         "Ravioli",
         "Gnocchi",
         "Maltagliati"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Hobby creativi",

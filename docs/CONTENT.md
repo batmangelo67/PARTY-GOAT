@@ -32,7 +32,7 @@ Discriminated union on `kind`. One JSON file per pack in `src/content/packs/<lan
 |---|---|---|
 | `words` | `{ word, hint?, difficulty? }` | Impostor |
 | `question-pairs` | `{ question, liarQuestion }` | Who's the Liar |
-| `prompts` | `{ text, type?: "truth" \| "dare", examples? }` | Who's got the bomb (one prompt = one category, 3-6 `examples`), Mind match (one-word prompts), Never have I ever, Truth or dare, Most likely to, 10/10 but... |
+| `prompts` | `{ text, type?: "truth" \| "dare", examples?, difficulty? }` | Who's got the bomb (one prompt = one category, 3-6 `examples`, `difficulty` = how many answers it has), Mind match (one-word prompts), Never have I ever, Truth or dare, Most likely to, 10/10 but... |
 | `cards` | `{ word, banned: string[3-6], difficulty? }` | Forbidden words |
 | `numeric` | `{ question, answer, unit, format?: "number" \| "year", asOf?, decoyQuestion?, decoyAnswer? }` | Circa (impostor twist needs the decoy fields) |
 

@@ -18,7 +18,8 @@
         "Cappelletti",
         "Mezzelune",
         "Sacchettini"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Formati di pasta corta",
@@ -40,7 +41,8 @@
         "Bucatini",
         "Vermicelli",
         "Fettuccine"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Formaggi a pasta dura",
@@ -51,7 +53,8 @@
         "Asiago",
         "Montasio",
         "Caciocavallo"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Formaggi a pasta molle",
@@ -62,7 +65,8 @@
         "Burrata",
         "Robiola",
         "Ricotta"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Ingredienti dei cocktail",
@@ -128,7 +132,8 @@
         "Struffoli",
         "Zeppole",
         "Mostaccioli"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Dolci siciliani",
@@ -139,7 +144,8 @@
         "Biancomangiare",
         "Frutta martorana",
         "Torrone"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Salumi italiani",
@@ -183,7 +189,8 @@
         "Lungo",
         "Corretto",
         "Marocchino"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Liquori italiani",
@@ -194,7 +201,8 @@
         "Sambuca",
         "Strega",
         "Averna"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Bevande analcoliche",
@@ -282,7 +290,8 @@
         "Piselli",
         "Fave",
         "Soia"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Cereali",
@@ -293,7 +302,8 @@
         "Avena",
         "Mais",
         "Grano saraceno"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Piatti con le uova",
@@ -303,7 +313,8 @@
         "Omelette",
         "Uova strapazzate",
         "Uova alla coque"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Cose da mangiare a colazione",
@@ -314,7 +325,8 @@
         "Yogurt",
         "Muesli",
         "Fette biscottate"
-      ]
+      ],
+      "difficulty": "easy"
     },
     {
       "text": "Stuzzichini da aperitivo",
@@ -347,7 +359,8 @@
         "Pistacchi",
         "Pinoli",
         "Anacardi"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Frutta tropicale",
@@ -369,7 +382,8 @@
         "Fesa",
         "Girello",
         "Lombata"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Frutti di mare",
@@ -380,7 +394,8 @@
         "Calamari",
         "Ricci",
         "Capesante"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Pizze famose",
@@ -424,7 +439,8 @@
         "Prugna",
         "Amarena",
         "Fico"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Pasta fresca",
@@ -446,7 +462,8 @@
         "Casatiello",
         "Pinza",
         "Agnello dolce"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Dolci di Natale",
@@ -457,7 +474,8 @@
         "Mostaccioli",
         "Panforte",
         "Cenci"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Dolci fritti",
@@ -468,7 +486,8 @@
         "Chiacchiere",
         "Crostoli",
         "Castagnole"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Carni di maiale",
@@ -479,7 +498,8 @@
         "Lardo",
         "Costine",
         "Porchetta"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Verdure a foglia",
@@ -490,7 +510,8 @@
         "Rucola",
         "Cavolo nero",
         "Valerianella"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Dolci al cioccolato",
@@ -512,7 +533,8 @@
         "Sushi",
         "Paella",
         "Riso al salto"
-      ]
+      ],
+      "difficulty": "hard"
     },
     {
       "text": "Cucine straniere",

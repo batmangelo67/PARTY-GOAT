@@ -6,14 +6,13 @@ import { Section, Segmented, Toggle } from "../../engine/ui";
 import { useT } from "../../i18n/use-t";
 import { useBombConfig } from "./config-store";
 import { BOMB_ID } from "./constants";
-import { CATEGORY_MODES, FUSE_LENGTHS, FUSE_RANGES_SECONDS } from "./logic";
+import { CATEGORY_MODES } from "./logic";
 
 export function BombSetupScreen() {
   const t = useT();
   const players = usePlayersStore((state) => state.players);
   const config = useBombConfig();
   const packs = useSelectedPacks(BOMB_ID, "prompts", config.packIds);
-  const [min, max] = FUSE_RANGES_SECONDS[config.fuseLength];
 
   return (
     <SetupLayout
@@ -40,15 +39,7 @@ export function BombSetupScreen() {
         </>
       }
     >
-      <Section title={t("bomb.setup.fuse")}>
-        <Segmented
-          ariaLabel={t("bomb.setup.fuse")}
-          options={FUSE_LENGTHS.map((length) => ({ value: length, label: t(`bomb.fuse.${length}`) }))}
-          value={config.fuseLength}
-          onChange={(fuseLength) => config.update({ fuseLength })}
-        />
-        <p className="mt-2 text-sm text-muted">{t("bomb.fuse.range", { min, max })}</p>
-      </Section>
+      <p className="text-sm text-muted">{t("bomb.fuse.auto")}</p>
     </SetupLayout>
   );
 }

@@ -33,7 +33,7 @@ Optional `section` adds one more level inside a folder (used by Sports: football
 | Mind match | `prompts` | a theme | `{ text }` (for example "A breakfast food") |
 
 Pack fields: `id, title, language, spice (0-3), kind, games, group, section?`.
-`difficulty`: `"easy" | "medium" | "hard"`. Setup screens of Impostor and Taboom get a difficulty filter (default: all).
+`difficulty`: `"easy" | "medium" | "hard"`. Setup screens of Impostor and Taboom get a difficulty filter (default: all). On Bomb prompts it means category size: easy = endless answers, hard = roughly 30, untagged = medium; it feeds the automatic fuse.
 `examples` (Bomb): 3-6 valid answers per prompt, used by the optional "show example" toggle.
 `asOf` (Circa): year a changeable fact was true, shown in the answer reveal.
 

@@ -31,8 +31,9 @@ function Bomb({ beatMs, active }: BombArtParams) {
 import { useBombConfig } from "./config-store";
 import { BOMB_ID } from "./constants";
 import { useExplosionsStore } from "./explosions-store";
-import { explosionRanking, passBomb, pickCategory, rollFuseMs, startHolder, undoPass, type Fuse, type HolderState } from "./logic";
+import { explosionRanking, passBomb, pickCategory, startHolder, undoPass, type Fuse, type HolderState } from "./logic";
 import { useFuse } from "./use-fuse";
+import { useFusePlanner } from "./use-fuse-planner";
 
 type Phase = "ready" | "running" | "exploded" | "over";
 
@@ -64,9 +65,11 @@ export function BombPlayScreen() {
   const [loserId, setLoserId] = useState("");
   const holderRef = useRef(holder);
   holderRef.current = holder;
+  const { planFuseMs, recordExplosion } = useFusePlanner();
 
   const explode = () => {
     const loser = players[holderRef.current.index];
+    recordExplosion(holderRef.current.history.length);
     setFuse(null);
     setPhase("exploded");
     playCue("boom");
@@ -84,7 +87,7 @@ export function BombPlayScreen() {
 
   const lightFuse = () => {
     unlockAudio();
-    setFuse({ startedAt: performance.now(), durationMs: rollFuseMs(config.fuseLength) });
+    setFuse({ startedAt: performance.now(), durationMs: planFuseMs(players.length, category) });
     setPhase("running");
   };
 
