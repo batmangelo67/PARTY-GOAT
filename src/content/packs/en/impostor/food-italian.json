@@ -11,227 +11,227 @@
   "items": [
     {
       "word": "Pizza",
-      "hint": "Friday night",
+      "hint": "Oven",
       "difficulty": "easy"
     },
     {
       "word": "Spaghetti",
-      "hint": "Messy shirt",
+      "hint": "Long pasta",
       "difficulty": "easy"
     },
     {
       "word": "Lasagne",
-      "hint": "Big family table",
+      "hint": "Layers",
       "difficulty": "easy"
     },
     {
       "word": "Gelato",
-      "hint": "Summer stroll",
+      "hint": "Cone",
       "difficulty": "easy"
     },
     {
       "word": "Tiramisù",
-      "hint": "Sweet ending",
+      "hint": "Coffee",
       "difficulty": "easy"
     },
     {
       "word": "Carbonara",
-      "hint": "Cosy Tuesday",
+      "hint": "Egg and bacon",
       "difficulty": "easy"
     },
     {
       "word": "Bolognese",
-      "hint": "Weeknight rush",
+      "hint": "Meat sauce",
       "difficulty": "easy"
     },
     {
       "word": "Panini",
-      "hint": "Quick bite",
+      "hint": "Grilled",
       "difficulty": "easy"
     },
     {
       "word": "Prosciutto",
-      "hint": "Fancy platter",
+      "hint": "Cured ham",
       "difficulty": "easy"
     },
     {
       "word": "Ravioli",
-      "hint": "Family reunion",
+      "hint": "Stuffed",
       "difficulty": "easy"
     },
     {
       "word": "Risotto",
-      "hint": "Patient cook",
+      "hint": "Rice",
       "difficulty": "easy"
     },
     {
       "word": "Parmesan",
-      "hint": "Pasta night",
+      "hint": "Grated",
       "difficulty": "easy"
     },
     {
       "word": "Mozzarella",
-      "hint": "Summer lunch",
+      "hint": "Melting",
       "difficulty": "easy"
     },
     {
       "word": "Bruschetta",
-      "hint": "Pre-dinner drinks",
+      "hint": "Toast",
       "difficulty": "easy"
     },
     {
       "word": "Minestrone",
-      "hint": "Chilly evening",
+      "hint": "Vegetable soup",
       "difficulty": "easy"
     },
     {
       "word": "Biscotti",
-      "hint": "Sweet crunch",
+      "hint": "Dunking",
       "difficulty": "easy"
     },
     {
       "word": "Crostini",
-      "hint": "Cocktail hour",
+      "hint": "Canapés",
       "difficulty": "easy"
     },
     {
       "word": "Grissini",
-      "hint": "Waiting for mains",
+      "hint": "Breadsticks",
       "difficulty": "easy"
     },
     {
       "word": "Cornetto",
-      "hint": "Sunrise commute",
+      "hint": "Breakfast",
       "difficulty": "medium"
     },
     {
       "word": "Panna cotta",
-      "hint": "Dinner finish",
+      "hint": "Wobbly",
       "difficulty": "medium"
     },
     {
       "word": "Frittata",
-      "hint": "Fridge clear-out",
+      "hint": "Eggs",
       "difficulty": "medium"
     },
     {
       "word": "Ricotta",
-      "hint": "Sweet or savoury",
+      "hint": "Soft cheese",
       "difficulty": "medium"
     },
     {
       "word": "Polenta",
-      "hint": "Cold winter",
+      "hint": "Cornmeal",
       "difficulty": "medium"
     },
     {
       "word": "Pesto",
-      "hint": "Sunny balcony",
+      "hint": "Basil",
       "difficulty": "medium"
     },
     {
       "word": "Ciabatta",
-      "hint": "Lunch break",
+      "hint": "Bread",
       "difficulty": "medium"
     },
     {
       "word": "Cannoli",
-      "hint": "Carnival treat",
+      "hint": "Sicily",
       "difficulty": "medium"
     },
     {
       "word": "Pancetta",
-      "hint": "Weekend fry-up",
+      "hint": "Bacon",
       "difficulty": "medium"
     },
     {
       "word": "Affogato",
-      "hint": "Date night dessert",
+      "hint": "Espresso",
       "difficulty": "medium"
     },
     {
       "word": "Pasta e fagioli",
-      "hint": "Budget supper",
+      "hint": "Beans",
       "difficulty": "medium"
     },
     {
       "word": "Pandoro",
-      "hint": "Festive tin",
+      "hint": "Christmas",
       "difficulty": "medium"
     },
     {
       "word": "Mascarpone",
-      "hint": "Sweet dessert",
+      "hint": "Creamy",
       "difficulty": "medium"
     },
     {
       "word": "Calzone",
-      "hint": "Folded surprise",
+      "hint": "Folded",
       "difficulty": "medium"
     },
     {
       "word": "Porchetta",
-      "hint": "Summer festival",
+      "hint": "Roast pork",
       "difficulty": "medium"
     },
     {
       "word": "Focaccia",
-      "hint": "Picnic basket",
+      "hint": "Olive oil",
       "difficulty": "medium"
     },
     {
       "word": "Limoncello",
-      "hint": "After dinner glass",
+      "hint": "Lemons",
       "difficulty": "medium"
     },
     {
       "word": "Gorgonzola",
-      "hint": "Strong flavour",
+      "hint": "Blue cheese",
       "difficulty": "medium"
     },
     {
       "word": "Salami",
-      "hint": "Deli sandwich",
+      "hint": "Slices",
       "difficulty": "hard"
     },
     {
       "word": "Caprese",
-      "hint": "Summer salad",
+      "hint": "Tomato",
       "difficulty": "hard"
     },
     {
       "word": "Pappardelle",
-      "hint": "Thick sauce night",
+      "hint": "Wide pasta",
       "difficulty": "hard"
     },
     {
       "word": "Amaretti",
-      "hint": "Gift box",
+      "hint": "Almond",
       "difficulty": "hard"
     },
     {
       "word": "Cacio e pepe",
-      "hint": "Simple genius",
+      "hint": "Roman pasta",
       "difficulty": "hard"
     },
     {
       "word": "Zabaglione",
-      "hint": "Late breakfast",
+      "hint": "Custard",
       "difficulty": "hard"
     },
     {
       "word": "Gnocchi",
-      "hint": "Thursday tradition",
+      "hint": "Potato",
       "difficulty": "hard"
     },
     {
       "word": "Tortellini",
-      "hint": "Winter lunch",
+      "hint": "Broth",
       "difficulty": "hard"
     },
     {
       "word": "Bresaola",
-      "hint": "Lean snack",
+      "hint": "Cured beef",
       "difficulty": "hard"
     }
   ]

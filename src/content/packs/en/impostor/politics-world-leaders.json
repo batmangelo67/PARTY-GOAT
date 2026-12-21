@@ -11,227 +11,207 @@
   "items": [
     {
       "word": "Parliament",
-      "hint": "Late sittings",
+      "hint": "Debates",
       "difficulty": "easy"
     },
     {
       "word": "Democracy",
-      "hint": "Fair play",
+      "hint": "Voting",
       "difficulty": "easy"
     },
     {
       "word": "Monarchy",
-      "hint": "Royal weddings",
+      "hint": "Crown",
       "difficulty": "easy"
     },
     {
       "word": "Election",
-      "hint": "Nervous waiting",
+      "hint": "Polls",
       "difficulty": "easy"
     },
     {
       "word": "Senate",
-      "hint": "Grey suits",
+      "hint": "Upper house",
       "difficulty": "easy"
     },
     {
       "word": "Constitution",
-      "hint": "Family rules",
+      "hint": "Rights",
       "difficulty": "easy"
     },
     {
       "word": "Veto",
-      "hint": "Stubborn streak",
+      "hint": "Block",
       "difficulty": "easy"
     },
     {
       "word": "Treaty",
-      "hint": "Peace parties",
+      "hint": "Agreement",
       "difficulty": "easy"
     },
     {
       "word": "Napoleon",
-      "hint": "Bold ambitions",
+      "hint": "France",
       "difficulty": "easy"
     },
     {
       "word": "Churchill",
-      "hint": "Wartime nerves",
+      "hint": "Cigar",
       "difficulty": "easy"
     },
     {
       "word": "Lincoln",
-      "hint": "Brave choices",
+      "hint": "Top hat",
       "difficulty": "easy"
     },
     {
       "word": "Cleopatra",
-      "hint": "Glamour and gossip",
+      "hint": "Egypt",
       "difficulty": "easy"
     },
     {
       "word": "Julius Caesar",
-      "hint": "Bad omens",
+      "hint": "Rome",
       "difficulty": "easy"
     },
     {
       "word": "President",
-      "hint": "Kissing babies",
+      "hint": "Leader",
       "difficulty": "easy"
     },
     {
       "word": "Mayor",
-      "hint": "Ribbon cuttings",
+      "hint": "City",
       "difficulty": "easy"
     },
     {
       "word": "Cabinet",
-      "hint": "Group photos",
+      "hint": "Ministers",
       "difficulty": "easy"
     },
     {
       "word": "Census",
-      "hint": "Nosy questions",
+      "hint": "Population",
       "difficulty": "easy"
     },
     {
       "word": "Campaign",
-      "hint": "Free stickers",
+      "hint": "Posters",
       "difficulty": "easy"
     },
     {
       "word": "Lobbying",
-      "hint": "Expensive lunches",
+      "hint": "Influence",
       "difficulty": "medium"
     },
     {
       "word": "Filibuster",
-      "hint": "Endurance contest",
+      "hint": "Long speech",
       "difficulty": "medium"
     },
     {
       "word": "Referendum",
-      "hint": "Family vote",
+      "hint": "Yes or no",
       "difficulty": "medium"
     },
     {
       "word": "Republic",
-      "hint": "Free country",
+      "hint": "No king",
       "difficulty": "medium"
     },
     {
       "word": "Sovereignty",
-      "hint": "Proud nations",
+      "hint": "Independence",
       "difficulty": "medium"
     },
     {
       "word": "Manifesto",
-      "hint": "Big promises",
+      "hint": "Promises",
       "difficulty": "medium"
     },
     {
       "word": "Speaker",
-      "hint": "Booming voices",
+      "hint": "Order",
       "difficulty": "medium"
     },
     {
       "word": "Coup",
-      "hint": "Secret plans",
+      "hint": "Takeover",
       "difficulty": "medium"
     },
     {
       "word": "Ambassador",
-      "hint": "Silver spoons",
+      "hint": "Embassy",
       "difficulty": "medium"
     },
     {
       "word": "Governor",
-      "hint": "State fairs",
+      "hint": "State",
       "difficulty": "medium"
     },
     {
       "word": "Tribunal",
-      "hint": "Heavy silences",
+      "hint": "Hearing",
       "difficulty": "medium"
     },
     {
       "word": "Sanctions",
-      "hint": "Trade wars",
+      "hint": "Penalties",
       "difficulty": "medium"
     },
     {
       "word": "Ballot",
-      "hint": "Tick boxes",
+      "hint": "Paper vote",
       "difficulty": "medium"
     },
     {
       "word": "Queen Elizabeth I",
-      "hint": "Golden age",
+      "hint": "Tudors",
       "difficulty": "medium"
     },
     {
       "word": "Nelson Mandela",
-      "hint": "Peaceful protests",
+      "hint": "South Africa",
       "difficulty": "medium"
     },
     {
       "word": "Genghis Khan",
-      "hint": "Bold conquests",
+      "hint": "Mongols",
       "difficulty": "medium"
     },
     {
       "word": "Catherine the Great",
-      "hint": "Royal court drama",
+      "hint": "Russia",
       "difficulty": "medium"
     },
     {
       "word": "Gandhi",
-      "hint": "Simple living",
+      "hint": "Non-violence",
       "difficulty": "medium"
     },
     {
       "word": "Chancellor",
-      "hint": "Tough numbers",
+      "hint": "Germany",
       "difficulty": "hard"
     },
     {
       "word": "Prime Minister",
-      "hint": "Late-night phone calls",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Caucus",
-      "hint": "Secret huddles",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Ombudsman",
-      "hint": "Angry letters",
+      "hint": "Downing Street",
       "difficulty": "hard"
     },
     {
       "word": "Gerrymandering",
-      "hint": "Sneaky lines",
+      "hint": "Districts",
       "difficulty": "hard"
     },
     {
       "word": "Tariff",
-      "hint": "Price hikes",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Regency",
-      "hint": "Kings in waiting",
+      "hint": "Import tax",
       "difficulty": "hard"
     },
     {
       "word": "Ministry",
-      "hint": "Office politics",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Plenary",
-      "hint": "Packed rooms",
+      "hint": "Department",
       "difficulty": "hard"
     }
   ]

@@ -11,227 +11,217 @@
   "items": [
     {
       "word": "McDonald's",
-      "hint": "Road trip stop",
+      "hint": "Golden arches",
       "difficulty": "easy"
     },
     {
       "word": "Starbucks",
-      "hint": "Laptop cafe",
+      "hint": "Coffee",
       "difficulty": "easy"
     },
     {
       "word": "Milkshake",
-      "hint": "Diner booth",
+      "hint": "Straw",
       "difficulty": "easy"
     },
     {
       "word": "Chicken nuggets",
-      "hint": "Family takeaway",
+      "hint": "Dipping",
       "difficulty": "easy"
     },
     {
       "word": "Hot dog",
-      "hint": "Summer weekend",
+      "hint": "Sausage",
       "difficulty": "easy"
     },
     {
       "word": "Ice cream sundae",
-      "hint": "Birthday party",
+      "hint": "Toppings",
       "difficulty": "easy"
     },
     {
       "word": "Chicken wings",
-      "hint": "Friday after work",
+      "hint": "Spicy",
       "difficulty": "easy"
     },
     {
       "word": "Dunkin'",
-      "hint": "Morning rush",
+      "hint": "Doughnuts",
       "difficulty": "easy"
     },
     {
       "word": "Nachos",
-      "hint": "Girls night in",
+      "hint": "Cheese",
       "difficulty": "easy"
     },
     {
       "word": "Apple pie",
-      "hint": "Autumn kitchen",
+      "hint": "Dessert",
       "difficulty": "easy"
     },
     {
       "word": "KFC",
-      "hint": "Hungry road trip",
+      "hint": "Fried chicken",
       "difficulty": "easy"
     },
     {
       "word": "Burger King",
-      "hint": "Lunch break rush",
+      "hint": "Flame grilled",
       "difficulty": "easy"
     },
     {
       "word": "Cheeseburger",
-      "hint": "Friday cheat meal",
+      "hint": "Patty",
       "difficulty": "easy"
     },
     {
       "word": "Smoothie",
-      "hint": "Health kick",
+      "hint": "Fruit",
       "difficulty": "easy"
     },
     {
       "word": "Onion rings",
-      "hint": "Heavy lunch",
+      "hint": "Side",
       "difficulty": "easy"
     },
     {
       "word": "Cola",
-      "hint": "Late shift",
+      "hint": "Fizzy",
       "difficulty": "easy"
     },
     {
       "word": "Wendy's",
-      "hint": "Drive-thru queue",
+      "hint": "Square burgers",
       "difficulty": "easy"
     },
     {
       "word": "Happy Meal",
-      "hint": "Saturday treat",
+      "hint": "Toy",
       "difficulty": "easy"
     },
     {
       "word": "French fries",
-      "hint": "Dipping sauce",
+      "hint": "Ketchup",
       "difficulty": "medium"
     },
     {
       "word": "Big Mac",
-      "hint": "Double trouble",
+      "hint": "Special sauce",
       "difficulty": "medium"
     },
     {
       "word": "Subway",
-      "hint": "Lunch rush",
+      "hint": "Sandwiches",
       "difficulty": "medium"
     },
     {
       "word": "Greggs",
-      "hint": "Lunchtime bake",
+      "hint": "Bakery",
       "difficulty": "medium"
     },
     {
       "word": "Chipotle",
-      "hint": "Lunch line",
+      "hint": "Burritos",
       "difficulty": "medium"
     },
     {
       "word": "Five Guys",
-      "hint": "Messy napkins",
+      "hint": "Peanuts",
       "difficulty": "medium"
     },
     {
       "word": "Nando's",
-      "hint": "Spicy date night",
+      "hint": "Peri-peri",
       "difficulty": "medium"
     },
     {
       "word": "Pret a Manger",
-      "hint": "Desk lunch",
+      "hint": "Sandwich shop",
       "difficulty": "medium"
     },
     {
       "word": "Soft serve",
-      "hint": "Long road trip",
+      "hint": "Cone",
       "difficulty": "medium"
     },
     {
       "word": "Fish fingers",
-      "hint": "School dinners",
+      "hint": "Kids' food",
       "difficulty": "medium"
     },
     {
       "word": "Chicken burger",
-      "hint": "Quick midweek bite",
+      "hint": "Bun",
       "difficulty": "medium"
     },
     {
       "word": "Veggie burger",
-      "hint": "Meat-free date",
+      "hint": "Meat-free",
       "difficulty": "medium"
     },
     {
       "word": "Meal deal",
-      "hint": "Office budget",
+      "hint": "Lunch",
       "difficulty": "medium"
     },
     {
       "word": "Cheesy bread",
-      "hint": "Friends sharing",
+      "hint": "Garlic",
       "difficulty": "medium"
     },
     {
       "word": "Pitta wrap",
-      "hint": "Quick commute",
+      "hint": "Kebab shop",
       "difficulty": "medium"
     },
     {
       "word": "Hot chocolate",
-      "hint": "Snowy morning",
+      "hint": "Winter drink",
       "difficulty": "medium"
     },
     {
       "word": "Poutine",
-      "hint": "Late-night hangover",
+      "hint": "Canada",
       "difficulty": "medium"
     },
     {
       "word": "Fried pickles",
-      "hint": "Pub grub",
+      "hint": "Deep-fried",
       "difficulty": "medium"
     },
     {
       "word": "Krispy Kreme",
-      "hint": "Hot light",
+      "hint": "Glazed",
       "difficulty": "hard"
     },
     {
       "word": "Sausage roll",
-      "hint": "Warm bag",
+      "hint": "Pastry",
       "difficulty": "hard"
     },
     {
       "word": "Bagel",
-      "hint": "Weekend brunch",
+      "hint": "New York",
       "difficulty": "hard"
     },
     {
       "word": "Cinnamon roll",
-      "hint": "Shopping break",
+      "hint": "Sweet bun",
       "difficulty": "hard"
     },
     {
       "word": "Bubble tea",
-      "hint": "Study break",
+      "hint": "Tapioca",
       "difficulty": "hard"
     },
     {
       "word": "Hash browns",
-      "hint": "Before eleven",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Tenders",
-      "hint": "Crispy snack",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Egg muffin",
-      "hint": "Early drive-thru",
+      "hint": "Breakfast",
       "difficulty": "hard"
     },
     {
       "word": "Croissant",
-      "hint": "Sunday morning queue",
+      "hint": "French",
       "difficulty": "hard"
     }
   ]

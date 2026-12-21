@@ -11,227 +11,207 @@
   "items": [
     {
       "word": "Doctor",
-      "hint": "Bad news",
+      "hint": "Stethoscope",
       "difficulty": "easy"
     },
     {
       "word": "Teacher",
-      "hint": "Long holidays",
+      "hint": "Classroom",
       "difficulty": "easy"
     },
     {
       "word": "Firefighter",
-      "hint": "Sirens at dawn",
+      "hint": "Hoses",
       "difficulty": "easy"
     },
     {
       "word": "Pilot",
-      "hint": "Early alarms",
+      "hint": "Cockpit",
       "difficulty": "easy"
     },
     {
       "word": "Nurse",
-      "hint": "Tired feet",
+      "hint": "Hospital",
       "difficulty": "easy"
     },
     {
       "word": "Chef",
-      "hint": "Lunch rush",
+      "hint": "Kitchen",
       "difficulty": "easy"
     },
     {
       "word": "Farmer",
-      "hint": "Sunrise coffee",
+      "hint": "Fields",
       "difficulty": "easy"
     },
     {
       "word": "Plumber",
-      "hint": "Soggy weekends",
+      "hint": "Pipes",
       "difficulty": "easy"
     },
     {
       "word": "Dentist",
-      "hint": "Awkward small talk",
+      "hint": "Teeth",
       "difficulty": "easy"
     },
     {
       "word": "Lawyer",
-      "hint": "Expensive advice",
+      "hint": "Court",
       "difficulty": "easy"
     },
     {
       "word": "Astronaut",
-      "hint": "Childhood posters",
+      "hint": "Space",
       "difficulty": "easy"
     },
     {
       "word": "Electrician",
-      "hint": "Lightbulb moment",
+      "hint": "Wires",
       "difficulty": "easy"
     },
     {
       "word": "Mechanic",
-      "hint": "Road trip stress",
+      "hint": "Garage",
       "difficulty": "easy"
     },
     {
       "word": "Journalist",
-      "hint": "Nosy neighbours",
+      "hint": "News",
       "difficulty": "easy"
     },
     {
       "word": "Architect",
-      "hint": "Lifelong dreams",
+      "hint": "Blueprints",
       "difficulty": "easy"
     },
     {
       "word": "Waiter",
-      "hint": "Busy Saturdays",
+      "hint": "Tips",
       "difficulty": "easy"
     },
     {
       "word": "Accountant",
-      "hint": "Coffee refills",
+      "hint": "Numbers",
       "difficulty": "easy"
     },
     {
       "word": "Police officer",
-      "hint": "Neighbourhood gossip",
+      "hint": "Uniform",
       "difficulty": "easy"
     },
     {
       "word": "Surgeon",
-      "hint": "Holding breath",
+      "hint": "Operating theatre",
       "difficulty": "medium"
     },
     {
       "word": "Librarian",
-      "hint": "Overdue notices",
+      "hint": "Books",
       "difficulty": "medium"
     },
     {
       "word": "Barber",
-      "hint": "Fresh starts",
+      "hint": "Haircuts",
       "difficulty": "medium"
     },
     {
       "word": "Judge",
-      "hint": "Strict mood",
+      "hint": "Gavel",
       "difficulty": "medium"
     },
     {
       "word": "Veterinarian",
-      "hint": "Grumpy customers",
+      "hint": "Animals",
       "difficulty": "medium"
     },
     {
       "word": "Pharmacist",
-      "hint": "Cough season",
+      "hint": "Prescriptions",
       "difficulty": "medium"
     },
     {
       "word": "Sommelier",
-      "hint": "Fancy dinners",
+      "hint": "Wine",
       "difficulty": "medium"
     },
     {
       "word": "Hairdresser",
-      "hint": "Big reveals",
+      "hint": "Salon",
       "difficulty": "medium"
     },
     {
       "word": "Photographer",
-      "hint": "Family reunions",
+      "hint": "Camera",
       "difficulty": "medium"
     },
     {
       "word": "Babysitter",
-      "hint": "Pizza and cartoons",
+      "hint": "Kids",
       "difficulty": "medium"
     },
     {
       "word": "Cashier",
-      "hint": "Long queues",
+      "hint": "Till",
       "difficulty": "medium"
     },
     {
       "word": "Bartender",
-      "hint": "Loud Fridays",
+      "hint": "Cocktails",
       "difficulty": "medium"
     },
     {
       "word": "Actor",
-      "hint": "Dramatic sighs",
+      "hint": "Stage",
       "difficulty": "medium"
     },
     {
       "word": "Musician",
-      "hint": "Long van rides",
+      "hint": "Gigs",
       "difficulty": "medium"
     },
     {
       "word": "Engineer",
-      "hint": "Puzzle nerds",
+      "hint": "Building things",
       "difficulty": "medium"
     },
     {
       "word": "Programmer",
-      "hint": "Late-night coffee",
+      "hint": "Code",
       "difficulty": "medium"
     },
     {
       "word": "Lifeguard",
-      "hint": "Sunburnt noses",
+      "hint": "Pool",
       "difficulty": "medium"
     },
     {
       "word": "Translator",
-      "hint": "Mixed signals",
+      "hint": "Languages",
       "difficulty": "medium"
     },
     {
-      "word": "Cartographer",
-      "hint": "Lost hikers",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Notary",
-      "hint": "Stern signatures",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Actuary",
-      "hint": "Crystal balls",
-      "difficulty": "hard"
-    },
-    {
       "word": "Blacksmith",
-      "hint": "Strong arms",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Taxidermist",
-      "hint": "Dusty museums",
+      "hint": "Anvil",
       "difficulty": "hard"
     },
     {
       "word": "Locksmith",
-      "hint": "Midnight emergencies",
+      "hint": "Keys",
       "difficulty": "hard"
     },
     {
       "word": "Stonemason",
-      "hint": "Sore knees",
+      "hint": "Chisel",
       "difficulty": "hard"
     },
     {
       "word": "Glassblower",
-      "hint": "Careful hands",
+      "hint": "Furnace",
       "difficulty": "hard"
     },
     {
       "word": "Diplomat",
-      "hint": "Awkward toasts",
+      "hint": "Embassy",
       "difficulty": "hard"
     }
   ]

@@ -11,227 +11,212 @@
   "items": [
     {
       "word": "Moon",
-      "hint": "Lovers' stroll",
+      "hint": "Craters",
       "difficulty": "easy"
     },
     {
       "word": "Sun",
-      "hint": "Fresh tan",
+      "hint": "Heat",
       "difficulty": "easy"
     },
     {
       "word": "Mars",
-      "hint": "Robot mission",
+      "hint": "Red planet",
       "difficulty": "easy"
     },
     {
       "word": "Rocket",
-      "hint": "Fireworks finale",
+      "hint": "Launch",
       "difficulty": "easy"
     },
     {
       "word": "Space shuttle",
-      "hint": "Museum visit",
+      "hint": "Reusable",
       "difficulty": "easy"
     },
     {
       "word": "Comet",
-      "hint": "Rare visitor",
+      "hint": "Tail",
       "difficulty": "easy"
     },
     {
       "word": "Telescope",
-      "hint": "Science class",
+      "hint": "Lens",
       "difficulty": "easy"
     },
     {
       "word": "Star",
-      "hint": "Autograph queue",
+      "hint": "Twinkle",
       "difficulty": "easy"
     },
     {
       "word": "Sputnik",
-      "hint": "Cold War race",
+      "hint": "Soviet",
       "difficulty": "easy"
     },
     {
       "word": "Eclipse",
-      "hint": "Mid-afternoon dusk",
+      "hint": "Shadow",
       "difficulty": "easy"
     },
     {
       "word": "Satellite",
-      "hint": "Weather forecast",
+      "hint": "Orbiting",
       "difficulty": "easy"
     },
     {
       "word": "Orbit",
-      "hint": "Merry-go-round",
+      "hint": "Circling",
       "difficulty": "easy"
     },
     {
       "word": "Spaceship",
-      "hint": "Alien encounter",
+      "hint": "Aliens",
       "difficulty": "easy"
     },
     {
       "word": "Planet",
-      "hint": "Family photo",
+      "hint": "Solar system",
       "difficulty": "easy"
     },
     {
       "word": "Meteor",
-      "hint": "Crater tour",
+      "hint": "Shooting star",
       "difficulty": "easy"
     },
     {
       "word": "Gravity",
-      "hint": "Heavy shopping",
+      "hint": "Falling",
       "difficulty": "easy"
     },
     {
       "word": "Venus",
-      "hint": "Valentine's cards",
+      "hint": "Hottest planet",
       "difficulty": "easy"
     },
     {
       "word": "NASA",
-      "hint": "Budget cuts",
+      "hint": "Agency",
       "difficulty": "easy"
     },
     {
       "word": "Galaxy",
-      "hint": "Vast night",
+      "hint": "Spiral",
       "difficulty": "medium"
     },
     {
       "word": "Asteroid",
-      "hint": "Near miss",
+      "hint": "Belt",
       "difficulty": "medium"
     },
     {
       "word": "Saturn",
-      "hint": "Hula hoop",
+      "hint": "Rings",
       "difficulty": "medium"
     },
     {
       "word": "Jupiter",
-      "hint": "Thunderbolt",
+      "hint": "Giant planet",
       "difficulty": "medium"
     },
     {
       "word": "Pluto",
-      "hint": "Lonely outpost",
+      "hint": "Dwarf planet",
       "difficulty": "medium"
     },
     {
       "word": "Mercury",
-      "hint": "Hot days",
+      "hint": "Closest planet",
       "difficulty": "medium"
     },
     {
       "word": "Neptune",
-      "hint": "Cold outskirts",
+      "hint": "Blue planet",
       "difficulty": "medium"
     },
     {
       "word": "Nebula",
-      "hint": "Pastel sky",
+      "hint": "Gas cloud",
       "difficulty": "medium"
     },
     {
       "word": "Spacewalk",
-      "hint": "Floating dance",
+      "hint": "Tethered",
       "difficulty": "medium"
     },
     {
       "word": "Lunar rover",
-      "hint": "Joyride",
+      "hint": "Wheels",
       "difficulty": "medium"
     },
     {
       "word": "Constellation",
-      "hint": "Connect the dots",
+      "hint": "Patterns",
       "difficulty": "medium"
     },
     {
       "word": "Supernova",
-      "hint": "Grand exit",
+      "hint": "Explosion",
       "difficulty": "medium"
     },
     {
       "word": "Light-year",
-      "hint": "Time machine",
+      "hint": "Distance",
       "difficulty": "medium"
     },
     {
       "word": "Hubble",
-      "hint": "Eye test",
+      "hint": "Deep field",
       "difficulty": "medium"
     },
     {
       "word": "Launch pad",
-      "hint": "Ready steady go",
+      "hint": "Countdown",
       "difficulty": "medium"
     },
     {
       "word": "Space suit",
-      "hint": "Fancy dress",
+      "hint": "Helmet",
       "difficulty": "medium"
     },
     {
       "word": "Mission control",
-      "hint": "Headset chatter",
+      "hint": "Houston",
       "difficulty": "medium"
     },
     {
       "word": "Milky Way",
-      "hint": "Night walk",
+      "hint": "Our home",
       "difficulty": "medium"
     },
     {
-      "word": "Quasar",
-      "hint": "Dazzling beacon",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Redshift",
-      "hint": "Ambulance siren",
-      "difficulty": "hard"
-    },
-    {
       "word": "Solar wind",
-      "hint": "Sails on ships",
+      "hint": "Particles",
       "difficulty": "hard"
     },
     {
       "word": "Exoplanet",
-      "hint": "Dream destination",
+      "hint": "Far worlds",
       "difficulty": "hard"
     },
     {
       "word": "Big Bang",
-      "hint": "Loud beginning",
+      "hint": "Beginning",
       "difficulty": "hard"
     },
     {
       "word": "Aurora",
-      "hint": "Sky painting",
+      "hint": "Polar lights",
       "difficulty": "hard"
     },
     {
       "word": "Zodiac",
-      "hint": "Fortune teller",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Perihelion",
-      "hint": "Brush with fame",
+      "hint": "Horoscope",
       "difficulty": "hard"
     },
     {
       "word": "Interstellar",
-      "hint": "Long voyage",
+      "hint": "Film",
       "difficulty": "hard"
     }
   ]

@@ -11,227 +11,212 @@
   "items": [
     {
       "word": "Jury",
-      "hint": "Group decisions",
+      "hint": "Twelve people",
       "difficulty": "easy"
     },
     {
       "word": "Verdict",
-      "hint": "Nervous pause",
+      "hint": "Guilty",
       "difficulty": "easy"
     },
     {
       "word": "Evidence",
-      "hint": "Puzzle pieces",
+      "hint": "Proof",
       "difficulty": "easy"
     },
     {
       "word": "Witness",
-      "hint": "Bad timing",
+      "hint": "Saw it",
       "difficulty": "easy"
     },
     {
       "word": "Appeal",
-      "hint": "Last hope",
+      "hint": "Second try",
       "difficulty": "easy"
     },
     {
       "word": "Bail",
-      "hint": "Friend with cash",
+      "hint": "Release",
       "difficulty": "easy"
     },
     {
       "word": "Parole",
-      "hint": "Clean slate",
+      "hint": "Early release",
       "difficulty": "easy"
     },
     {
       "word": "Prosecution",
-      "hint": "Stern faces",
+      "hint": "Accuser",
       "difficulty": "easy"
     },
     {
       "word": "Alibi",
-      "hint": "Pure coincidence",
+      "hint": "Where were you",
       "difficulty": "easy"
     },
     {
       "word": "Fingerprint",
-      "hint": "Sticky fingers",
+      "hint": "Crime scene",
       "difficulty": "easy"
     },
     {
       "word": "Detective",
-      "hint": "Crime novels",
+      "hint": "Investigation",
       "difficulty": "easy"
     },
     {
       "word": "Handcuffs",
-      "hint": "Stuck together",
+      "hint": "Arrest",
       "difficulty": "easy"
     },
     {
       "word": "Lineup",
-      "hint": "Shifty eyes",
+      "hint": "Suspects",
       "difficulty": "easy"
     },
     {
       "word": "Mugshot",
-      "hint": "Awkward snaps",
+      "hint": "Police photo",
       "difficulty": "easy"
     },
     {
       "word": "Warrant",
-      "hint": "Early visitors",
+      "hint": "Search",
       "difficulty": "easy"
     },
     {
       "word": "Contract",
-      "hint": "Small print",
+      "hint": "Signature",
       "difficulty": "easy"
     },
     {
       "word": "Lawsuit",
-      "hint": "Garden fences",
+      "hint": "Suing",
       "difficulty": "easy"
     },
     {
       "word": "Court",
-      "hint": "Long waits",
+      "hint": "Judge",
       "difficulty": "easy"
     },
     {
       "word": "Subpoena",
-      "hint": "Unwelcome mail",
+      "hint": "Summons",
       "difficulty": "medium"
     },
     {
       "word": "Perjury",
-      "hint": "Crossed fingers",
+      "hint": "Lying",
       "difficulty": "medium"
     },
     {
       "word": "Loophole",
-      "hint": "Clever tricks",
+      "hint": "Technicality",
       "difficulty": "medium"
     },
     {
       "word": "Injunction",
-      "hint": "Red lights",
+      "hint": "Court order",
       "difficulty": "medium"
     },
     {
       "word": "Affidavit",
-      "hint": "Pinky promise",
+      "hint": "Sworn statement",
       "difficulty": "medium"
     },
     {
       "word": "Probation",
-      "hint": "Second chances",
+      "hint": "Supervision",
       "difficulty": "medium"
     },
     {
       "word": "Cross-examination",
-      "hint": "Tense pauses",
+      "hint": "Questions",
       "difficulty": "medium"
     },
     {
       "word": "Misdemeanour",
-      "hint": "Minor slip-ups",
+      "hint": "Minor crime",
       "difficulty": "medium"
     },
     {
       "word": "Felony",
-      "hint": "Big mistakes",
+      "hint": "Serious crime",
       "difficulty": "medium"
     },
     {
       "word": "Testimony",
-      "hint": "Heartfelt stories",
+      "hint": "Statement",
       "difficulty": "medium"
     },
     {
       "word": "Extradition",
-      "hint": "Passport problems",
+      "hint": "Another country",
       "difficulty": "medium"
     },
     {
       "word": "Acquittal",
-      "hint": "Happy tears",
+      "hint": "Not guilty",
       "difficulty": "medium"
     },
     {
       "word": "Plea bargain",
-      "hint": "Cutting corners",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Arraignment",
-      "hint": "Shaky start",
+      "hint": "Deal",
       "difficulty": "medium"
     },
     {
       "word": "Interrogation",
-      "hint": "Cold coffee",
+      "hint": "Questioning",
       "difficulty": "medium"
     },
     {
       "word": "Restraining order",
-      "hint": "Ex drama",
+      "hint": "Stay away",
       "difficulty": "medium"
     },
     {
       "word": "Forensics",
-      "hint": "Tiny clues",
+      "hint": "DNA",
       "difficulty": "medium"
     },
     {
       "word": "Defendant",
-      "hint": "Hot seat",
+      "hint": "Accused",
       "difficulty": "medium"
     },
     {
       "word": "Smuggling",
-      "hint": "Secret stashes",
+      "hint": "Border",
       "difficulty": "hard"
     },
     {
       "word": "Ransom",
-      "hint": "Shaky phone calls",
+      "hint": "Kidnapping",
       "difficulty": "hard"
     },
     {
       "word": "Indictment",
-      "hint": "Big accusations",
+      "hint": "Charges",
       "difficulty": "hard"
     },
     {
       "word": "Jurisdiction",
-      "hint": "Overlapping rules",
+      "hint": "Authority",
       "difficulty": "hard"
     },
     {
       "word": "Precedent",
-      "hint": "Repeat mistakes",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Tort",
-      "hint": "Slippery floors",
+      "hint": "Past cases",
       "difficulty": "hard"
     },
     {
       "word": "Negligence",
-      "hint": "Oops moments",
+      "hint": "Carelessness",
       "difficulty": "hard"
     },
     {
       "word": "Burglary",
-      "hint": "Dark windows",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Habeas corpus",
-      "hint": "Ancient rights",
+      "hint": "Break-in",
       "difficulty": "hard"
     }
   ]

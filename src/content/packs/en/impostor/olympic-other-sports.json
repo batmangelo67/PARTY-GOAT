@@ -12,227 +12,227 @@
   "items": [
     {
       "word": "Wimbledon",
-      "hint": "Garden party",
+      "hint": "Grass courts",
       "difficulty": "easy"
     },
     {
       "word": "Roland Garros",
-      "hint": "Croissant break",
+      "hint": "Clay",
       "difficulty": "medium"
     },
     {
       "word": "Serena Williams",
-      "hint": "Gym sessions",
+      "hint": "Tennis",
       "difficulty": "easy"
     },
     {
       "word": "Rafael Nadal",
-      "hint": "Sunrise run",
+      "hint": "Spain",
       "difficulty": "easy"
     },
     {
       "word": "Roger Federer",
-      "hint": "Gentle genius",
+      "hint": "Switzerland",
       "difficulty": "easy"
     },
     {
       "word": "Novak Djokovic",
-      "hint": "Ice bath",
+      "hint": "Serbia",
       "difficulty": "easy"
     },
     {
       "word": "Andy Murray",
-      "hint": "Long wait",
+      "hint": "Scotland",
       "difficulty": "hard"
     },
     {
       "word": "Australian Open",
-      "hint": "January heat",
+      "hint": "Melbourne",
       "difficulty": "medium"
     },
     {
       "word": "Ferrari",
-      "hint": "Showroom dream",
+      "hint": "Red",
       "difficulty": "easy"
     },
     {
       "word": "Lewis Hamilton",
-      "hint": "Garage chat",
+      "hint": "Formula One",
       "difficulty": "hard"
     },
     {
       "word": "Ayrton Senna",
-      "hint": "Rain race",
+      "hint": "Brazil",
       "difficulty": "easy"
     },
     {
       "word": "Silverstone",
-      "hint": "British summer",
+      "hint": "Racetrack",
       "difficulty": "hard"
     },
     {
       "word": "Pit stop",
-      "hint": "Rush hour",
+      "hint": "Tyre change",
       "difficulty": "medium"
     },
     {
       "word": "Monaco Grand Prix",
-      "hint": "Glitzy weekend",
+      "hint": "Street circuit",
       "difficulty": "medium"
     },
     {
       "word": "Usain Bolt",
-      "hint": "Sprint finish",
+      "hint": "Fastest man",
       "difficulty": "easy"
     },
     {
       "word": "Jesse Owens",
-      "hint": "Track history",
+      "hint": "1936",
       "difficulty": "easy"
     },
     {
       "word": "Marathon",
-      "hint": "Endless miles",
+      "hint": "42 km",
       "difficulty": "medium"
     },
     {
       "word": "Pole vault",
-      "hint": "Sky high leap",
+      "hint": "Bar",
       "difficulty": "medium"
     },
     {
       "word": "Bob Beamon",
-      "hint": "Stunned crowd",
+      "hint": "Long jump",
       "difficulty": "hard"
     },
     {
       "word": "Muhammad Ali",
-      "hint": "Rhyming taunts",
+      "hint": "Boxing",
       "difficulty": "easy"
     },
     {
       "word": "Mike Tyson",
-      "hint": "Scary reputation",
+      "hint": "Heavyweight",
       "difficulty": "hard"
     },
     {
       "word": "Bruce Lee",
-      "hint": "Dojo visit",
+      "hint": "Kung fu",
       "difficulty": "easy"
     },
     {
       "word": "Karate",
-      "hint": "Belt test",
+      "hint": "Black belt",
       "difficulty": "medium"
     },
     {
       "word": "Sumo",
-      "hint": "Heavy lifting",
+      "hint": "Japan",
       "difficulty": "hard"
     },
     {
       "word": "Judo",
-      "hint": "Gentle power",
+      "hint": "Throws",
       "difficulty": "medium"
     },
     {
       "word": "Bobsleigh",
-      "hint": "Icy track",
+      "hint": "Ice track",
       "difficulty": "medium"
     },
     {
       "word": "Biathlon",
-      "hint": "Frosty target",
+      "hint": "Skiing and shooting",
       "difficulty": "medium"
     },
     {
       "word": "Cycling",
-      "hint": "Morning ride",
+      "hint": "Bikes",
       "difficulty": "medium"
     },
     {
       "word": "Michael Phelps",
-      "hint": "Lap counter",
+      "hint": "Swimming",
       "difficulty": "easy"
     },
     {
       "word": "Cricket",
-      "hint": "Tea break",
+      "hint": "Wickets",
       "difficulty": "medium"
     },
     {
       "word": "Baseball",
-      "hint": "Seventh inning",
+      "hint": "Home run",
       "difficulty": "medium"
     },
     {
       "word": "Super Bowl",
-      "hint": "Game day snacks",
+      "hint": "American football",
       "difficulty": "easy"
     },
     {
       "word": "NASCAR",
-      "hint": "Loud engines",
+      "hint": "Ovals",
       "difficulty": "medium"
     },
     {
       "word": "Snooker",
-      "hint": "Smoky pub",
+      "hint": "Cue",
       "difficulty": "medium"
     },
     {
       "word": "Nadia Comăneci",
-      "hint": "Scoreboard glitch",
+      "hint": "Perfect ten",
       "difficulty": "hard"
     },
     {
       "word": "Simone Biles",
-      "hint": "Big comeback",
+      "hint": "Gymnastics",
       "difficulty": "easy"
     },
     {
       "word": "Eliud Kipchoge",
-      "hint": "Pacemaker",
+      "hint": "Kenya",
       "difficulty": "hard"
     },
     {
       "word": "Olympic rings",
-      "hint": "Stadium banner",
+      "hint": "Symbol",
       "difficulty": "easy"
     },
     {
       "word": "Olympic torch",
-      "hint": "Relay runner",
+      "hint": "Flame",
       "difficulty": "easy"
     },
     {
       "word": "Paralympics",
-      "hint": "Inspiring stories",
+      "hint": "Athletes",
       "difficulty": "hard"
     },
     {
       "word": "Decathlon",
-      "hint": "Versatile athletes",
+      "hint": "Ten events",
       "difficulty": "medium"
     },
     {
       "word": "Fencing",
-      "hint": "Stage swordplay",
+      "hint": "Swords",
       "difficulty": "medium"
     },
     {
       "word": "Rowing",
-      "hint": "Early river",
+      "hint": "Oars",
       "difficulty": "medium"
     },
     {
       "word": "Ice hockey",
-      "hint": "Winter night",
+      "hint": "Puck",
       "difficulty": "easy"
     },
     {
       "word": "Surfing",
-      "hint": "Sunrise session",
+      "hint": "Waves",
       "difficulty": "easy"
     }
   ]

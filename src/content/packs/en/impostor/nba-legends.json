@@ -12,232 +12,222 @@
   "items": [
     {
       "word": "Michael Jordan",
-      "hint": "Retirement speech",
+      "hint": "Bulls",
       "difficulty": "easy"
     },
     {
       "word": "Kobe Bryant",
-      "hint": "Late-night practice",
+      "hint": "Lakers",
       "difficulty": "easy"
     },
     {
       "word": "Magic Johnson",
-      "hint": "Grand entrance",
+      "hint": "Point guard",
       "difficulty": "easy"
     },
     {
       "word": "Larry Bird",
-      "hint": "Boston nights",
+      "hint": "Celtics",
       "difficulty": "easy"
     },
     {
       "word": "Shaquille O'Neal",
-      "hint": "Big presence",
+      "hint": "Huge centre",
       "difficulty": "easy"
     },
     {
       "word": "Kareem Abdul-Jabbar",
-      "hint": "Vintage photos",
+      "hint": "Skyhook",
       "difficulty": "easy"
     },
     {
       "word": "Wilt Chamberlain",
-      "hint": "Stat sheet",
+      "hint": "100 points",
       "difficulty": "easy"
     },
     {
       "word": "Bill Russell",
-      "hint": "Trophy room",
+      "hint": "Rings",
       "difficulty": "easy"
     },
     {
       "word": "Tim Duncan",
-      "hint": "Quiet genius",
+      "hint": "Spurs",
       "difficulty": "medium"
     },
     {
       "word": "Dirk Nowitzki",
-      "hint": "European import",
+      "hint": "Germany",
       "difficulty": "easy"
     },
     {
       "word": "Allen Iverson",
-      "hint": "Hometown hero",
+      "hint": "Crossover",
       "difficulty": "easy"
     },
     {
       "word": "Hakeem Olajuwon",
-      "hint": "Late-game touch",
+      "hint": "Nigeria",
       "difficulty": "medium"
     },
     {
       "word": "Scottie Pippen",
-      "hint": "Second in command",
+      "hint": "Sidekick",
       "difficulty": "easy"
     },
     {
       "word": "Dennis Rodman",
-      "hint": "Wrestling ring",
+      "hint": "Hair colours",
       "difficulty": "easy"
     },
     {
       "word": "Charles Barkley",
-      "hint": "Sports talk show",
+      "hint": "Pundit",
       "difficulty": "easy"
     },
     {
       "word": "Steve Nash",
-      "hint": "Nice guy",
+      "hint": "Canada",
       "difficulty": "hard"
     },
     {
       "word": "Kevin Garnett",
-      "hint": "Loud screams",
+      "hint": "Intensity",
       "difficulty": "easy"
     },
     {
       "word": "Julius Erving",
-      "hint": "Flying high",
+      "hint": "Afro",
       "difficulty": "hard"
     },
     {
       "word": "Oscar Robertson",
-      "hint": "Old-school passer",
+      "hint": "Triple-double",
       "difficulty": "hard"
     },
     {
       "word": "Dwyane Wade",
-      "hint": "Miami nights",
+      "hint": "Miami",
       "difficulty": "easy"
     },
     {
       "word": "David Robinson",
-      "hint": "Hard work",
+      "hint": "Navy",
       "difficulty": "hard"
     },
     {
       "word": "Patrick Ewing",
-      "hint": "Almost champions",
+      "hint": "Knicks",
       "difficulty": "medium"
     },
     {
       "word": "Dikembe Mutombo",
-      "hint": "Warm welcome",
+      "hint": "Finger wag",
       "difficulty": "medium"
     },
     {
       "word": "Reggie Miller",
-      "hint": "Late dagger",
+      "hint": "Three-pointers",
       "difficulty": "medium"
     },
     {
       "word": "Yao Ming",
-      "hint": "Gentle giant",
+      "hint": "China",
       "difficulty": "medium"
     },
     {
       "word": "Vince Carter",
-      "hint": "Sky high",
+      "hint": "Dunks",
       "difficulty": "medium"
     },
     {
       "word": "Karl Malone",
-      "hint": "Delivery days",
+      "hint": "Utah",
       "difficulty": "medium"
     },
     {
       "word": "John Stockton",
-      "hint": "Silent passes",
+      "hint": "Assists",
       "difficulty": "hard"
     },
     {
       "word": "Gary Payton",
-      "hint": "Loud mouth",
+      "hint": "Trash talk",
       "difficulty": "medium"
     },
     {
       "word": "Ray Allen",
-      "hint": "Morning routine",
+      "hint": "Jump shot",
       "difficulty": "medium"
     },
     {
       "word": "Dwight Howard",
-      "hint": "Free throw woes",
+      "hint": "Superman",
       "difficulty": "medium"
     },
     {
       "word": "Tracy McGrady",
-      "hint": "Injury comeback",
+      "hint": "Scorer",
       "difficulty": "medium"
     },
     {
-      "word": "Manute Bol",
-      "hint": "Long shadow",
-      "difficulty": "hard"
-    },
-    {
       "word": "Chris Webber",
-      "hint": "Crowd favorite",
+      "hint": "Fab Five",
       "difficulty": "medium"
     },
     {
       "word": "Penny Hardaway",
-      "hint": "Sweet shoes",
+      "hint": "Orlando",
       "difficulty": "medium"
     },
     {
       "word": "The Last Dance",
-      "hint": "Quarantine binge",
+      "hint": "Documentary",
       "difficulty": "medium"
     },
     {
       "word": "The Shot",
-      "hint": "Last-second drama",
+      "hint": "Buzzer-beater",
       "difficulty": "hard"
     },
     {
       "word": "Flu Game",
-      "hint": "Tough day",
+      "hint": "Sick",
       "difficulty": "hard"
     },
     {
       "word": "Showtime",
-      "hint": "Razzle dazzle",
+      "hint": "Fast break",
       "difficulty": "easy"
     },
     {
       "word": "Dream Team",
-      "hint": "Celebrity photos",
+      "hint": "Olympics",
       "difficulty": "easy"
     },
     {
       "word": "Dunk contest",
-      "hint": "Crowd roar",
+      "hint": "All-Star",
       "difficulty": "medium"
     },
     {
       "word": "Harlem Globetrotters",
-      "hint": "Circus tricks",
+      "hint": "Tricks",
       "difficulty": "medium"
     },
     {
-      "word": "Jordan Rules",
-      "hint": "Bruising defence",
-      "difficulty": "hard"
-    },
-    {
       "word": "Bad Boys",
-      "hint": "Elbows out",
+      "hint": "Detroit",
       "difficulty": "medium"
     },
     {
       "word": "Magic-Bird rivalry",
-      "hint": "Old-school fans",
+      "hint": "Eighties",
       "difficulty": "medium"
     },
     {
       "word": "Air Jordan",
-      "hint": "Limited release",
+      "hint": "Sneakers",
       "difficulty": "easy"
     }
   ]

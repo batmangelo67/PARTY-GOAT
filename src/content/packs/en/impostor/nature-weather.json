@@ -11,227 +11,222 @@
   "items": [
     {
       "word": "Rainbow",
-      "hint": "After the storm",
+      "hint": "Colours",
       "difficulty": "easy"
     },
     {
       "word": "Thunder",
-      "hint": "Dog hiding",
+      "hint": "Rumbling",
       "difficulty": "easy"
     },
     {
       "word": "Snow",
-      "hint": "Christmas card",
+      "hint": "White",
       "difficulty": "easy"
     },
     {
       "word": "Lightning",
-      "hint": "Camera flash",
+      "hint": "Flash",
       "difficulty": "easy"
     },
     {
       "word": "Tornado",
-      "hint": "Storm chaser",
+      "hint": "Twister",
       "difficulty": "easy"
     },
     {
       "word": "Volcano",
-      "hint": "Flight delays",
+      "hint": "Lava",
       "difficulty": "easy"
     },
     {
       "word": "Rain",
-      "hint": "Grey Monday",
+      "hint": "Umbrella",
       "difficulty": "easy"
     },
     {
       "word": "Waterfall",
-      "hint": "Hiking reward",
+      "hint": "Cascade",
       "difficulty": "easy"
     },
     {
       "word": "Desert",
-      "hint": "Thirsty trek",
+      "hint": "Camels",
       "difficulty": "easy"
     },
     {
       "word": "Glacier",
-      "hint": "Climate worries",
+      "hint": "Ice",
       "difficulty": "easy"
     },
     {
       "word": "Mountain",
-      "hint": "Summit selfie",
+      "hint": "Peak",
       "difficulty": "easy"
     },
     {
       "word": "Ocean",
-      "hint": "Bottled message",
+      "hint": "Waves",
       "difficulty": "easy"
     },
     {
       "word": "Forest",
-      "hint": "Hide and seek",
+      "hint": "Trees",
       "difficulty": "easy"
     },
     {
       "word": "Beach",
-      "hint": "Picnic hamper",
+      "hint": "Sand",
       "difficulty": "easy"
     },
     {
       "word": "Island",
-      "hint": "Holiday hideaway",
+      "hint": "Surrounded by water",
       "difficulty": "easy"
     },
     {
       "word": "River",
-      "hint": "Pub garden",
+      "hint": "Flowing",
       "difficulty": "easy"
     },
     {
       "word": "Cave",
-      "hint": "Torch beams",
+      "hint": "Underground",
       "difficulty": "easy"
     },
     {
       "word": "Sandstorm",
-      "hint": "Lost goggles",
+      "hint": "Wind",
       "difficulty": "easy"
     },
     {
       "word": "Fog",
-      "hint": "Spooky walk",
+      "hint": "Visibility",
       "difficulty": "medium"
     },
     {
       "word": "Rainforest",
-      "hint": "Monkey business",
+      "hint": "Humid",
       "difficulty": "medium"
     },
     {
       "word": "Cyclone",
-      "hint": "Weather forecast",
+      "hint": "Spinning winds",
       "difficulty": "medium"
     },
     {
       "word": "Earthquake",
-      "hint": "Cracked mugs",
+      "hint": "Shaking",
       "difficulty": "medium"
     },
     {
       "word": "Avalanche",
-      "hint": "Snowball fight",
+      "hint": "Ski slopes",
       "difficulty": "medium"
     },
     {
       "word": "Drought",
-      "hint": "Empty bottles",
+      "hint": "Dry",
       "difficulty": "medium"
     },
     {
       "word": "Blizzard",
-      "hint": "Cosy cabin",
+      "hint": "Whiteout",
       "difficulty": "medium"
     },
     {
       "word": "Hailstone",
-      "hint": "Car dents",
+      "hint": "Ice balls",
       "difficulty": "medium"
     },
     {
       "word": "Tsunami",
-      "hint": "Coastal warning",
+      "hint": "Giant wave",
       "difficulty": "medium"
     },
     {
       "word": "Canyon",
-      "hint": "Echo chamber",
+      "hint": "Gorge",
       "difficulty": "medium"
     },
     {
       "word": "Marsh",
-      "hint": "Wellies",
+      "hint": "Wetland",
       "difficulty": "medium"
     },
     {
       "word": "Meadow",
-      "hint": "Daisy chains",
+      "hint": "Wildflowers",
       "difficulty": "medium"
     },
     {
       "word": "Jungle",
-      "hint": "Wild expedition",
+      "hint": "Vines",
       "difficulty": "medium"
     },
     {
       "word": "Savannah",
-      "hint": "Watering hole",
+      "hint": "Grassland",
       "difficulty": "medium"
     },
     {
       "word": "Swamp",
-      "hint": "Stinky boots",
+      "hint": "Mud",
       "difficulty": "medium"
     },
     {
       "word": "Dune",
-      "hint": "Sand between toes",
+      "hint": "Desert hills",
       "difficulty": "medium"
     },
     {
       "word": "Geyser",
-      "hint": "Shower head mishap",
+      "hint": "Hot water",
       "difficulty": "medium"
     },
     {
       "word": "Iceberg",
-      "hint": "Hidden danger",
+      "hint": "Titanic",
       "difficulty": "medium"
     },
     {
       "word": "Stalactite",
-      "hint": "Slow growth",
+      "hint": "Dripping",
       "difficulty": "hard"
     },
     {
       "word": "Monsoon",
-      "hint": "Flip-flops ruined",
+      "hint": "Heavy rain",
       "difficulty": "hard"
     },
     {
       "word": "Estuary",
-      "hint": "Salty mix",
+      "hint": "River mouth",
       "difficulty": "hard"
     },
     {
       "word": "Tundra",
-      "hint": "Northern silence",
+      "hint": "Frozen ground",
       "difficulty": "hard"
     },
     {
       "word": "Plateau",
-      "hint": "Hiking break",
+      "hint": "Flat top",
       "difficulty": "hard"
     },
     {
       "word": "Archipelago",
-      "hint": "Ferry tickets",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Wadi",
-      "hint": "Flash flood",
+      "hint": "Islands",
       "difficulty": "hard"
     },
     {
       "word": "Fjord",
-      "hint": "Postcard views",
+      "hint": "Norway",
       "difficulty": "hard"
     },
     {
       "word": "Delta",
-      "hint": "Greek letter",
+      "hint": "Nile",
       "difficulty": "hard"
     }
   ]

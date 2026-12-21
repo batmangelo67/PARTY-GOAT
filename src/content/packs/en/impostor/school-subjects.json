@@ -11,227 +11,217 @@
   "items": [
     {
       "word": "Maths",
-      "hint": "Homework stress",
+      "hint": "Numbers",
       "difficulty": "easy"
     },
     {
       "word": "Biology",
-      "hint": "Nature documentaries",
+      "hint": "Cells",
       "difficulty": "easy"
     },
     {
       "word": "History",
-      "hint": "Grandad's stories",
+      "hint": "Dates",
       "difficulty": "easy"
     },
     {
       "word": "Geography",
-      "hint": "Holiday postcards",
+      "hint": "Maps",
       "difficulty": "easy"
     },
     {
       "word": "Physics",
-      "hint": "Roller coasters",
+      "hint": "Forces",
       "difficulty": "easy"
     },
     {
       "word": "English",
-      "hint": "Grammar police",
+      "hint": "Grammar",
       "difficulty": "easy"
     },
     {
       "word": "Music",
-      "hint": "Earworms",
+      "hint": "Notes",
       "difficulty": "easy"
     },
     {
       "word": "Art",
-      "hint": "Gallery queues",
+      "hint": "Painting",
       "difficulty": "easy"
     },
     {
       "word": "PE",
-      "hint": "Team spirit",
+      "hint": "Sports",
       "difficulty": "easy"
     },
     {
       "word": "Economics",
-      "hint": "Pocket money",
+      "hint": "Money",
       "difficulty": "easy"
     },
     {
       "word": "Philosophy",
-      "hint": "Late-night debates",
+      "hint": "Big questions",
       "difficulty": "easy"
     },
     {
       "word": "Drama",
-      "hint": "Costume mishaps",
+      "hint": "Acting",
       "difficulty": "easy"
     },
     {
       "word": "Computing",
-      "hint": "Laggy wifi",
+      "hint": "Code",
       "difficulty": "easy"
     },
     {
       "word": "Literature",
-      "hint": "Book club snacks",
+      "hint": "Novels",
       "difficulty": "easy"
     },
     {
       "word": "Psychology",
-      "hint": "Overthinking",
+      "hint": "Mind",
       "difficulty": "easy"
     },
     {
       "word": "Astronomy",
-      "hint": "Wishing stars",
+      "hint": "Stars",
       "difficulty": "easy"
     },
     {
       "word": "Woodwork",
-      "hint": "Dad's garage",
+      "hint": "Saws",
       "difficulty": "easy"
     },
     {
       "word": "Statistics",
-      "hint": "Average Joe",
+      "hint": "Averages",
       "difficulty": "medium"
     },
     {
       "word": "Geology",
-      "hint": "Pebble hunts",
+      "hint": "Rocks",
       "difficulty": "medium"
     },
     {
       "word": "Ecology",
-      "hint": "Recycling bins",
+      "hint": "Environment",
       "difficulty": "medium"
     },
     {
       "word": "Sociology",
-      "hint": "People watching",
+      "hint": "Society",
       "difficulty": "medium"
     },
     {
       "word": "Anthropology",
-      "hint": "Strange customs",
+      "hint": "Cultures",
       "difficulty": "medium"
     },
     {
       "word": "Robotics",
-      "hint": "Sci-fi movies",
+      "hint": "Machines",
       "difficulty": "medium"
     },
     {
       "word": "Sport science",
-      "hint": "Protein shakes",
+      "hint": "Fitness",
       "difficulty": "medium"
     },
     {
       "word": "Latin",
-      "hint": "Church bells",
+      "hint": "Dead language",
       "difficulty": "medium"
     },
     {
       "word": "Film studies",
-      "hint": "Popcorn crunch",
+      "hint": "Cinema",
       "difficulty": "medium"
     },
     {
       "word": "Textiles",
-      "hint": "Grandma's jumpers",
+      "hint": "Fabric",
       "difficulty": "medium"
     },
     {
       "word": "Sign language",
-      "hint": "Silent movies",
+      "hint": "Hands",
       "difficulty": "medium"
     },
     {
       "word": "Spanish",
-      "hint": "Summer breaks",
+      "hint": "Foreign language",
       "difficulty": "medium"
     },
     {
       "word": "French",
-      "hint": "Romantic getaways",
+      "hint": "Foreign language",
       "difficulty": "medium"
     },
     {
       "word": "Oceanography",
-      "hint": "Sea monsters",
+      "hint": "Sea",
       "difficulty": "medium"
     },
     {
       "word": "Logic",
-      "hint": "Puzzle boxes",
+      "hint": "Reasoning",
       "difficulty": "medium"
     },
     {
       "word": "Geometry",
-      "hint": "Pizza slices",
+      "hint": "Shapes",
       "difficulty": "medium"
     },
     {
       "word": "Algebra",
-      "hint": "Secret codes",
+      "hint": "Equations",
       "difficulty": "medium"
     },
     {
       "word": "Japanese",
-      "hint": "Late-night gaming",
+      "hint": "Foreign language",
       "difficulty": "medium"
     },
     {
       "word": "Linguistics",
-      "hint": "Accent teasing",
+      "hint": "Languages",
       "difficulty": "hard"
     },
     {
       "word": "Epidemiology",
-      "hint": "Pandemic movies",
+      "hint": "Diseases",
       "difficulty": "hard"
     },
     {
       "word": "Archaeology",
-      "hint": "Muddy boots",
+      "hint": "Digging",
       "difficulty": "hard"
     },
     {
       "word": "Calligraphy",
-      "hint": "Wedding invitations",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Hydrology",
-      "hint": "Waterfall hikes",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Mycology",
-      "hint": "Forest picnics",
+      "hint": "Handwriting",
       "difficulty": "hard"
     },
     {
       "word": "Entomology",
-      "hint": "Buzzing summers",
+      "hint": "Insects",
       "difficulty": "hard"
     },
     {
       "word": "Zoology",
-      "hint": "Safari dreams",
+      "hint": "Animals",
       "difficulty": "hard"
     },
     {
       "word": "Thermodynamics",
-      "hint": "Hot chocolate",
+      "hint": "Heat",
       "difficulty": "hard"
     },
     {
       "word": "Cooking",
-      "hint": "Kitchen smells",
+      "hint": "Recipes",
       "difficulty": "easy"
     }
   ]

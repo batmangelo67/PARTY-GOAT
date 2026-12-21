@@ -11,227 +11,207 @@
   "items": [
     {
       "word": "Exam",
-      "hint": "Sleepless nights",
+      "hint": "Revision",
       "difficulty": "easy"
     },
     {
       "word": "Library",
-      "hint": "Overdue fines",
+      "hint": "Quiet",
       "difficulty": "easy"
     },
     {
       "word": "Lecture",
-      "hint": "Late arrivals",
+      "hint": "Professor",
       "difficulty": "easy"
     },
     {
       "word": "Deadline",
-      "hint": "Ticking clocks",
+      "hint": "Last minute",
       "difficulty": "easy"
     },
     {
       "word": "Canteen",
-      "hint": "Cheap meals",
+      "hint": "Lunch",
       "difficulty": "easy"
     },
     {
       "word": "Dorm",
-      "hint": "Loud neighbours",
+      "hint": "Halls",
       "difficulty": "easy"
     },
     {
       "word": "Roommate",
-      "hint": "Bathroom queues",
+      "hint": "Sharing",
       "difficulty": "easy"
     },
     {
       "word": "Essay",
-      "hint": "Blank pages",
+      "hint": "Words",
       "difficulty": "easy"
     },
     {
       "word": "Campus",
-      "hint": "Sprawling grounds",
+      "hint": "University",
       "difficulty": "easy"
     },
     {
       "word": "Syllabus",
-      "hint": "Bold promises",
+      "hint": "Course outline",
       "difficulty": "easy"
     },
     {
       "word": "Tutorial",
-      "hint": "Awkward silences",
+      "hint": "Small group",
       "difficulty": "easy"
     },
     {
       "word": "Flatmate",
-      "hint": "Fridge rules",
+      "hint": "Shared house",
       "difficulty": "easy"
     },
     {
       "word": "Student ID",
-      "hint": "Bargain hunts",
+      "hint": "Discounts",
       "difficulty": "easy"
     },
     {
       "word": "Hangover",
-      "hint": "Pub crawls",
+      "hint": "Morning after",
       "difficulty": "easy"
     },
     {
       "word": "Freshers' Week",
-      "hint": "Loud welcomes",
+      "hint": "First week",
       "difficulty": "easy"
     },
     {
       "word": "Caffeine",
-      "hint": "Shaky hands",
+      "hint": "Energy",
       "difficulty": "easy"
     },
     {
       "word": "Dissertation",
-      "hint": "Endless drafts",
+      "hint": "Final project",
       "difficulty": "medium"
     },
     {
       "word": "Scholarship",
-      "hint": "Good grades",
+      "hint": "Funding",
       "difficulty": "medium"
     },
     {
       "word": "Bursary",
-      "hint": "Tight budget",
+      "hint": "Grant",
       "difficulty": "medium"
     },
     {
       "word": "Plagiarism",
-      "hint": "Honest mistakes",
+      "hint": "Copying",
       "difficulty": "medium"
     },
     {
       "word": "Study group",
-      "hint": "Phone buzzes",
+      "hint": "Revision buddies",
       "difficulty": "medium"
     },
     {
       "word": "Pop quiz",
-      "hint": "Shock tactics",
+      "hint": "Surprise test",
       "difficulty": "medium"
     },
     {
       "word": "Group project",
-      "hint": "Team drama",
+      "hint": "Teamwork",
       "difficulty": "medium"
     },
     {
       "word": "Cram session",
-      "hint": "Pizza boxes",
+      "hint": "All-nighter",
       "difficulty": "medium"
     },
     {
       "word": "Student loan",
-      "hint": "Future worries",
+      "hint": "Debt",
       "difficulty": "medium"
     },
     {
       "word": "Office hours",
-      "hint": "Awkward visits",
+      "hint": "Professor's door",
       "difficulty": "medium"
     },
     {
       "word": "Seminar",
-      "hint": "Hand raising",
+      "hint": "Discussion",
       "difficulty": "medium"
     },
     {
       "word": "Orientation",
-      "hint": "First impressions",
+      "hint": "Welcome",
       "difficulty": "medium"
     },
     {
       "word": "Registration",
-      "hint": "Long lines",
+      "hint": "Enrolment",
       "difficulty": "medium"
     },
     {
       "word": "Study abroad",
-      "hint": "Language mix-ups",
+      "hint": "Erasmus",
       "difficulty": "medium"
     },
     {
       "word": "Lab partner",
-      "hint": "Awkward pairings",
+      "hint": "Experiments",
       "difficulty": "medium"
     },
     {
       "word": "Gap year",
-      "hint": "Delayed plans",
+      "hint": "Travelling",
       "difficulty": "medium"
     },
     {
       "word": "Alumni",
-      "hint": "Nostalgic emails",
+      "hint": "Graduates",
       "difficulty": "medium"
     },
     {
       "word": "Tuition",
-      "hint": "Parental sighs",
+      "hint": "Fees",
       "difficulty": "medium"
     },
     {
       "word": "Dean's list",
-      "hint": "Proud parents",
+      "hint": "Top grades",
       "difficulty": "hard"
     },
     {
       "word": "Academic probation",
-      "hint": "Shaky confidence",
+      "hint": "Warning",
       "difficulty": "hard"
     },
     {
       "word": "Transcript",
-      "hint": "Job applications",
+      "hint": "Grades",
       "difficulty": "hard"
     },
     {
       "word": "Peer review",
-      "hint": "Harsh feedback",
+      "hint": "Feedback",
       "difficulty": "hard"
     },
     {
       "word": "Mock exam",
-      "hint": "Test drive",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Credit hours",
-      "hint": "Timetable clashes",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Prerequisite",
-      "hint": "Hard rules",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Quad",
-      "hint": "Frisbee throws",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Sabbatical",
-      "hint": "Paid leave",
+      "hint": "Practice",
       "difficulty": "hard"
     },
     {
       "word": "Textbook",
-      "hint": "Heavy backpacks",
+      "hint": "Reading",
       "difficulty": "easy"
     },
     {
       "word": "Notebook",
-      "hint": "Doodle margins",
+      "hint": "Notes",
       "difficulty": "easy"
     }
   ]

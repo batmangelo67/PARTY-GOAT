@@ -11,227 +11,207 @@
   "items": [
     {
       "word": "The Beatles",
-      "hint": "Sixties screaming fans",
+      "hint": "Liverpool",
       "difficulty": "easy"
     },
     {
       "word": "The Rolling Stones",
-      "hint": "Ageing rock tour",
+      "hint": "Rock legends",
       "difficulty": "easy"
     },
     {
       "word": "Nirvana",
-      "hint": "Grumpy and loud",
+      "hint": "Grunge",
       "difficulty": "easy"
     },
     {
       "word": "Pink Floyd",
-      "hint": "Late-night light show",
+      "hint": "Prog rock",
       "difficulty": "easy"
     },
     {
       "word": "Led Zeppelin",
-      "hint": "Hard rock fury",
+      "hint": "Seventies rock",
       "difficulty": "easy"
     },
     {
       "word": "ABBA",
-      "hint": "Eurovision evening",
+      "hint": "Sweden",
       "difficulty": "easy"
     },
     {
       "word": "Coldplay",
-      "hint": "Wristband sing-along",
+      "hint": "Stadium pop",
       "difficulty": "easy"
     },
     {
       "word": "U2",
-      "hint": "Rooftop rock show",
+      "hint": "Ireland",
       "difficulty": "easy"
     },
     {
       "word": "Oasis",
-      "hint": "Brotherly feud",
+      "hint": "Brothers",
       "difficulty": "easy"
     },
     {
       "word": "Metallica",
-      "hint": "Mosh pit chaos",
+      "hint": "Heavy metal",
       "difficulty": "easy"
     },
     {
       "word": "Radiohead",
-      "hint": "Sad lo-fi mood",
+      "hint": "Alternative",
       "difficulty": "easy"
     },
     {
       "word": "AC/DC",
-      "hint": "Electric Saturday",
+      "hint": "Australia",
       "difficulty": "easy"
     },
     {
       "word": "Backstreet Boys",
-      "hint": "Sleepover singalong",
+      "hint": "Boy band",
       "difficulty": "easy"
     },
     {
       "word": "Spice Girls",
-      "hint": "Nineties playground",
+      "hint": "Girl power",
       "difficulty": "easy"
     },
     {
       "word": "Green Day",
-      "hint": "Skateboard-park afternoon",
+      "hint": "Pop punk",
       "difficulty": "easy"
     },
     {
       "word": "Red Hot Chili Peppers",
-      "hint": "Loose and funky",
+      "hint": "Funk rock",
       "difficulty": "easy"
     },
     {
       "word": "Foo Fighters",
-      "hint": "Rock comeback",
+      "hint": "Dave Grohl",
       "difficulty": "easy"
     },
     {
       "word": "Daft Punk",
-      "hint": "Mysterious studio duo",
+      "hint": "Helmets",
       "difficulty": "easy"
     },
     {
       "word": "Guns N' Roses",
-      "hint": "Bad boy reputation",
+      "hint": "Eighties rock",
       "difficulty": "medium"
     },
     {
       "word": "Arctic Monkeys",
-      "hint": "Late-night indie gig",
+      "hint": "Indie",
       "difficulty": "medium"
     },
     {
       "word": "Imagine Dragons",
-      "hint": "Arena fireworks",
+      "hint": "Arena pop",
       "difficulty": "medium"
     },
     {
       "word": "Linkin Park",
-      "hint": "Nu-metal nostalgia",
+      "hint": "Nu metal",
       "difficulty": "medium"
     },
     {
       "word": "Maroon 5",
-      "hint": "Car radio pop",
+      "hint": "Pop band",
       "difficulty": "medium"
     },
     {
       "word": "Blink-182",
-      "hint": "Teen road trip",
+      "hint": "Skate punk",
       "difficulty": "medium"
     },
     {
       "word": "The Clash",
-      "hint": "Rebel anthems",
+      "hint": "Punk",
       "difficulty": "medium"
     },
     {
       "word": "Kiss",
-      "hint": "Stage-fire fury",
+      "hint": "Face paint",
       "difficulty": "medium"
     },
     {
       "word": "Black Sabbath",
-      "hint": "Midnight cemetery visit",
+      "hint": "Ozzy",
       "difficulty": "medium"
     },
     {
       "word": "Eagles",
-      "hint": "Mellow road trip",
+      "hint": "California",
       "difficulty": "medium"
     },
     {
       "word": "Fleetwood Mac",
-      "hint": "Band drama soap",
+      "hint": "Seventies",
       "difficulty": "medium"
     },
     {
       "word": "The Who",
-      "hint": "Loud and explosive",
+      "hint": "Smashed guitars",
       "difficulty": "medium"
     },
     {
       "word": "Bon Jovi",
-      "hint": "Eighties power ballads",
+      "hint": "Big hair",
       "difficulty": "medium"
     },
     {
       "word": "The Doors",
-      "hint": "Sixties poetry nights",
+      "hint": "Sixties",
       "difficulty": "medium"
     },
     {
       "word": "Journey",
-      "hint": "Karaoke finale",
+      "hint": "Power ballad",
       "difficulty": "medium"
     },
     {
       "word": "Bee Gees",
-      "hint": "Sibling harmony",
+      "hint": "Falsetto",
       "difficulty": "medium"
     },
     {
       "word": "Pearl Jam",
-      "hint": "Serious and earnest",
+      "hint": "Seattle",
       "difficulty": "medium"
     },
     {
       "word": "Dire Straits",
-      "hint": "Late-night radio",
+      "hint": "Guitar solo",
       "difficulty": "medium"
     },
     {
-      "word": "Vampire Weekend",
-      "hint": "Graduation day playlist",
-      "difficulty": "hard"
-    },
-    {
       "word": "Talking Heads",
-      "hint": "Nervous energy",
+      "hint": "New wave",
       "difficulty": "hard"
     },
     {
       "word": "The Cure",
-      "hint": "Gothic romance mixtape",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Joy Division",
-      "hint": "Cold winter gloom",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Pixies",
-      "hint": "Strange indie mixtape",
+      "hint": "Goth",
       "difficulty": "hard"
     },
     {
       "word": "The Strokes",
-      "hint": "Scruffy cool kids",
+      "hint": "New York",
       "difficulty": "hard"
     },
     {
       "word": "Sex Pistols",
-      "hint": "Seventies scandal",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Tame Impala",
-      "hint": "Hazy dreamy afternoon",
+      "hint": "Seventies punk",
       "difficulty": "hard"
     },
     {
       "word": "Ramones",
-      "hint": "Pogo-dancing crowd",
+      "hint": "Leather jackets",
       "difficulty": "hard"
     }
   ]

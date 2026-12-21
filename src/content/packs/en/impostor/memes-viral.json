@@ -11,228 +11,198 @@
   "items": [
     {
       "word": "Rickroll",
-      "hint": "Surprise link",
+      "hint": "Prank link",
       "difficulty": "easy"
     },
     {
       "word": "Doge",
-      "hint": "Wholesome laughs",
+      "hint": "Shiba Inu",
       "difficulty": "easy"
     },
     {
       "word": "Nyan Cat",
-      "hint": "Lazy scrolling",
+      "hint": "Rainbow",
       "difficulty": "easy"
     },
     {
       "word": "Grumpy Cat",
-      "hint": "Monday mood",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Keyboard Cat",
-      "hint": "Cat tantrum",
+      "hint": "Frown",
       "difficulty": "easy"
     },
     {
       "word": "Ice Bucket Challenge",
-      "hint": "Summer dare",
+      "hint": "Charity",
       "difficulty": "easy"
     },
     {
       "word": "Harlem Shake",
-      "hint": "Party madness",
+      "hint": "Dance video",
       "difficulty": "easy"
     },
     {
       "word": "Gangnam Style",
-      "hint": "Summer hits",
+      "hint": "K-pop",
       "difficulty": "easy"
     },
     {
       "word": "Planking",
-      "hint": "Stiff office",
+      "hint": "Lying flat",
       "difficulty": "easy"
     },
     {
       "word": "Dab",
-      "hint": "Sports victory",
+      "hint": "Dance move",
       "difficulty": "easy"
     },
     {
       "word": "Surprised Pikachu",
-      "hint": "Big reveal",
+      "hint": "Shock",
       "difficulty": "easy"
     },
     {
       "word": "Yeet",
-      "hint": "Silly shouting",
+      "hint": "Throwing",
       "difficulty": "easy"
     },
     {
       "word": "Pokémon GO",
-      "hint": "Walking everywhere",
+      "hint": "Augmented reality",
       "difficulty": "easy"
     },
     {
       "word": "Poop Emoji",
-      "hint": "Cheeky texts",
+      "hint": "Toilet humour",
       "difficulty": "easy"
     },
     {
       "word": "Fidget Spinner",
-      "hint": "Boredom in class",
+      "hint": "Toy craze",
       "difficulty": "easy"
     },
     {
       "word": "Wink Emoji",
-      "hint": "Flirty texts",
+      "hint": "Flirting",
       "difficulty": "easy"
     },
     {
       "word": "Shrug Emoji",
-      "hint": "Not my problem",
+      "hint": "Whatever",
       "difficulty": "easy"
     },
     {
       "word": "Mannequin Challenge",
-      "hint": "Group photo",
+      "hint": "Freezing still",
       "difficulty": "medium"
     },
     {
       "word": "Bottle Flip",
-      "hint": "Pool party",
+      "hint": "Landing",
       "difficulty": "medium"
     },
     {
       "word": "The Floss",
-      "hint": "Silly moves",
+      "hint": "Fortnite",
       "difficulty": "medium"
     },
     {
       "word": "This Is Fine",
-      "hint": "Office chaos",
+      "hint": "Fire",
       "difficulty": "medium"
     },
     {
       "word": "Mocking SpongeBob",
-      "hint": "Chatroom sass",
+      "hint": "Sarcasm",
       "difficulty": "medium"
     },
     {
       "word": "Lolcat",
-      "hint": "Pet photos",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Hamster Dance",
-      "hint": "Quirky clips",
+      "hint": "Captions",
       "difficulty": "medium"
     },
     {
       "word": "Trollface",
-      "hint": "Sneaky prank",
+      "hint": "Grin",
       "difficulty": "medium"
     },
     {
       "word": "Hotline Bling",
-      "hint": "Ex texts",
+      "hint": "Drake",
       "difficulty": "medium"
     },
     {
       "word": "Kermit Sipping Tea",
-      "hint": "Awkward silence",
+      "hint": "Puppet",
       "difficulty": "medium"
     },
     {
       "word": "Hashtag",
-      "hint": "Trending topics",
+      "hint": "Trending",
       "difficulty": "medium"
     },
     {
       "word": "Bitmoji",
-      "hint": "Profile pictures",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Chocolate Rain",
-      "hint": "Stormy drive",
+      "hint": "Avatar",
       "difficulty": "medium"
     },
     {
       "word": "Blue Screen",
-      "hint": "Lost work",
+      "hint": "Crash",
       "difficulty": "medium"
     },
     {
       "word": "Snapchat Dog Filter",
-      "hint": "Selfie session",
+      "hint": "Selfie filter",
       "difficulty": "medium"
     },
     {
       "word": "Keep Calm and Carry On",
-      "hint": "Mug designs",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Cat Hoover",
-      "hint": "Chores fail",
+      "hint": "Posters",
       "difficulty": "medium"
     },
     {
       "word": "Leeroy Jenkins",
-      "hint": "Raid chaos",
+      "hint": "Gaming",
       "difficulty": "hard"
     },
     {
       "word": "Rage Comic",
-      "hint": "Angry internet",
+      "hint": "Faces",
       "difficulty": "hard"
     },
     {
       "word": "Dramatic Chipmunk",
-      "hint": "Overreaction",
+      "hint": "Zoom-in",
       "difficulty": "hard"
     },
     {
       "word": "Sad Keanu",
-      "hint": "Lonely lunch",
+      "hint": "Bench",
       "difficulty": "hard"
     },
     {
       "word": "Thanos Snap",
-      "hint": "Vanishing act",
+      "hint": "Marvel",
       "difficulty": "hard"
     },
     {
       "word": "Stonks",
-      "hint": "Investor dreams",
+      "hint": "Money",
       "difficulty": "hard"
     },
     {
       "word": "Skull Emoji",
-      "hint": "Lol overload",
+      "hint": "Dead laughing",
       "difficulty": "hard"
     },
     {
       "word": "Ok Boomer",
-      "hint": "Family dinners",
+      "hint": "Generations",
       "difficulty": "easy"
     },
     {
       "word": "Distracted Boyfriend",
-      "hint": "Crowded street",
+      "hint": "Stock photo",
       "difficulty": "medium"
-    },
-    {
-      "word": "Dat Boi",
-      "hint": "Summer ride",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Yo Dawg",
-      "hint": "Sibling pranks",
-      "difficulty": "hard"
     }
   ]
 }

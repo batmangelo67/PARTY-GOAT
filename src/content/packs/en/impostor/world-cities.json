@@ -11,227 +11,227 @@
   "items": [
     {
       "word": "Paris",
-      "hint": "Long weekend",
+      "hint": "France",
       "difficulty": "easy"
     },
     {
       "word": "London",
-      "hint": "Rainy commute",
+      "hint": "Thames",
       "difficulty": "easy"
     },
     {
       "word": "New York",
-      "hint": "Big dreams",
+      "hint": "Skyscrapers",
       "difficulty": "easy"
     },
     {
       "word": "Tokyo",
-      "hint": "Jet lag",
+      "hint": "Japan",
       "difficulty": "easy"
     },
     {
       "word": "Rome",
-      "hint": "Coin toss",
+      "hint": "Ancient ruins",
       "difficulty": "easy"
     },
     {
       "word": "Sydney",
-      "hint": "Sunny weekend",
+      "hint": "Harbour",
       "difficulty": "easy"
     },
     {
       "word": "Berlin",
-      "hint": "Late-night club",
+      "hint": "Wall",
       "difficulty": "easy"
     },
     {
       "word": "Las Vegas",
-      "hint": "Lucky break",
+      "hint": "Casinos",
       "difficulty": "easy"
     },
     {
       "word": "Los Angeles",
-      "hint": "Traffic jam",
+      "hint": "Hollywood",
       "difficulty": "easy"
     },
     {
       "word": "Amsterdam",
-      "hint": "Canal boat",
+      "hint": "Canals",
       "difficulty": "easy"
     },
     {
       "word": "Dubai",
-      "hint": "Luxury yacht",
+      "hint": "Desert skyscrapers",
       "difficulty": "easy"
     },
     {
       "word": "Madrid",
-      "hint": "Night owls",
+      "hint": "Spain",
       "difficulty": "easy"
     },
     {
       "word": "Bangkok",
-      "hint": "Tropical sweat",
+      "hint": "Thailand",
       "difficulty": "easy"
     },
     {
       "word": "Moscow",
-      "hint": "Winter coat",
+      "hint": "Red Square",
       "difficulty": "easy"
     },
     {
       "word": "Cape Town",
-      "hint": "Ocean view",
+      "hint": "Table Mountain",
       "difficulty": "easy"
     },
     {
       "word": "Athens",
-      "hint": "Ancient debate",
+      "hint": "Greece",
       "difficulty": "easy"
     },
     {
       "word": "Mumbai",
-      "hint": "Rush hour",
+      "hint": "Bollywood",
       "difficulty": "medium"
     },
     {
       "word": "Istanbul",
-      "hint": "Cat cafe",
+      "hint": "Two continents",
       "difficulty": "medium"
     },
     {
       "word": "Hong Kong",
-      "hint": "Night market",
+      "hint": "Skyline",
       "difficulty": "medium"
     },
     {
       "word": "Singapore",
-      "hint": "Strict rules",
+      "hint": "City-state",
       "difficulty": "medium"
     },
     {
       "word": "Seoul",
-      "hint": "Karaoke night",
+      "hint": "K-pop",
       "difficulty": "medium"
     },
     {
       "word": "Mexico City",
-      "hint": "Altitude headache",
+      "hint": "Aztecs",
       "difficulty": "medium"
     },
     {
       "word": "Buenos Aires",
-      "hint": "Old-school cafe",
+      "hint": "Tango",
       "difficulty": "medium"
     },
     {
       "word": "Vienna",
-      "hint": "Coffee house",
+      "hint": "Waltz",
       "difficulty": "medium"
     },
     {
       "word": "Prague",
-      "hint": "Stag weekend",
+      "hint": "Bridges",
       "difficulty": "medium"
     },
     {
       "word": "Budapest",
-      "hint": "Wellness break",
+      "hint": "Danube",
       "difficulty": "medium"
     },
     {
       "word": "Lisbon",
-      "hint": "Sunset viewpoint",
+      "hint": "Trams",
       "difficulty": "medium"
     },
     {
       "word": "Dublin",
-      "hint": "Lucky charm",
+      "hint": "Guinness",
       "difficulty": "medium"
     },
     {
       "word": "Edinburgh",
-      "hint": "Ghost tour",
+      "hint": "Castle",
       "difficulty": "medium"
     },
     {
       "word": "Glasgow",
-      "hint": "Friendly banter",
+      "hint": "Scotland",
       "difficulty": "medium"
     },
     {
       "word": "Stockholm",
-      "hint": "Winter dark",
+      "hint": "Sweden",
       "difficulty": "medium"
     },
     {
       "word": "Oslo",
-      "hint": "Quiet harbour",
+      "hint": "Norway",
       "difficulty": "medium"
     },
     {
       "word": "Melbourne",
-      "hint": "Laid-back city",
+      "hint": "Australia",
       "difficulty": "medium"
     },
     {
       "word": "Montreal",
-      "hint": "Bilingual street",
+      "hint": "French-speaking",
       "difficulty": "medium"
     },
     {
       "word": "Toronto",
-      "hint": "Lakeside walk",
+      "hint": "Canada",
       "difficulty": "hard"
     },
     {
       "word": "Reykjavík",
-      "hint": "Frosty pool",
+      "hint": "Iceland",
       "difficulty": "hard"
     },
     {
       "word": "Warsaw",
-      "hint": "War history",
+      "hint": "Polish capital",
       "difficulty": "hard"
     },
     {
       "word": "Kraków",
-      "hint": "University town",
+      "hint": "Old town",
       "difficulty": "hard"
     },
     {
       "word": "Nairobi",
-      "hint": "Urban jungle",
+      "hint": "Kenya",
       "difficulty": "hard"
     },
     {
       "word": "Havana",
-      "hint": "Time capsule",
+      "hint": "Cuba",
       "difficulty": "hard"
     },
     {
       "word": "Shanghai",
-      "hint": "Fast pace",
+      "hint": "China",
       "difficulty": "hard"
     },
     {
       "word": "Delhi",
-      "hint": "Cramped metro",
+      "hint": "India",
       "difficulty": "hard"
     },
     {
       "word": "Johannesburg",
-      "hint": "Big money",
+      "hint": "South Africa",
       "difficulty": "hard"
     },
     {
       "word": "Lima",
-      "hint": "Sunless sky",
+      "hint": "Peru",
       "difficulty": "medium"
     },
     {
       "word": "Hanoi",
-      "hint": "Motorbike rush",
+      "hint": "Vietnam",
       "difficulty": "hard"
     }
   ]

@@ -11,227 +11,187 @@
   "items": [
     {
       "word": "Hummus",
-      "hint": "Party platter",
+      "hint": "Chickpeas",
       "difficulty": "easy"
     },
     {
       "word": "Feta",
-      "hint": "Picnic blanket",
+      "hint": "Greek salad",
       "difficulty": "easy"
     },
     {
       "word": "Tzatziki",
-      "hint": "Dinner dip",
+      "hint": "Cucumber",
       "difficulty": "easy"
     },
     {
       "word": "Couscous",
-      "hint": "Quick side",
+      "hint": "Morocco",
       "difficulty": "easy"
     },
     {
       "word": "Gazpacho",
-      "hint": "Sunny terrace",
+      "hint": "Cold soup",
       "difficulty": "easy"
     },
     {
       "word": "Paella",
-      "hint": "Big pan party",
+      "hint": "Rice pan",
       "difficulty": "easy"
     },
     {
       "word": "Tapas",
-      "hint": "Long evening out",
+      "hint": "Small plates",
       "difficulty": "easy"
     },
     {
       "word": "Shawarma",
-      "hint": "Post-club hunger",
+      "hint": "Rotating spit",
       "difficulty": "easy"
     },
     {
       "word": "Souvlaki",
-      "hint": "Beach snack",
+      "hint": "Skewers",
       "difficulty": "easy"
     },
     {
       "word": "Falafel",
-      "hint": "Lunch hunger",
+      "hint": "Fried balls",
       "difficulty": "easy"
     },
     {
       "word": "Baklava",
-      "hint": "Sweet tooth",
+      "hint": "Honey",
       "difficulty": "easy"
     },
     {
       "word": "Pita",
-      "hint": "Stuffed lunch",
+      "hint": "Pocket bread",
       "difficulty": "easy"
     },
     {
       "word": "Moussaka",
-      "hint": "Sunday effort",
+      "hint": "Aubergine",
       "difficulty": "easy"
     },
     {
       "word": "Shakshuka",
-      "hint": "Lazy weekend",
+      "hint": "Eggs",
       "difficulty": "easy"
     },
     {
       "word": "Kofta",
-      "hint": "Smoky evening",
+      "hint": "Minced meat",
       "difficulty": "easy"
     },
     {
       "word": "Mezze",
-      "hint": "Sharing table",
+      "hint": "Sharing",
       "difficulty": "easy"
     },
     {
       "word": "Tahini",
-      "hint": "Creamy drizzle",
+      "hint": "Sesame",
       "difficulty": "easy"
     },
     {
       "word": "Tagine",
-      "hint": "Dinner party",
+      "hint": "Clay pot",
       "difficulty": "easy"
     },
     {
       "word": "Halloumi",
-      "hint": "Grill night",
+      "hint": "Grilled cheese",
       "difficulty": "medium"
     },
     {
       "word": "Tabbouleh",
-      "hint": "Summer picnic",
+      "hint": "Parsley",
       "difficulty": "medium"
     },
     {
       "word": "Pastilla",
-      "hint": "Fancy pie",
+      "hint": "Sweet pie",
       "difficulty": "medium"
     },
     {
       "word": "Manakish",
-      "hint": "Morning snack",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Ful medames",
-      "hint": "Early market",
+      "hint": "Flatbread",
       "difficulty": "medium"
     },
     {
       "word": "Harissa",
-      "hint": "Spice rack surprise",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Menemen",
-      "hint": "Tomato morning",
+      "hint": "Chilli paste",
       "difficulty": "medium"
     },
     {
       "word": "Borek",
-      "hint": "Flaky snack",
+      "hint": "Filo",
       "difficulty": "medium"
     },
     {
       "word": "Labneh",
-      "hint": "Breakfast spread",
+      "hint": "Yoghurt",
       "difficulty": "medium"
     },
     {
       "word": "Baba ganoush",
-      "hint": "Dip battle",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Mujadara",
-      "hint": "Cheap dinner",
+      "hint": "Smoky dip",
       "difficulty": "medium"
     },
     {
       "word": "Gyros",
-      "hint": "Street wrap",
+      "hint": "Wrap",
       "difficulty": "medium"
     },
     {
       "word": "Spanakopita",
-      "hint": "Flaky pastry",
+      "hint": "Spinach",
       "difficulty": "medium"
     },
     {
       "word": "Dolma",
-      "hint": "Garden wrap",
+      "hint": "Vine leaves",
       "difficulty": "medium"
     },
     {
       "word": "Fattoush",
-      "hint": "Crunchy garden",
+      "hint": "Salad",
       "difficulty": "medium"
     },
     {
       "word": "Simit",
-      "hint": "Quick street breakfast",
+      "hint": "Turkish bagel",
       "difficulty": "medium"
     },
     {
       "word": "Za'atar",
-      "hint": "Breakfast dip",
+      "hint": "Herbs",
       "difficulty": "medium"
     },
     {
       "word": "Pide",
-      "hint": "Hearty lunch",
+      "hint": "Turkish pizza",
       "difficulty": "medium"
     },
     {
       "word": "Kleftiko",
-      "hint": "Family Sunday",
+      "hint": "Slow lamb",
       "difficulty": "hard"
     },
     {
       "word": "Kibbeh",
-      "hint": "Party snack",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Sabich",
-      "hint": "Late lunch",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Muhammara",
-      "hint": "Smoky spread",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Ma'amoul",
-      "hint": "Festive tin",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Sfiha",
-      "hint": "Weekend street",
+      "hint": "Bulgur",
       "difficulty": "hard"
     },
     {
       "word": "Grilled octopus",
-      "hint": "Long lunch",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Freekeh",
-      "hint": "Health food",
+      "hint": "Seafood",
       "difficulty": "hard"
     },
     {
       "word": "Ratatouille",
-      "hint": "Bold garden",
+      "hint": "Vegetables",
       "difficulty": "hard"
     }
   ]

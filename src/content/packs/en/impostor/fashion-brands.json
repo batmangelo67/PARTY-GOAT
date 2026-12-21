@@ -11,227 +11,202 @@
   "items": [
     {
       "word": "Gucci",
-      "hint": "Birthday splurge",
+      "hint": "Italian luxury",
       "difficulty": "easy"
     },
     {
       "word": "Versace",
-      "hint": "Gala night",
+      "hint": "Gold",
       "difficulty": "easy"
     },
     {
       "word": "Levi's",
-      "hint": "Road trip",
+      "hint": "Jeans",
       "difficulty": "easy"
     },
     {
       "word": "Burberry",
-      "hint": "Rainy commute",
+      "hint": "Check pattern",
       "difficulty": "easy"
     },
     {
       "word": "Chanel",
-      "hint": "Vintage glamour",
+      "hint": "Perfume",
       "difficulty": "easy"
     },
     {
       "word": "Ray-Ban",
-      "hint": "Cool factor",
+      "hint": "Aviators",
       "difficulty": "easy"
     },
     {
       "word": "Converse",
-      "hint": "Indie gig",
+      "hint": "Canvas shoes",
       "difficulty": "easy"
     },
     {
       "word": "Calvin Klein",
-      "hint": "Fitting room",
+      "hint": "Underwear",
       "difficulty": "easy"
     },
     {
       "word": "Louis Vuitton",
-      "hint": "Airport lounge",
+      "hint": "Handbags",
       "difficulty": "easy"
     },
     {
       "word": "Dior",
-      "hint": "Front row seats",
+      "hint": "Paris",
       "difficulty": "easy"
     },
     {
       "word": "H&M",
-      "hint": "Bargain bin",
+      "hint": "High street",
       "difficulty": "easy"
     },
     {
       "word": "Uniqlo",
-      "hint": "Cheap and cheerful",
+      "hint": "Basics",
       "difficulty": "easy"
     },
     {
       "word": "Tuxedo",
-      "hint": "Prom night",
+      "hint": "Black tie",
       "difficulty": "easy"
     },
     {
       "word": "Sneakers",
-      "hint": "Morning run",
+      "hint": "Trainers",
       "difficulty": "easy"
     },
     {
       "word": "Trench coat",
-      "hint": "Late autumn",
+      "hint": "Raincoat",
       "difficulty": "easy"
     },
     {
       "word": "Bikini",
-      "hint": "Pool party",
+      "hint": "Swimwear",
       "difficulty": "easy"
     },
     {
       "word": "Wedding dress",
-      "hint": "Happily ever after",
+      "hint": "White",
       "difficulty": "easy"
     },
     {
       "word": "Sunglasses",
-      "hint": "Hungover Sunday",
+      "hint": "Summer",
       "difficulty": "easy"
     },
     {
       "word": "Prada",
-      "hint": "Corner office",
+      "hint": "Milan",
       "difficulty": "medium"
     },
     {
       "word": "Fendi",
-      "hint": "Anniversary gift",
+      "hint": "Rome",
       "difficulty": "medium"
     },
     {
       "word": "Valentino",
-      "hint": "Champagne toast",
+      "hint": "Red",
       "difficulty": "medium"
     },
     {
       "word": "Armani",
-      "hint": "Date night",
+      "hint": "Suits",
       "difficulty": "medium"
     },
     {
       "word": "Tiffany & Co.",
-      "hint": "Proposal",
+      "hint": "Jewellery",
       "difficulty": "medium"
     },
     {
       "word": "Swarovski",
-      "hint": "Sparkly party",
+      "hint": "Crystals",
       "difficulty": "medium"
     },
     {
       "word": "Ralph Lauren",
-      "hint": "Country club",
+      "hint": "Polo",
       "difficulty": "medium"
     },
     {
       "word": "Tommy Hilfiger",
-      "hint": "Weekend barbecue",
+      "hint": "Red white blue",
       "difficulty": "medium"
     },
     {
       "word": "Crocs",
-      "hint": "Hospital shift",
+      "hint": "Clogs",
       "difficulty": "medium"
     },
     {
       "word": "Timberland",
-      "hint": "Snowy weekend",
+      "hint": "Boots",
       "difficulty": "medium"
     },
     {
       "word": "Gap",
-      "hint": "Back to school",
+      "hint": "Hoodies",
       "difficulty": "medium"
     },
     {
       "word": "Coach",
-      "hint": "Commuter",
+      "hint": "Leather bags",
       "difficulty": "medium"
     },
     {
       "word": "Kenzo",
-      "hint": "Bold colours",
+      "hint": "Tiger",
       "difficulty": "medium"
     },
     {
       "word": "Vans",
-      "hint": "Teen rebellion",
+      "hint": "Skateboarding",
       "difficulty": "medium"
     },
     {
       "word": "Dr. Martens",
-      "hint": "Muddy festival",
+      "hint": "Punk",
       "difficulty": "medium"
     },
     {
       "word": "Denim jacket",
-      "hint": "Old photo",
+      "hint": "Casual",
       "difficulty": "medium"
     },
     {
       "word": "Oakley",
-      "hint": "Windy day",
+      "hint": "Sports glasses",
       "difficulty": "medium"
     },
     {
       "word": "Blazer",
-      "hint": "Parents' evening",
+      "hint": "Smart casual",
       "difficulty": "medium"
     },
     {
       "word": "Balenciaga",
-      "hint": "Hype drop",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Issey Miyake",
-      "hint": "Museum opening",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Emilio Pucci",
-      "hint": "Yacht club",
+      "hint": "Streetwear",
       "difficulty": "hard"
     },
     {
       "word": "Stella McCartney",
-      "hint": "Brunch date",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Max Mara",
-      "hint": "Coffee meeting",
+      "hint": "Vegan fashion",
       "difficulty": "hard"
     },
     {
       "word": "Dolce & Gabbana",
-      "hint": "Sunday lunch",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Loro Piana",
-      "hint": "Quiet luxury",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Missoni",
-      "hint": "Cosy evenings",
+      "hint": "Sicily",
       "difficulty": "hard"
     },
     {
       "word": "Hugo Boss",
-      "hint": "Job interview",
+      "hint": "German",
       "difficulty": "hard"
     }
   ]

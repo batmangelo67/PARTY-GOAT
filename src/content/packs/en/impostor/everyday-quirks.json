@@ -11,227 +11,207 @@
   "items": [
     {
       "word": "Hiccups",
-      "hint": "Water trick",
+      "hint": "Holding breath",
       "difficulty": "easy"
     },
     {
       "word": "Stubbed Toe",
-      "hint": "Bedroom corner",
+      "hint": "Furniture",
       "difficulty": "easy"
     },
     {
       "word": "Brain Freeze",
-      "hint": "Summer treats",
+      "hint": "Ice cream",
       "difficulty": "easy"
     },
     {
       "word": "Pins and Needles",
-      "hint": "Sat too long",
+      "hint": "Numb",
       "difficulty": "easy"
     },
     {
       "word": "Sneezing Fit",
-      "hint": "Bright sunlight",
+      "hint": "Allergies",
       "difficulty": "easy"
     },
     {
       "word": "Yawning",
-      "hint": "Sleepy meeting",
+      "hint": "Tired",
       "difficulty": "easy"
     },
     {
       "word": "Goosebumps",
-      "hint": "Cold cinema",
+      "hint": "Chills",
       "difficulty": "easy"
     },
     {
       "word": "Earworm",
-      "hint": "Shower singing",
+      "hint": "Catchy song",
       "difficulty": "easy"
     },
     {
       "word": "Phantom Vibration",
-      "hint": "Missed calls",
+      "hint": "Phone",
       "difficulty": "easy"
     },
     {
       "word": "Knuckle Cracking",
-      "hint": "Mom's disapproval",
+      "hint": "Popping sound",
       "difficulty": "easy"
     },
     {
       "word": "Static Shock",
-      "hint": "Dry winter",
+      "hint": "Zap",
       "difficulty": "easy"
     },
     {
       "word": "Sock Lint",
-      "hint": "Laundry day",
+      "hint": "Fluff",
       "difficulty": "easy"
     },
     {
       "word": "Tip of the Tongue",
-      "hint": "Quiz night",
+      "hint": "Forgetting",
       "difficulty": "easy"
     },
     {
       "word": "Ticklishness",
-      "hint": "Surprise poke",
+      "hint": "Laughing",
       "difficulty": "easy"
     },
     {
       "word": "Keys in the Fridge",
-      "hint": "Morning fog",
+      "hint": "Absent-minded",
       "difficulty": "easy"
     },
     {
       "word": "Shoelace Knots",
-      "hint": "Running late",
+      "hint": "Shoes",
       "difficulty": "easy"
     },
     {
       "word": "Snooze Button",
-      "hint": "Five more minutes",
+      "hint": "Alarm",
       "difficulty": "easy"
     },
     {
       "word": "Cold Shower Gasp",
-      "hint": "Winter mornings",
+      "hint": "Cold water",
       "difficulty": "easy"
     },
     {
       "word": "Déjà Vu",
-      "hint": "Familiar corridor",
+      "hint": "Strange feeling",
       "difficulty": "medium"
     },
     {
       "word": "Ear Popping",
-      "hint": "Airplane descent",
+      "hint": "Flying",
       "difficulty": "medium"
     },
     {
       "word": "Charger Cable Tangle",
-      "hint": "Drawer chaos",
+      "hint": "Cables",
       "difficulty": "medium"
     },
     {
       "word": "Browser Tab Overload",
-      "hint": "Endless research",
+      "hint": "Computer",
       "difficulty": "medium"
     },
     {
       "word": "Autocorrect Fail",
-      "hint": "Speedy thumbs",
+      "hint": "Texting",
       "difficulty": "medium"
     },
     {
       "word": "Steamy Mirror",
-      "hint": "Morning routine",
+      "hint": "Bathroom",
       "difficulty": "medium"
     },
     {
       "word": "Heartburn",
-      "hint": "Late dinner",
+      "hint": "Indigestion",
       "difficulty": "medium"
     },
     {
       "word": "Dropped Toast",
-      "hint": "Morning rush",
+      "hint": "Butter side",
       "difficulty": "medium"
     },
     {
       "word": "Stuck Zipper",
-      "hint": "Winter coat",
+      "hint": "Jacket",
       "difficulty": "medium"
     },
     {
       "word": "Lost Sock",
-      "hint": "Laundry basket",
+      "hint": "Washing machine",
       "difficulty": "medium"
     },
     {
       "word": "Contagious Yawn",
-      "hint": "Shared boredom",
+      "hint": "Catching",
       "difficulty": "medium"
     },
     {
       "word": "Sleep Talking",
-      "hint": "Pillow gossip",
+      "hint": "At night",
       "difficulty": "medium"
     },
     {
       "word": "Sleepwalking",
-      "hint": "Hallway wander",
+      "hint": "Night wandering",
       "difficulty": "medium"
     },
     {
       "word": "Ringing Ears",
-      "hint": "Concert aftermath",
+      "hint": "Loud music",
       "difficulty": "medium"
     },
     {
       "word": "Muscle Twitch",
-      "hint": "Too much caffeine",
+      "hint": "Eyelid",
       "difficulty": "medium"
     },
     {
       "word": "Stubborn Jar Lid",
-      "hint": "Kitchen struggle",
+      "hint": "Kitchen",
       "difficulty": "medium"
     },
     {
       "word": "Wrong Turn",
-      "hint": "Autopilot",
+      "hint": "Driving",
       "difficulty": "medium"
     },
     {
       "word": "Itchy Nose",
-      "hint": "Hay fever season",
+      "hint": "Scratching",
       "difficulty": "medium"
     },
     {
-      "word": "Pareidolia",
-      "hint": "Cloud gazing",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Frisson",
-      "hint": "Shivery moment",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Hypnic Jerk",
-      "hint": "Almost asleep",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Synesthesia",
-      "hint": "Crossed wires",
-      "difficulty": "hard"
-    },
-    {
       "word": "Schadenfreude",
-      "hint": "Friend's spill",
+      "hint": "Others' misfortune",
       "difficulty": "hard"
     },
     {
       "word": "Serendipity",
-      "hint": "Wrong number",
+      "hint": "Happy accident",
       "difficulty": "hard"
     },
     {
       "word": "Procrastination",
-      "hint": "Tomorrow's list",
+      "hint": "Putting off",
       "difficulty": "hard"
     },
     {
       "word": "Hangry",
-      "hint": "Missed lunch",
+      "hint": "Hunger",
       "difficulty": "hard"
     },
     {
       "word": "FOMO",
-      "hint": "Group chat",
+      "hint": "Missing out",
       "difficulty": "hard"
     }
   ]

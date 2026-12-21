@@ -11,227 +11,207 @@
   "items": [
     {
       "word": "Brownie",
-      "hint": "Dessert date",
+      "hint": "Chocolate",
       "difficulty": "easy"
     },
     {
       "word": "Pancakes",
-      "hint": "Lazy Saturday",
+      "hint": "Syrup",
       "difficulty": "easy"
     },
     {
       "word": "Donut",
-      "hint": "Office treat",
+      "hint": "Glazed",
       "difficulty": "easy"
     },
     {
       "word": "Marshmallow",
-      "hint": "Winter cocoa",
+      "hint": "Campfire",
       "difficulty": "easy"
     },
     {
       "word": "Cupcake",
-      "hint": "Birthday surprise",
+      "hint": "Frosting",
       "difficulty": "easy"
     },
     {
       "word": "Candy floss",
-      "hint": "Seaside sweets",
+      "hint": "Fairground",
       "difficulty": "easy"
     },
     {
       "word": "Macarons",
-      "hint": "Fancy cafe",
+      "hint": "Pastel",
       "difficulty": "easy"
     },
     {
       "word": "Gummy bears",
-      "hint": "Cinema snack",
+      "hint": "Chewy",
       "difficulty": "easy"
     },
     {
       "word": "Jelly beans",
-      "hint": "Spring surprise",
+      "hint": "Colourful",
       "difficulty": "easy"
     },
     {
       "word": "Ice lolly",
-      "hint": "Hot playground",
+      "hint": "Stick",
       "difficulty": "easy"
     },
     {
       "word": "Chocolate fountain",
-      "hint": "Party dip",
+      "hint": "Dipping",
       "difficulty": "easy"
     },
     {
       "word": "Lemon meringue pie",
-      "hint": "Pastry shop",
+      "hint": "Citrus",
       "difficulty": "easy"
     },
     {
       "word": "Strawberries and cream",
-      "hint": "Warm June day",
+      "hint": "Wimbledon",
       "difficulty": "easy"
     },
     {
       "word": "Custard tart",
-      "hint": "Morning snack",
+      "hint": "Pastry",
       "difficulty": "easy"
     },
     {
       "word": "Waffles",
-      "hint": "Sleepover start",
+      "hint": "Breakfast",
       "difficulty": "easy"
     },
     {
       "word": "Cheesecake",
-      "hint": "Restaurant dessert",
+      "hint": "Biscuit base",
       "difficulty": "easy"
     },
     {
       "word": "Toffee apple",
-      "hint": "Autumn fair",
+      "hint": "Bonfire night",
       "difficulty": "easy"
     },
     {
       "word": "Lollipop",
-      "hint": "Kid's pocket",
+      "hint": "Kids",
       "difficulty": "easy"
     },
     {
       "word": "Sorbet",
-      "hint": "Light finish",
+      "hint": "Frozen",
       "difficulty": "medium"
     },
     {
       "word": "Rice pudding",
-      "hint": "Chilly dinner",
+      "hint": "Creamy",
       "difficulty": "medium"
     },
     {
       "word": "Fudge",
-      "hint": "Day trip",
+      "hint": "Sugar",
       "difficulty": "medium"
     },
     {
       "word": "Pavlova",
-      "hint": "Christmas table",
+      "hint": "Meringue",
       "difficulty": "medium"
     },
     {
       "word": "Victoria sponge",
-      "hint": "Village bake",
+      "hint": "Afternoon tea",
       "difficulty": "medium"
     },
     {
       "word": "Trifle",
-      "hint": "Leftover bowl",
+      "hint": "Layers",
       "difficulty": "medium"
     },
     {
       "word": "Crème brûlée",
-      "hint": "Crackle moment",
+      "hint": "Caramelised",
       "difficulty": "medium"
     },
     {
       "word": "Rhubarb crumble",
-      "hint": "Garden harvest",
+      "hint": "Custard",
       "difficulty": "medium"
     },
     {
       "word": "Bread and butter pudding",
-      "hint": "Thrifty kitchen",
+      "hint": "Leftovers",
       "difficulty": "medium"
     },
     {
       "word": "Turkish delight",
-      "hint": "Fancy box",
+      "hint": "Rose",
       "difficulty": "medium"
     },
     {
       "word": "Tarte tatin",
-      "hint": "Happy accident",
+      "hint": "Apples",
       "difficulty": "medium"
     },
     {
       "word": "Gingerbread",
-      "hint": "Festive baking",
+      "hint": "Christmas",
       "difficulty": "medium"
     },
     {
       "word": "Flapjack",
-      "hint": "Hiking trail",
+      "hint": "Oats",
       "difficulty": "medium"
     },
     {
       "word": "Carrot cake",
-      "hint": "Healthy lie",
+      "hint": "Cream cheese",
       "difficulty": "medium"
     },
     {
       "word": "Mince pies",
-      "hint": "December office party",
+      "hint": "Festive",
       "difficulty": "medium"
     },
     {
       "word": "Pastel de nata",
-      "hint": "Flaky breakfast",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Gulab jamun",
-      "hint": "Festival sweets",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Kulfi",
-      "hint": "Sticky evening",
+      "hint": "Portugal",
       "difficulty": "medium"
     },
     {
       "word": "Mochi",
-      "hint": "Chewy surprise",
+      "hint": "Japan",
       "difficulty": "hard"
     },
     {
       "word": "Nougat",
-      "hint": "Christmas stocking",
+      "hint": "Nuts",
       "difficulty": "hard"
     },
     {
       "word": "Sticky toffee pudding",
-      "hint": "Cold winter",
+      "hint": "Hot pudding",
       "difficulty": "hard"
     },
     {
       "word": "Eton mess",
-      "hint": "Fancy pudding",
+      "hint": "Strawberries",
       "difficulty": "hard"
     },
     {
       "word": "Baked Alaska",
-      "hint": "Restaurant flambé",
+      "hint": "Flambé",
       "difficulty": "hard"
     },
     {
       "word": "Bakewell tart",
-      "hint": "Sunday tea",
+      "hint": "Almond",
       "difficulty": "hard"
     },
     {
       "word": "Profiteroles",
-      "hint": "Posh dessert",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Kheer",
-      "hint": "Grandma's bowl",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Opera cake",
-      "hint": "Fancy patisserie",
+      "hint": "Choux",
       "difficulty": "hard"
     }
   ]

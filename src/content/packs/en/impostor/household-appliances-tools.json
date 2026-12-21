@@ -11,227 +11,217 @@
   "items": [
     {
       "word": "Toaster",
-      "hint": "Rushed breakfast",
+      "hint": "Bread",
       "difficulty": "easy"
     },
     {
       "word": "Vacuum cleaner",
-      "hint": "Sunday tidy-up",
+      "hint": "Dust",
       "difficulty": "easy"
     },
     {
       "word": "Refrigerator",
-      "hint": "Shopping day",
+      "hint": "Cold",
       "difficulty": "easy"
     },
     {
       "word": "Microwave",
-      "hint": "Office lunch break",
+      "hint": "Reheating",
       "difficulty": "easy"
     },
     {
       "word": "Iron",
-      "hint": "Job interview",
+      "hint": "Creases",
       "difficulty": "easy"
     },
     {
       "word": "Dishwasher",
-      "hint": "After the feast",
+      "hint": "Plates",
       "difficulty": "easy"
     },
     {
       "word": "Kettle",
-      "hint": "Rainy afternoon",
+      "hint": "Boiling",
       "difficulty": "easy"
     },
     {
       "word": "Hammer",
-      "hint": "Bank holiday",
+      "hint": "Nails",
       "difficulty": "easy"
     },
     {
       "word": "Ladder",
-      "hint": "Fresh paint",
+      "hint": "Climbing",
       "difficulty": "easy"
     },
     {
       "word": "Fan",
-      "hint": "Sunday siesta",
+      "hint": "Breeze",
       "difficulty": "easy"
     },
     {
       "word": "Washing machine",
-      "hint": "Monday laundry pile",
+      "hint": "Laundry",
       "difficulty": "easy"
     },
     {
       "word": "Blender",
-      "hint": "New year resolution",
+      "hint": "Smoothies",
       "difficulty": "easy"
     },
     {
       "word": "Lawn mower",
-      "hint": "Neighbour's complaint",
+      "hint": "Grass",
       "difficulty": "easy"
     },
     {
       "word": "Oven",
-      "hint": "Date night",
+      "hint": "Baking",
       "difficulty": "easy"
     },
     {
       "word": "Drill",
-      "hint": "Moving day",
+      "hint": "Holes",
       "difficulty": "easy"
     },
     {
       "word": "Scissors",
-      "hint": "Hair salon",
+      "hint": "Cutting",
       "difficulty": "easy"
     },
     {
       "word": "Lamp",
-      "hint": "Cosy evening",
+      "hint": "Light",
       "difficulty": "easy"
     },
     {
       "word": "Hairdryer",
-      "hint": "Big night out",
+      "hint": "Hot air",
       "difficulty": "easy"
     },
     {
       "word": "Air conditioner",
-      "hint": "Hotel stay",
+      "hint": "Cooling",
       "difficulty": "medium"
     },
     {
       "word": "Screwdriver",
-      "hint": "Wobbly chair",
+      "hint": "Screws",
       "difficulty": "medium"
     },
     {
       "word": "Dehumidifier",
-      "hint": "Mouldy bathroom",
+      "hint": "Damp",
       "difficulty": "medium"
     },
     {
       "word": "Coffee machine",
-      "hint": "Early meeting",
+      "hint": "Morning",
       "difficulty": "medium"
     },
     {
       "word": "Food processor",
-      "hint": "Kitchen makeover",
+      "hint": "Chopping",
       "difficulty": "medium"
     },
     {
       "word": "Stapler",
-      "hint": "Quarterly report",
+      "hint": "Office",
       "difficulty": "medium"
     },
     {
       "word": "Sewing machine",
-      "hint": "Broken zip",
+      "hint": "Thread",
       "difficulty": "medium"
     },
     {
       "word": "Tumble dryer",
-      "hint": "Forgot the washing",
+      "hint": "Warm clothes",
       "difficulty": "medium"
     },
     {
       "word": "Juicer",
-      "hint": "Hot summer day",
+      "hint": "Fruit",
       "difficulty": "medium"
     },
     {
       "word": "Freezer",
-      "hint": "Storm prep",
+      "hint": "Ice",
       "difficulty": "medium"
     },
     {
       "word": "Doorbell",
-      "hint": "Unexpected visitor",
+      "hint": "Visitors",
       "difficulty": "medium"
     },
     {
       "word": "Smoke alarm",
-      "hint": "Dead battery",
+      "hint": "Beeping",
       "difficulty": "medium"
     },
     {
       "word": "Pressure cooker",
-      "hint": "Busy weeknight",
+      "hint": "Steam",
       "difficulty": "medium"
     },
     {
       "word": "Extension cord",
-      "hint": "Rearranging the lounge",
+      "hint": "Plugs",
       "difficulty": "medium"
     },
     {
       "word": "Wrench",
-      "hint": "Emergency callout",
+      "hint": "Bolts",
       "difficulty": "medium"
     },
     {
       "word": "Pliers",
-      "hint": "Garage sale",
+      "hint": "Gripping",
       "difficulty": "medium"
     },
     {
       "word": "Glue gun",
-      "hint": "School project night",
+      "hint": "Crafts",
       "difficulty": "medium"
     },
     {
       "word": "Tape measure",
-      "hint": "Flat move-in",
+      "hint": "Length",
       "difficulty": "medium"
     },
     {
-      "word": "Mangle",
-      "hint": "Servant's chores",
-      "difficulty": "hard"
-    },
-    {
       "word": "Plunger",
-      "hint": "Bathroom emergency",
+      "hint": "Toilet",
       "difficulty": "hard"
     },
     {
       "word": "Crowbar",
-      "hint": "Locked shed",
+      "hint": "Prying",
       "difficulty": "hard"
     },
     {
       "word": "Mop",
-      "hint": "Party aftermath",
+      "hint": "Floors",
       "difficulty": "hard"
     },
     {
       "word": "Clothes steamer",
-      "hint": "Fashion week",
+      "hint": "Wrinkles",
       "difficulty": "hard"
     },
     {
       "word": "Water heater",
-      "hint": "Cold morning",
+      "hint": "Hot water",
       "difficulty": "hard"
     },
     {
       "word": "Thermostat",
-      "hint": "Arguing over temperature",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Caulking gun",
-      "hint": "Draughty window",
+      "hint": "Temperature",
       "difficulty": "hard"
     },
     {
       "word": "Soldering iron",
-      "hint": "Dead remote",
+      "hint": "Electronics",
       "difficulty": "hard"
     }
   ]

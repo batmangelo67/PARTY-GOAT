@@ -11,227 +11,202 @@
   "items": [
     {
       "word": "Candy Crush Saga",
-      "hint": "Waiting room",
+      "hint": "Matching sweets",
       "difficulty": "easy"
     },
     {
       "word": "Angry Birds",
-      "hint": "Grumpy mornings",
+      "hint": "Slingshot",
       "difficulty": "easy"
     },
     {
       "word": "Flappy Bird",
-      "hint": "Endless attempts",
+      "hint": "Tapping",
       "difficulty": "easy"
     },
     {
       "word": "Among Us",
-      "hint": "Trust issues",
+      "hint": "Crewmates",
       "difficulty": "easy"
     },
     {
       "word": "Subway Surfers",
-      "hint": "Teenage rebel",
+      "hint": "Endless runner",
       "difficulty": "easy"
     },
     {
       "word": "Solitaire",
-      "hint": "Solo evening",
+      "hint": "Cards",
       "difficulty": "easy"
     },
     {
       "word": "Sudoku",
-      "hint": "Newspaper",
+      "hint": "Number grid",
       "difficulty": "easy"
     },
     {
       "word": "Tamagotchi",
-      "hint": "Playground fad",
+      "hint": "Virtual pet",
       "difficulty": "easy"
     },
     {
       "word": "Minesweeper",
-      "hint": "Office boredom",
+      "hint": "Windows",
       "difficulty": "easy"
     },
     {
       "word": "Fruit Ninja",
-      "hint": "Smoothie bar",
+      "hint": "Slicing",
       "difficulty": "easy"
     },
     {
       "word": "Temple Run",
-      "hint": "Being chased",
+      "hint": "Running away",
       "difficulty": "easy"
     },
     {
       "word": "Plants vs. Zombies",
-      "hint": "Lawn party",
+      "hint": "Garden defence",
       "difficulty": "easy"
     },
     {
       "word": "2048",
-      "hint": "Sleepless nights",
+      "hint": "Merging tiles",
       "difficulty": "easy"
     },
     {
       "word": "Clash Royale",
-      "hint": "Spending spree",
+      "hint": "Card battles",
       "difficulty": "easy"
     },
     {
       "word": "Crossy Road",
-      "hint": "Morning dash",
+      "hint": "Crossing traffic",
       "difficulty": "easy"
     },
     {
       "word": "Doodle Jump",
-      "hint": "Maths lesson",
+      "hint": "Jumping up",
       "difficulty": "easy"
     },
     {
       "word": "Wordle",
-      "hint": "Morning coffee",
+      "hint": "Five letters",
       "difficulty": "easy"
     },
     {
       "word": "Hay Day",
-      "hint": "Early mornings",
+      "hint": "Farming",
       "difficulty": "medium"
     },
     {
       "word": "Brawl Stars",
-      "hint": "Friday squad",
+      "hint": "Supercell",
       "difficulty": "medium"
     },
     {
       "word": "Hungry Shark",
-      "hint": "Beach holiday",
+      "hint": "Eating",
       "difficulty": "medium"
     },
     {
       "word": "Bubble Shooter",
-      "hint": "Sugar rush",
+      "hint": "Popping",
       "difficulty": "medium"
     },
     {
       "word": "Piano Tiles",
-      "hint": "Music lessons",
+      "hint": "Music",
       "difficulty": "medium"
     },
     {
       "word": "Words With Friends",
-      "hint": "Long-distance",
+      "hint": "Spelling",
       "difficulty": "medium"
     },
     {
       "word": "Cut the Rope",
-      "hint": "Sweet tooth",
+      "hint": "Candy",
       "difficulty": "medium"
     },
     {
       "word": "Royal Match",
-      "hint": "Fancy dinner",
+      "hint": "Puzzles",
       "difficulty": "medium"
     },
     {
       "word": "Hill Climb Racing",
-      "hint": "Bumpy holiday",
+      "hint": "Physics car",
       "difficulty": "medium"
     },
     {
       "word": "Ludo King",
-      "hint": "Dad's board",
+      "hint": "Dice",
       "difficulty": "medium"
     },
     {
       "word": "Bejeweled",
-      "hint": "Window shopping",
+      "hint": "Gems",
       "difficulty": "medium"
     },
     {
       "word": "Jetpack Joyride",
-      "hint": "Cheeky getaway",
+      "hint": "Flying",
       "difficulty": "medium"
     },
     {
       "word": "Clash of Clans",
-      "hint": "Long upgrades",
+      "hint": "Villages",
       "difficulty": "medium"
     },
     {
       "word": "Trivia Crack",
-      "hint": "Bragging rights",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Dots",
-      "hint": "Bus ride",
+      "hint": "Quiz",
       "difficulty": "medium"
     },
     {
       "word": "Gardenscapes",
-      "hint": "Weekend chores",
+      "hint": "Garden",
       "difficulty": "medium"
     },
     {
       "word": "Roblox",
-      "hint": "Kids' sleepover",
+      "hint": "Kids' worlds",
       "difficulty": "medium"
     },
     {
       "word": "Agar.io",
-      "hint": "Biology class",
+      "hint": "Cells",
       "difficulty": "medium"
     },
     {
       "word": "Monument Valley",
-      "hint": "Art gallery",
+      "hint": "Illusions",
       "difficulty": "hard"
     },
     {
       "word": "Fall Guys",
-      "hint": "Clumsy fun",
+      "hint": "Obstacle course",
       "difficulty": "hard"
     },
     {
       "word": "Genshin Impact",
-      "hint": "Late-night grind",
+      "hint": "Anime world",
       "difficulty": "hard"
     },
     {
       "word": "Plague Inc.",
-      "hint": "Hand washing",
+      "hint": "Pandemic",
       "difficulty": "hard"
     },
     {
       "word": "Cookie Clicker",
-      "hint": "Sore finger",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Osu!",
-      "hint": "Headphones on",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Threes",
-      "hint": "Number crunch",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Limbo",
-      "hint": "Dark forest",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Alto's Adventure",
-      "hint": "Winter holiday",
+      "hint": "Clicking",
       "difficulty": "hard"
     },
     {
       "word": "Pou",
-      "hint": "Sunday chores",
+      "hint": "Feeding",
       "difficulty": "easy"
     }
   ]

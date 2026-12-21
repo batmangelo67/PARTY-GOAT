@@ -11,227 +11,202 @@
   "items": [
     {
       "word": "Mount Everest",
-      "hint": "Brave climbers",
+      "hint": "Himalayas",
       "difficulty": "easy"
     },
     {
       "word": "Grand Canyon",
-      "hint": "Sunset selfie",
+      "hint": "Arizona",
       "difficulty": "easy"
     },
     {
       "word": "Niagara Falls",
-      "hint": "Soaking wet",
+      "hint": "Waterfall",
       "difficulty": "easy"
     },
     {
       "word": "Great Barrier Reef",
-      "hint": "Dive trip",
+      "hint": "Coral",
       "difficulty": "easy"
     },
     {
       "word": "Amazon River",
-      "hint": "Muddy boat",
+      "hint": "Rainforest",
       "difficulty": "easy"
     },
     {
       "word": "Mount Fuji",
-      "hint": "Sunrise climb",
+      "hint": "Japan",
       "difficulty": "easy"
     },
     {
       "word": "Death Valley",
-      "hint": "Heat wave",
+      "hint": "Hottest place",
       "difficulty": "easy"
     },
     {
       "word": "Dead Sea",
-      "hint": "Easy floating",
+      "hint": "Salt",
       "difficulty": "easy"
     },
     {
       "word": "Galápagos",
-      "hint": "Science trip",
+      "hint": "Tortoises",
       "difficulty": "easy"
     },
     {
       "word": "Yellowstone",
-      "hint": "Camping trip",
+      "hint": "Geysers",
       "difficulty": "easy"
     },
     {
       "word": "Hawaii",
-      "hint": "Sunny wedding",
+      "hint": "Volcanoes",
       "difficulty": "easy"
     },
     {
       "word": "Bora Bora",
-      "hint": "Billionaire retreat",
+      "hint": "Overwater bungalows",
       "difficulty": "easy"
     },
     {
       "word": "Bermuda",
-      "hint": "Shorts and socks",
+      "hint": "Atlantic",
       "difficulty": "easy"
     },
     {
       "word": "Alcatraz",
-      "hint": "Ferry ride",
+      "hint": "Prison island",
       "difficulty": "easy"
     },
     {
       "word": "Mount Olympus",
-      "hint": "Mythical home",
+      "hint": "Greek gods",
       "difficulty": "easy"
     },
     {
       "word": "Victoria Falls",
-      "hint": "Wet selfies",
+      "hint": "Africa",
       "difficulty": "easy"
     },
     {
       "word": "Seychelles",
-      "hint": "Secret beach",
+      "hint": "Indian Ocean",
       "difficulty": "easy"
     },
     {
       "word": "Sahara",
-      "hint": "Lost in sand",
+      "hint": "Sand dunes",
       "difficulty": "medium"
     },
     {
       "word": "Mount Kilimanjaro",
-      "hint": "Big summit",
+      "hint": "Tanzania",
       "difficulty": "medium"
     },
     {
       "word": "Northern Lights",
-      "hint": "Night sky photo",
+      "hint": "Arctic sky",
       "difficulty": "medium"
     },
     {
       "word": "Ibiza",
-      "hint": "Summer party",
+      "hint": "Clubbing",
       "difficulty": "medium"
     },
     {
       "word": "Santorini",
-      "hint": "Postcard view",
+      "hint": "White houses",
       "difficulty": "medium"
     },
     {
       "word": "Sicily",
-      "hint": "Family roots",
+      "hint": "Etna",
       "difficulty": "medium"
     },
     {
       "word": "Sardinia",
-      "hint": "Long lives",
+      "hint": "Italian island",
       "difficulty": "medium"
     },
     {
       "word": "Crete",
-      "hint": "Hidden cove",
+      "hint": "Greek island",
       "difficulty": "medium"
     },
     {
       "word": "Corsica",
-      "hint": "Holiday villa",
+      "hint": "France",
       "difficulty": "medium"
     },
     {
       "word": "Tasmania",
-      "hint": "Quiet forest",
+      "hint": "Australia",
       "difficulty": "medium"
     },
     {
       "word": "Sri Lanka",
-      "hint": "Monsoon rain",
+      "hint": "Tea",
       "difficulty": "medium"
     },
     {
       "word": "Zanzibar",
-      "hint": "Beach wedding",
+      "hint": "Spices",
       "difficulty": "medium"
     },
     {
       "word": "Maui",
-      "hint": "Surf lesson",
+      "hint": "Surfing",
       "difficulty": "medium"
     },
     {
       "word": "Lake Como",
-      "hint": "Glam holiday",
+      "hint": "Italian lakes",
       "difficulty": "medium"
     },
     {
       "word": "Lake Baikal",
-      "hint": "Ice fishing",
+      "hint": "Siberia",
       "difficulty": "medium"
     },
     {
       "word": "Iguazu Falls",
-      "hint": "Jungle boat tour",
+      "hint": "Brazil",
       "difficulty": "medium"
     },
     {
       "word": "Ben Nevis",
-      "hint": "Long hike",
+      "hint": "Scotland",
       "difficulty": "medium"
     },
     {
       "word": "Mariana Trench",
-      "hint": "Under pressure",
+      "hint": "Deep ocean",
       "difficulty": "medium"
     },
     {
       "word": "Easter Island",
-      "hint": "Lost civilisation",
+      "hint": "Stone heads",
       "difficulty": "hard"
     },
     {
       "word": "Caspian Sea",
-      "hint": "Oil rigs",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Milford Sound",
-      "hint": "Rainy cruise",
+      "hint": "Largest lake",
       "difficulty": "hard"
     },
     {
       "word": "Svalbard",
-      "hint": "Frozen town",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Socotra",
-      "hint": "Alien planet",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Wadi Rum",
-      "hint": "Rocky sunset",
+      "hint": "Polar bears",
       "difficulty": "hard"
     },
     {
       "word": "Madeira",
-      "hint": "Wine cellar",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Lofoten",
-      "hint": "Cosy cabin",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Mount Erebus",
-      "hint": "Lost in ice",
+      "hint": "Portugal",
       "difficulty": "hard"
     },
     {
       "word": "Lake Titicaca",
-      "hint": "Altitude sickness",
+      "hint": "Bolivia",
       "difficulty": "medium"
     }
   ]

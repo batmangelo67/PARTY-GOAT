@@ -11,227 +11,197 @@
   "items": [
     {
       "word": "Zeus",
-      "hint": "Family drama",
+      "hint": "Lightning",
       "difficulty": "easy"
     },
     {
       "word": "Hera",
-      "hint": "Anniversary dinners",
+      "hint": "Queen of gods",
       "difficulty": "easy"
     },
     {
       "word": "Anubis",
-      "hint": "Desert nights",
+      "hint": "Jackal",
       "difficulty": "easy"
     },
     {
       "word": "Medusa",
-      "hint": "Bad hair day",
+      "hint": "Snakes",
       "difficulty": "easy"
     },
     {
       "word": "Pegasus",
-      "hint": "Heroic quests",
+      "hint": "Wings",
       "difficulty": "easy"
     },
     {
       "word": "Phoenix",
-      "hint": "Comeback tales",
+      "hint": "Fire",
       "difficulty": "easy"
     },
     {
       "word": "Cerberus",
-      "hint": "Late-night watch",
+      "hint": "Three heads",
       "difficulty": "easy"
     },
     {
       "word": "Minotaur",
-      "hint": "Wrong turns",
+      "hint": "Labyrinth",
       "difficulty": "easy"
     },
     {
       "word": "Odin",
-      "hint": "Winter wanderers",
+      "hint": "Norse",
       "difficulty": "easy"
     },
     {
       "word": "Poseidon",
-      "hint": "Beach holidays",
+      "hint": "Sea",
       "difficulty": "easy"
     },
     {
       "word": "Sphinx",
-      "hint": "Pub quiz night",
+      "hint": "Riddles",
       "difficulty": "easy"
     },
     {
       "word": "Unicorn",
-      "hint": "Glitter overload",
+      "hint": "Horn",
       "difficulty": "easy"
     },
     {
       "word": "Dragon",
-      "hint": "Castle sieges",
+      "hint": "Fire-breathing",
       "difficulty": "easy"
     },
     {
       "word": "Pandora",
-      "hint": "Don't touch",
+      "hint": "Box",
       "difficulty": "easy"
     },
     {
       "word": "Valhalla",
-      "hint": "Warrior parties",
+      "hint": "Warriors",
       "difficulty": "easy"
     },
     {
       "word": "Persephone",
-      "hint": "Long winters",
+      "hint": "Underworld",
       "difficulty": "medium"
     },
     {
       "word": "Loki",
-      "hint": "Shifty smirks",
+      "hint": "Trickster",
       "difficulty": "medium"
     },
     {
       "word": "Freyja",
-      "hint": "Romantic weekends",
+      "hint": "Norse goddess",
       "difficulty": "medium"
     },
     {
       "word": "Ra",
-      "hint": "Beach towels",
+      "hint": "Sun god",
       "difficulty": "medium"
     },
     {
       "word": "Osiris",
-      "hint": "Harvest time",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Thoth",
-      "hint": "Clever notebooks",
+      "hint": "Egyptian",
       "difficulty": "medium"
     },
     {
       "word": "Ganesha",
-      "hint": "Lucky starts",
+      "hint": "Elephant",
       "difficulty": "medium"
     },
     {
       "word": "Vishnu",
-      "hint": "Eternal naps",
+      "hint": "Hindu",
       "difficulty": "medium"
     },
     {
       "word": "Quetzalcoatl",
-      "hint": "Lost empires",
+      "hint": "Feathered serpent",
       "difficulty": "medium"
     },
     {
       "word": "Kitsune",
-      "hint": "Mischievous tricks",
+      "hint": "Fox",
       "difficulty": "medium"
     },
     {
       "word": "Genie",
-      "hint": "Careful wishes",
+      "hint": "Lamp",
       "difficulty": "medium"
     },
     {
       "word": "Chimera",
-      "hint": "Mixed bags",
+      "hint": "Hybrid",
       "difficulty": "medium"
     },
     {
-      "word": "Nuwa",
-      "hint": "Sky repairs",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Kami",
-      "hint": "Lantern nights",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Tengu",
-      "hint": "Mountain hikes",
-      "difficulty": "hard"
-    },
-    {
       "word": "Baba Yaga",
-      "hint": "Scary bedtime tales",
+      "hint": "Witch",
       "difficulty": "hard"
     },
     {
       "word": "Sisyphus",
-      "hint": "Never-ending laundry",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Tiamat",
-      "hint": "Chaos beginnings",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Ymir",
-      "hint": "Icy stories",
+      "hint": "Boulder",
       "difficulty": "hard"
     },
     {
       "word": "Bastet",
-      "hint": "Sleepy afternoons",
+      "hint": "Cats",
       "difficulty": "hard"
     },
     {
       "word": "Janus",
-      "hint": "Looking both ways",
+      "hint": "Two faces",
       "difficulty": "hard"
     },
     {
       "word": "Hercules",
-      "hint": "Gym selfies",
+      "hint": "Strength",
       "difficulty": "easy"
     },
     {
       "word": "Midas",
-      "hint": "Shiny dinners",
+      "hint": "Gold",
       "difficulty": "easy"
     },
     {
       "word": "Cupid",
-      "hint": "Heartbreak",
+      "hint": "Arrows",
       "difficulty": "easy"
     },
     {
       "word": "Hermes",
-      "hint": "Quick errands",
+      "hint": "Messenger",
       "difficulty": "medium"
     },
     {
       "word": "Hanuman",
-      "hint": "Heavy lifting",
+      "hint": "Monkey",
       "difficulty": "medium"
     },
     {
       "word": "Yggdrasil",
-      "hint": "Family tree",
+      "hint": "Tree",
       "difficulty": "medium"
     },
     {
       "word": "Golem",
-      "hint": "Silent helpers",
+      "hint": "Clay",
       "difficulty": "medium"
     },
     {
       "word": "Gilgamesh",
-      "hint": "Long journeys",
+      "hint": "Epic",
       "difficulty": "medium"
     },
     {
       "word": "Hydra",
-      "hint": "Endless arguments",
+      "hint": "Many heads",
       "difficulty": "medium"
     }
   ]

@@ -11,157 +11,157 @@
   "items": [
     {
       "word": "Treadmill",
-      "hint": "Netflix binge",
+      "hint": "Running",
       "difficulty": "easy"
     },
     {
       "word": "Gym membership",
-      "hint": "Direct debit",
+      "hint": "Monthly fee",
       "difficulty": "easy"
     },
     {
       "word": "Personal trainer",
-      "hint": "Early Saturday",
+      "hint": "Coaching",
       "difficulty": "easy"
     },
     {
       "word": "Bench press",
-      "hint": "Show-off mate",
+      "hint": "Chest",
       "difficulty": "easy"
     },
     {
       "word": "Protein shake",
-      "hint": "Smoothie fan",
+      "hint": "Muscles",
       "difficulty": "easy"
     },
     {
       "word": "Gym bag",
-      "hint": "Forgotten socks",
+      "hint": "Kit",
       "difficulty": "easy"
     },
     {
       "word": "Gym selfie",
-      "hint": "Likes count",
+      "hint": "Mirror",
       "difficulty": "easy"
     },
     {
       "word": "Leggings",
-      "hint": "Lazy Sunday",
+      "hint": "Activewear",
       "difficulty": "easy"
     },
     {
       "word": "Spin class",
-      "hint": "Loud music",
+      "hint": "Bikes",
       "difficulty": "easy"
     },
     {
       "word": "Burpee",
-      "hint": "Punishment",
+      "hint": "Exhausting",
       "difficulty": "easy"
     },
     {
       "word": "Six-pack",
-      "hint": "Summer holiday",
+      "hint": "Abs",
       "difficulty": "easy"
     },
     {
       "word": "Pull-up bar",
-      "hint": "Doorframe hack",
+      "hint": "Arms",
       "difficulty": "easy"
     },
     {
       "word": "Cool-down",
-      "hint": "After the party",
+      "hint": "Stretching",
       "difficulty": "easy"
     },
     {
       "word": "Gym towel",
-      "hint": "Sweaty hug",
+      "hint": "Sweat",
       "difficulty": "easy"
     },
     {
       "word": "Wristband",
-      "hint": "Club entry",
+      "hint": "Accessory",
       "difficulty": "easy"
     },
     {
       "word": "Heart rate monitor",
-      "hint": "Racing pulse",
+      "hint": "Pulse",
       "difficulty": "easy"
     },
     {
       "word": "Stair climber",
-      "hint": "Lift broken",
+      "hint": "Steps",
       "difficulty": "easy"
     },
     {
       "word": "Warm-up",
-      "hint": "Before the start",
+      "hint": "Before exercise",
       "difficulty": "medium"
     },
     {
       "word": "Foam roller",
-      "hint": "Achy Monday",
+      "hint": "Sore muscles",
       "difficulty": "medium"
     },
     {
       "word": "Fitness tracker",
-      "hint": "Bragging rights",
+      "hint": "Smartwatch",
       "difficulty": "medium"
     },
     {
       "word": "Couch to 5K",
-      "hint": "New beginnings",
+      "hint": "Beginners",
       "difficulty": "medium"
     },
     {
       "word": "Personal best",
-      "hint": "Proud moment",
+      "hint": "Record",
       "difficulty": "medium"
     },
     {
       "word": "Plank",
-      "hint": "Stuck in place",
+      "hint": "Core",
       "difficulty": "medium"
     },
     {
       "word": "HIIT",
-      "hint": "Heart pounding",
+      "hint": "Intervals",
       "difficulty": "medium"
     },
     {
       "word": "Zumba",
-      "hint": "Cheesy songs",
+      "hint": "Dance",
       "difficulty": "medium"
     },
     {
       "word": "Bodybuilder",
-      "hint": "Tight tee",
+      "hint": "Bulging",
       "difficulty": "medium"
     },
     {
       "word": "Resistance band",
-      "hint": "Holiday suitcase",
+      "hint": "Stretchy",
       "difficulty": "medium"
     },
     {
       "word": "Jump box",
-      "hint": "Obstacle race",
+      "hint": "Jumping",
       "difficulty": "medium"
     },
     {
       "word": "Lifting belt",
-      "hint": "Back pain",
+      "hint": "Heavy weights",
       "difficulty": "medium"
     },
     {
       "word": "Sauna",
-      "hint": "Hot Sunday",
+      "hint": "Heat",
       "difficulty": "medium"
     },
     {
       "word": "Cardio",
-      "hint": "Heavy breathing",
+      "hint": "Breathless",
       "difficulty": "medium"
     },
     {
@@ -171,67 +171,62 @@
     },
     {
       "word": "Deadlift",
-      "hint": "Sweaty grunt",
+      "hint": "Barbell",
       "difficulty": "medium"
     },
     {
       "word": "Sports massage",
-      "hint": "Weekend treat",
+      "hint": "Physio",
       "difficulty": "medium"
     },
     {
       "word": "Ice bath",
-      "hint": "Brave dip",
+      "hint": "Freezing",
       "difficulty": "medium"
     },
     {
       "word": "CrossFit",
-      "hint": "Tough love",
+      "hint": "Workouts",
       "difficulty": "hard"
     },
     {
       "word": "Pilates",
-      "hint": "Quiet studio",
+      "hint": "Mat",
       "difficulty": "hard"
     },
     {
       "word": "Gym chalk",
-      "hint": "Dusty hands",
+      "hint": "Grip",
       "difficulty": "hard"
     },
     {
       "word": "Bulking",
-      "hint": "Big appetite",
+      "hint": "Eating more",
       "difficulty": "hard"
     },
     {
       "word": "Cutting",
-      "hint": "Diet phase",
+      "hint": "Diet",
       "difficulty": "hard"
     },
     {
       "word": "Tabata",
-      "hint": "Timer beeping",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Kinesiology",
-      "hint": "Study hall",
+      "hint": "Timer",
       "difficulty": "hard"
     },
     {
       "word": "Crunches",
-      "hint": "Ouch next day",
+      "hint": "Stomach",
       "difficulty": "hard"
     },
     {
       "word": "Elliptical",
-      "hint": "Going nowhere",
+      "hint": "Machine",
       "difficulty": "easy"
     },
     {
       "word": "Squat rack",
-      "hint": "Loud grunts",
+      "hint": "Legs",
       "difficulty": "medium"
     }
   ]

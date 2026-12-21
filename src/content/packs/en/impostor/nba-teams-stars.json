@@ -12,227 +12,227 @@
   "items": [
     {
       "word": "Lakers",
-      "hint": "Star-studded seats",
+      "hint": "Los Angeles",
       "difficulty": "easy"
     },
     {
       "word": "Celtics",
-      "hint": "Banner collection",
+      "hint": "Boston",
       "difficulty": "hard"
     },
     {
       "word": "Bulls",
-      "hint": "Golden nineties",
+      "hint": "Chicago",
       "difficulty": "easy"
     },
     {
       "word": "Warriors",
-      "hint": "Shooting drills",
+      "hint": "San Francisco",
       "difficulty": "easy"
     },
     {
       "word": "Knicks",
-      "hint": "Taxi cab honks",
+      "hint": "New York",
       "difficulty": "easy"
     },
     {
       "word": "Heat",
-      "hint": "Hot summer",
+      "hint": "Miami",
       "difficulty": "easy"
     },
     {
       "word": "Spurs",
-      "hint": "Smooth passing",
+      "hint": "Texas",
       "difficulty": "easy"
     },
     {
       "word": "Rockets",
-      "hint": "Lift off",
+      "hint": "Houston",
       "difficulty": "medium"
     },
     {
       "word": "Nets",
-      "hint": "Fishing trip",
+      "hint": "Brooklyn",
       "difficulty": "medium"
     },
     {
       "word": "Bucks",
-      "hint": "Frosty morning",
+      "hint": "Milwaukee",
       "difficulty": "hard"
     },
     {
       "word": "Raptors",
-      "hint": "Prehistoric vibes",
+      "hint": "Canada",
       "difficulty": "easy"
     },
     {
       "word": "Suns",
-      "hint": "Lazy afternoons",
+      "hint": "Arizona",
       "difficulty": "easy"
     },
     {
       "word": "Mavericks",
-      "hint": "Rebel streak",
+      "hint": "Dallas",
       "difficulty": "easy"
     },
     {
       "word": "Pistons",
-      "hint": "Factory line",
+      "hint": "Detroit",
       "difficulty": "easy"
     },
     {
       "word": "Hawks",
-      "hint": "Early bird",
+      "hint": "Atlanta",
       "difficulty": "easy"
     },
     {
       "word": "Clippers",
-      "hint": "Sunset drive",
+      "hint": "LA rivals",
       "difficulty": "hard"
     },
     {
       "word": "Nuggets",
-      "hint": "Thin air",
+      "hint": "Denver",
       "difficulty": "easy"
     },
     {
       "word": "Pacers",
-      "hint": "Pit crew",
+      "hint": "Indiana",
       "difficulty": "medium"
     },
     {
       "word": "Pelicans",
-      "hint": "Swamp boat",
+      "hint": "New Orleans",
       "difficulty": "easy"
     },
     {
       "word": "Magic",
-      "hint": "Fairy tale",
+      "hint": "Florida",
       "difficulty": "easy"
     },
     {
       "word": "Kings",
-      "hint": "Castle tour",
+      "hint": "Sacramento",
       "difficulty": "hard"
     },
     {
       "word": "Trail Blazers",
-      "hint": "Nature hike",
+      "hint": "Portland",
       "difficulty": "hard"
     },
     {
       "word": "Grizzlies",
-      "hint": "Camping trip",
+      "hint": "Memphis",
       "difficulty": "medium"
     },
     {
       "word": "LeBron James",
-      "hint": "Mega contract",
+      "hint": "The King",
       "difficulty": "easy"
     },
     {
       "word": "Stephen Curry",
-      "hint": "Pregame warmup",
+      "hint": "Three-pointers",
       "difficulty": "easy"
     },
     {
       "word": "Kevin Durant",
-      "hint": "Morning shootaround",
+      "hint": "Scorer",
       "difficulty": "easy"
     },
     {
       "word": "Giannis Antetokounmpo",
-      "hint": "Family story",
+      "hint": "Greek",
       "difficulty": "easy"
     },
     {
       "word": "Luka Dončić",
-      "hint": "Hype train",
+      "hint": "Slovenia",
       "difficulty": "medium"
     },
     {
       "word": "Nikola Jokić",
-      "hint": "Lazy afternoon",
+      "hint": "Serbia",
       "difficulty": "hard"
     },
     {
       "word": "Victor Wembanyama",
-      "hint": "Rookie year",
+      "hint": "French giant",
       "difficulty": "hard"
     },
     {
       "word": "Jayson Tatum",
-      "hint": "Playoff run",
+      "hint": "Forward",
       "difficulty": "medium"
     },
     {
       "word": "Kawhi Leonard",
-      "hint": "Few words",
+      "hint": "Quiet",
       "difficulty": "medium"
     },
     {
       "word": "Shai Gilgeous-Alexander",
-      "hint": "Slow stroll",
+      "hint": "Canadian guard",
       "difficulty": "medium"
     },
     {
       "word": "Anthony Davis",
-      "hint": "Injury report",
+      "hint": "Unibrow",
       "difficulty": "medium"
     },
     {
       "word": "Damian Lillard",
-      "hint": "Smooth shot",
+      "hint": "Deep threes",
       "difficulty": "medium"
     },
     {
       "word": "Ja Morant",
-      "hint": "Social media posts",
+      "hint": "Dunker",
       "difficulty": "medium"
     },
     {
       "word": "Donovan Mitchell",
-      "hint": "Hot streak",
+      "hint": "Guard",
       "difficulty": "medium"
     },
     {
       "word": "Anthony Edwards",
-      "hint": "Loud hype",
+      "hint": "Young star",
       "difficulty": "medium"
     },
     {
       "word": "Joel Embiid",
-      "hint": "Late nights",
+      "hint": "Cameroon",
       "difficulty": "medium"
     },
     {
       "word": "Jimmy Butler",
-      "hint": "Tough minutes",
+      "hint": "Tough",
       "difficulty": "medium"
     },
     {
       "word": "Paul George",
-      "hint": "California sun",
+      "hint": "Wing",
       "difficulty": "medium"
     },
     {
       "word": "Devin Booker",
-      "hint": "Late-game call",
+      "hint": "Shooter",
       "difficulty": "medium"
     },
     {
       "word": "Trae Young",
-      "hint": "Crowd cheer",
+      "hint": "Floater",
       "difficulty": "medium"
     },
     {
       "word": "Timberwolves",
-      "hint": "Frozen north",
+      "hint": "Minnesota",
       "difficulty": "medium"
     },
     {
       "word": "Hornets",
-      "hint": "Summer picnic",
+      "hint": "Charlotte",
       "difficulty": "easy"
     }
   ]

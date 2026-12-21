@@ -11,227 +11,217 @@
   "items": [
     {
       "word": "Eiffel Tower",
-      "hint": "Selfie stick",
+      "hint": "Paris",
       "difficulty": "easy"
     },
     {
       "word": "Taj Mahal",
-      "hint": "Sunrise crowds",
+      "hint": "India",
       "difficulty": "easy"
     },
     {
       "word": "Pyramids of Giza",
-      "hint": "Sunburn",
+      "hint": "Egypt",
       "difficulty": "easy"
     },
     {
       "word": "Colosseum",
-      "hint": "History class",
+      "hint": "Rome",
       "difficulty": "easy"
     },
     {
       "word": "Machu Picchu",
-      "hint": "Cloudy morning",
+      "hint": "Peru",
       "difficulty": "easy"
     },
     {
       "word": "Statue of Liberty",
-      "hint": "Ferry ride",
+      "hint": "New York",
       "difficulty": "easy"
     },
     {
       "word": "Disneyland",
-      "hint": "Long queues",
+      "hint": "Mickey",
       "difficulty": "easy"
     },
     {
       "word": "Sydney Opera House",
-      "hint": "Concert night",
+      "hint": "Australia",
       "difficulty": "easy"
     },
     {
       "word": "Mount Rushmore",
-      "hint": "Road trip",
+      "hint": "Presidents",
       "difficulty": "easy"
     },
     {
       "word": "Leaning Tower of Pisa",
-      "hint": "Tipsy tourist",
+      "hint": "Tilting",
       "difficulty": "easy"
     },
     {
       "word": "Hollywood sign",
-      "hint": "Big dreams",
+      "hint": "Los Angeles",
       "difficulty": "easy"
     },
     {
       "word": "Big Ben",
-      "hint": "New Year's Eve",
+      "hint": "London",
       "difficulty": "easy"
     },
     {
       "word": "Universal Studios",
-      "hint": "Rollercoaster day",
+      "hint": "Theme park",
       "difficulty": "easy"
     },
     {
       "word": "Golden Gate Bridge",
-      "hint": "Sunset drive",
+      "hint": "San Francisco",
       "difficulty": "easy"
     },
     {
       "word": "London Eye",
-      "hint": "Fear of heights",
+      "hint": "Big wheel",
       "difficulty": "easy"
     },
     {
       "word": "Christ the Redeemer",
-      "hint": "Hilltop hug",
+      "hint": "Rio",
       "difficulty": "easy"
     },
     {
       "word": "Cruise ship",
-      "hint": "Sea legs",
+      "hint": "Sea",
       "difficulty": "easy"
     },
     {
       "word": "Great Wall of China",
-      "hint": "Long walk",
+      "hint": "Ancient defence",
       "difficulty": "medium"
     },
     {
       "word": "Angkor Wat",
-      "hint": "Sweaty sightseeing",
+      "hint": "Cambodia",
       "difficulty": "medium"
     },
     {
       "word": "Petra",
-      "hint": "Ancient secret",
+      "hint": "Jordan",
       "difficulty": "medium"
     },
     {
       "word": "Sagrada Familia",
-      "hint": "Long construction",
+      "hint": "Barcelona",
       "difficulty": "medium"
     },
     {
       "word": "Acropolis",
-      "hint": "Philosophy class",
+      "hint": "Athens",
       "difficulty": "medium"
     },
     {
       "word": "Hagia Sophia",
-      "hint": "Sacred silence",
+      "hint": "Istanbul",
       "difficulty": "medium"
     },
     {
       "word": "Burj Khalifa",
-      "hint": "Sky high",
+      "hint": "Dubai",
       "difficulty": "medium"
     },
     {
       "word": "Neuschwanstein",
-      "hint": "Castle hunting",
+      "hint": "Fairy-tale castle",
       "difficulty": "medium"
     },
     {
       "word": "Gondola ride",
-      "hint": "Wobbly boat",
+      "hint": "Venice",
       "difficulty": "medium"
     },
     {
       "word": "Bondi Beach",
-      "hint": "Sunday swim",
+      "hint": "Surfers",
       "difficulty": "medium"
     },
     {
       "word": "Copacabana",
-      "hint": "Late-night dance",
+      "hint": "Brazil",
       "difficulty": "medium"
     },
     {
       "word": "Waikiki",
-      "hint": "Sun lounger",
+      "hint": "Hawaii",
       "difficulty": "medium"
     },
     {
       "word": "Legoland",
-      "hint": "Kids' birthday",
+      "hint": "Bricks",
       "difficulty": "medium"
     },
     {
       "word": "Lapland",
-      "hint": "Christmas wish",
+      "hint": "Santa",
       "difficulty": "medium"
     },
     {
       "word": "Blackpool Tower",
-      "hint": "Rainy seaside day",
+      "hint": "Seaside",
       "difficulty": "medium"
     },
     {
       "word": "Alhambra",
-      "hint": "Palace tour",
+      "hint": "Spain",
       "difficulty": "medium"
     },
     {
       "word": "Chichen Itza",
-      "hint": "Sunset crowds",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Butlins",
-      "hint": "Cheap break",
+      "hint": "Mexico",
       "difficulty": "hard"
     },
     {
       "word": "Warner Bros Studio Tour",
-      "hint": "Behind the scenes",
+      "hint": "Harry Potter",
       "difficulty": "hard"
     },
     {
       "word": "Sydney Harbour Bridge",
-      "hint": "New Year fireworks",
+      "hint": "Fireworks",
       "difficulty": "hard"
     },
     {
       "word": "Forbidden City",
-      "hint": "Crowded courtyard",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Dollywood",
-      "hint": "Family tradition",
+      "hint": "Beijing",
       "difficulty": "hard"
     },
     {
       "word": "Pompeii",
-      "hint": "Lost city",
+      "hint": "Volcano",
       "difficulty": "hard"
     },
     {
       "word": "Cappadocia",
-      "hint": "Early alarm",
+      "hint": "Balloons",
       "difficulty": "hard"
     },
     {
       "word": "Cancun",
-      "hint": "Spring break",
+      "hint": "Beach resort",
       "difficulty": "easy"
     },
     {
       "word": "Maldives",
-      "hint": "Sunset cocktails",
+      "hint": "Atolls",
       "difficulty": "easy"
     },
     {
       "word": "Bali",
-      "hint": "Honeymoon",
+      "hint": "Indonesia",
       "difficulty": "medium"
     },
     {
       "word": "Atacama Desert",
-      "hint": "Star-filled sky",
+      "hint": "Chile",
       "difficulty": "hard"
     }
   ]

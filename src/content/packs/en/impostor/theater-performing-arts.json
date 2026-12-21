@@ -11,227 +11,202 @@
   "items": [
     {
       "word": "Hamilton",
-      "hint": "Sold-out ticket hunt",
+      "hint": "Hip-hop musical",
       "difficulty": "easy"
     },
     {
       "word": "Wicked",
-      "hint": "Misunderstood villain",
+      "hint": "Witches",
       "difficulty": "easy"
     },
     {
       "word": "Cats",
-      "hint": "Strange dress rehearsal",
+      "hint": "Lloyd Webber",
       "difficulty": "easy"
     },
     {
       "word": "Chicago",
-      "hint": "Sequin showbiz",
+      "hint": "Jazz age",
       "difficulty": "easy"
     },
     {
       "word": "Les Misérables",
-      "hint": "Long, heavy night",
+      "hint": "Barricades",
       "difficulty": "easy"
     },
     {
       "word": "Matilda",
-      "hint": "Library corner",
+      "hint": "Roald Dahl",
       "difficulty": "easy"
     },
     {
       "word": "Annie",
-      "hint": "Sunny optimism",
+      "hint": "Orphan",
       "difficulty": "easy"
     },
     {
       "word": "Romeo and Juliet",
-      "hint": "Doomed teen romance",
+      "hint": "Tragic lovers",
       "difficulty": "easy"
     },
     {
       "word": "Hamlet",
-      "hint": "Overthinking prince",
+      "hint": "Skull",
       "difficulty": "easy"
     },
     {
       "word": "Macbeth",
-      "hint": "Bad ambition",
+      "hint": "Scotland",
       "difficulty": "easy"
     },
     {
       "word": "Ballet",
-      "hint": "Early morning stretches",
+      "hint": "Tutu",
       "difficulty": "easy"
     },
     {
       "word": "Intermission",
-      "hint": "Bathroom queue",
+      "hint": "Break",
       "difficulty": "easy"
     },
     {
       "word": "Curtain call",
-      "hint": "Happy tears",
+      "hint": "Bows",
       "difficulty": "easy"
     },
     {
       "word": "Standing ovation",
-      "hint": "Goosebumps moment",
+      "hint": "Applause",
       "difficulty": "easy"
     },
     {
       "word": "Spotlight",
-      "hint": "Hot seat",
+      "hint": "Light",
       "difficulty": "easy"
     },
     {
       "word": "Understudy",
-      "hint": "Midnight phone call",
+      "hint": "Replacement",
       "difficulty": "easy"
     },
     {
       "word": "Rent",
-      "hint": "Missed payments",
+      "hint": "Bohemians",
       "difficulty": "easy"
     },
     {
       "word": "The Phantom of the Opera",
-      "hint": "Creepy love triangle",
+      "hint": "Mask",
       "difficulty": "medium"
     },
     {
       "word": "Waiting for Godot",
-      "hint": "Bus stop boredom",
+      "hint": "Absurd",
       "difficulty": "medium"
     },
     {
       "word": "Death of a Salesman",
-      "hint": "Midlife defeat",
+      "hint": "Tragedy",
       "difficulty": "medium"
     },
     {
       "word": "A Streetcar Named Desire",
-      "hint": "Sticky summer tension",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Our Town",
-      "hint": "Stripped-back stage",
-      "difficulty": "medium"
-    },
-    {
-      "word": "The Glass Menagerie",
-      "hint": "Fragile dreams",
+      "hint": "New Orleans",
       "difficulty": "medium"
     },
     {
       "word": "Dear Evan Hansen",
-      "hint": "Teen anxiety",
+      "hint": "Teen musical",
       "difficulty": "medium"
     },
     {
       "word": "Hadestown",
-      "hint": "Grim romance",
+      "hint": "Underworld",
       "difficulty": "medium"
     },
     {
       "word": "Sweeney Todd",
-      "hint": "Gory revenge",
+      "hint": "Barber",
       "difficulty": "medium"
     },
     {
       "word": "Kinky Boots",
-      "hint": "Fierce footwork",
+      "hint": "Drag",
       "difficulty": "medium"
     },
     {
       "word": "Oliver!",
-      "hint": "Street-smart kid",
+      "hint": "Dickens",
       "difficulty": "medium"
     },
     {
       "word": "Hello, Dolly!",
-      "hint": "Matchmaking mischief",
+      "hint": "Matchmaker",
       "difficulty": "medium"
     },
     {
       "word": "Choreography",
-      "hint": "Dance-floor rehearsal",
+      "hint": "Dance steps",
       "difficulty": "medium"
     },
     {
       "word": "Pirouette",
-      "hint": "Dizzy spinning",
+      "hint": "Spin",
       "difficulty": "medium"
     },
     {
       "word": "Ensemble",
-      "hint": "Group huddle",
+      "hint": "Chorus",
       "difficulty": "medium"
     },
     {
       "word": "Encore",
-      "hint": "Stomping feet",
+      "hint": "One more",
       "difficulty": "medium"
     },
     {
       "word": "Tap dance",
-      "hint": "Loud feet",
+      "hint": "Shoes",
       "difficulty": "medium"
     },
     {
       "word": "Improv",
-      "hint": "Quick wit",
+      "hint": "Made up",
       "difficulty": "medium"
     },
     {
       "word": "Mime",
-      "hint": "Silent shrug",
+      "hint": "Silent",
       "difficulty": "hard"
     },
     {
       "word": "Wings",
-      "hint": "Backstage crew",
+      "hint": "Side stage",
       "difficulty": "hard"
     },
     {
       "word": "Footlights",
-      "hint": "Warm stage glow",
+      "hint": "Stage edge",
       "difficulty": "hard"
     },
     {
       "word": "Overture",
-      "hint": "Musical teaser",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Libretto",
-      "hint": "Program notes",
+      "hint": "Opening music",
       "difficulty": "hard"
     },
     {
       "word": "Matinee",
-      "hint": "Sunday brunch show",
+      "hint": "Afternoon show",
       "difficulty": "hard"
     },
     {
       "word": "Vaudeville",
-      "hint": "Music hall laughter",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Commedia dell'arte",
-      "hint": "Mask and mischief",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Dramaturg",
-      "hint": "Margin notes",
+      "hint": "Variety",
       "difficulty": "hard"
     },
     {
       "word": "Blackout",
-      "hint": "Sudden silence",
+      "hint": "Darkness",
       "difficulty": "medium"
     }
   ]
