@@ -8,7 +8,7 @@
   "group": "adults",
   "items": [
     { "question": "What's the creepiest place you've ever been?", "liarQuestion": "What's the creepiest film you've ever watched?" },
-    { "question": "What's the most believable excuse you've ever made up?", "liarQuestion": "What's the most unbelievable excuse you've ever made up?" },
+    { "question": "What's the most believable excuse you've ever made up?", "liarQuestion": "What's the most common excuse you use to skip plans?" },
     { "question": "What's the strangest secret you've kept from a friend?", "liarQuestion": "What's the strangest rumour you've started about yourself?" },
     { "question": "What's the most morbid thing you find funny?", "liarQuestion": "What's the most ridiculous thing you find funny?" },
     { "question": "What's the most ruthless thing you've done in a board game?", "liarQuestion": "What's the most ruthless thing you've done for a bargain?" },

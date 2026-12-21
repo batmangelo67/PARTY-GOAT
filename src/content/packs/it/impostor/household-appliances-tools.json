@@ -11,227 +11,217 @@
   "items": [
     {
       "word": "Frigorifero",
-      "hint": "Avanzi del giorno",
+      "hint": "Freddo",
       "difficulty": "easy"
     },
     {
       "word": "Lavatrice",
-      "hint": "Ronzio notturno",
+      "hint": "Bucato",
       "difficulty": "easy"
     },
     {
       "word": "Forno",
-      "hint": "Attesa in cucina",
+      "hint": "Cuocere",
       "difficulty": "easy"
     },
     {
       "word": "Microonde",
-      "hint": "Fame alle undici",
+      "hint": "Riscaldare",
       "difficulty": "easy"
     },
     {
       "word": "Aspirapolvere",
-      "hint": "Rumore che sveglia",
+      "hint": "Polvere",
       "difficulty": "easy"
     },
     {
       "word": "Ferro da stiro",
-      "hint": "Colloquio di lavoro",
+      "hint": "Pieghe",
       "difficulty": "easy"
     },
     {
       "word": "Lavastoviglie",
-      "hint": "Discussione in famiglia",
+      "hint": "Piatti",
       "difficulty": "easy"
     },
     {
       "word": "Trapano",
-      "hint": "Weekend fai-da-te",
+      "hint": "Buchi",
       "difficulty": "easy"
     },
     {
       "word": "Martello",
-      "hint": "Sabato mattina presto",
+      "hint": "Chiodi",
       "difficulty": "easy"
     },
     {
       "word": "Cacciavite",
-      "hint": "Istruzioni incomprensibili",
+      "hint": "Viti",
       "difficulty": "easy"
     },
     {
       "word": "Forbici",
-      "hint": "Pomeriggio di lavoretti",
+      "hint": "Tagliare",
       "difficulty": "easy"
     },
     {
       "word": "Frullatore",
-      "hint": "Buoni propositi",
+      "hint": "Frullati",
       "difficulty": "easy"
     },
     {
       "word": "Tostapane",
-      "hint": "Mattina di fretta",
+      "hint": "Pane",
       "difficulty": "easy"
     },
     {
       "word": "Bollitore",
-      "hint": "Visita inattesa",
+      "hint": "Acqua calda",
       "difficulty": "easy"
     },
     {
       "word": "Ventilatore",
-      "hint": "Notte insonne",
+      "hint": "Aria",
       "difficulty": "easy"
     },
     {
       "word": "Condizionatore",
-      "hint": "Bolletta salata",
+      "hint": "Fresco",
       "difficulty": "easy"
     },
     {
       "word": "Asciugacapelli",
-      "hint": "Dopo la doccia",
+      "hint": "Capelli",
       "difficulty": "easy"
     },
     {
       "word": "Radiatore",
-      "hint": "Calze di lana",
+      "hint": "Riscaldamento",
       "difficulty": "easy"
     },
     {
       "word": "Asciugatrice",
-      "hint": "Maglione restringito",
+      "hint": "Panni",
       "difficulty": "medium"
     },
     {
       "word": "Impastatrice",
-      "hint": "Mani infarinate",
+      "hint": "Impasto",
       "difficulty": "medium"
     },
     {
       "word": "Spremiagrumi",
-      "hint": "Buongiorno in cucina",
+      "hint": "Arance",
       "difficulty": "medium"
     },
     {
       "word": "Bilancia da cucina",
-      "hint": "Ricetta precisa",
+      "hint": "Grammi",
       "difficulty": "medium"
     },
     {
       "word": "Piastra per capelli",
-      "hint": "Davanti allo specchio",
+      "hint": "Lisci",
       "difficulty": "medium"
     },
     {
       "word": "Rasoio elettrico",
-      "hint": "Appuntamento improvviso",
+      "hint": "Barba",
       "difficulty": "medium"
     },
     {
       "word": "Tosaerba",
-      "hint": "Sabato di sole",
+      "hint": "Prato",
       "difficulty": "medium"
     },
     {
       "word": "Idropulitrice",
-      "hint": "Pulizie di primavera",
+      "hint": "Getto d'acqua",
       "difficulty": "medium"
     },
     {
       "word": "Friggitrice ad aria",
-      "hint": "Sensi di colpa",
+      "hint": "Fritto leggero",
       "difficulty": "medium"
     },
     {
       "word": "Macchina del caffè",
-      "hint": "Sveglia dura",
+      "hint": "Espresso",
       "difficulty": "medium"
     },
     {
       "word": "Mixer a immersione",
-      "hint": "Pappa del neonato",
+      "hint": "Zuppe",
       "difficulty": "medium"
     },
     {
       "word": "Stufa elettrica",
-      "hint": "Casa gelata",
+      "hint": "Calore",
       "difficulty": "medium"
     },
     {
       "word": "Deumidificatore",
-      "hint": "Notte di umidità",
+      "hint": "Umidità",
       "difficulty": "medium"
     },
     {
       "word": "Metro a nastro",
-      "hint": "Arredare il monolocale",
+      "hint": "Misure",
       "difficulty": "medium"
     },
     {
       "word": "Chiave inglese",
-      "hint": "Bagno da sistemare",
+      "hint": "Bulloni",
       "difficulty": "medium"
     },
     {
       "word": "Seghetto",
-      "hint": "Tempesta di notte",
+      "hint": "Legno",
       "difficulty": "medium"
     },
     {
       "word": "Lucidatrice",
-      "hint": "Visita dei suoceri",
+      "hint": "Pavimenti",
       "difficulty": "medium"
     },
     {
       "word": "Sega circolare",
-      "hint": "Progetto del sabato",
+      "hint": "Lama",
       "difficulty": "medium"
     },
     {
       "word": "Centrifuga per insalata",
-      "hint": "Cucina estiva",
+      "hint": "Lattuga",
       "difficulty": "hard"
     },
     {
       "word": "Affettatrice",
-      "hint": "Buffet di Natale",
+      "hint": "Salumi",
       "difficulty": "hard"
     },
     {
       "word": "Tritacarne",
-      "hint": "Ricetta segreta",
+      "hint": "Macinato",
       "difficulty": "hard"
     },
     {
       "word": "Pialla",
-      "hint": "Sedia da restaurare",
+      "hint": "Falegname",
       "difficulty": "hard"
     },
     {
       "word": "Smerigliatrice",
-      "hint": "Ronzio da garage",
+      "hint": "Scintille",
       "difficulty": "hard"
     },
     {
       "word": "Cavatappi",
-      "hint": "Serata senza piani",
+      "hint": "Vino",
       "difficulty": "hard"
     },
     {
       "word": "Pompa per bicicletta",
-      "hint": "Gita fuori porta",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Chiave dinamometrica",
-      "hint": "Officina di fiducia",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Pinza amperometrica",
-      "hint": "Corrente che salta",
+      "hint": "Gomme",
       "difficulty": "hard"
     }
   ]

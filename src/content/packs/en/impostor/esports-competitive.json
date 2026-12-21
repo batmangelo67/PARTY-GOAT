@@ -11,228 +11,148 @@
   "items": [
     {
       "word": "League of Legends",
-      "hint": "Ranked nerves",
+      "hint": "MOBA",
       "difficulty": "easy"
     },
     {
       "word": "Dota 2",
-      "hint": "Long matches",
+      "hint": "Three lanes",
       "difficulty": "easy"
     },
     {
       "word": "Counter-Strike",
-      "hint": "Final round",
+      "hint": "Bomb defuse",
       "difficulty": "easy"
     },
     {
       "word": "Valorant",
-      "hint": "Secret mission",
+      "hint": "Agents",
       "difficulty": "easy"
     },
     {
       "word": "StarCraft",
-      "hint": "Old-school rivals",
+      "hint": "Real-time strategy",
       "difficulty": "easy"
     },
     {
       "word": "Apex Legends",
-      "hint": "Dropping in",
+      "hint": "Battle royale",
       "difficulty": "easy"
     },
     {
       "word": "Tekken",
-      "hint": "Family grudges",
+      "hint": "Fighting game",
       "difficulty": "easy"
     },
     {
       "word": "Warcraft",
-      "hint": "Late-night raids",
+      "hint": "Orcs",
       "difficulty": "easy"
     },
     {
       "word": "Age of Empires",
-      "hint": "History lessons",
+      "hint": "Civilisations",
       "difficulty": "easy"
     },
     {
       "word": "Rainbow Six Siege",
-      "hint": "Tactical teamwork",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Smite",
-      "hint": "Old legends",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Paladins",
-      "hint": "Team banter",
+      "hint": "Breaching",
       "difficulty": "easy"
     },
     {
       "word": "Hearthstone",
-      "hint": "Cards on Sunday",
+      "hint": "Card game",
       "difficulty": "easy"
     },
     {
       "word": "Heroes of the Storm",
-      "hint": "Brawl night",
+      "hint": "Blizzard",
       "difficulty": "easy"
     },
     {
       "word": "PUBG",
-      "hint": "Camping trip",
+      "hint": "Parachute",
       "difficulty": "easy"
     },
     {
       "word": "Quake",
-      "hint": "Shaky ground",
+      "hint": "Arena shooter",
       "difficulty": "easy"
     },
     {
       "word": "Mobile Legends",
-      "hint": "Pocket battles",
+      "hint": "Phone",
       "difficulty": "easy"
     },
     {
       "word": "eFootball",
-      "hint": "Sunday league",
+      "hint": "Football game",
       "difficulty": "easy"
     },
     {
       "word": "Teamfight Tactics",
-      "hint": "Chess cousin",
+      "hint": "Auto battler",
       "difficulty": "medium"
     },
     {
       "word": "Marvel Rivals",
-      "hint": "Comic shop",
+      "hint": "Superheroes",
       "difficulty": "medium"
     },
     {
       "word": "Marvel vs. Capcom",
-      "hint": "Teen rivalry",
+      "hint": "Crossover",
       "difficulty": "medium"
     },
     {
       "word": "Trackmania",
-      "hint": "Personal best",
+      "hint": "Time trials",
       "difficulty": "medium"
     },
     {
       "word": "Team Fortress 2",
-      "hint": "Cartoon mayhem",
+      "hint": "Cartoon shooter",
       "difficulty": "medium"
     },
     {
       "word": "Diablo",
-      "hint": "Blood moon",
+      "hint": "Loot",
       "difficulty": "medium"
     },
     {
       "word": "Gears of War",
-      "hint": "Gritty war films",
+      "hint": "Chainsaw gun",
       "difficulty": "medium"
     },
     {
       "word": "Unreal Tournament",
-      "hint": "Ranking ladder",
-      "difficulty": "medium"
-    },
-    {
-      "word": "iRacing",
-      "hint": "Driving school",
+      "hint": "Frags",
       "difficulty": "medium"
     },
     {
       "word": "Dead by Daylight",
-      "hint": "Campfire stories",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Honor of Kings",
-      "hint": "Noble rivalry",
-      "difficulty": "medium"
-    },
-    {
-      "word": "MTG Arena",
-      "hint": "Kitchen table",
+      "hint": "Survivors",
       "difficulty": "medium"
     },
     {
       "word": "Injustice 2",
-      "hint": "Fight night",
+      "hint": "DC heroes",
       "difficulty": "medium"
     },
     {
       "word": "The King of Fighters",
-      "hint": "Tag team night",
+      "hint": "Arcade",
       "difficulty": "medium"
     },
     {
       "word": "Escape from Tarkov",
-      "hint": "Pure stress",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Battlerite",
-      "hint": "Quick rematch",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Hunt: Showdown",
-      "hint": "Late-night stakeouts",
+      "hint": "Hardcore",
       "difficulty": "medium"
     },
     {
       "word": "Ghost Recon",
-      "hint": "Military movie",
+      "hint": "Military",
       "difficulty": "medium"
-    },
-    {
-      "word": "Guilty Gear",
-      "hint": "Heavy metal",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Warframe",
-      "hint": "Endless loot",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Killer Instinct",
-      "hint": "Quick reflexes",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Lost Ark",
-      "hint": "Endless grind",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Splitgate",
-      "hint": "Chaotic fun",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Skullgirls",
-      "hint": "Cute and deadly",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Vainglory",
-      "hint": "Early smartphones",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Gwent",
-      "hint": "Gambler's luck",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Fatal Fury",
-      "hint": "Cheesy 90s",
-      "difficulty": "hard"
     }
   ]
 }

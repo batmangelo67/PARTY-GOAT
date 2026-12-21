@@ -10,7 +10,7 @@
     { "question": "Quanti minuti ci metti in media per arrivare al lavoro o a scuola?", "liarQuestion": "Quanti minuti ci metti in media per fare la doccia?" },
     { "question": "In quale stanza di casa passi più tempo?", "liarQuestion": "In quale stanza di casa dormi meglio?" },
     { "question": "Qual è il tuo posto preferito sul divano?", "liarQuestion": "Qual è il tuo posto preferito sul treno?" },
-    { "question": "Quante volte al giorno controlli il telefono?", "liarQuestion": "Quante volte a settimana fai la spesa?" },
+    { "question": "Quante volte al giorno controlli il telefono?", "liarQuestion": "Quante volte al giorno apri il frigo?" },
     { "question": "Qual è la tua colazione abituale?", "liarQuestion": "Qual è la tua cena abituale durante la settimana?" },
     { "question": "Quanti cuscini usi per dormire?", "liarQuestion": "Quante sveglie imposti la mattina?" },
     { "question": "Qual è la faccenda domestica che odi di più?", "liarQuestion": "Qual è l'app che usi di più al mattino?" },

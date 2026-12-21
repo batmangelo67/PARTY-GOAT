@@ -11,227 +11,157 @@
   "items": [
     {
       "word": "Pac-Man",
-      "hint": "Pizza night",
+      "hint": "Ghosts",
       "difficulty": "easy"
     },
     {
       "word": "Space Invaders",
-      "hint": "Coin jar",
+      "hint": "Aliens",
       "difficulty": "easy"
     },
     {
       "word": "Pong",
-      "hint": "Grandad's stories",
+      "hint": "Paddles",
       "difficulty": "easy"
     },
     {
       "word": "Donkey Kong",
-      "hint": "Heavy lifting",
+      "hint": "Barrels",
       "difficulty": "easy"
     },
     {
       "word": "Asteroids",
-      "hint": "Lost in space",
+      "hint": "Space rocks",
       "difficulty": "easy"
     },
     {
       "word": "Breakout",
-      "hint": "Demolition day",
+      "hint": "Bricks",
       "difficulty": "easy"
     },
     {
       "word": "Frogger",
-      "hint": "Rush hour",
+      "hint": "Road crossing",
       "difficulty": "easy"
     },
     {
       "word": "Centipede",
-      "hint": "Summer garden",
+      "hint": "Bugs",
       "difficulty": "easy"
     },
     {
       "word": "Street Fighter",
-      "hint": "Friendly rivalry",
+      "hint": "Combos",
       "difficulty": "easy"
     },
     {
       "word": "Mortal Kombat",
-      "hint": "Wrestling on TV",
+      "hint": "Fatality",
       "difficulty": "easy"
     },
     {
       "word": "Atari 2600",
-      "hint": "Christmas morning",
+      "hint": "Console",
       "difficulty": "easy"
     },
     {
       "word": "Simon",
-      "hint": "Birthday parties",
+      "hint": "Memory",
       "difficulty": "easy"
     },
     {
       "word": "Pitfall!",
-      "hint": "Treasure hunt",
+      "hint": "Jungle",
       "difficulty": "easy"
     },
     {
       "word": "Defender",
-      "hint": "Last stand",
+      "hint": "Spaceship",
       "difficulty": "easy"
     },
     {
       "word": "Missile Command",
-      "hint": "Cold War",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Tapper",
-      "hint": "Happy hour",
+      "hint": "Cities",
       "difficulty": "easy"
     },
     {
       "word": "Q*bert",
-      "hint": "Cartoon swearing",
+      "hint": "Pyramid",
       "difficulty": "easy"
     },
     {
       "word": "Galaga",
-      "hint": "Video shop",
+      "hint": "Shooter",
       "difficulty": "easy"
     },
     {
       "word": "Dig Dug",
-      "hint": "Sandcastle day",
+      "hint": "Digging",
       "difficulty": "medium"
     },
     {
       "word": "Joust",
-      "hint": "Fairy tales",
+      "hint": "Ostriches",
       "difficulty": "medium"
     },
     {
       "word": "Ms. Pac-Man",
-      "hint": "Sequel fans",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Zaxxon",
-      "hint": "Pilot's licence",
+      "hint": "Bow",
       "difficulty": "medium"
     },
     {
       "word": "Gauntlet",
-      "hint": "Co-op night",
+      "hint": "Dungeon",
       "difficulty": "medium"
     },
     {
       "word": "Bomberman",
-      "hint": "Mischief night",
+      "hint": "Bombs",
       "difficulty": "medium"
     },
     {
       "word": "Contra",
-      "hint": "Hard mode",
+      "hint": "Run and gun",
       "difficulty": "medium"
     },
     {
       "word": "Bubble Bobble",
-      "hint": "Rainy afternoon",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Space Harrier",
-      "hint": "Rollercoaster",
+      "hint": "Dragons",
       "difficulty": "medium"
     },
     {
       "word": "Out Run",
-      "hint": "Summer road trip",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Tempest",
-      "hint": "Ocean voyage",
+      "hint": "Driving",
       "difficulty": "medium"
     },
     {
       "word": "Crazy Taxi",
-      "hint": "Late for work",
+      "hint": "Fares",
       "difficulty": "medium"
     },
     {
       "word": "Dragon's Lair",
-      "hint": "Cinema trip",
+      "hint": "Cartoon",
       "difficulty": "medium"
     },
     {
       "word": "Double Dragon",
-      "hint": "Sibling rivalry",
+      "hint": "Beat 'em up",
       "difficulty": "medium"
     },
     {
       "word": "Rampage",
-      "hint": "Wild weekend",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Lode Runner",
-      "hint": "Greedy fingers",
+      "hint": "Monsters",
       "difficulty": "medium"
     },
     {
       "word": "Ghosts 'n Goblins",
-      "hint": "Trick or treat",
+      "hint": "Knight",
       "difficulty": "medium"
-    },
-    {
-      "word": "Moon Patrol",
-      "hint": "Desert highway",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Robotron: 2084",
-      "hint": "Sore thumbs",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Berzerk",
-      "hint": "Cornered",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Sinistar",
-      "hint": "Creepy voice",
-      "difficulty": "hard"
     },
     {
       "word": "Arkanoid",
-      "hint": "Sweaty palms",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Choplifter",
-      "hint": "Heroic dash",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Star Castle",
-      "hint": "Round and round",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Gyruss",
-      "hint": "Dizzy spell",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Qix",
-      "hint": "Colouring book",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Gorf",
-      "hint": "Cheesy dialogue",
+      "hint": "Blocks",
       "difficulty": "hard"
     }
   ]

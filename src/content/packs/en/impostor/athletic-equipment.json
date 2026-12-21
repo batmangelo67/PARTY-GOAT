@@ -11,182 +11,182 @@
   "items": [
     {
       "word": "Football",
-      "hint": "Saturday morning",
+      "hint": "Kicking",
       "difficulty": "easy"
     },
     {
       "word": "Tennis racket",
-      "hint": "Hot afternoon",
+      "hint": "Strings",
       "difficulty": "easy"
     },
     {
       "word": "Basketball",
-      "hint": "Pickup game",
+      "hint": "Bouncing",
       "difficulty": "easy"
     },
     {
       "word": "Boxing gloves",
-      "hint": "Grudge match",
+      "hint": "Punching",
       "difficulty": "easy"
     },
     {
       "word": "Dartboard",
-      "hint": "Stag do",
+      "hint": "Pub",
       "difficulty": "easy"
     },
     {
       "word": "Skipping rope",
-      "hint": "Recess fun",
+      "hint": "Playground",
       "difficulty": "easy"
     },
     {
       "word": "Dumbbell",
-      "hint": "Lockdown fitness",
+      "hint": "Weights",
       "difficulty": "easy"
     },
     {
       "word": "Frisbee",
-      "hint": "Summer park",
+      "hint": "Park",
       "difficulty": "easy"
     },
     {
       "word": "Yoga mat",
-      "hint": "Mindful Monday",
+      "hint": "Stretching",
       "difficulty": "easy"
     },
     {
       "word": "Swimming goggles",
-      "hint": "Early morning",
+      "hint": "Pool",
       "difficulty": "easy"
     },
     {
       "word": "Golf club",
-      "hint": "Business deal",
+      "hint": "Swing",
       "difficulty": "easy"
     },
     {
       "word": "Trampoline",
-      "hint": "Birthday party",
+      "hint": "Jumping",
       "difficulty": "easy"
     },
     {
       "word": "Ski poles",
-      "hint": "Snowy holiday",
+      "hint": "Snow",
       "difficulty": "easy"
     },
     {
       "word": "Helmet",
-      "hint": "Safety first",
+      "hint": "Protection",
       "difficulty": "easy"
     },
     {
       "word": "Football boots",
-      "hint": "Muddy Sunday",
+      "hint": "Studs",
       "difficulty": "easy"
     },
     {
       "word": "Water polo ball",
-      "hint": "Holiday camp",
+      "hint": "Water",
       "difficulty": "easy"
     },
     {
       "word": "Surfboard",
-      "hint": "Summer holiday",
+      "hint": "Waves",
       "difficulty": "medium"
     },
     {
       "word": "Ice skates",
-      "hint": "Christmas market",
+      "hint": "Ice",
       "difficulty": "medium"
     },
     {
       "word": "Cricket bat",
-      "hint": "Village green",
+      "hint": "Wood",
       "difficulty": "medium"
     },
     {
       "word": "Baseball bat",
-      "hint": "Summer evening",
+      "hint": "America",
       "difficulty": "medium"
     },
     {
       "word": "Ping pong paddle",
-      "hint": "Office break",
+      "hint": "Table",
       "difficulty": "medium"
     },
     {
       "word": "Kettlebell",
-      "hint": "Tiny flat",
+      "hint": "Gym",
       "difficulty": "medium"
     },
     {
       "word": "Fencing foil",
-      "hint": "Duel at dawn",
+      "hint": "Duel",
       "difficulty": "medium"
     },
     {
       "word": "Stopwatch",
-      "hint": "Race day",
+      "hint": "Timing",
       "difficulty": "medium"
     },
     {
       "word": "Climbing harness",
-      "hint": "Adventure weekend",
+      "hint": "Ropes",
       "difficulty": "medium"
     },
     {
       "word": "Volleyball",
-      "hint": "Sand in shoes",
+      "hint": "Net",
       "difficulty": "medium"
     },
     {
       "word": "Rowing oar",
-      "hint": "Lazy river",
+      "hint": "Boats",
       "difficulty": "medium"
     },
     {
       "word": "Punching bag",
-      "hint": "Bad day",
+      "hint": "Boxing gym",
       "difficulty": "medium"
     },
     {
       "word": "Bowling ball",
-      "hint": "Friday fun",
+      "hint": "Heavy ball",
       "difficulty": "medium"
     },
     {
       "word": "Snooker cue",
-      "hint": "Slow evening",
+      "hint": "Long stick",
       "difficulty": "medium"
     },
     {
       "word": "Dodgeball",
-      "hint": "Gym lesson",
+      "hint": "PE class",
       "difficulty": "medium"
     },
     {
       "word": "Netball",
-      "hint": "Lunch break",
+      "hint": "Court",
       "difficulty": "medium"
     },
     {
       "word": "Archery bow",
-      "hint": "Medieval fair",
+      "hint": "Target",
       "difficulty": "medium"
     },
     {
       "word": "Javelin",
-      "hint": "Field day",
+      "hint": "Throwing",
       "difficulty": "hard"
     },
     {
       "word": "Rugby ball",
-      "hint": "Winter weekend",
+      "hint": "Oval",
       "difficulty": "hard"
     },
     {
       "word": "Ice hockey puck",
-      "hint": "Frozen lake",
+      "hint": "Stick",
       "difficulty": "hard"
     },
     {
@@ -196,47 +196,47 @@
     },
     {
       "word": "Curling stone",
-      "hint": "Cosy winter",
+      "hint": "Sliding",
       "difficulty": "hard"
     },
     {
       "word": "Discus",
-      "hint": "Museum piece",
+      "hint": "Olympics",
       "difficulty": "hard"
     },
     {
       "word": "Hammer throw",
-      "hint": "Show-off strength",
+      "hint": "Spinning",
       "difficulty": "hard"
     },
     {
       "word": "Shot put",
-      "hint": "Sports day",
+      "hint": "Athletics",
       "difficulty": "hard"
     },
     {
       "word": "Bobsled",
-      "hint": "Icy hill",
+      "hint": "Winter Olympics",
       "difficulty": "hard"
     },
     {
       "word": "Lacrosse stick",
-      "hint": "Campus rivalry",
+      "hint": "Stick and ball",
       "difficulty": "medium"
     },
     {
       "word": "Badminton racket",
-      "hint": "Backyard summer",
+      "hint": "Garden",
       "difficulty": "easy"
     },
     {
       "word": "Hurdles",
-      "hint": "Obstacle course",
+      "hint": "Track",
       "difficulty": "medium"
     },
     {
       "word": "Paddleboard",
-      "hint": "Calm lake",
+      "hint": "Lake",
       "difficulty": "medium"
     }
   ]

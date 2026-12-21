@@ -11,227 +11,182 @@
   "items": [
     {
       "word": "Roller Coaster",
-      "hint": "Stomach flip",
+      "hint": "Loops",
       "difficulty": "easy"
     },
     {
       "word": "Ferris Wheel",
-      "hint": "Date night",
+      "hint": "Romantic",
       "difficulty": "easy"
     },
     {
       "word": "Carousel",
-      "hint": "Dizzy kids",
+      "hint": "Going round",
       "difficulty": "easy"
     },
     {
       "word": "Bumper Cars",
-      "hint": "Sparks",
+      "hint": "Crashing",
       "difficulty": "easy"
     },
     {
       "word": "Haunted House",
-      "hint": "Holding hands",
+      "hint": "Screams",
       "difficulty": "easy"
     },
     {
       "word": "Cotton Candy",
-      "hint": "Parent's wallet",
+      "hint": "Sugar",
       "difficulty": "easy"
     },
     {
       "word": "Ticket Booth",
-      "hint": "Sunburn",
+      "hint": "Queue",
       "difficulty": "easy"
     },
     {
       "word": "Water Slide",
-      "hint": "Wet laughter",
+      "hint": "Splash",
       "difficulty": "easy"
     },
     {
       "word": "Mini Golf",
-      "hint": "Lost ball",
+      "hint": "Family game",
       "difficulty": "easy"
     },
     {
       "word": "Balloon Darts",
-      "hint": "Showing off",
+      "hint": "Prizes",
       "difficulty": "easy"
     },
     {
       "word": "Tilt-a-Whirl",
-      "hint": "Queasy grin",
+      "hint": "Spinning",
       "difficulty": "easy"
     },
     {
       "word": "Fun House Mirror",
-      "hint": "Silly faces",
+      "hint": "Reflections",
       "difficulty": "easy"
     },
     {
       "word": "Log Flume",
-      "hint": "Wet sneakers",
+      "hint": "Getting soaked",
       "difficulty": "easy"
     },
     {
       "word": "Go-Karts",
-      "hint": "Pit stop",
+      "hint": "Racing",
       "difficulty": "easy"
     },
     {
       "word": "Teacups",
-      "hint": "Gentle rides",
+      "hint": "Gentle ride",
       "difficulty": "easy"
     },
     {
       "word": "Popcorn Bucket",
-      "hint": "Movie night",
+      "hint": "Snacks",
       "difficulty": "easy"
     },
     {
       "word": "Lazy River",
-      "hint": "Sunscreen",
+      "hint": "Floating",
       "difficulty": "easy"
     },
     {
       "word": "Drop Tower",
-      "hint": "Hold your breath",
+      "hint": "Free fall",
       "difficulty": "medium"
     },
     {
       "word": "Pendulum Ride",
-      "hint": "Heavy stomach",
+      "hint": "Swinging",
       "difficulty": "medium"
     },
     {
       "word": "Ghost Train",
-      "hint": "Late October",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Gravitron",
-      "hint": "Spin dryer",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Scrambler",
-      "hint": "Lost keys",
+      "hint": "Darkness",
       "difficulty": "medium"
     },
     {
       "word": "Whack-a-Mole",
-      "hint": "Arcade strength",
+      "hint": "Arcade",
       "difficulty": "medium"
     },
     {
       "word": "Shooting Gallery",
-      "hint": "Cowboy movies",
+      "hint": "Aiming",
       "difficulty": "medium"
     },
     {
       "word": "Wooden Coaster",
-      "hint": "Creaky nerves",
+      "hint": "Old-school",
       "difficulty": "medium"
     },
     {
       "word": "Mirror Maze",
-      "hint": "Lost sunglasses",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Octopus Ride",
-      "hint": "Eyes closed",
+      "hint": "Getting lost",
       "difficulty": "medium"
     },
     {
       "word": "Dark Ride",
-      "hint": "Quiet cart",
+      "hint": "Slow cart",
       "difficulty": "medium"
     },
     {
       "word": "Zip Line",
-      "hint": "Brave hearts",
+      "hint": "Harness",
       "difficulty": "medium"
     },
     {
       "word": "Observation Tower",
-      "hint": "Tiny cars",
+      "hint": "Views",
       "difficulty": "medium"
     },
     {
       "word": "Bumper Boats",
-      "hint": "Summer rivalry",
+      "hint": "Water",
       "difficulty": "medium"
     },
     {
       "word": "Ring Toss",
-      "hint": "Impatient queue",
+      "hint": "Throwing",
       "difficulty": "medium"
     },
     {
       "word": "Pirate Ship",
-      "hint": "Scream chorus",
+      "hint": "Back and forth",
       "difficulty": "medium"
     },
     {
       "word": "Kiddie Coaster",
-      "hint": "First big ride",
+      "hint": "Little kids",
       "difficulty": "medium"
     },
     {
       "word": "Pedal Boats",
-      "hint": "Lake sunset",
+      "hint": "Lake",
       "difficulty": "medium"
     },
     {
-      "word": "Chairoplane",
-      "hint": "Lazy spin",
-      "difficulty": "hard"
-    },
-    {
       "word": "Sling Shot",
-      "hint": "Heart in throat",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Matterhorn Bobsleds",
-      "hint": "Icy tunnels",
+      "hint": "Launch",
       "difficulty": "hard"
     },
     {
       "word": "Wave Swinger",
-      "hint": "Hands up",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Rotor",
-      "hint": "Gravity fail",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Skycoaster",
-      "hint": "Dangling feet",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Expedition Everest",
-      "hint": "Chilly queue",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Tower of Terror",
-      "hint": "Shaky knees",
+      "hint": "Chains",
       "difficulty": "hard"
     },
     {
       "word": "Snow Cone",
-      "hint": "Hot afternoon",
+      "hint": "Cold treat",
       "difficulty": "easy"
     },
     {
       "word": "Giant Swing",
-      "hint": "Brave shoulders",
+      "hint": "Adrenaline",
       "difficulty": "hard"
     }
   ]

@@ -12,227 +12,222 @@
   "items": [
     {
       "word": "Di Stefano",
-      "hint": "Foto ingiallite",
+      "hint": "Real Madrid",
       "difficulty": "easy"
     },
     {
       "word": "Garrincha",
-      "hint": "Gioia senza freni",
+      "hint": "Brasile",
       "difficulty": "easy"
     },
     {
       "word": "Figo",
-      "hint": "Estate di polemiche",
+      "hint": "Portogallo",
       "difficulty": "easy"
     },
     {
       "word": "Raúl",
-      "hint": "Eterna fedeltà",
+      "hint": "Spagna",
       "difficulty": "easy"
     },
     {
       "word": "Paolo Rossi",
-      "hint": "Riscatto e sorrisi",
+      "hint": "Mondiale 82",
       "difficulty": "easy"
     },
     {
       "word": "Schillaci",
-      "hint": "Sogno all'improvviso",
+      "hint": "Italia 90",
       "difficulty": "easy"
     },
     {
       "word": "Batistuta",
-      "hint": "Pioggia di gol",
+      "hint": "Fiorentina",
       "difficulty": "easy"
     },
     {
       "word": "Lineker",
-      "hint": "Dopo il ritiro",
+      "hint": "Inghilterra",
       "difficulty": "easy"
     },
     {
       "word": "Shearer",
-      "hint": "Attaccante di cuore",
+      "hint": "Newcastle",
       "difficulty": "easy"
     },
     {
       "word": "Weah",
-      "hint": "Vicoli e successo",
+      "hint": "Liberia",
       "difficulty": "easy"
     },
     {
       "word": "Zoff",
-      "hint": "Mani sicure",
+      "hint": "Portiere",
       "difficulty": "easy"
     },
     {
       "word": "Nedved",
-      "hint": "Corsa infinita",
+      "hint": "Juventus",
       "difficulty": "easy"
     },
     {
       "word": "Gullit",
-      "hint": "Passo di danza",
+      "hint": "Treccine",
       "difficulty": "easy"
     },
     {
       "word": "Bobby Charlton",
-      "hint": "Tiro da fuori",
+      "hint": "Manchester",
       "difficulty": "easy"
     },
     {
       "word": "George Best",
-      "hint": "Calcio magico",
+      "hint": "Irlanda del Nord",
       "difficulty": "easy"
     },
     {
       "word": "Rivaldo",
-      "hint": "Piedi educati",
+      "hint": "Barcellona",
       "difficulty": "easy"
     },
     {
       "word": "Cafu",
-      "hint": "Corsa senza fine",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Kopa",
-      "hint": "Gesti eleganti",
+      "hint": "Terzino",
       "difficulty": "easy"
     },
     {
       "word": "Yashin",
-      "hint": "Mani di velluto",
+      "hint": "Ragno nero",
       "difficulty": "medium"
     },
     {
       "word": "Facchetti",
-      "hint": "Tanta sostanza",
+      "hint": "Inter",
       "difficulty": "medium"
     },
     {
       "word": "Rummenigge",
-      "hint": "Ritmo alto",
+      "hint": "Germania",
       "difficulty": "medium"
     },
     {
       "word": "Sócrates",
-      "hint": "Pensiero libero",
+      "hint": "Medico",
       "difficulty": "medium"
     },
     {
       "word": "Rivera",
-      "hint": "Stile da romanzo",
+      "hint": "Golden boy",
       "difficulty": "medium"
     },
     {
       "word": "Nesta",
-      "hint": "Mai fuori posto",
+      "hint": "Difensore",
       "difficulty": "medium"
     },
     {
       "word": "Inzaghi",
-      "hint": "Sempre al posto",
+      "hint": "Fuorigioco",
       "difficulty": "medium"
     },
     {
       "word": "Zanetti",
-      "hint": "Mai in panchina",
+      "hint": "Capitano",
       "difficulty": "medium"
     },
     {
       "word": "Rui Costa",
-      "hint": "Passo leggero",
+      "hint": "Fantasista",
       "difficulty": "medium"
     },
     {
       "word": "Kahn",
-      "hint": "Furia in porta",
+      "hint": "Portiere tedesco",
       "difficulty": "medium"
     },
     {
       "word": "Romário",
-      "hint": "Vita notturna",
+      "hint": "Bomber brasiliano",
       "difficulty": "medium"
     },
     {
       "word": "Bergkamp",
-      "hint": "Stile e cervello",
+      "hint": "Arsenal",
       "difficulty": "medium"
     },
     {
       "word": "Hierro",
-      "hint": "Goleador in difesa",
+      "hint": "Difensore spagnolo",
       "difficulty": "medium"
     },
     {
       "word": "Di Maria",
-      "hint": "Trasferte in Europa",
+      "hint": "Argentina",
       "difficulty": "medium"
     },
     {
       "word": "Lampard",
-      "hint": "Mai in ritardo",
+      "hint": "Chelsea",
       "difficulty": "medium"
     },
     {
       "word": "Vieira",
-      "hint": "Muscoli d'acciaio",
+      "hint": "Mediano",
       "difficulty": "medium"
     },
     {
       "word": "Seedorf",
-      "hint": "Sempre in viaggio",
+      "hint": "Olanda",
       "difficulty": "medium"
     },
     {
       "word": "Ševčenko",
-      "hint": "Carriera in salita",
+      "hint": "Ucraina",
       "difficulty": "medium"
     },
     {
       "word": "Mano de Dios",
-      "hint": "Furbizia in area",
+      "hint": "Maradona",
       "difficulty": "hard"
     },
     {
       "word": "Gol del secolo",
-      "hint": "Replay infinito",
+      "hint": "Slalom",
       "difficulty": "hard"
     },
     {
       "word": "Rovesciata",
-      "hint": "Gol da cartolina",
+      "hint": "Acrobazia",
       "difficulty": "hard"
     },
     {
       "word": "Triplete",
-      "hint": "Anno da incorniciare",
+      "hint": "Tre trofei",
       "difficulty": "hard"
     },
     {
       "word": "Doppietta",
-      "hint": "Pomeriggio perfetto",
+      "hint": "Due gol",
       "difficulty": "hard"
     },
     {
       "word": "Hat-trick",
-      "hint": "Peluche in campo",
+      "hint": "Tre gol",
       "difficulty": "hard"
     },
     {
       "word": "Calcio di punizione",
-      "hint": "Silenzio in tribuna",
+      "hint": "Barriera",
       "difficulty": "hard"
     },
     {
       "word": "Espulsione",
-      "hint": "Doccia anticipata",
+      "hint": "Cartellino rosso",
       "difficulty": "hard"
     },
     {
       "word": "Gol di tacco",
-      "hint": "Colpo di classe",
+      "hint": "Colpo di genio",
       "difficulty": "hard"
     }
   ]

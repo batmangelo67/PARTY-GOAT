@@ -11,227 +11,217 @@
   "items": [
     {
       "word": "Friends",
-      "hint": "Caffè con amici",
+      "hint": "Central Perk",
       "difficulty": "easy"
     },
     {
       "word": "Boris",
-      "hint": "Dietro le quinte",
+      "hint": "Fiction italiana",
       "difficulty": "easy"
     },
     {
       "word": "Breaking Bad",
-      "hint": "Scelta sbagliata",
+      "hint": "Professore",
       "difficulty": "easy"
     },
     {
       "word": "La casa di carta",
-      "hint": "Piano rischioso",
+      "hint": "Maschere di Dalì",
       "difficulty": "easy"
     },
     {
       "word": "Sex and the City",
-      "hint": "Brunch domenicale",
+      "hint": "New York",
       "difficulty": "easy"
     },
     {
       "word": "Don Matteo",
-      "hint": "Paesino tranquillo",
+      "hint": "Prete",
       "difficulty": "easy"
     },
     {
       "word": "Grey's Anatomy",
-      "hint": "Turni notturni",
+      "hint": "Ospedale",
       "difficulty": "easy"
     },
     {
       "word": "Lost",
-      "hint": "Vacanza andata male",
+      "hint": "Isola",
       "difficulty": "easy"
     },
     {
       "word": "Doctor Who",
-      "hint": "Mai in orario",
+      "hint": "Cabina blu",
       "difficulty": "easy"
     },
     {
       "word": "Peaky Blinders",
-      "hint": "Vita di strada",
+      "hint": "Birmingham",
       "difficulty": "easy"
     },
     {
       "word": "Il commissario Rex",
-      "hint": "Domenica pomeriggio",
+      "hint": "Cane",
       "difficulty": "easy"
     },
     {
       "word": "Scrubs",
-      "hint": "Sala d'attesa",
+      "hint": "Specializzandi",
       "difficulty": "easy"
     },
     {
       "word": "Camera Café",
-      "hint": "Pausa caffè",
+      "hint": "Macchinetta",
       "difficulty": "easy"
     },
     {
       "word": "Frasier",
-      "hint": "Consigli non richiesti",
+      "hint": "Psichiatra",
       "difficulty": "easy"
     },
     {
       "word": "Seinfeld",
-      "hint": "Coda al diner",
+      "hint": "Niente",
       "difficulty": "easy"
     },
     {
       "word": "Modern Family",
-      "hint": "Pranzo di Natale",
+      "hint": "Famiglie",
       "difficulty": "easy"
     },
     {
       "word": "Un medico in famiglia",
-      "hint": "Domenica sera",
+      "hint": "Nonno Libero",
       "difficulty": "easy"
     },
     {
       "word": "Mr. Bean",
-      "hint": "Gaffe in pubblico",
+      "hint": "Muto",
       "difficulty": "easy"
     },
     {
       "word": "Stranger Things",
-      "hint": "Nottate in cantina",
+      "hint": "Anni Ottanta",
       "difficulty": "medium"
     },
     {
       "word": "Gomorra",
-      "hint": "Rapporti di potere",
+      "hint": "Camorra",
       "difficulty": "medium"
     },
     {
       "word": "Squid Game",
-      "hint": "Debiti da pagare",
+      "hint": "Corea",
       "difficulty": "medium"
     },
     {
       "word": "The Office",
-      "hint": "Riunioni inutili",
+      "hint": "Ufficio",
       "difficulty": "medium"
     },
     {
       "word": "Montalbano",
-      "hint": "Pranzo lungo",
+      "hint": "Vigàta",
       "difficulty": "medium"
     },
     {
       "word": "Sherlock",
-      "hint": "Ragionamento lampo",
+      "hint": "Detective",
       "difficulty": "medium"
     },
     {
       "word": "Dark",
-      "hint": "Notte senza fine",
+      "hint": "Germania",
       "difficulty": "medium"
     },
     {
       "word": "The Big Bang Theory",
-      "hint": "Serata di giochi",
+      "hint": "Nerd",
       "difficulty": "medium"
     },
     {
       "word": "Il Trono di Spade",
-      "hint": "Lotta al potere",
+      "hint": "Draghi",
       "difficulty": "medium"
     },
     {
       "word": "The Crown",
-      "hint": "Protocolli rigidi",
+      "hint": "Regina",
       "difficulty": "medium"
     },
     {
       "word": "How I Met Your Mother",
-      "hint": "Serata al bar",
+      "hint": "Bar",
       "difficulty": "medium"
     },
     {
       "word": "Mare fuori",
-      "hint": "Adolescenza difficile",
+      "hint": "Carcere minorile",
       "difficulty": "medium"
     },
     {
       "word": "Twin Peaks",
-      "hint": "Notti inquietanti",
+      "hint": "Lynch",
       "difficulty": "medium"
     },
     {
       "word": "Gilmore Girls",
-      "hint": "Chiacchiere a raffica",
+      "hint": "Madre e figlia",
       "difficulty": "medium"
     },
     {
       "word": "Mad Men",
-      "hint": "Cocktail a pranzo",
+      "hint": "Pubblicitari",
       "difficulty": "medium"
     },
     {
       "word": "Downton Abbey",
-      "hint": "Servitù in cucina",
+      "hint": "Aristocrazia",
       "difficulty": "medium"
     },
     {
       "word": "The Simpsons",
-      "hint": "Cartone del sabato",
+      "hint": "Gialli",
       "difficulty": "easy"
     },
     {
       "word": "Cobra Kai",
-      "hint": "Sfida in cortile",
+      "hint": "Karate",
       "difficulty": "hard"
     },
     {
       "word": "Fleabag",
-      "hint": "Cene imbarazzanti",
+      "hint": "Londra",
       "difficulty": "hard"
     },
     {
       "word": "Better Call Saul",
-      "hint": "Piccole truffe",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Fawlty Towers",
-      "hint": "Ospiti esasperati",
+      "hint": "Avvocato",
       "difficulty": "hard"
     },
     {
       "word": "Black Mirror",
-      "hint": "Ansia da schermo",
+      "hint": "Tecnologia",
       "difficulty": "hard"
     },
     {
-      "word": "Cheers",
-      "hint": "Chiacchiere alcoliche",
-      "difficulty": "medium"
-    },
-    {
       "word": "Brooklyn Nine-Nine",
-      "hint": "Giornata di lavoro",
+      "hint": "Distretto",
       "difficulty": "hard"
     },
     {
       "word": "Gossip Girl",
-      "hint": "Liceali benestanti",
+      "hint": "Upper East Side",
       "difficulty": "hard"
     },
     {
       "word": "Euphoria",
-      "hint": "Lacrime e glitter",
+      "hint": "Adolescenti",
       "difficulty": "hard"
     },
     {
       "word": "Lucifer",
-      "hint": "Peccato e fascino",
+      "hint": "Diavolo",
       "difficulty": "easy"
     }
   ]

@@ -12,17 +12,17 @@
   "items": [
     {
       "word": "Bayern Munich",
-      "hint": "Winter ski trip",
+      "hint": "Germany",
       "difficulty": "easy"
     },
     {
       "word": "Borussia Dortmund",
-      "hint": "Loud terraces",
+      "hint": "Yellow and black",
       "difficulty": "easy"
     },
     {
       "word": "Paris Saint-Germain",
-      "hint": "Shopping spree",
+      "hint": "Rich owners",
       "difficulty": "easy"
     },
     {
@@ -32,207 +32,192 @@
     },
     {
       "word": "Porto",
-      "hint": "Riverside sunset",
+      "hint": "Portugal",
       "difficulty": "easy"
     },
     {
       "word": "Benfica",
-      "hint": "Tram ride",
+      "hint": "Lisbon",
       "difficulty": "easy"
     },
     {
       "word": "Celtic",
-      "hint": "Winter rain",
+      "hint": "Glasgow",
       "difficulty": "medium"
     },
     {
       "word": "AS Monaco",
-      "hint": "Yacht party",
+      "hint": "Mediterranean",
       "difficulty": "hard"
     },
     {
       "word": "Marseille",
-      "hint": "Old port",
+      "hint": "France",
       "difficulty": "easy"
     },
     {
       "word": "PSV Eindhoven",
-      "hint": "Tech fair",
+      "hint": "Netherlands",
       "difficulty": "hard"
     },
     {
       "word": "Galatasaray",
-      "hint": "Ferry crossing",
+      "hint": "Turkey",
       "difficulty": "easy"
     },
     {
       "word": "Feyenoord",
-      "hint": "Bike commute",
-      "difficulty": "medium"
-    },
-    {
-      "word": "RB Salzburg",
-      "hint": "Mountain hike",
+      "hint": "Dutch",
       "difficulty": "medium"
     },
     {
       "word": "Dynamo Kyiv",
-      "hint": "Cold winter",
+      "hint": "Eastern Europe",
       "difficulty": "hard"
     },
     {
       "word": "Sporting CP",
-      "hint": "Sunset coffee",
+      "hint": "Green and white",
       "difficulty": "hard"
     },
     {
       "word": "Red Star Belgrade",
-      "hint": "Derby chaos",
+      "hint": "Balkans",
       "difficulty": "hard"
     },
     {
       "word": "Basel",
-      "hint": "Snow day",
+      "hint": "Switzerland",
       "difficulty": "hard"
     },
     {
       "word": "Anderlecht",
-      "hint": "Tourist queue",
+      "hint": "Belgium",
       "difficulty": "medium"
     },
     {
       "word": "Lyon",
-      "hint": "Bistro meal",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Ferencváros",
-      "hint": "Warm bath",
+      "hint": "Ligue 1",
       "difficulty": "medium"
     },
     {
       "word": "Dinamo Zagreb",
-      "hint": "Quiet morning",
+      "hint": "Croatia",
       "difficulty": "medium"
     },
     {
       "word": "Copenhagen",
-      "hint": "Cozy candles",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Young Boys",
-      "hint": "Alpine chill",
+      "hint": "Scandinavia",
       "difficulty": "medium"
     },
     {
       "word": "Rangers",
-      "hint": "Pub argument",
+      "hint": "Scotland",
       "difficulty": "easy"
     },
     {
       "word": "Schalke 04",
-      "hint": "Rainy Monday",
+      "hint": "Ruhr derby",
       "difficulty": "medium"
     },
     {
       "word": "Bayer Leverkusen",
-      "hint": "Chemistry class",
+      "hint": "Bundesliga",
       "difficulty": "medium"
     },
     {
       "word": "Wolfsburg",
-      "hint": "Road trip",
+      "hint": "Company club",
       "difficulty": "medium"
     },
     {
       "word": "Robert Lewandowski",
-      "hint": "Early alarm",
+      "hint": "Striker",
       "difficulty": "easy"
     },
     {
       "word": "Kylian Mbappé",
-      "hint": "Turbo boost",
+      "hint": "Speed",
       "difficulty": "easy"
     },
     {
       "word": "Neymar",
-      "hint": "Party season",
+      "hint": "Skills",
       "difficulty": "easy"
     },
     {
       "word": "Samuel Eto'o",
-      "hint": "Serial winner",
+      "hint": "Africa",
       "difficulty": "medium"
     },
     {
       "word": "Andriy Shevchenko",
-      "hint": "Poker face",
+      "hint": "Milan legend",
       "difficulty": "easy"
     },
     {
       "word": "Franck Ribéry",
-      "hint": "Hair salon",
+      "hint": "Winger",
       "difficulty": "hard"
     },
     {
       "word": "Thomas Müller",
-      "hint": "Cheeky grin",
+      "hint": "One-club man",
       "difficulty": "easy"
     },
     {
       "word": "Andrea Pirlo",
-      "hint": "Cool thinker",
+      "hint": "Playmaker",
       "difficulty": "easy"
     },
     {
       "word": "David Villa",
-      "hint": "Lunch break",
+      "hint": "Spain",
       "difficulty": "medium"
     },
     {
       "word": "Penalty shootout",
-      "hint": "Sweaty palms",
+      "hint": "Nerves",
       "difficulty": "medium"
     },
     {
       "word": "Away goals",
-      "hint": "Tie-break math",
+      "hint": "Old rule",
       "difficulty": "medium"
     },
     {
       "word": "Champions League anthem",
-      "hint": "Goosebumps moment",
+      "hint": "Goosebumps",
       "difficulty": "hard"
     },
     {
       "word": "Miracle of Istanbul",
-      "hint": "Half-time pep talk",
+      "hint": "Comeback",
       "difficulty": "hard"
     },
     {
       "word": "Group stage",
-      "hint": "Tuesday nights",
+      "hint": "Autumn",
       "difficulty": "easy"
     },
     {
       "word": "José Mourinho",
-      "hint": "Press conference",
+      "hint": "Mind games",
       "difficulty": "easy"
     },
     {
       "word": "Carlo Ancelotti",
-      "hint": "Peaceful dugout",
+      "hint": "Calm",
       "difficulty": "medium"
     },
     {
       "word": "Jürgen Klopp",
-      "hint": "Loud touchline",
+      "hint": "Energy",
       "difficulty": "easy"
     },
     {
       "word": "Pep Guardiola",
-      "hint": "Tactical board",
+      "hint": "Tactics",
       "difficulty": "easy"
     }
   ]

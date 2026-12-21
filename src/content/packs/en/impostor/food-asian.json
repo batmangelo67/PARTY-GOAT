@@ -11,227 +11,227 @@
   "items": [
     {
       "word": "Sushi",
-      "hint": "Lunch out",
+      "hint": "Raw fish",
       "difficulty": "easy"
     },
     {
       "word": "Spring rolls",
-      "hint": "Buffet line",
+      "hint": "Crispy",
       "difficulty": "easy"
     },
     {
       "word": "Egg fried rice",
-      "hint": "Midnight munch",
+      "hint": "Takeaway",
       "difficulty": "easy"
     },
     {
       "word": "Chow mein",
-      "hint": "Friday cheat",
+      "hint": "Noodles",
       "difficulty": "easy"
     },
     {
       "word": "Teriyaki",
-      "hint": "Messy hands",
+      "hint": "Sweet glaze",
       "difficulty": "easy"
     },
     {
       "word": "Miso soup",
-      "hint": "Cosy hangover",
+      "hint": "Japanese",
       "difficulty": "easy"
     },
     {
       "word": "Pad thai",
-      "hint": "Street food stall",
+      "hint": "Thailand",
       "difficulty": "easy"
     },
     {
       "word": "Samosa",
-      "hint": "Cricket match",
+      "hint": "Triangle",
       "difficulty": "easy"
     },
     {
       "word": "Naan",
-      "hint": "Tear-off bread",
+      "hint": "Bread",
       "difficulty": "easy"
     },
     {
       "word": "Onigiri",
-      "hint": "Hungry commute",
+      "hint": "Rice",
       "difficulty": "easy"
     },
     {
       "word": "Tempura",
-      "hint": "Fried Friday",
+      "hint": "Batter",
       "difficulty": "easy"
     },
     {
       "word": "Dim sum",
-      "hint": "Sunday brunch",
+      "hint": "Steamer",
       "difficulty": "easy"
     },
     {
       "word": "Bulgogi",
-      "hint": "Family table",
+      "hint": "Korean BBQ",
       "difficulty": "easy"
     },
     {
       "word": "Biryani",
-      "hint": "Big celebration",
+      "hint": "Spiced rice",
       "difficulty": "easy"
     },
     {
       "word": "Wonton soup",
-      "hint": "Cold night in",
+      "hint": "Dumplings",
       "difficulty": "easy"
     },
     {
       "word": "Ramen",
-      "hint": "Rainy night",
+      "hint": "Broth",
       "difficulty": "easy"
     },
     {
       "word": "Pho",
-      "hint": "Early morning queue",
+      "hint": "Vietnam",
       "difficulty": "easy"
     },
     {
       "word": "Satay",
-      "hint": "Holiday wander",
+      "hint": "Peanut sauce",
       "difficulty": "easy"
     },
     {
       "word": "Gyoza",
-      "hint": "Quick lunch special",
+      "hint": "Pan-fried",
       "difficulty": "medium"
     },
     {
       "word": "Bao",
-      "hint": "Cute snack",
+      "hint": "Fluffy bun",
       "difficulty": "medium"
     },
     {
       "word": "Kimchi",
-      "hint": "Spicy challenge",
+      "hint": "Fermented",
       "difficulty": "medium"
     },
     {
       "word": "Mapo tofu",
-      "hint": "Spicy dare",
+      "hint": "Sichuan",
       "difficulty": "medium"
     },
     {
       "word": "Kung pao chicken",
-      "hint": "Office lunch order",
+      "hint": "Peanuts",
       "difficulty": "medium"
     },
     {
       "word": "Bibimbap",
-      "hint": "Colourful bowl",
+      "hint": "Bowl",
       "difficulty": "medium"
     },
     {
       "word": "Sashimi",
-      "hint": "Special occasion",
+      "hint": "Slices",
       "difficulty": "medium"
     },
     {
       "word": "Banh mi",
-      "hint": "Sandwich craving",
+      "hint": "Baguette",
       "difficulty": "medium"
     },
     {
       "word": "Tom yum",
-      "hint": "Cold cure",
+      "hint": "Sour soup",
       "difficulty": "medium"
     },
     {
       "word": "Pad see ew",
-      "hint": "Noodle challenge",
+      "hint": "Wide noodles",
       "difficulty": "medium"
     },
     {
       "word": "Yakitori",
-      "hint": "Late bar crawl",
+      "hint": "Skewers",
       "difficulty": "medium"
     },
     {
       "word": "Tteokbokki",
-      "hint": "Spicy snack",
+      "hint": "Rice cakes",
       "difficulty": "medium"
     },
     {
       "word": "Udon",
-      "hint": "Cold day",
+      "hint": "Thick noodles",
       "difficulty": "medium"
     },
     {
       "word": "Okonomiyaki",
-      "hint": "Griddle night",
+      "hint": "Pancake",
       "difficulty": "medium"
     },
     {
       "word": "Paneer tikka",
-      "hint": "Veggie date",
+      "hint": "Indian",
       "difficulty": "medium"
     },
     {
       "word": "Prawn crackers",
-      "hint": "Free starter",
+      "hint": "Puffy",
       "difficulty": "medium"
     },
     {
       "word": "Green curry",
-      "hint": "Spicy Thursday",
+      "hint": "Coconut",
       "difficulty": "medium"
     },
     {
       "word": "Sticky rice",
-      "hint": "Sweet tooth",
+      "hint": "Mango",
       "difficulty": "medium"
     },
     {
       "word": "Laksa",
-      "hint": "Spicy broth",
+      "hint": "Malaysia",
       "difficulty": "hard"
     },
     {
       "word": "Katsu curry",
-      "hint": "Crispy comfort",
+      "hint": "Breaded",
       "difficulty": "hard"
     },
     {
       "word": "Rogan josh",
-      "hint": "Slow braise",
+      "hint": "Lamb",
       "difficulty": "hard"
     },
     {
       "word": "Sukiyaki",
-      "hint": "Hot pot party",
+      "hint": "Hot pot",
       "difficulty": "hard"
     },
     {
       "word": "Dan dan noodles",
-      "hint": "Street vendor",
+      "hint": "Chilli oil",
       "difficulty": "hard"
     },
     {
       "word": "Congee",
-      "hint": "Porridge at dawn",
+      "hint": "Porridge",
       "difficulty": "hard"
     },
     {
       "word": "Dosa",
-      "hint": "Crispy crepe",
+      "hint": "South India",
       "difficulty": "hard"
     },
     {
       "word": "Hainanese chicken rice",
-      "hint": "Food court",
+      "hint": "Singapore",
       "difficulty": "hard"
     },
     {
       "word": "Char siu",
-      "hint": "Shiny roast",
+      "hint": "Barbecue pork",
       "difficulty": "hard"
     }
   ]

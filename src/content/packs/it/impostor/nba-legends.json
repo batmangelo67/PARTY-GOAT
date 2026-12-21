@@ -12,227 +12,197 @@
   "items": [
     {
       "word": "Allen Iverson",
-      "hint": "Ritmo da strada",
+      "hint": "Crossover",
       "difficulty": "easy"
     },
     {
       "word": "Charles Barkley",
-      "hint": "Opinioni forti",
+      "hint": "Opinionista",
       "difficulty": "easy"
     },
     {
       "word": "Scottie Pippen",
-      "hint": "Piedi veloci",
+      "hint": "Spalla di Jordan",
       "difficulty": "easy"
     },
     {
       "word": "Hakeem Olajuwon",
-      "hint": "Passi da ballerino",
+      "hint": "Nigeria",
       "difficulty": "easy"
     },
     {
       "word": "Patrick Ewing",
-      "hint": "Muro al centro",
+      "hint": "Knicks",
       "difficulty": "easy"
     },
     {
       "word": "Karl Malone",
-      "hint": "Lavoro quotidiano",
+      "hint": "Il Postino",
       "difficulty": "easy"
     },
     {
       "word": "John Stockton",
-      "hint": "Vita semplice",
+      "hint": "Assist",
       "difficulty": "easy"
     },
     {
       "word": "Dwyane Wade",
-      "hint": "Ritmo della notte",
+      "hint": "Miami",
       "difficulty": "easy"
     },
     {
       "word": "Chris Paul",
-      "hint": "Cervello sveglio",
+      "hint": "Playmaker",
       "difficulty": "easy"
     },
     {
       "word": "Kevin Garnett",
-      "hint": "Motore sempre acceso",
+      "hint": "Intensità",
       "difficulty": "easy"
     },
     {
       "word": "Paul Pierce",
-      "hint": "Chiacchiere in campo",
+      "hint": "Boston",
       "difficulty": "easy"
     },
     {
       "word": "Ray Allen",
-      "hint": "Tiro in silenzio",
+      "hint": "Tiratore",
       "difficulty": "easy"
     },
     {
       "word": "Dikembe Mutombo",
-      "hint": "Cuore grande",
+      "hint": "Dito alzato",
       "difficulty": "easy"
     },
     {
       "word": "Tony Parker",
-      "hint": "Penetrazione veloce",
+      "hint": "Francia",
       "difficulty": "easy"
     },
     {
       "word": "Manu Ginóbili",
-      "hint": "Colpi a sorpresa",
+      "hint": "Argentina",
       "difficulty": "easy"
     },
     {
       "word": "Pau Gasol",
-      "hint": "Tiro in avvicinamento",
+      "hint": "Spagna",
       "difficulty": "easy"
     },
     {
       "word": "Steve Nash",
-      "hint": "Passaggi di seta",
+      "hint": "Canada",
       "difficulty": "easy"
     },
     {
       "word": "Julius Erving",
-      "hint": "Libertà in aria",
+      "hint": "Dr. J",
       "difficulty": "easy"
     },
     {
       "word": "Oscar Robertson",
-      "hint": "Statistiche da ricordare",
+      "hint": "Tripla doppia",
       "difficulty": "medium"
     },
     {
       "word": "Jerry West",
-      "hint": "Capelli in ordine",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Elgin Baylor",
-      "hint": "Anni sessanta",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Bob Pettit",
-      "hint": "Campione dimenticato",
-      "difficulty": "medium"
-    },
-    {
-      "word": "George Mikan",
-      "hint": "Anni quaranta",
+      "hint": "Logo NBA",
       "difficulty": "medium"
     },
     {
       "word": "Bob Cousy",
-      "hint": "Palleggio elegante",
+      "hint": "Celtics anni 50",
       "difficulty": "medium"
     },
     {
       "word": "Tracy McGrady",
-      "hint": "Gioco sbarazzino",
+      "hint": "Realizzatore",
       "difficulty": "medium"
     },
     {
       "word": "Vince Carter",
-      "hint": "Salto da capogiro",
+      "hint": "Schiacciate",
       "difficulty": "medium"
     },
     {
       "word": "Gary Payton",
-      "hint": "Parlatore in campo",
+      "hint": "Il Guanto",
       "difficulty": "medium"
     },
     {
       "word": "Shawn Kemp",
-      "hint": "Decolli spettacolari",
+      "hint": "Seattle",
       "difficulty": "medium"
     },
     {
       "word": "Chris Webber",
-      "hint": "Schiena dritta",
+      "hint": "Sacramento",
       "difficulty": "medium"
     },
     {
       "word": "Grant Hill",
-      "hint": "Eleganza tranquilla",
+      "hint": "Infortuni",
       "difficulty": "medium"
     },
     {
       "word": "Jason Kidd",
-      "hint": "Vista da regista",
+      "hint": "Regista",
       "difficulty": "medium"
     },
     {
       "word": "Reggie Miller",
-      "hint": "Sfida di nervi",
+      "hint": "Indiana",
       "difficulty": "medium"
     },
     {
       "word": "Dražen Petrović",
-      "hint": "Tiro dalla distanza",
+      "hint": "Croazia",
       "difficulty": "medium"
     },
     {
       "word": "Toni Kukoč",
-      "hint": "Versatile e forte",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Pete Maravich",
-      "hint": "Trucchi da circo",
+      "hint": "Chicago",
       "difficulty": "medium"
     },
     {
       "word": "David Robinson",
-      "hint": "Stoppate in serie",
+      "hint": "Ammiraglio",
       "difficulty": "medium"
     },
     {
       "word": "Dream Team",
-      "hint": "Tutti campioni",
+      "hint": "Barcellona 92",
       "difficulty": "hard"
     },
     {
       "word": "Showtime",
-      "hint": "Festa sul parquet",
+      "hint": "Lakers anni 80",
       "difficulty": "hard"
     },
     {
       "word": "Bad Boys",
-      "hint": "Falli e nervi",
+      "hint": "Detroit",
       "difficulty": "hard"
     },
     {
       "word": "Three-peat",
-      "hint": "Serie infinita",
+      "hint": "Tre titoli",
       "difficulty": "hard"
     },
     {
       "word": "Finals MVP",
-      "hint": "Sorriso di giugno",
+      "hint": "Premio",
       "difficulty": "hard"
     },
     {
       "word": "Hall of Fame",
-      "hint": "Corridoio dei ricordi",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Tanking",
-      "hint": "Strategia sul fondo",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Hack-a-Shaq",
-      "hint": "Tattica scomoda",
+      "hint": "Leggende",
       "difficulty": "hard"
     },
     {
       "word": "Buzzer beater",
-      "hint": "Sirena al volo",
+      "hint": "Sirena",
       "difficulty": "hard"
     }
   ]

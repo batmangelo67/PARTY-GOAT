@@ -178,16 +178,6 @@
       ]
     },
     {
-      "text": "Words ending in -ISH",
-      "examples": [
-        "British",
-        "Childish",
-        "Selfish",
-        "Polish",
-        "Spanish"
-      ]
-    },
-    {
       "text": "Words ending in -EN",
       "examples": [
         "Chicken",
@@ -205,16 +195,6 @@
         "Estimate",
         "Chocolate",
         "Celebrate"
-      ]
-    },
-    {
-      "text": "Words ending in -ESS",
-      "examples": [
-        "Princess",
-        "Waitress",
-        "Goddess",
-        "Lioness",
-        "Actress"
       ]
     },
     {
@@ -264,16 +244,6 @@
         "Prefix",
         "Prevent",
         "Premium"
-      ]
-    },
-    {
-      "text": "Words starting with BI",
-      "examples": [
-        "Bicycle",
-        "Biscuit",
-        "Binary",
-        "Bionic",
-        "Billion"
       ]
     },
     {
@@ -347,16 +317,6 @@
       ]
     },
     {
-      "text": "Words starting with SN",
-      "examples": [
-        "Snake",
-        "Sneeze",
-        "Snail",
-        "Snack",
-        "Sniff"
-      ]
-    },
-    {
       "text": "Words starting with CO",
       "examples": [
         "Cookie",
@@ -364,16 +324,6 @@
         "Cotton",
         "Colour",
         "Corner"
-      ]
-    },
-    {
-      "text": "Words starting with GL",
-      "examples": [
-        "Glass",
-        "Glove",
-        "Glide",
-        "Globe",
-        "Glitter"
       ]
     },
     {
@@ -394,15 +344,6 @@
         "Sparrow",
         "Splash",
         "Speech"
-      ]
-    },
-    {
-      "text": "Words starting with WH",
-      "examples": [
-        "Whale",
-        "Wheel",
-        "Whisper",
-        "Whistle"
       ]
     },
     {
@@ -432,56 +373,6 @@
         "Noon",
         "Stats",
         "Tenet"
-      ]
-    },
-    {
-      "text": "Palindromes",
-      "examples": [
-        "Kayak",
-        "Radar",
-        "Racecar",
-        "Civic",
-        "Level"
-      ]
-    },
-    {
-      "text": "Words with a silent K",
-      "examples": [
-        "Knife",
-        "Knee",
-        "Knot",
-        "Knight",
-        "Knuckle"
-      ]
-    },
-    {
-      "text": "Words with a silent W",
-      "examples": [
-        "Write",
-        "Wrong",
-        "Wrap",
-        "Wrist",
-        "Sword"
-      ]
-    },
-    {
-      "text": "Words with a silent L",
-      "examples": [
-        "Walk",
-        "Talk",
-        "Half",
-        "Calm",
-        "Chalk"
-      ]
-    },
-    {
-      "text": "Words with a silent G",
-      "examples": [
-        "Gnat",
-        "Sign",
-        "Design",
-        "Foreign",
-        "Gnaw"
       ]
     },
     {
@@ -522,16 +413,6 @@
         "Elephant",
         "Restaurant",
         "Mantle"
-      ]
-    },
-    {
-      "text": "Words containing CAT",
-      "examples": [
-        "Scatter",
-        "Catch",
-        "Cathedral",
-        "Category",
-        "Certificate"
       ]
     },
     {
@@ -612,16 +493,6 @@
         "Backbone",
         "Backdoor",
         "Backstage"
-      ]
-    },
-    {
-      "text": "Compound words with SNOW",
-      "examples": [
-        "Snowflake",
-        "Snowman",
-        "Snowboard",
-        "Snowdrop",
-        "Snowstorm"
       ]
     },
     {

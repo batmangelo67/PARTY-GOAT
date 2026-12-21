@@ -12,232 +12,232 @@
   "items": [
     {
       "word": "Juventus",
-      "hint": "Sunday lunch",
+      "hint": "Black and white",
       "difficulty": "easy"
     },
     {
       "word": "Inter Milan",
-      "hint": "Matchday queue",
+      "hint": "Nerazzurri",
       "difficulty": "easy"
     },
     {
       "word": "AC Milan",
-      "hint": "Early kickoff",
+      "hint": "Rossoneri",
       "difficulty": "medium"
     },
     {
       "word": "Napoli",
-      "hint": "Summer heat",
+      "hint": "Maradona",
       "difficulty": "easy"
     },
     {
       "word": "Roma",
-      "hint": "Tourist selfies",
+      "hint": "Capital",
       "difficulty": "easy"
     },
     {
       "word": "Lazio",
-      "hint": "Rainy Sunday",
+      "hint": "Eagle",
       "difficulty": "easy"
     },
     {
       "word": "Fiorentina",
-      "hint": "Art class",
+      "hint": "Purple",
       "difficulty": "hard"
     },
     {
       "word": "Atalanta",
-      "hint": "Ancient history",
+      "hint": "Bergamo",
       "difficulty": "hard"
     },
     {
       "word": "Torino",
-      "hint": "Winter breakfast",
+      "hint": "Granata",
       "difficulty": "medium"
     },
     {
       "word": "Bologna",
-      "hint": "Student city",
+      "hint": "Emilia",
       "difficulty": "medium"
     },
     {
       "word": "Genoa",
-      "hint": "Harbour walk",
+      "hint": "Oldest club",
       "difficulty": "medium"
     },
     {
       "word": "Verona",
-      "hint": "Valentine's date",
+      "hint": "Romeo and Juliet",
       "difficulty": "easy"
     },
     {
       "word": "Como",
-      "hint": "Summer escape",
+      "hint": "Lake",
       "difficulty": "medium"
     },
     {
       "word": "Venezia",
-      "hint": "Sinking feeling",
+      "hint": "Canals",
       "difficulty": "medium"
     },
     {
       "word": "Monza",
-      "hint": "Fast lane",
+      "hint": "Racetrack",
       "difficulty": "medium"
     },
     {
       "word": "Cagliari",
-      "hint": "Beach holiday",
+      "hint": "Sardinia",
       "difficulty": "medium"
     },
     {
       "word": "Udinese",
-      "hint": "Wine tasting",
+      "hint": "Friuli",
       "difficulty": "medium"
     },
     {
       "word": "Francesco Totti",
-      "hint": "Bedroom posters",
+      "hint": "One-club man",
       "difficulty": "easy"
     },
     {
       "word": "Paolo Maldini",
-      "hint": "Family business",
+      "hint": "Defender",
       "difficulty": "easy"
     },
     {
       "word": "Roberto Baggio",
-      "hint": "Heartbreak",
+      "hint": "Ponytail",
       "difficulty": "easy"
     },
     {
       "word": "Alessandro Del Piero",
-      "hint": "Long flight",
+      "hint": "Free kicks",
       "difficulty": "hard"
     },
     {
       "word": "Gianluigi Buffon",
-      "hint": "Retirement party",
+      "hint": "Goalkeeper",
       "difficulty": "easy"
     },
     {
       "word": "Gianfranco Zola",
-      "hint": "Stadium tour",
+      "hint": "Chelsea",
       "difficulty": "hard"
     },
     {
       "word": "Zlatan Ibrahimović",
-      "hint": "Big talk",
+      "hint": "Sweden",
       "difficulty": "easy"
     },
     {
       "word": "Franco Baresi",
-      "hint": "Old school",
+      "hint": "Captain",
       "difficulty": "hard"
     },
     {
       "word": "Paolo Rossi",
-      "hint": "Comeback story",
+      "hint": "1982",
       "difficulty": "medium"
     },
     {
       "word": "Mario Balotelli",
-      "hint": "Dinner-party drama",
+      "hint": "Why always me",
       "difficulty": "easy"
     },
     {
       "word": "Roberto Mancini",
-      "hint": "Sharp suit",
+      "hint": "Manager",
       "difficulty": "medium"
     },
     {
       "word": "Gianluca Vialli",
-      "hint": "Champions night",
+      "hint": "Striker",
       "difficulty": "hard"
     },
     {
       "word": "Totò Schillaci",
-      "hint": "Dark horse",
+      "hint": "Italia 90",
       "difficulty": "easy"
     },
     {
       "word": "Filippo Inzaghi",
-      "hint": "Perfect timing",
+      "hint": "Poacher",
       "difficulty": "medium"
     },
     {
       "word": "Marco Materazzi",
-      "hint": "Heated argument",
+      "hint": "Zidane",
       "difficulty": "hard"
     },
     {
       "word": "Fabio Cannavaro",
-      "hint": "Polished shoes",
+      "hint": "Ballon d'Or",
       "difficulty": "easy"
     },
     {
       "word": "Dino Zoff",
-      "hint": "Second wind",
+      "hint": "Veteran keeper",
       "difficulty": "medium"
     },
     {
       "word": "Gigi Riva",
-      "hint": "Silent hero",
+      "hint": "Left foot",
       "difficulty": "medium"
     },
     {
       "word": "Scudetto",
-      "hint": "Champagne spray",
+      "hint": "Title",
       "difficulty": "medium"
     },
     {
       "word": "Catenaccio",
-      "hint": "Nil-nil draw",
+      "hint": "Defending",
       "difficulty": "hard"
     },
     {
       "word": "Azzurri",
-      "hint": "National anthem",
+      "hint": "Blue shirts",
       "difficulty": "easy"
     },
     {
       "word": "Coppa Italia",
-      "hint": "Spring knockout",
+      "hint": "Cup",
       "difficulty": "easy"
     },
     {
       "word": "Serie B",
-      "hint": "Second tier",
+      "hint": "Relegation",
       "difficulty": "medium"
     },
     {
       "word": "San Siro",
-      "hint": "Sold-out night",
+      "hint": "Big stadium",
       "difficulty": "easy"
     },
     {
       "word": "Stadio Olimpico",
-      "hint": "Derby day",
+      "hint": "Athletics track",
       "difficulty": "medium"
     },
     {
       "word": "Ultras",
-      "hint": "Terrace chants",
+      "hint": "Flares",
       "difficulty": "medium"
     },
     {
       "word": "Calciomercato",
-      "hint": "Pub gossip",
+      "hint": "Transfers",
       "difficulty": "hard"
     },
     {
       "word": "Sampdoria",
-      "hint": "Weekend trip",
+      "hint": "Port city",
       "difficulty": "medium"
     },
     {
       "word": "Parma",
-      "hint": "Long lunch",
+      "hint": "Ham",
       "difficulty": "easy"
     }
   ]

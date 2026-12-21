@@ -87,16 +87,6 @@
       ]
     },
     {
-      "text": "Frutti che iniziano con B",
-      "examples": [
-        "Banana",
-        "Bergamotto",
-        "Brugna",
-        "Bacca di goji",
-        "Blueberry"
-      ]
-    },
-    {
       "text": "Frutti estivi",
       "examples": [
         "Anguria",
@@ -229,17 +219,6 @@
       ]
     },
     {
-      "text": "Vitigni",
-      "examples": [
-        "Sangiovese",
-        "Nebbiolo",
-        "Trebbiano",
-        "Vermentino",
-        "Glera",
-        "Primitivo"
-      ]
-    },
-    {
       "text": "Birre famose",
       "examples": [
         "Heineken",
@@ -349,28 +328,6 @@
       ]
     },
     {
-      "text": "Termini da sommelier",
-      "examples": [
-        "Tannino",
-        "Corpo",
-        "Retrogusto",
-        "Aroma",
-        "Acidità",
-        "Persistenza"
-      ]
-    },
-    {
-      "text": "Cocktail a base di Prosecco",
-      "examples": [
-        "Bellini",
-        "Spritz",
-        "Mimosa",
-        "Hugo",
-        "Rossini",
-        "Puccini"
-      ]
-    },
-    {
       "text": "Cibi da street food",
       "examples": [
         "Supplì",
@@ -401,39 +358,6 @@
         "Litchi",
         "Maracuja",
         "Guava"
-      ]
-    },
-    {
-      "text": "Frutta che inizia con C",
-      "examples": [
-        "Ciliegia",
-        "Cachi",
-        "Cocco",
-        "Clementina",
-        "Cedro",
-        "Cotogna"
-      ]
-    },
-    {
-      "text": "Ortaggi che iniziano con C",
-      "examples": [
-        "Carota",
-        "Cavolo",
-        "Cetriolo",
-        "Cipolla",
-        "Cicoria",
-        "Cavolfiore"
-      ]
-    },
-    {
-      "text": "Pesci di lago",
-      "examples": [
-        "Trota",
-        "Luccio",
-        "Persico",
-        "Lavarello",
-        "Coregone",
-        "Carpa"
       ]
     },
     {
@@ -481,17 +405,6 @@
       ]
     },
     {
-      "text": "Carni di pollame",
-      "examples": [
-        "Pollo",
-        "Tacchino",
-        "Faraona",
-        "Anatra",
-        "Oca",
-        "Quaglia"
-      ]
-    },
-    {
       "text": "Cose da mettere nel panino",
       "examples": [
         "Pancetta",
@@ -500,17 +413,6 @@
         "Pomodoro",
         "Maionese",
         "Scamorza"
-      ]
-    },
-    {
-      "text": "Erbe da tisana",
-      "examples": [
-        "Camomilla",
-        "Tiglio",
-        "Menta",
-        "Malva",
-        "Melissa",
-        "Verbena"
       ]
     },
     {
@@ -533,39 +435,6 @@
         "Strozzapreti",
         "Maltagliati",
         "Cavatelli"
-      ]
-    },
-    {
-      "text": "Cose che si mettono nel tè",
-      "examples": [
-        "Limone",
-        "Miele",
-        "Latte",
-        "Zucchero",
-        "Cannella",
-        "Zenzero"
-      ]
-    },
-    {
-      "text": "Frutti che iniziano con P",
-      "examples": [
-        "Pesca",
-        "Pera",
-        "Prugna",
-        "Papaya",
-        "Pompelmo",
-        "Pesca noce"
-      ]
-    },
-    {
-      "text": "Ingredienti della caprese",
-      "examples": [
-        "Pomodoro",
-        "Mozzarella",
-        "Basilico",
-        "Olio",
-        "Sale",
-        "Origano"
       ]
     },
     {
@@ -613,38 +482,6 @@
       ]
     },
     {
-      "text": "Oli d'oliva",
-      "examples": [
-        "Extravergine",
-        "Delicato",
-        "Fruttato",
-        "Taggiasca",
-        "Leccino",
-        "Frantoio"
-      ]
-    },
-    {
-      "text": "Tipi di riso",
-      "examples": [
-        "Carnaroli",
-        "Arborio",
-        "Vialone nano",
-        "Baldo",
-        "Ribe",
-        "Originario"
-      ]
-    },
-    {
-      "text": "Frutta che inizia con F",
-      "examples": [
-        "Fragola",
-        "Fico",
-        "Feijoa",
-        "Frutto della passione",
-        "Fichi secchi"
-      ]
-    },
-    {
       "text": "Verdure a foglia",
       "examples": [
         "Lattuga",
@@ -664,17 +501,6 @@
         "Nutella",
         "Cioccolata calda",
         "Mousse al cioccolato"
-      ]
-    },
-    {
-      "text": "Cibi fermentati",
-      "examples": [
-        "Yogurt",
-        "Kefir",
-        "Crauti",
-        "Kimchi",
-        "Miso",
-        "Aceto di mele"
       ]
     },
     {
@@ -741,28 +567,6 @@
         "Crema di nocciole",
         "Miele",
         "Burro"
-      ]
-    },
-    {
-      "text": "Tipi di tè",
-      "examples": [
-        "Tè verde",
-        "Tè nero",
-        "Tè bianco",
-        "Tè oolong",
-        "Tè matcha",
-        "Rooibos"
-      ]
-    },
-    {
-      "text": "Piatti greci",
-      "examples": [
-        "Souvlaki",
-        "Moussaka",
-        "Tzatziki",
-        "Gyros",
-        "Dolmades",
-        "Baklava"
       ]
     },
     {

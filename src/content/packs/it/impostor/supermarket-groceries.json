@@ -11,242 +11,242 @@
   "items": [
     {
       "word": "Latte",
-      "hint": "Colazione veloce",
+      "hint": "Bianco",
       "difficulty": "easy"
     },
     {
       "word": "Pane",
-      "hint": "Tavola imbandita",
+      "hint": "Forno",
       "difficulty": "easy"
     },
     {
       "word": "Uova",
-      "hint": "Palestra al mattino",
+      "hint": "Gallina",
       "difficulty": "easy"
     },
     {
       "word": "Pasta",
-      "hint": "Domenica in famiglia",
+      "hint": "Scaffale",
       "difficulty": "easy"
     },
     {
       "word": "Mozzarella",
-      "hint": "Pranzo di Ferragosto",
+      "hint": "Bufala",
       "difficulty": "easy"
     },
     {
       "word": "Burro",
-      "hint": "Sapore di casa",
+      "hint": "Panetto",
       "difficulty": "easy"
     },
     {
       "word": "Banane",
-      "hint": "Spuntino sportivo",
+      "hint": "Gialle",
       "difficulty": "easy"
     },
     {
       "word": "Pomodori",
-      "hint": "Estate in terrazza",
+      "hint": "Rossi",
       "difficulty": "easy"
     },
     {
       "word": "Parmigiano",
-      "hint": "Tocco finale",
+      "hint": "Grattugiato",
       "difficulty": "easy"
     },
     {
       "word": "Cioccolato",
-      "hint": "Dopo cena",
+      "hint": "Tavoletta",
       "difficulty": "easy"
     },
     {
       "word": "Acqua minerale",
-      "hint": "Zaino da escursione",
+      "hint": "Bottiglie",
       "difficulty": "easy"
     },
     {
       "word": "Riso",
-      "hint": "Spesa mensile",
+      "hint": "Chicchi",
       "difficulty": "easy"
     },
     {
       "word": "Farina",
-      "hint": "Pasticci in cucina",
+      "hint": "Sacchetto",
       "difficulty": "medium"
     },
     {
       "word": "Zucchero",
-      "hint": "Tè delle cinque",
+      "hint": "Dolcificare",
       "difficulty": "medium"
     },
     {
       "word": "Olio d'oliva",
-      "hint": "Insalata estiva",
+      "hint": "Extravergine",
       "difficulty": "medium"
     },
     {
       "word": "Prosciutto cotto",
-      "hint": "Pranzo al volo",
+      "hint": "Affettato",
       "difficulty": "medium"
     },
     {
       "word": "Tonno in scatola",
-      "hint": "Pranzo in spiaggia",
+      "hint": "Lattina",
       "difficulty": "medium"
     },
     {
       "word": "Piselli surgelati",
-      "hint": "Freezer pieno",
+      "hint": "Freezer",
       "difficulty": "medium"
     },
     {
       "word": "Patatine in busta",
-      "hint": "Serata in pigiama",
+      "hint": "Snack",
       "difficulty": "medium"
     },
     {
       "word": "Panna da cucina",
-      "hint": "Cena improvvisata",
+      "hint": "Brick",
       "difficulty": "medium"
     },
     {
       "word": "Lattuga",
-      "hint": "Pranzo leggero",
+      "hint": "Insalata",
       "difficulty": "medium"
     },
     {
       "word": "Carote",
-      "hint": "Orto in primavera",
+      "hint": "Arancioni",
       "difficulty": "medium"
     },
     {
       "word": "Mele",
-      "hint": "Merenda a scuola",
+      "hint": "Frutta",
       "difficulty": "medium"
     },
     {
       "word": "Cipolle",
-      "hint": "Lacrime in cucina",
+      "hint": "Lacrime",
       "difficulty": "medium"
     },
     {
       "word": "Funghi champignon",
-      "hint": "Giornata di pioggia",
+      "hint": "Vaschetta",
       "difficulty": "medium"
     },
     {
       "word": "Detersivo",
-      "hint": "Pulizie di sabato",
+      "hint": "Pulizia",
       "difficulty": "medium"
     },
     {
       "word": "Carta igienica",
-      "hint": "Ultima scorta",
+      "hint": "Rotoli",
       "difficulty": "medium"
     },
     {
       "word": "Fette biscottate",
-      "hint": "Mattino di fretta",
+      "hint": "Colazione",
       "difficulty": "medium"
     },
     {
       "word": "Marmellata",
-      "hint": "Colazione di campagna",
+      "hint": "Barattolo",
       "difficulty": "medium"
     },
     {
       "word": "Passata di pomodoro",
-      "hint": "Cantina d'autunno",
+      "hint": "Bottiglia",
       "difficulty": "hard"
     },
     {
       "word": "Lievito per dolci",
-      "hint": "Torta del sabato",
+      "hint": "Bustina",
       "difficulty": "hard"
     },
     {
       "word": "Lenticchie",
-      "hint": "Buona fortuna",
+      "hint": "Legumi",
       "difficulty": "hard"
     },
     {
       "word": "Alici sott'olio",
-      "hint": "Sapore di mare",
+      "hint": "Pesce",
       "difficulty": "hard"
     },
     {
       "word": "Hummus",
-      "hint": "Dieta vegetariana",
+      "hint": "Ceci",
       "difficulty": "hard"
     },
     {
       "word": "Latte di cocco",
-      "hint": "Estate tropicale",
+      "hint": "Esotico",
       "difficulty": "hard"
     },
     {
       "word": "Cavolfiore",
-      "hint": "Odore in cucina",
+      "hint": "Ortaggio",
       "difficulty": "hard"
     },
     {
       "word": "Pangrattato",
-      "hint": "Avanzi del pranzo",
+      "hint": "Impanare",
       "difficulty": "hard"
     },
     {
       "word": "Sale grosso",
-      "hint": "Acqua che bolle",
+      "hint": "Pentola",
       "difficulty": "easy"
     },
     {
       "word": "Biscotti frollini",
-      "hint": "Pausa del pomeriggio",
+      "hint": "Inzuppare",
       "difficulty": "easy"
     },
     {
       "word": "Caffè macinato",
-      "hint": "Prima sveglia",
+      "hint": "Moka",
       "difficulty": "easy"
     },
     {
       "word": "Spugnette",
-      "hint": "Sabato delle pulizie",
+      "hint": "Piatti",
       "difficulty": "easy"
     },
     {
       "word": "Succo d'arancia",
-      "hint": "Vitamina d'inverno",
+      "hint": "Vitamina C",
       "difficulty": "easy"
     },
     {
       "word": "Tè in bustina",
-      "hint": "Pomeriggio tranquillo",
+      "hint": "Infuso",
       "difficulty": "easy"
     },
     {
       "word": "Pannolini",
-      "hint": "Notti insonni",
+      "hint": "Neonati",
       "difficulty": "medium"
     },
     {
       "word": "Carta da forno",
-      "hint": "Cottura senza sporco",
+      "hint": "Teglia",
       "difficulty": "medium"
     },
     {
       "word": "Yogurt bianco",
-      "hint": "Spuntino serale",
+      "hint": "Vasetto",
       "difficulty": "medium"
     },
     {
       "word": "Sciroppo d'acero",
-      "hint": "Brunch lento",
+      "hint": "Pancake",
       "difficulty": "hard"
     },
     {
       "word": "Fiocchi d'avena",
-      "hint": "Colazione sana",
+      "hint": "Porridge",
       "difficulty": "hard"
     }
   ]

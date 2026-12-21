@@ -11,227 +11,217 @@
   "items": [
     {
       "word": "Lego",
-      "hint": "Piedi scalzi",
+      "hint": "Mattoncini",
       "difficulty": "easy"
     },
     {
       "word": "Nutella",
-      "hint": "Colazione in fretta",
+      "hint": "Crema spalmabile",
       "difficulty": "easy"
     },
     {
       "word": "Barilla",
-      "hint": "Pranzo feriale",
+      "hint": "Pasta",
       "difficulty": "easy"
     },
     {
       "word": "Vespa",
-      "hint": "Gita in città",
+      "hint": "Scooter",
       "difficulty": "easy"
     },
     {
       "word": "Pepsi",
-      "hint": "Estate afosa",
+      "hint": "Cola",
       "difficulty": "easy"
     },
     {
       "word": "Kinder",
-      "hint": "Merenda di scuola",
+      "hint": "Bambini",
       "difficulty": "easy"
     },
     {
       "word": "Fiat",
-      "hint": "Viaggio al mare",
+      "hint": "Torino",
       "difficulty": "easy"
     },
     {
       "word": "Lavazza",
-      "hint": "Pausa in ufficio",
+      "hint": "Caffè",
       "difficulty": "easy"
     },
     {
       "word": "Ikea",
-      "hint": "Weekend di fatica",
+      "hint": "Mobili",
       "difficulty": "easy"
     },
     {
       "word": "Lamborghini",
-      "hint": "Sogno da ragazzino",
+      "hint": "Supercar",
       "difficulty": "medium"
     },
     {
       "word": "Rolex",
-      "hint": "Regalo di nozze",
+      "hint": "Orologi",
       "difficulty": "medium"
     },
     {
       "word": "Alfa Romeo",
-      "hint": "Domenica in famiglia",
+      "hint": "Biscione",
       "difficulty": "medium"
     },
     {
       "word": "Peroni",
-      "hint": "Sera tra colleghi",
+      "hint": "Birra",
       "difficulty": "medium"
     },
     {
       "word": "Martini",
-      "hint": "Festa di Capodanno",
+      "hint": "Vermouth",
       "difficulty": "medium"
     },
     {
       "word": "Ferrero",
-      "hint": "Pomeriggio di festa",
+      "hint": "Cioccolato",
       "difficulty": "medium"
     },
     {
       "word": "Dolce & Gabbana",
-      "hint": "Gala del sabato",
+      "hint": "Alta moda",
       "difficulty": "medium"
     },
     {
       "word": "Bialetti",
-      "hint": "Lunedì di fretta",
+      "hint": "Moka",
       "difficulty": "medium"
     },
     {
       "word": "Smeg",
-      "hint": "Cucina di mamma",
+      "hint": "Frigoriferi",
       "difficulty": "medium"
     },
     {
       "word": "Olivetti",
-      "hint": "Scrivania di nonno",
+      "hint": "Macchina da scrivere",
       "difficulty": "medium"
     },
     {
       "word": "Campari",
-      "hint": "Estate in piazza",
+      "hint": "Aperitivo",
       "difficulty": "medium"
     },
     {
       "word": "Moleskine",
-      "hint": "Pagina bianca",
+      "hint": "Taccuini",
       "difficulty": "medium"
     },
     {
       "word": "Lancia",
-      "hint": "Salita impegnativa",
+      "hint": "Ypsilon",
       "difficulty": "hard"
     },
     {
       "word": "Peugeot",
-      "hint": "Viaggio romantico",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Saeco",
-      "hint": "Pausa lunga",
+      "hint": "Francese",
       "difficulty": "hard"
     },
     {
       "word": "Mondadori",
-      "hint": "Lettura del sabato",
+      "hint": "Libri",
       "difficulty": "hard"
     },
     {
       "word": "Bianchi",
-      "hint": "Passione da ragazzi",
+      "hint": "Biciclette",
       "difficulty": "hard"
     },
     {
       "word": "Esselunga",
-      "hint": "Carrello pieno",
+      "hint": "Supermercato",
       "difficulty": "hard"
     },
     {
       "word": "Vodafone",
-      "hint": "Senza segnale",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Caffè Vergnano",
-      "hint": "Mattina di nebbia",
+      "hint": "Telefonia",
       "difficulty": "hard"
     },
     {
       "word": "Apple",
-      "hint": "Fila di sabato",
+      "hint": "iPhone",
       "difficulty": "easy"
     },
     {
       "word": "Milka",
-      "hint": "Pausa dolce",
+      "hint": "Mucca viola",
       "difficulty": "easy"
     },
     {
       "word": "Red Bull",
-      "hint": "Notte di esami",
+      "hint": "Energia",
       "difficulty": "easy"
     },
     {
       "word": "Sony",
-      "hint": "Regalo di compleanno",
+      "hint": "PlayStation",
       "difficulty": "easy"
     },
     {
       "word": "Chupa Chups",
-      "hint": "Gita di classe",
+      "hint": "Lecca-lecca",
       "difficulty": "easy"
     },
     {
       "word": "Samsung",
-      "hint": "Discussione a cena",
+      "hint": "Smartphone",
       "difficulty": "easy"
     },
     {
       "word": "Maserati",
-      "hint": "Sogno da ricchi",
+      "hint": "Tridente",
       "difficulty": "easy"
     },
     {
       "word": "Haribo",
-      "hint": "Sacchetto in borsa",
+      "hint": "Caramelle gommose",
       "difficulty": "easy"
     },
     {
       "word": "Lindt",
-      "hint": "Regalo di Pasqua",
+      "hint": "Svizzero",
       "difficulty": "easy"
     },
     {
       "word": "Mulino Bianco",
-      "hint": "Merenda con latte",
+      "hint": "Biscotti",
       "difficulty": "medium"
     },
     {
       "word": "Buitoni",
-      "hint": "Cena da riscaldare",
+      "hint": "Pizza surgelata",
       "difficulty": "medium"
     },
     {
       "word": "Canon",
-      "hint": "Foto di famiglia",
+      "hint": "Fotocamere",
       "difficulty": "medium"
     },
     {
       "word": "Lenovo",
-      "hint": "Ufficio di lavoro",
+      "hint": "Computer",
       "difficulty": "medium"
     },
     {
       "word": "Piaggio",
-      "hint": "Mattina in piazza",
+      "hint": "Motorini",
       "difficulty": "medium"
     },
     {
       "word": "Algida",
-      "hint": "Pomeriggio al parco",
+      "hint": "Gelati",
       "difficulty": "medium"
     },
     {
       "word": "Pirelli",
-      "hint": "Lunga autostrada",
+      "hint": "Pneumatici",
       "difficulty": "hard"
     }
   ]

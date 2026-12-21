@@ -11,227 +11,212 @@
   "items": [
     {
       "word": "Sushi",
-      "hint": "Serata di pesce",
+      "hint": "Riso e pesce",
       "difficulty": "easy"
     },
     {
       "word": "Ramen",
-      "hint": "Notte fredda",
+      "hint": "Brodo",
       "difficulty": "easy"
     },
     {
       "word": "Pad thai",
-      "hint": "Mercato notturno",
+      "hint": "Thailandia",
       "difficulty": "easy"
     },
     {
       "word": "Dim sum",
-      "hint": "Pranzo tra colleghi",
+      "hint": "Cestini di bambù",
       "difficulty": "easy"
     },
     {
       "word": "Gyoza",
-      "hint": "Dopo il lavoro",
+      "hint": "Ravioli",
       "difficulty": "easy"
     },
     {
       "word": "Tempura",
-      "hint": "Sera d'estate",
+      "hint": "Pastella",
       "difficulty": "easy"
     },
     {
       "word": "Pho",
-      "hint": "Brodo al mattino",
+      "hint": "Vietnam",
       "difficulty": "easy"
     },
     {
       "word": "Bao",
-      "hint": "Cena in centro",
+      "hint": "Panino al vapore",
       "difficulty": "easy"
     },
     {
       "word": "Yakitori",
-      "hint": "Cena di mezzanotte",
+      "hint": "Spiedini",
       "difficulty": "easy"
     },
     {
       "word": "Curry",
-      "hint": "Cena con amici",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Gỏi cuốn",
-      "hint": "Pausa di primavera",
+      "hint": "Spezie",
       "difficulty": "easy"
     },
     {
       "word": "Edamame",
-      "hint": "Birra fredda",
+      "hint": "Fagioli di soia",
       "difficulty": "easy"
     },
     {
       "word": "Chow mein",
-      "hint": "Cena da asporto",
+      "hint": "Noodles saltati",
       "difficulty": "easy"
     },
     {
       "word": "Samosa",
-      "hint": "Festa in famiglia",
+      "hint": "Triangolo",
       "difficulty": "easy"
     },
     {
       "word": "Pollo in agrodolce",
-      "hint": "Cena fuori",
+      "hint": "Ristorante cinese",
       "difficulty": "easy"
     },
     {
       "word": "Manzo al pepe",
-      "hint": "Cena di lavoro",
+      "hint": "Cinese",
       "difficulty": "easy"
     },
     {
       "word": "California roll",
-      "hint": "Cena a due",
+      "hint": "Avocado",
       "difficulty": "easy"
     },
     {
       "word": "Bubble tea",
-      "hint": "Pausa dalle lezioni",
+      "hint": "Perle",
       "difficulty": "easy"
     },
     {
       "word": "Sashimi",
-      "hint": "Pranzo di lusso",
+      "hint": "Pesce crudo",
       "difficulty": "medium"
     },
     {
       "word": "Kimchi",
-      "hint": "Scorta d'inverno",
+      "hint": "Corea",
       "difficulty": "medium"
     },
     {
       "word": "Udon",
-      "hint": "Freddo di novembre",
+      "hint": "Noodles spessi",
       "difficulty": "medium"
     },
     {
       "word": "Wonton",
-      "hint": "Serata di famiglia",
+      "hint": "Zuppa",
       "difficulty": "medium"
     },
     {
       "word": "Teriyaki",
-      "hint": "Cena alla griglia",
+      "hint": "Salsa dolce",
       "difficulty": "medium"
     },
     {
       "word": "Mapo tofu",
-      "hint": "Sfida al palato",
+      "hint": "Piccante",
       "difficulty": "medium"
     },
     {
       "word": "Onigiri",
-      "hint": "Pranzo al sacco",
+      "hint": "Alga",
       "difficulty": "medium"
     },
     {
       "word": "Mochi",
-      "hint": "Dolce di gennaio",
+      "hint": "Riso glutinoso",
       "difficulty": "medium"
     },
     {
       "word": "Naan",
-      "hint": "Pane della cena",
+      "hint": "Pane indiano",
       "difficulty": "medium"
     },
     {
       "word": "Pollo kung pao",
-      "hint": "Cena in compagnia",
+      "hint": "Arachidi",
       "difficulty": "medium"
     },
     {
       "word": "Butter chicken",
-      "hint": "Cena del sabato",
+      "hint": "India",
       "difficulty": "medium"
     },
     {
       "word": "Hot pot",
-      "hint": "Fondue d'inverno",
+      "hint": "Pentola",
       "difficulty": "medium"
     },
     {
       "word": "Dal",
-      "hint": "Cena vegetariana",
+      "hint": "Lenticchie",
       "difficulty": "medium"
     },
     {
       "word": "Tandoori chicken",
-      "hint": "Cena in giardino",
+      "hint": "Forno indiano",
       "difficulty": "medium"
     },
     {
       "word": "Okonomiyaki",
-      "hint": "Serata di festa",
+      "hint": "Frittella",
       "difficulty": "medium"
     },
     {
       "word": "Pad see ew",
-      "hint": "Pranzo di fretta",
+      "hint": "Noodles larghi",
       "difficulty": "medium"
     },
     {
       "word": "Miso",
-      "hint": "Zuppa del mattino",
+      "hint": "Soia",
       "difficulty": "medium"
     },
     {
       "word": "Tonkatsu",
-      "hint": "Pranzo di festa",
+      "hint": "Cotoletta",
       "difficulty": "medium"
     },
     {
       "word": "Bibimbap",
-      "hint": "Pranzo del weekend",
+      "hint": "Ciotola",
       "difficulty": "hard"
     },
     {
       "word": "Japchae",
-      "hint": "Cena tranquilla",
+      "hint": "Spaghetti di patata",
       "difficulty": "hard"
     },
     {
       "word": "Bulgogi",
-      "hint": "Barbecue tra amici",
+      "hint": "Barbecue coreano",
       "difficulty": "hard"
     },
     {
       "word": "Soba",
-      "hint": "Pranzo di luglio",
+      "hint": "Grano saraceno",
       "difficulty": "hard"
     },
     {
       "word": "Tom yum",
-      "hint": "Raffreddore d'inverno",
+      "hint": "Zuppa piccante",
       "difficulty": "hard"
     },
     {
       "word": "Nasi goreng",
-      "hint": "Pranzo dell'indomani",
+      "hint": "Riso fritto",
       "difficulty": "hard"
     },
     {
       "word": "Banh mi",
-      "hint": "Pranzo al sole",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Massaman",
-      "hint": "Lungo viaggio",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Gochujang",
-      "hint": "Assaggio audace",
+      "hint": "Baguette",
       "difficulty": "hard"
     }
   ]

@@ -12,157 +12,157 @@
   "items": [
     {
       "word": "Arsenal",
-      "hint": "Pre-match pint",
+      "hint": "Gunners",
       "difficulty": "easy"
     },
     {
       "word": "Chelsea",
-      "hint": "Big spending",
+      "hint": "Blues",
       "difficulty": "easy"
     },
     {
       "word": "Liverpool",
-      "hint": "Anthem singalong",
+      "hint": "Reds",
       "difficulty": "easy"
     },
     {
       "word": "Manchester United",
-      "hint": "Glory years",
+      "hint": "Red Devils",
       "difficulty": "easy"
     },
     {
       "word": "Manchester City",
-      "hint": "Treble season",
+      "hint": "Sky blue",
       "difficulty": "medium"
     },
     {
       "word": "Tottenham Hotspur",
-      "hint": "Last-minute winner",
+      "hint": "North London",
       "difficulty": "hard"
     },
     {
       "word": "Everton",
-      "hint": "Local rivalry",
+      "hint": "Merseyside",
       "difficulty": "medium"
     },
     {
       "word": "Newcastle United",
-      "hint": "Night out",
+      "hint": "Magpies",
       "difficulty": "medium"
     },
     {
       "word": "Aston Villa",
-      "hint": "Old-school crowd",
+      "hint": "Birmingham",
       "difficulty": "medium"
     },
     {
       "word": "West Ham United",
-      "hint": "Late drama",
+      "hint": "East London",
       "difficulty": "hard"
     },
     {
       "word": "Leicester City",
-      "hint": "Long odds",
+      "hint": "Fairy tale",
       "difficulty": "medium"
     },
     {
       "word": "Nottingham Forest",
-      "hint": "Medieval tales",
+      "hint": "Robin Hood",
       "difficulty": "medium"
     },
     {
       "word": "Wolverhampton Wanderers",
-      "hint": "Packed pub",
+      "hint": "Old gold",
       "difficulty": "hard"
     },
     {
       "word": "Brighton & Hove Albion",
-      "hint": "Weekend getaway",
+      "hint": "Seagulls",
       "difficulty": "medium"
     },
     {
       "word": "Real Madrid",
-      "hint": "Champions night",
+      "hint": "White shirts",
       "difficulty": "easy"
     },
     {
       "word": "Barcelona",
-      "hint": "Tapas crawl",
+      "hint": "Catalonia",
       "difficulty": "easy"
     },
     {
       "word": "Atlético Madrid",
-      "hint": "Gritty fight",
+      "hint": "Simeone",
       "difficulty": "easy"
     },
     {
       "word": "Sevilla",
-      "hint": "Hot summer",
+      "hint": "Andalusia",
       "difficulty": "medium"
     },
     {
       "word": "Valencia",
-      "hint": "Sunday market",
+      "hint": "Paella",
       "difficulty": "medium"
     },
     {
       "word": "Real Sociedad",
-      "hint": "Chilled out",
+      "hint": "Basque",
       "difficulty": "hard"
     },
     {
       "word": "Villarreal",
-      "hint": "Pottery class",
+      "hint": "Yellow Submarine",
       "difficulty": "medium"
     },
     {
       "word": "Athletic Bilbao",
-      "hint": "Tradition rules",
+      "hint": "Local players",
       "difficulty": "medium"
     },
     {
       "word": "Real Betis",
-      "hint": "Sunny day out",
+      "hint": "Green and white",
       "difficulty": "medium"
     },
     {
       "word": "Thierry Henry",
-      "hint": "Commentary box",
+      "hint": "France",
       "difficulty": "easy"
     },
     {
       "word": "Alan Shearer",
-      "hint": "Pundit's chair",
+      "hint": "Newcastle",
       "difficulty": "medium"
     },
     {
       "word": "Steven Gerrard",
-      "hint": "Long-range shot",
+      "hint": "Captain",
       "difficulty": "easy"
     },
     {
       "word": "David Beckham",
-      "hint": "Designer shades",
+      "hint": "Free kicks",
       "difficulty": "easy"
     },
     {
       "word": "Cristiano Ronaldo",
-      "hint": "Gym mirror",
+      "hint": "Portugal",
       "difficulty": "hard"
     },
     {
       "word": "Didier Drogba",
-      "hint": "Sunday hero",
+      "hint": "Ivory Coast",
       "difficulty": "easy"
     },
     {
       "word": "Sergio Agüero",
-      "hint": "Final whistle",
+      "hint": "Argentina",
       "difficulty": "medium"
     },
     {
       "word": "Mohamed Salah",
-      "hint": "Post-match interview",
+      "hint": "Egypt",
       "difficulty": "easy"
     },
     {
@@ -172,67 +172,67 @@
     },
     {
       "word": "Gary Lineker",
-      "hint": "Highlights show",
+      "hint": "Crisps",
       "difficulty": "easy"
     },
     {
       "word": "Peter Schmeichel",
-      "hint": "Bold leap",
+      "hint": "Goalkeeper",
       "difficulty": "medium"
     },
     {
       "word": "Lionel Messi",
-      "hint": "Midnight dribble",
+      "hint": "Number 10",
       "difficulty": "easy"
     },
     {
       "word": "Zinedine Zidane",
-      "hint": "Quiet genius",
+      "hint": "Headbutt",
       "difficulty": "easy"
     },
     {
       "word": "Ronaldinho",
-      "hint": "Party photos",
+      "hint": "Smile",
       "difficulty": "easy"
     },
     {
       "word": "Andrés Iniesta",
-      "hint": "Quiet hero",
+      "hint": "Midfielder",
       "difficulty": "hard"
     },
     {
       "word": "Luis Suárez",
-      "hint": "Dramatic exit",
+      "hint": "Uruguay",
       "difficulty": "easy"
     },
     {
       "word": "Fernando Torres",
-      "hint": "Injury worries",
+      "hint": "Spain",
       "difficulty": "hard"
     },
     {
       "word": "Michael Owen",
-      "hint": "Wonder kid",
+      "hint": "Young striker",
       "difficulty": "medium"
     },
     {
       "word": "Anfield",
-      "hint": "Cold night",
+      "hint": "Stadium",
       "difficulty": "easy"
     },
     {
       "word": "Old Trafford",
-      "hint": "Tour bus",
+      "hint": "Theatre of Dreams",
       "difficulty": "hard"
     },
     {
       "word": "Camp Nou",
-      "hint": "Massive crowds",
+      "hint": "Huge stadium",
       "difficulty": "medium"
     },
     {
       "word": "Crystal Palace",
-      "hint": "Sunday roar",
+      "hint": "South London",
       "difficulty": "medium"
     }
   ]

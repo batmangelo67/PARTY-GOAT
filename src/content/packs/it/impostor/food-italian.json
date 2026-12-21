@@ -11,227 +11,227 @@
   "items": [
     {
       "word": "Pizza",
-      "hint": "Venerdì sera",
+      "hint": "Forno a legna",
       "difficulty": "easy"
     },
     {
       "word": "Lasagne",
-      "hint": "Festa di famiglia",
+      "hint": "Strati",
       "difficulty": "easy"
     },
     {
       "word": "Spaghetti",
-      "hint": "Lunedì sera",
+      "hint": "Forchetta",
       "difficulty": "easy"
     },
     {
       "word": "Gnocchi",
-      "hint": "Metà settimana",
+      "hint": "Patate",
       "difficulty": "easy"
     },
     {
       "word": "Risotto",
-      "hint": "Sera di nebbia",
+      "hint": "Riso",
       "difficulty": "easy"
     },
     {
       "word": "Carbonara",
-      "hint": "Cena da single",
+      "hint": "Guanciale",
       "difficulty": "easy"
     },
     {
       "word": "Bruschetta",
-      "hint": "Sole d'agosto",
+      "hint": "Pane abbrustolito",
       "difficulty": "easy"
     },
     {
       "word": "Focaccia",
-      "hint": "Spuntino da passeggio",
+      "hint": "Olio",
       "difficulty": "easy"
     },
     {
       "word": "Minestrone",
-      "hint": "Frigo svuotato",
+      "hint": "Verdure",
       "difficulty": "easy"
     },
     {
       "word": "Polpette",
-      "hint": "Cucina di famiglia",
+      "hint": "Sugo",
       "difficulty": "easy"
     },
     {
       "word": "Frittata",
-      "hint": "Pranzo improvvisato",
+      "hint": "Uova",
       "difficulty": "easy"
     },
     {
       "word": "Insalata caprese",
-      "hint": "Tavola d'estate",
+      "hint": "Mozzarella",
       "difficulty": "easy"
     },
     {
       "word": "Cotoletta",
-      "hint": "Cena del sabato",
+      "hint": "Impanata",
       "difficulty": "easy"
     },
     {
       "word": "Arrosto",
-      "hint": "Domenica in famiglia",
+      "hint": "Domenica",
       "difficulty": "easy"
     },
     {
       "word": "Pasta al pomodoro",
-      "hint": "Estate in terrazza",
+      "hint": "Basilico",
       "difficulty": "easy"
     },
     {
       "word": "Parmigiana",
-      "hint": "Teglia d'agosto",
+      "hint": "Melanzane",
       "difficulty": "easy"
     },
     {
       "word": "Tortellini",
-      "hint": "Cena d'inverno",
+      "hint": "Ripieni",
       "difficulty": "easy"
     },
     {
       "word": "Bistecca",
-      "hint": "Cena da grandi",
+      "hint": "Griglia",
       "difficulty": "easy"
     },
     {
       "word": "Pasta e fagioli",
-      "hint": "Piatto d'inverno",
+      "hint": "Legumi",
       "difficulty": "medium"
     },
     {
       "word": "Tagliatelle al ragù",
-      "hint": "Domenica dai nonni",
+      "hint": "Bologna",
       "difficulty": "medium"
     },
     {
       "word": "Ravioli",
-      "hint": "Pranzo con ospiti",
+      "hint": "Ricotta e spinaci",
       "difficulty": "medium"
     },
     {
       "word": "Penne all'arrabbiata",
-      "hint": "Cena in fretta",
+      "hint": "Peperoncino",
       "difficulty": "medium"
     },
     {
       "word": "Crostini",
-      "hint": "Prima del pasto",
+      "hint": "Antipasto",
       "difficulty": "medium"
     },
     {
       "word": "Pollo alla cacciatora",
-      "hint": "Cena autunnale",
+      "hint": "Pomodoro e olive",
       "difficulty": "medium"
     },
     {
       "word": "Pollo al limone",
-      "hint": "Pranzo di primavera",
+      "hint": "Agrumi",
       "difficulty": "medium"
     },
     {
       "word": "Insalata di pollo",
-      "hint": "Pic-nic in campagna",
+      "hint": "Fredda",
       "difficulty": "medium"
     },
     {
       "word": "Pasta al forno",
-      "hint": "Festa di Ferragosto",
+      "hint": "Teglia",
       "difficulty": "medium"
     },
     {
       "word": "Involtini",
-      "hint": "Serata tra amici",
+      "hint": "Arrotolati",
       "difficulty": "medium"
     },
     {
       "word": "Cannelloni",
-      "hint": "Festa di Natale",
+      "hint": "Besciamella",
       "difficulty": "medium"
     },
     {
       "word": "Carpaccio",
-      "hint": "Cena elegante",
+      "hint": "Fettine crude",
       "difficulty": "medium"
     },
     {
       "word": "Bresaola",
-      "hint": "Merenda in montagna",
+      "hint": "Valtellina",
       "difficulty": "medium"
     },
     {
       "word": "Penne al salmone",
-      "hint": "Pranzo del sabato",
+      "hint": "Panna",
       "difficulty": "medium"
     },
     {
       "word": "Zucchine ripiene",
-      "hint": "Estate dell'orto",
+      "hint": "Orto",
       "difficulty": "medium"
     },
     {
       "word": "Scaloppine",
-      "hint": "Cena di compleanno",
+      "hint": "Vino bianco",
       "difficulty": "medium"
     },
     {
       "word": "Zuppa di ceci",
-      "hint": "Cena d'autunno",
+      "hint": "Inverno",
       "difficulty": "medium"
     },
     {
       "word": "Braciole",
-      "hint": "Domenica di pioggia",
+      "hint": "Carne",
       "difficulty": "medium"
     },
     {
       "word": "Peperonata",
-      "hint": "Cena di luglio",
+      "hint": "Contorno estivo",
       "difficulty": "hard"
     },
     {
       "word": "Crespelle",
-      "hint": "Colazione di festa",
+      "hint": "Sottili",
       "difficulty": "hard"
     },
     {
       "word": "Insalata russa",
-      "hint": "Cenone",
+      "hint": "Maionese",
       "difficulty": "hard"
     },
     {
       "word": "Pasta e patate",
-      "hint": "Tempi difficili",
+      "hint": "Napoli",
       "difficulty": "hard"
     },
     {
       "word": "Pappardelle",
-      "hint": "Cena di gala",
+      "hint": "Larghe",
       "difficulty": "hard"
     },
     {
       "word": "Brodo",
-      "hint": "Giorno di malattia",
+      "hint": "Malattia",
       "difficulty": "hard"
     },
     {
       "word": "Vellutata",
-      "hint": "Cena leggera",
+      "hint": "Crema di verdure",
       "difficulty": "hard"
     },
     {
       "word": "Torta salata",
-      "hint": "Picnic di primavera",
+      "hint": "Sfoglia",
       "difficulty": "hard"
     },
     {
       "word": "Sformato di verdure",
-      "hint": "Cena di riguardo",
+      "hint": "Forno",
       "difficulty": "hard"
     }
   ]

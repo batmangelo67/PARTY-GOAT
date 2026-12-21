@@ -11,227 +11,207 @@
   "items": [
     {
       "word": "Dog",
-      "hint": "Doorstep wait",
+      "hint": "Pet",
       "difficulty": "easy"
     },
     {
       "word": "Cat",
-      "hint": "Sunny windowsill",
+      "hint": "Whiskers",
       "difficulty": "easy"
     },
     {
       "word": "Elephant",
-      "hint": "Wildlife documentary",
+      "hint": "Heavyweight",
       "difficulty": "easy"
     },
     {
       "word": "Penguin",
-      "hint": "Cold feet",
+      "hint": "Can't fly",
       "difficulty": "easy"
     },
     {
       "word": "Giraffe",
-      "hint": "Top shelf",
+      "hint": "Spots",
       "difficulty": "easy"
     },
     {
       "word": "Kangaroo",
-      "hint": "Rugby fans",
+      "hint": "Jumping",
       "difficulty": "easy"
     },
     {
       "word": "Dolphin",
-      "hint": "Holiday boat trip",
+      "hint": "Clever",
       "difficulty": "easy"
     },
     {
       "word": "Owl",
-      "hint": "Library quiet",
+      "hint": "Night",
       "difficulty": "easy"
     },
     {
       "word": "Snake",
-      "hint": "Sudden shiver",
+      "hint": "Venom",
       "difficulty": "easy"
     },
     {
       "word": "Horse",
-      "hint": "Pony club",
+      "hint": "Riding",
       "difficulty": "easy"
     },
     {
       "word": "Monkey",
-      "hint": "Mischief maker",
+      "hint": "Climbing",
       "difficulty": "easy"
     },
     {
       "word": "Bee",
-      "hint": "Spelling test",
+      "hint": "Flowers",
       "difficulty": "easy"
     },
     {
       "word": "Rabbit",
-      "hint": "Magic hat",
+      "hint": "Burrow",
       "difficulty": "easy"
     },
     {
       "word": "Frog",
-      "hint": "Wet wellies",
+      "hint": "Pond",
       "difficulty": "easy"
     },
     {
       "word": "Shark",
-      "hint": "Wetsuit day",
+      "hint": "Sharp teeth",
       "difficulty": "easy"
     },
     {
       "word": "Bear",
-      "hint": "Picnic raid",
+      "hint": "Hibernation",
       "difficulty": "easy"
     },
     {
       "word": "Pig",
-      "hint": "Fancy truffle",
+      "hint": "Mud",
       "difficulty": "easy"
     },
     {
       "word": "Lion",
-      "hint": "Sunset",
+      "hint": "Savanna",
       "difficulty": "easy"
     },
     {
       "word": "Octopus",
-      "hint": "Clever puzzle",
+      "hint": "Tentacles",
       "difficulty": "medium"
     },
     {
       "word": "Sloth",
-      "hint": "Snooze button",
+      "hint": "Slow",
       "difficulty": "medium"
     },
     {
       "word": "Flamingo",
-      "hint": "Pool float",
+      "hint": "Pink",
       "difficulty": "medium"
     },
     {
       "word": "Panda",
-      "hint": "Cuddly toys",
+      "hint": "Black and white",
       "difficulty": "medium"
     },
     {
       "word": "Hedgehog",
-      "hint": "Autumn leaves",
+      "hint": "Garden",
       "difficulty": "medium"
     },
     {
       "word": "Woodpecker",
-      "hint": "Early riser",
+      "hint": "Trees",
       "difficulty": "medium"
     },
     {
       "word": "Chameleon",
-      "hint": "Costume party",
+      "hint": "Camouflage",
       "difficulty": "medium"
     },
     {
       "word": "Seahorse",
-      "hint": "Fairground ride",
+      "hint": "Coral reef",
       "difficulty": "medium"
     },
     {
       "word": "Koala",
-      "hint": "Cuddle session",
+      "hint": "Australia",
       "difficulty": "medium"
     },
     {
       "word": "Wolf",
-      "hint": "Howling neighbour",
+      "hint": "Howling",
       "difficulty": "medium"
     },
     {
       "word": "Gorilla",
-      "hint": "Big hugs",
+      "hint": "Rainforest",
       "difficulty": "medium"
     },
     {
       "word": "Otter",
-      "hint": "Holding hands",
+      "hint": "River",
       "difficulty": "medium"
     },
     {
       "word": "Hummingbird",
-      "hint": "Speed demon",
+      "hint": "Tiny",
       "difficulty": "medium"
     },
     {
       "word": "Jellyfish",
-      "hint": "Lava lamp",
+      "hint": "Sting",
       "difficulty": "medium"
     },
     {
       "word": "Starfish",
-      "hint": "Seaside gift shop",
+      "hint": "Rock pools",
       "difficulty": "medium"
     },
     {
       "word": "Turtle",
-      "hint": "Slow race",
+      "hint": "Shell",
       "difficulty": "medium"
     },
     {
       "word": "Lobster",
-      "hint": "Posh restaurant",
+      "hint": "Claws",
       "difficulty": "medium"
     },
     {
       "word": "Hyena",
-      "hint": "Comedy night",
+      "hint": "Scavenger",
       "difficulty": "medium"
     },
     {
       "word": "Platypus",
-      "hint": "Odd one out",
+      "hint": "Eggs",
       "difficulty": "hard"
     },
     {
       "word": "Armadillo",
-      "hint": "Tough day",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Narwhal",
-      "hint": "Ocean mystery",
+      "hint": "Armour",
       "difficulty": "hard"
     },
     {
       "word": "Meerkat",
-      "hint": "Sunrise patrol",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Axolotl",
-      "hint": "Rare pet",
+      "hint": "Desert",
       "difficulty": "hard"
     },
     {
       "word": "Lemur",
-      "hint": "Treetop cheer",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Tapir",
-      "hint": "Zoo oddball",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Pangolin",
-      "hint": "Ant picnic",
+      "hint": "Big eyes",
       "difficulty": "hard"
     },
     {
       "word": "Capybara",
-      "hint": "Friendly neighbours",
+      "hint": "Chilled",
       "difficulty": "hard"
     }
   ]

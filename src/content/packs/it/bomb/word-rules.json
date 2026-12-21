@@ -202,17 +202,6 @@
       ]
     },
     {
-      "text": "Parole che iniziano con FIL",
-      "examples": [
-        "Filo",
-        "Filtro",
-        "Filastrocca",
-        "Filmare",
-        "Filosofia",
-        "Filare"
-      ]
-    },
-    {
       "text": "Parole che iniziano con ANTI",
       "examples": [
         "Antipasto",
@@ -636,17 +625,6 @@
       ]
     },
     {
-      "text": "Parole che finiscono in -IZIA",
-      "examples": [
-        "Pigrizia",
-        "Amicizia",
-        "Malizia",
-        "Letizia",
-        "Giustizia",
-        "Avarizia"
-      ]
-    },
-    {
       "text": "Parole che finiscono in -SCO",
       "examples": [
         "Fresco",
@@ -654,17 +632,6 @@
         "Bosco",
         "Fiasco",
         "Pesco"
-      ]
-    },
-    {
-      "text": "Parole che finiscono in -ONDO",
-      "examples": [
-        "Mondo",
-        "Secondo",
-        "Profondo",
-        "Fondo",
-        "Giocondo",
-        "Rotondo"
       ]
     },
     {
@@ -741,24 +708,6 @@
         "Carbone",
         "Carovana",
         "Carrozza"
-      ]
-    },
-    {
-      "text": "Parole che iniziano con ZUC",
-      "examples": [
-        "Zucchero",
-        "Zucca",
-        "Zucchina",
-        "Zuccotto",
-        "Zuccheriera"
-      ]
-    },
-    {
-      "text": "Parole che finiscono in -OGNA",
-      "examples": [
-        "Vergogna",
-        "Cicogna",
-        "Menzogna"
       ]
     }
   ]

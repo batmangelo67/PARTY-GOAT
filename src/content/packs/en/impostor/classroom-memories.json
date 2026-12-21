@@ -11,82 +11,77 @@
   "items": [
     {
       "word": "Recess",
-      "hint": "Sandwich swaps",
+      "hint": "Break time",
       "difficulty": "easy"
     },
     {
       "word": "Detention",
-      "hint": "Late slips",
+      "hint": "Punishment",
       "difficulty": "easy"
     },
     {
       "word": "Lunchbox",
-      "hint": "Soggy crisps",
+      "hint": "Lunch",
       "difficulty": "easy"
     },
     {
       "word": "Chalkboard",
-      "hint": "Old scribbles",
+      "hint": "Teacher",
       "difficulty": "easy"
     },
     {
       "word": "Hopscotch",
-      "hint": "Summer afternoons",
+      "hint": "Playground game",
       "difficulty": "easy"
     },
     {
       "word": "Show and tell",
-      "hint": "Treasured trinkets",
+      "hint": "Bringing stuff",
       "difficulty": "easy"
     },
     {
       "word": "Fire drill",
-      "hint": "Surprise alarms",
+      "hint": "Alarm",
       "difficulty": "easy"
     },
     {
       "word": "Spelling bee",
-      "hint": "Cheering crowds",
+      "hint": "Competition",
       "difficulty": "easy"
     },
     {
       "word": "School bus",
-      "hint": "Sleepy heads",
+      "hint": "Morning ride",
       "difficulty": "easy"
     },
     {
       "word": "Yearbook",
-      "hint": "Cringe photos",
+      "hint": "Photos",
       "difficulty": "easy"
     },
     {
       "word": "Hall pass",
-      "hint": "Sneaky escapes",
+      "hint": "Permission",
       "difficulty": "easy"
     },
     {
       "word": "Sticker chart",
-      "hint": "Stacked prizes",
+      "hint": "Rewards",
       "difficulty": "easy"
     },
     {
       "word": "Pencil case",
-      "hint": "Broken zips",
+      "hint": "Stationery",
       "difficulty": "easy"
     },
     {
       "word": "Abacus",
-      "hint": "Dusty corners",
+      "hint": "Counting",
       "difficulty": "easy"
     },
     {
       "word": "Hide and seek",
-      "hint": "Sneaky corners",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Four square",
-      "hint": "Playground kings",
+      "hint": "Hiding",
       "difficulty": "easy"
     },
     {
@@ -96,142 +91,127 @@
     },
     {
       "word": "Tuck shop",
-      "hint": "Sweet tooth",
+      "hint": "Sweets",
       "difficulty": "medium"
     },
     {
       "word": "Conkers",
-      "hint": "Autumn breaks",
+      "hint": "Autumn",
       "difficulty": "medium"
     },
     {
       "word": "Jump rope",
-      "hint": "Lively ponytails",
+      "hint": "Rhymes",
       "difficulty": "medium"
     },
     {
       "word": "Ink stains",
-      "hint": "Blue fingers",
+      "hint": "Fountain pen",
       "difficulty": "medium"
     },
     {
       "word": "Locker",
-      "hint": "Forgotten snacks",
+      "hint": "Corridor",
       "difficulty": "medium"
     },
     {
       "word": "Field trip",
-      "hint": "Bus sickness",
+      "hint": "Day out",
       "difficulty": "medium"
     },
     {
       "word": "Science fair",
-      "hint": "Parents' projects",
+      "hint": "Projects",
       "difficulty": "medium"
     },
     {
       "word": "Bake sale",
-      "hint": "Cake crumbs",
+      "hint": "Cakes",
       "difficulty": "medium"
     },
     {
       "word": "Lost property",
-      "hint": "Missing jumpers",
+      "hint": "Missing",
       "difficulty": "medium"
     },
     {
       "word": "Assembly",
-      "hint": "Stiff chairs",
+      "hint": "Whole school",
       "difficulty": "medium"
     },
     {
       "word": "Hall monitor",
-      "hint": "Strict badges",
+      "hint": "Badge",
       "difficulty": "medium"
     },
     {
       "word": "Permission slip",
-      "hint": "Last-minute panic",
+      "hint": "Parents' signature",
       "difficulty": "medium"
     },
     {
       "word": "Class clown",
-      "hint": "Loud giggles",
+      "hint": "Jokes",
       "difficulty": "medium"
     },
     {
       "word": "Class captain",
-      "hint": "Proud smiles",
+      "hint": "Leader",
       "difficulty": "medium"
     },
     {
       "word": "Substitute teacher",
-      "hint": "Rowdy mornings",
+      "hint": "Chaos",
       "difficulty": "medium"
     },
     {
       "word": "Class photo",
-      "hint": "Smiles on cue",
+      "hint": "Smile",
       "difficulty": "medium"
     },
     {
       "word": "Friendship bracelets",
-      "hint": "Secret handshakes",
+      "hint": "Best friends",
       "difficulty": "medium"
     },
     {
       "word": "Lunch money",
-      "hint": "Shrinking pockets",
+      "hint": "Coins",
       "difficulty": "medium"
     },
     {
       "word": "Timetable",
-      "hint": "Morning confusion",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Scantron",
-      "hint": "Nervous shading",
+      "hint": "Schedule",
       "difficulty": "hard"
     },
     {
       "word": "Protractor",
-      "hint": "Dull lessons",
+      "hint": "Maths",
       "difficulty": "hard"
     },
     {
       "word": "Cloakroom",
-      "hint": "Crowded hooks",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Homeroom",
-      "hint": "Stifled yawns",
+      "hint": "Coats",
       "difficulty": "hard"
     },
     {
       "word": "Monkey bars",
-      "hint": "Brave tries",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Carpool",
-      "hint": "Traffic jams",
+      "hint": "Climbing",
       "difficulty": "hard"
     },
     {
       "word": "Glue stick",
-      "hint": "Messy tables",
+      "hint": "Crafts",
       "difficulty": "hard"
     },
     {
       "word": "Nap time",
-      "hint": "Blankets folded",
+      "hint": "Little kids",
       "difficulty": "hard"
     },
     {
       "word": "Ruler",
-      "hint": "Crooked lines",
+      "hint": "Straight lines",
       "difficulty": "easy"
     }
   ]

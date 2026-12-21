@@ -11,227 +11,202 @@
   "items": [
     {
       "word": "Cacio e pepe",
-      "hint": "Cena all'ultimo",
+      "hint": "Roma",
       "difficulty": "easy"
     },
     {
       "word": "Pesto alla genovese",
-      "hint": "Pranzo di agosto",
+      "hint": "Basilico",
       "difficulty": "easy"
     },
     {
       "word": "Supplì",
-      "hint": "Spuntino di strada",
+      "hint": "Riso fritto",
       "difficulty": "easy"
     },
     {
       "word": "Carciofi alla giudia",
-      "hint": "Pranzo di primavera",
+      "hint": "Ghetto ebraico",
       "difficulty": "easy"
     },
     {
       "word": "Saltimbocca alla romana",
-      "hint": "Cena con ospiti",
+      "hint": "Salvia",
       "difficulty": "easy"
     },
     {
       "word": "Pasta alla norma",
-      "hint": "Cena d'estate",
+      "hint": "Melanzane",
       "difficulty": "easy"
     },
     {
       "word": "Cotechino",
-      "hint": "Brindisi d'inverno",
+      "hint": "Lenticchie",
       "difficulty": "easy"
     },
     {
       "word": "Gnocco fritto",
-      "hint": "Pranzo in piazza",
+      "hint": "Emilia",
       "difficulty": "easy"
     },
     {
       "word": "Mortadella",
-      "hint": "Pranzo sul prato",
+      "hint": "Bologna",
       "difficulty": "easy"
     },
     {
       "word": "Stracciatella",
-      "hint": "Pausa di primavera",
+      "hint": "Formaggio fresco",
       "difficulty": "easy"
     },
     {
       "word": "Frittura di paranza",
-      "hint": "Pesce del giorno",
+      "hint": "Pesciolini",
       "difficulty": "easy"
     },
     {
       "word": "Taralli",
-      "hint": "Gita fuori porta",
+      "hint": "Snack pugliese",
       "difficulty": "easy"
     },
     {
       "word": "Trofie",
-      "hint": "Cena di lunedì",
+      "hint": "Liguria",
       "difficulty": "easy"
     },
     {
       "word": "Ribollita",
-      "hint": "Freddo di gennaio",
+      "hint": "Cavolo nero",
       "difficulty": "easy"
     },
     {
       "word": "Pappa al pomodoro",
-      "hint": "Pranzo di casa",
+      "hint": "Pane raffermo",
       "difficulty": "easy"
     },
     {
       "word": "Arrosticini",
-      "hint": "Cena di campagna",
+      "hint": "Abruzzo",
       "difficulty": "easy"
     },
     {
       "word": "Fregola",
-      "hint": "Cena d'agosto",
+      "hint": "Sardegna",
       "difficulty": "easy"
     },
     {
       "word": "Olive all'ascolana",
-      "hint": "Aperitivo di paese",
+      "hint": "Fritto ripieno",
       "difficulty": "easy"
     },
     {
       "word": "Coda alla vaccinara",
-      "hint": "Cena d'inverno",
+      "hint": "Bue",
       "difficulty": "medium"
     },
     {
       "word": "Pasta alla gricia",
-      "hint": "Pranzo di lavoro",
+      "hint": "Guanciale",
       "difficulty": "medium"
     },
     {
       "word": "Sfincione",
-      "hint": "Mattina al mercato",
+      "hint": "Palermo",
       "difficulty": "medium"
     },
     {
       "word": "Panelle",
-      "hint": "Passeggiata sul lungomare",
+      "hint": "Ceci",
       "difficulty": "medium"
     },
     {
       "word": "Sarde a beccafico",
-      "hint": "Antipasto di pesce",
+      "hint": "Sicilia",
       "difficulty": "medium"
     },
     {
       "word": "Pizzoccheri",
-      "hint": "Cena di montagna",
+      "hint": "Valtellina",
       "difficulty": "medium"
     },
     {
       "word": "Polenta concia",
-      "hint": "Cena in rifugio",
+      "hint": "Formaggio fuso",
       "difficulty": "medium"
     },
     {
       "word": "Tigelle",
-      "hint": "Merenda in famiglia",
+      "hint": "Modena",
       "difficulty": "medium"
     },
     {
       "word": "Porchetta",
-      "hint": "Pranzo di strada",
+      "hint": "Maiale",
       "difficulty": "medium"
     },
     {
       "word": "Farinata",
-      "hint": "Tramonto in riva",
+      "hint": "Forno a legna",
       "difficulty": "medium"
     },
     {
       "word": "Bagna cauda",
-      "hint": "Cena in cascina",
+      "hint": "Acciughe",
       "difficulty": "medium"
     },
     {
       "word": "Vitello tonnato",
-      "hint": "Antipasto estivo",
+      "hint": "Piemonte",
       "difficulty": "medium"
     },
     {
       "word": "Maccheroni alla chitarra",
-      "hint": "Domenica di casa",
+      "hint": "Pasta fresca",
       "difficulty": "medium"
     },
     {
       "word": "Culurgiones",
-      "hint": "Pasta del pastore",
+      "hint": "Ravioli",
       "difficulty": "medium"
     },
     {
       "word": "Malloreddus",
-      "hint": "Cena di festa",
+      "hint": "Gnocchetti",
       "difficulty": "medium"
     },
     {
       "word": "Pane carasau",
-      "hint": "Cestino da pic-nic",
+      "hint": "Croccante",
       "difficulty": "medium"
     },
     {
       "word": "Risi e bisi",
-      "hint": "Cena di aprile",
+      "hint": "Piselli",
       "difficulty": "medium"
     },
     {
       "word": "Torta pasqualina",
-      "hint": "Pasqua in campagna",
+      "hint": "Bietole",
       "difficulty": "medium"
     },
     {
-      "word": "Cappon magro",
-      "hint": "Vigilia di Natale",
-      "difficulty": "hard"
-    },
-    {
       "word": "Cacciucco",
-      "hint": "Cena di pescatori",
+      "hint": "Livorno",
       "difficulty": "hard"
     },
     {
       "word": "Lampredotto",
-      "hint": "Spuntino a mezzogiorno",
+      "hint": "Firenze",
       "difficulty": "hard"
     },
     {
       "word": "Pici",
-      "hint": "Domenica in cucina",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Anguilla alla comacchiese",
-      "hint": "Cena di pesca",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Scapece",
-      "hint": "Pranzo da spiaggia",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Vincisgrassi",
-      "hint": "Pranzo di nozze",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Stoccafisso all'anconetana",
-      "hint": "Cena di magro",
+      "hint": "Toscana",
       "difficulty": "hard"
     },
     {
       "word": "Baccalà alla vicentina",
-      "hint": "Cena di Natale",
+      "hint": "Veneto",
       "difficulty": "hard"
     }
   ]

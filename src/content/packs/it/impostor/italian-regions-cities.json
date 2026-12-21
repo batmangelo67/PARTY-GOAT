@@ -11,227 +11,227 @@
   "items": [
     {
       "word": "Lombardia",
-      "hint": "Ritmi frenetici",
+      "hint": "Nord",
       "difficulty": "easy"
     },
     {
       "word": "Toscana",
-      "hint": "Viaggio in campagna",
+      "hint": "Colline",
       "difficulty": "easy"
     },
     {
       "word": "Sicilia",
-      "hint": "Calore del sud",
+      "hint": "Isola",
       "difficulty": "easy"
     },
     {
       "word": "Sardegna",
-      "hint": "Mare turchese",
+      "hint": "Nuraghi",
       "difficulty": "hard"
     },
     {
       "word": "Puglia",
-      "hint": "Ulivi secolari",
+      "hint": "Trulli",
       "difficulty": "easy"
     },
     {
       "word": "Campania",
-      "hint": "Cena di famiglia",
+      "hint": "Vesuvio",
       "difficulty": "easy"
     },
     {
       "word": "Veneto",
-      "hint": "Gita in barca",
+      "hint": "Prosecco",
       "difficulty": "medium"
     },
     {
       "word": "Piemonte",
-      "hint": "Vino e colline",
+      "hint": "Alpi",
       "difficulty": "medium"
     },
     {
       "word": "Liguria",
-      "hint": "Vacanza sul mare",
+      "hint": "Cinque Terre",
       "difficulty": "easy"
     },
     {
       "word": "Emilia-Romagna",
-      "hint": "Pasti abbondanti",
+      "hint": "Motor valley",
       "difficulty": "medium"
     },
     {
       "word": "Lazio",
-      "hint": "Domenica di tifo",
+      "hint": "Capitale",
       "difficulty": "easy"
     },
     {
       "word": "Calabria",
-      "hint": "Estate bruciante",
+      "hint": "Punta dello stivale",
       "difficulty": "medium"
     },
     {
       "word": "Umbria",
-      "hint": "Verde e silenzio",
+      "hint": "Cuore verde",
       "difficulty": "medium"
     },
     {
       "word": "Marche",
-      "hint": "Colline e mare",
+      "hint": "Adriatico",
       "difficulty": "medium"
     },
     {
       "word": "Abruzzo",
-      "hint": "Pastori in quota",
+      "hint": "Arrosticini",
       "difficulty": "medium"
     },
     {
       "word": "Molise",
-      "hint": "Regione tranquilla",
+      "hint": "Non esiste",
       "difficulty": "hard"
     },
     {
       "word": "Basilicata",
-      "hint": "Rocce e silenzio",
+      "hint": "Sud",
       "difficulty": "hard"
     },
     {
       "word": "Friuli-Venezia Giulia",
-      "hint": "Vento di bora",
+      "hint": "Confine",
       "difficulty": "medium"
     },
     {
       "word": "Trentino-Alto Adige",
-      "hint": "Rifugio in quota",
+      "hint": "Dolomiti",
       "difficulty": "easy"
     },
     {
       "word": "Valle d'Aosta",
-      "hint": "Cime in fila",
+      "hint": "Monte Bianco",
       "difficulty": "medium"
     },
     {
       "word": "Roma",
-      "hint": "Caffè al banco",
+      "hint": "Colosseo",
       "difficulty": "easy"
     },
     {
       "word": "Milano",
-      "hint": "Sera in ufficio",
+      "hint": "Duomo",
       "difficulty": "easy"
     },
     {
       "word": "Napoli",
-      "hint": "Traffico e allegria",
+      "hint": "Pizza",
       "difficulty": "easy"
     },
     {
       "word": "Torino",
-      "hint": "Città elegante",
+      "hint": "Mole",
       "difficulty": "easy"
     },
     {
       "word": "Firenze",
-      "hint": "Turisti ovunque",
+      "hint": "Rinascimento",
       "difficulty": "easy"
     },
     {
       "word": "Bologna",
-      "hint": "Università e portici",
+      "hint": "Portici",
       "difficulty": "easy"
     },
     {
       "word": "Genova",
-      "hint": "Mare e salite",
+      "hint": "Porto",
       "difficulty": "medium"
     },
     {
       "word": "Palermo",
-      "hint": "Caos colorato",
+      "hint": "Arancine",
       "difficulty": "hard"
     },
     {
       "word": "Bari",
-      "hint": "Vita sul lungomare",
+      "hint": "Focaccia",
       "difficulty": "medium"
     },
     {
       "word": "Verona",
-      "hint": "Concerto d'estate",
+      "hint": "Arena",
       "difficulty": "easy"
     },
     {
       "word": "Catania",
-      "hint": "Pietra lavica",
+      "hint": "Etna",
       "difficulty": "medium"
     },
     {
       "word": "Trieste",
-      "hint": "Vento freddo",
+      "hint": "Caffè",
       "difficulty": "medium"
     },
     {
       "word": "Pisa",
-      "hint": "Foto buffa",
+      "hint": "Torre",
       "difficulty": "easy"
     },
     {
       "word": "Siena",
-      "hint": "Tifo di quartiere",
+      "hint": "Palio",
       "difficulty": "easy"
     },
     {
       "word": "Ravenna",
-      "hint": "Luce dorata",
+      "hint": "Mosaici",
       "difficulty": "hard"
     },
     {
       "word": "Cagliari",
-      "hint": "Spiaggia urbana",
+      "hint": "Poetto",
       "difficulty": "hard"
     },
     {
       "word": "Perugia",
-      "hint": "Scalinate in salita",
+      "hint": "Cioccolato",
       "difficulty": "medium"
     },
     {
       "word": "Ancona",
-      "hint": "Traghetti all'alba",
+      "hint": "Traghetti",
       "difficulty": "hard"
     },
     {
       "word": "Lecce",
-      "hint": "Pietra chiara",
+      "hint": "Barocco",
       "difficulty": "medium"
     },
     {
       "word": "Matera",
-      "hint": "Città scavata",
+      "hint": "Sassi",
       "difficulty": "hard"
     },
     {
       "word": "Parma",
-      "hint": "Città di buongustai",
+      "hint": "Prosciutto",
       "difficulty": "medium"
     },
     {
       "word": "Modena",
-      "hint": "Rombo sul circuito",
+      "hint": "Ferrari",
       "difficulty": "easy"
     },
     {
       "word": "Bergamo",
-      "hint": "Città in alto",
+      "hint": "Città alta",
       "difficulty": "medium"
     },
     {
       "word": "Padova",
-      "hint": "Università antica",
+      "hint": "Sant'Antonio",
       "difficulty": "hard"
     },
     {
       "word": "Pescara",
-      "hint": "Lungomare affollato",
+      "hint": "Spiaggia",
       "difficulty": "medium"
     }
   ]

@@ -47,8 +47,6 @@
     { "text": "Things in a family bathroom", "examples": ["Toothbrush", "Towel", "Shampoo", "Plunger", "Loofah"] },
     { "text": "Things in a kids' art box", "examples": ["Crayons", "Glue stick", "Safety scissors", "Paint pots", "Glitter"] },
     { "text": "Family traditions", "examples": ["Christmas Eve", "Sunday roast", "Movie night", "Birthday breakfast", "Pancake Tuesday"] },
-    { "text": "Words for a grandmother", "examples": ["Nana", "Granny", "Gran", "Nan", "Grandma"] },
-    { "text": "Words for a father", "examples": ["Dad", "Pop", "Papa", "Daddy", "Pa"] },
     { "text": "Relatives you can name", "examples": ["Cousin", "Aunt", "Uncle", "Niece", "Nephew"] },
     { "text": "Things in a picnic basket", "examples": ["Blanket", "Sandwiches", "Flask", "Frisbee", "Cool box"] },
     { "text": "Frozen treats", "examples": ["Ice lolly", "Ice cream sandwich", "Sorbet", "Frozen yoghurt", "Ice pop"] },
@@ -56,7 +54,6 @@
     { "text": "Things you find in a Christmas cracker", "examples": ["Paper crown", "Joke", "Plastic toy", "Riddle", "Mini puzzle"] },
     { "text": "Things at a family wedding", "examples": ["Speeches", "First dance", "Buffet", "Confetti", "Bridesmaids"] },
     { "text": "Things that get lost in a house", "examples": ["Car keys", "Remote control", "TV guide", "Glasses", "Phone charger"] },
-    { "text": "Things with a family crest", "examples": ["Shield", "Lion", "Motto banner", "Helmet", "Sword"] },
     { "text": "Things you do at a family reunion", "examples": ["Family photo", "Potluck lunch", "Karaoke", "Name tags", "Old stories"] },
     { "text": "Things that go on a birthday cake", "examples": ["Candles", "Icing", "Sprinkles", "Fruit", "Name in icing"] },
     { "text": "Things kids wear to a fancy dress party", "examples": ["Cape", "Wand", "Crown", "Face paint", "Wings"] },
@@ -68,14 +65,12 @@
     { "text": "Things on a family tree", "examples": ["Branches", "Roots", "Leaves", "Photographs", "Names"] },
     { "text": "Things a kid might draw", "examples": ["Rainbow", "House with a sun", "Dinosaur", "Stick family", "Space rocket"] },
     { "text": "Things that squeak", "examples": ["Shoes", "Floorboard", "Hamster wheel", "Bike brakes", "Door hinge"] },
-    { "text": "Family board game nights", "examples": ["Trivial Pursuit", "Pictionary", "Uno", "Guess Who", "Jenga"] },
     { "text": "Things you say at bedtime", "examples": ["Brush your teeth", "Lights out", "One more story", "Goodnight kiss", "Sleep tight"] },
     { "text": "Things in a family photo album", "examples": ["Holiday snaps", "Baby pictures", "Wedding photos", "Old school photos", "Birthday shots"] },
     { "text": "Things a grandad might fix", "examples": ["Wobbly chair", "Leaking tap", "Broken clock", "Squeaky gate", "Old radio"] },
     { "text": "Things kids do on a trampoline", "examples": ["Jumping", "Flips", "Bouncing", "Racing", "Sitting"] },
     { "text": "Things families cook on a barbecue", "examples": ["Burgers", "Sausages", "Halloumi", "Corn on the cob", "Kebabs"] },
     { "text": "Things at a soft play centre", "examples": ["Ball pit", "Slide", "Climbing frame", "Tunnel", "Foam blocks"] },
-    { "text": "Things that come in a family box set", "examples": ["DVD series", "Board game", "Puzzle", "Cutlery set", "Storybooks"] },
     { "text": "Family nicknames for each other", "examples": ["Sweetheart", "Sunshine", "Champ", "Kiddo", "Munchkin"] }
   ]
 }

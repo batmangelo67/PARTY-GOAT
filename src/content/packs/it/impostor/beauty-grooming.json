@@ -11,227 +11,227 @@
   "items": [
     {
       "word": "Rossetto",
-      "hint": "Serata di gala",
+      "hint": "Labbra",
       "difficulty": "easy"
     },
     {
       "word": "Mascara",
-      "hint": "Notte di festa",
+      "hint": "Ciglia",
       "difficulty": "easy"
     },
     {
       "word": "Lacca",
-      "hint": "Anni Ottanta",
+      "hint": "Capelli fissi",
       "difficulty": "easy"
     },
     {
       "word": "Profumo",
-      "hint": "Regalo di Natale",
+      "hint": "Fragranza",
       "difficulty": "easy"
     },
     {
       "word": "Crema solare",
-      "hint": "Giorno di vacanza",
+      "hint": "Sole",
       "difficulty": "easy"
     },
     {
       "word": "Spazzolino",
-      "hint": "Sveglia presto",
+      "hint": "Denti",
       "difficulty": "easy"
     },
     {
       "word": "Shampoo",
-      "hint": "Mattina in fretta",
+      "hint": "Doccia",
       "difficulty": "easy"
     },
     {
       "word": "Fondotinta",
-      "hint": "Foto importante",
+      "hint": "Base trucco",
       "difficulty": "easy"
     },
     {
       "word": "Smalto",
-      "hint": "Domenica in poltrona",
+      "hint": "Unghie",
       "difficulty": "easy"
     },
     {
       "word": "Lozione",
-      "hint": "Sera di vacanza",
+      "hint": "Pelle",
       "difficulty": "easy"
     },
     {
       "word": "Eyeliner",
-      "hint": "Look drammatico",
+      "hint": "Occhi",
       "difficulty": "easy"
     },
     {
       "word": "Deodorante",
-      "hint": "Primo appuntamento",
+      "hint": "Ascelle",
       "difficulty": "easy"
     },
     {
       "word": "Dentifricio",
-      "hint": "Prima di uscire",
+      "hint": "Tubetto",
       "difficulty": "easy"
     },
     {
       "word": "Barba",
-      "hint": "Novembre",
+      "hint": "Peli",
       "difficulty": "easy"
     },
     {
       "word": "Balsamo",
-      "hint": "Capelli ribelli",
+      "hint": "Districare",
       "difficulty": "easy"
     },
     {
       "word": "Lucidalabbra",
-      "hint": "Borsetta piena",
+      "hint": "Brillante",
       "difficulty": "easy"
     },
     {
       "word": "Ombretto",
-      "hint": "Trucco da festa",
+      "hint": "Palpebre",
       "difficulty": "easy"
     },
     {
       "word": "Tinta per capelli",
-      "hint": "Ricrescita",
+      "hint": "Colore",
       "difficulty": "easy"
     },
     {
       "word": "Rasoio",
-      "hint": "Lunedì mattina",
+      "hint": "Lametta",
       "difficulty": "medium"
     },
     {
       "word": "Phon",
-      "hint": "Ritardo per uscire",
+      "hint": "Aria calda",
       "difficulty": "medium"
     },
     {
       "word": "Maschera viso",
-      "hint": "Sabato sera",
+      "hint": "Relax",
       "difficulty": "medium"
     },
     {
       "word": "Pinzette",
-      "hint": "Dettagli fastidiosi",
+      "hint": "Sopracciglia",
       "difficulty": "medium"
     },
     {
       "word": "Esfoliante",
-      "hint": "Cambio di stagione",
+      "hint": "Scrub",
       "difficulty": "medium"
     },
     {
       "word": "Piastra",
-      "hint": "Giornata importante",
+      "hint": "Capelli lisci",
       "difficulty": "medium"
     },
     {
       "word": "Bagnoschiuma",
-      "hint": "Bagno caldo serale",
+      "hint": "Vasca",
       "difficulty": "medium"
     },
     {
       "word": "Schiuma da barba",
-      "hint": "Mattina di festa",
+      "hint": "Rasatura",
       "difficulty": "medium"
     },
     {
       "word": "Maschera per capelli",
-      "hint": "Pomeriggio di relax",
+      "hint": "Nutrire",
       "difficulty": "medium"
     },
     {
       "word": "Lampada abbronzante",
-      "hint": "Vacanza in arrivo",
+      "hint": "Abbronzatura",
       "difficulty": "medium"
     },
     {
       "word": "Acqua micellare",
-      "hint": "Notte stanca",
+      "hint": "Struccarsi",
       "difficulty": "medium"
     },
     {
       "word": "Pennello da trucco",
-      "hint": "Mano ferma",
+      "hint": "Setole",
       "difficulty": "medium"
     },
     {
       "word": "Bigodini",
-      "hint": "Prima del ballo",
+      "hint": "Ricci",
       "difficulty": "medium"
     },
     {
       "word": "Cuffia da doccia",
-      "hint": "Capelli da proteggere",
+      "hint": "Plastica",
       "difficulty": "medium"
     },
     {
       "word": "Gel doccia",
-      "hint": "Preparativi per partire",
+      "hint": "Profumato",
       "difficulty": "medium"
     },
     {
       "word": "Pomata",
-      "hint": "Cassetta del pronto",
+      "hint": "Farmacia",
       "difficulty": "medium"
     },
     {
       "word": "Ciglia finte",
-      "hint": "Serata glamour",
+      "hint": "Colla",
       "difficulty": "medium"
     },
     {
       "word": "Crema per le mani",
-      "hint": "Fredda mattina",
+      "hint": "Pelle secca",
       "difficulty": "medium"
     },
     {
       "word": "Siero",
-      "hint": "Scienza in boccetta",
+      "hint": "Contagocce",
       "difficulty": "hard"
     },
     {
       "word": "Tonico",
-      "hint": "Routine antica",
+      "hint": "Dischetti",
       "difficulty": "hard"
     },
     {
       "word": "Olio di argan",
-      "hint": "Pelle come seta",
+      "hint": "Marocco",
       "difficulty": "hard"
     },
     {
       "word": "Acqua termale",
-      "hint": "Pomeriggio di lusso",
+      "hint": "Spray",
       "difficulty": "hard"
     },
     {
       "word": "Crema antirughe",
-      "hint": "Compleanno importante",
+      "hint": "Anti-età",
       "difficulty": "hard"
     },
     {
       "word": "Brillantina",
-      "hint": "Ballo del liceo",
+      "hint": "Capelli lucidi",
       "difficulty": "hard"
     },
     {
       "word": "Fard",
-      "hint": "Prima dell'aperitivo",
+      "hint": "Guance",
       "difficulty": "hard"
     },
     {
       "word": "Cera depilatoria",
-      "hint": "Giorno di spiaggia",
+      "hint": "Strappo",
       "difficulty": "hard"
     },
     {
       "word": "Spugna",
-      "hint": "Applicazione perfetta",
+      "hint": "Trucco",
       "difficulty": "hard"
     }
   ]

@@ -14,7 +14,7 @@
     { "question": "What's the first thing you do when you get home?", "liarQuestion": "What's the first thing you do when you wake up on a Sunday?" },
     { "question": "What's the best way to spend a rainy afternoon?", "liarQuestion": "What's the best way to spend a sunny afternoon?" },
     { "question": "How many pairs of shoes do you own?", "liarQuestion": "How many mugs do you own?" },
-    { "question": "What's the room in your home you use most?", "liarQuestion": "What's the room in your home you use least?" },
+    { "question": "What's the room in your home you use most?", "liarQuestion": "Which room in your home is always the tidiest?" },
     { "question": "What's your go-to excuse for being late?", "liarQuestion": "What's your go-to excuse for missing a call?" },
     { "question": "What's the item you can't leave the house without?", "liarQuestion": "What's the item you lose most often at home?" },
     { "question": "How many times a week do you wash your hair?", "liarQuestion": "How many times a week do you take out the bins?" },

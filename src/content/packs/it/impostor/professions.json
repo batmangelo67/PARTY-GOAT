@@ -11,227 +11,207 @@
   "items": [
     {
       "word": "Medico",
-      "hint": "Febbre a mezzanotte",
+      "hint": "Ospedale",
       "difficulty": "easy"
     },
     {
       "word": "Insegnante",
-      "hint": "Lunedì mattina",
+      "hint": "Scuola",
       "difficulty": "easy"
     },
     {
       "word": "Avvocato",
-      "hint": "Fiume di parole",
+      "hint": "Tribunale",
       "difficulty": "easy"
     },
     {
       "word": "Cuoco",
-      "hint": "Cena di Natale",
+      "hint": "Cucina",
       "difficulty": "easy"
     },
     {
       "word": "Pompiere",
-      "hint": "Gatto sull'albero",
+      "hint": "Incendi",
       "difficulty": "easy"
     },
     {
       "word": "Poliziotto",
-      "hint": "Strada deserta",
+      "hint": "Divisa",
       "difficulty": "easy"
     },
     {
       "word": "Pilota",
-      "hint": "Valigia sempre pronta",
+      "hint": "Aereo",
       "difficulty": "easy"
     },
     {
       "word": "Infermiere",
-      "hint": "Caffè alle sei",
+      "hint": "Turni",
       "difficulty": "easy"
     },
     {
       "word": "Contadino",
-      "hint": "Estate infinita",
+      "hint": "Campi",
       "difficulty": "easy"
     },
     {
       "word": "Meccanico",
-      "hint": "Spia accesa",
+      "hint": "Officina",
       "difficulty": "easy"
     },
     {
       "word": "Fornaio",
-      "hint": "Profumo al mattino",
+      "hint": "Pane",
       "difficulty": "easy"
     },
     {
       "word": "Barbiere",
-      "hint": "Prima del matrimonio",
+      "hint": "Rasoio",
       "difficulty": "easy"
     },
     {
       "word": "Architetto",
-      "hint": "Schizzo sul tovagliolo",
+      "hint": "Progetti",
       "difficulty": "easy"
     },
     {
       "word": "Ingegnere",
-      "hint": "Crollo evitato",
+      "hint": "Calcoli",
       "difficulty": "easy"
     },
     {
       "word": "Giornalista",
-      "hint": "Scoop di mezzanotte",
+      "hint": "Notizie",
       "difficulty": "easy"
     },
     {
       "word": "Cameriere",
-      "hint": "Sabato al ristorante",
+      "hint": "Mance",
       "difficulty": "easy"
     },
     {
       "word": "Veterinario",
-      "hint": "Gatto nervoso",
+      "hint": "Animali",
       "difficulty": "easy"
     },
     {
       "word": "Falegname",
-      "hint": "Mobile da montare",
+      "hint": "Legno",
       "difficulty": "easy"
     },
     {
       "word": "Farmacista",
-      "hint": "Tosse di gennaio",
+      "hint": "Medicine",
       "difficulty": "medium"
     },
     {
       "word": "Notaio",
-      "hint": "Giorno del trasloco",
+      "hint": "Atti",
       "difficulty": "medium"
     },
     {
       "word": "Commercialista",
-      "hint": "Ultimo giorno utile",
+      "hint": "Tasse",
       "difficulty": "medium"
     },
     {
       "word": "Idraulico",
-      "hint": "Notte di emergenza",
+      "hint": "Tubi",
       "difficulty": "medium"
     },
     {
       "word": "Elettricista",
-      "hint": "Buio improvviso",
+      "hint": "Fili",
       "difficulty": "medium"
     },
     {
       "word": "Muratore",
-      "hint": "Schiena a pezzi",
+      "hint": "Cantiere",
       "difficulty": "medium"
     },
     {
       "word": "Sarto",
-      "hint": "Vestito da sposa",
+      "hint": "Ago",
       "difficulty": "medium"
     },
     {
       "word": "Orefice",
-      "hint": "San Valentino",
+      "hint": "Gioielli",
       "difficulty": "medium"
     },
     {
       "word": "Macellaio",
-      "hint": "Pasquetta in giardino",
+      "hint": "Carne",
       "difficulty": "medium"
     },
     {
       "word": "Bibliotecario",
-      "hint": "Pomeriggio piovoso",
+      "hint": "Libri",
       "difficulty": "medium"
     },
     {
       "word": "Psicologo",
-      "hint": "Notte di pensieri",
+      "hint": "Lettino",
       "difficulty": "medium"
     },
     {
       "word": "Geometra",
-      "hint": "Casa da ristrutturare",
+      "hint": "Catasto",
       "difficulty": "medium"
     },
     {
       "word": "Fotografo",
-      "hint": "Sorrisi forzati",
+      "hint": "Macchina fotografica",
       "difficulty": "medium"
     },
     {
       "word": "Dentista",
-      "hint": "Caramelle proibite",
+      "hint": "Denti",
       "difficulty": "medium"
     },
     {
       "word": "Traduttore",
-      "hint": "Film straniero",
+      "hint": "Lingue",
       "difficulty": "medium"
     },
     {
       "word": "Scenografo",
-      "hint": "Sipario ancora chiuso",
+      "hint": "Teatro",
       "difficulty": "medium"
     },
     {
       "word": "Restauratore",
-      "hint": "Strato su strato",
+      "hint": "Opere d'arte",
       "difficulty": "medium"
     },
     {
       "word": "Gondoliere",
-      "hint": "Serenata romantica",
+      "hint": "Venezia",
       "difficulty": "medium"
     },
     {
       "word": "Cartografo",
-      "hint": "Senza navigatore",
+      "hint": "Mappe",
       "difficulty": "hard"
     },
     {
       "word": "Calzolaio",
-      "hint": "Scarpa da salvare",
+      "hint": "Scarpe",
       "difficulty": "hard"
     },
     {
       "word": "Vetraio",
-      "hint": "Fiamma e pazienza",
+      "hint": "Murano",
       "difficulty": "hard"
     },
     {
       "word": "Tipografo",
-      "hint": "Giornale del mattino",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Amanuense",
-      "hint": "Lavoro infinito",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Doratore",
-      "hint": "Lusso di famiglia",
+      "hint": "Stampa",
       "difficulty": "hard"
     },
     {
       "word": "Brigadiere",
-      "hint": "Ronda serale",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Stagnaio",
-      "hint": "Pentola bucata",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Cesellatore",
-      "hint": "Pazienza da monaci",
+      "hint": "Carabinieri",
       "difficulty": "hard"
     }
   ]

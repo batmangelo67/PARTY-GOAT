@@ -11,227 +11,217 @@
   "items": [
     {
       "word": "Mestolo",
-      "hint": "Sapore di casa",
+      "hint": "Brodo",
       "difficulty": "easy"
     },
     {
       "word": "Padella",
-      "hint": "Pranzo improvvisato",
+      "hint": "Friggere",
       "difficulty": "easy"
     },
     {
       "word": "Pentola",
-      "hint": "Fame in arrivo",
+      "hint": "Bollire",
       "difficulty": "easy"
     },
     {
       "word": "Coltello",
-      "hint": "Notte da thriller",
+      "hint": "Lama",
       "difficulty": "easy"
     },
     {
       "word": "Forchetta",
-      "hint": "Pausa pranzo",
+      "hint": "Rebbi",
       "difficulty": "easy"
     },
     {
       "word": "Cucchiaio",
-      "hint": "Serata sul divano",
+      "hint": "Zuppa",
       "difficulty": "easy"
     },
     {
       "word": "Mattarello",
-      "hint": "Domenica in cucina",
+      "hint": "Sfoglia",
       "difficulty": "easy"
     },
     {
       "word": "Grattugia",
-      "hint": "Ultimo tocco",
+      "hint": "Parmigiano",
       "difficulty": "easy"
     },
     {
       "word": "Tagliere",
-      "hint": "Ospiti a sorpresa",
+      "hint": "Legno",
       "difficulty": "easy"
     },
     {
       "word": "Teglia",
-      "hint": "Pranzo di famiglia",
+      "hint": "Forno",
       "difficulty": "easy"
     },
     {
       "word": "Pinze",
-      "hint": "Estate in terrazza",
+      "hint": "Griglia",
       "difficulty": "easy"
     },
     {
       "word": "Apribottiglie",
-      "hint": "Sete d'estate",
+      "hint": "Birra",
       "difficulty": "easy"
     },
     {
       "word": "Scolapasta",
-      "hint": "Fretta a mezzogiorno",
+      "hint": "Acqua di cottura",
       "difficulty": "easy"
     },
     {
       "word": "Frusta",
-      "hint": "Festa di compleanno",
+      "hint": "Albumi",
       "difficulty": "easy"
     },
     {
       "word": "Spatola",
-      "hint": "Colazione domenicale",
+      "hint": "Girare",
       "difficulty": "easy"
     },
     {
       "word": "Colino",
-      "hint": "Pomeriggio tranquillo",
+      "hint": "Tè",
       "difficulty": "easy"
     },
     {
       "word": "Caraffa",
-      "hint": "Afa d'agosto",
+      "hint": "Acqua",
       "difficulty": "easy"
     },
     {
       "word": "Stampo per dolci",
-      "hint": "Anniversario in casa",
+      "hint": "Torta",
       "difficulty": "easy"
     },
     {
       "word": "Schiumarola",
-      "hint": "Cucina da sagra",
+      "hint": "Fritto",
       "difficulty": "medium"
     },
     {
       "word": "Mandolina",
-      "hint": "Chef televisivo",
+      "hint": "Fettine sottili",
       "difficulty": "medium"
     },
     {
       "word": "Pelapatate",
-      "hint": "Lavoro di pazienza",
+      "hint": "Bucce",
       "difficulty": "medium"
     },
     {
       "word": "Scodella",
-      "hint": "Freddo di gennaio",
+      "hint": "Latte e cereali",
       "difficulty": "medium"
     },
     {
       "word": "Vaporiera",
-      "hint": "Fitness in cucina",
+      "hint": "Vapore",
       "difficulty": "medium"
     },
     {
       "word": "Wok",
-      "hint": "Ricetta del weekend",
+      "hint": "Saltare",
       "difficulty": "medium"
     },
     {
       "word": "Casseruola",
-      "hint": "Domenica piovosa",
+      "hint": "Sugo",
       "difficulty": "medium"
     },
     {
       "word": "Pirofila",
-      "hint": "Cena delle feste",
+      "hint": "Gratinare",
       "difficulty": "medium"
     },
     {
       "word": "Raschietto",
-      "hint": "Pulizia serale",
+      "hint": "Impasto",
       "difficulty": "medium"
     },
     {
       "word": "Tagliapasta",
-      "hint": "Festa d'inverno",
+      "hint": "Rotella",
       "difficulty": "medium"
     },
     {
       "word": "Schiacciapatate",
-      "hint": "Cena dei bambini",
+      "hint": "Purè",
       "difficulty": "medium"
     },
     {
       "word": "Imbuto",
-      "hint": "Dispensa piena",
+      "hint": "Travasare",
       "difficulty": "medium"
     },
     {
       "word": "Bricco",
-      "hint": "Colazione al bancone",
+      "hint": "Latte",
       "difficulty": "medium"
     },
     {
       "word": "Moka",
-      "hint": "Mattina lenta",
+      "hint": "Caffè",
       "difficulty": "medium"
     },
     {
       "word": "Pentolino",
-      "hint": "Piccolo pasto veloce",
+      "hint": "Piccolo",
       "difficulty": "medium"
     },
     {
       "word": "Coltello da pane",
-      "hint": "Sabato al mercato",
+      "hint": "Seghettato",
       "difficulty": "medium"
     },
     {
       "word": "Passaverdura",
-      "hint": "Pappa pronta",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Tagliauova",
-      "hint": "Pic-nic in campagna",
+      "hint": "Passato",
       "difficulty": "medium"
     },
     {
       "word": "Termometro da cucina",
-      "hint": "Chef stellato",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Sifone",
-      "hint": "Cucina molecolare",
+      "hint": "Temperatura",
       "difficulty": "hard"
     },
     {
       "word": "Siringa da pasticceria",
-      "hint": "Dolci da vetrina",
+      "hint": "Decorare",
       "difficulty": "hard"
     },
     {
       "word": "Mortaio",
-      "hint": "Antica cucina",
+      "hint": "Pestello",
       "difficulty": "hard"
     },
     {
       "word": "Setaccio",
-      "hint": "Setacciare il passato",
+      "hint": "Farina",
       "difficulty": "hard"
     },
     {
       "word": "Affilacoltelli",
-      "hint": "Mestiere antico",
+      "hint": "Pietra",
       "difficulty": "hard"
     },
     {
       "word": "Contaminuti",
-      "hint": "Dimenticanza in cucina",
+      "hint": "Timer",
       "difficulty": "hard"
     },
     {
       "word": "Spiedino",
-      "hint": "Festa di paese",
+      "hint": "Bastoncino",
       "difficulty": "hard"
     },
     {
       "word": "Stampino per ravioli",
-      "hint": "Domenica in famiglia",
+      "hint": "Pasta ripiena",
       "difficulty": "hard"
     }
   ]

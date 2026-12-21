@@ -11,227 +11,222 @@
   "items": [
     {
       "word": "Banco",
-      "hint": "Coperchio che sbatte",
+      "hint": "Sedersi",
       "difficulty": "easy"
     },
     {
       "word": "Lavagna",
-      "hint": "Ora di storia",
+      "hint": "Maestra",
       "difficulty": "easy"
     },
     {
       "word": "Gesso",
-      "hint": "Mani sporche",
+      "hint": "Polvere bianca",
       "difficulty": "easy"
     },
     {
       "word": "Campanella",
-      "hint": "Libertà improvvisa",
+      "hint": "Suono",
       "difficulty": "easy"
     },
     {
       "word": "Cortile",
-      "hint": "Ginocchia sbucciate",
+      "hint": "All'aperto",
       "difficulty": "easy"
     },
     {
       "word": "Ricreazione",
-      "hint": "Fame improvvisa",
+      "hint": "Pausa",
       "difficulty": "easy"
     },
     {
       "word": "Merenda",
-      "hint": "Mamma previdente",
+      "hint": "Panino",
       "difficulty": "easy"
     },
     {
       "word": "Bidello",
-      "hint": "Corridoio deserto",
+      "hint": "Pulizie",
       "difficulty": "easy"
     },
     {
       "word": "Registro",
-      "hint": "Giorno di punizione",
+      "hint": "Voti",
       "difficulty": "easy"
     },
     {
       "word": "Pagella",
-      "hint": "Ansia di giugno",
+      "hint": "Fine anno",
       "difficulty": "easy"
     },
     {
       "word": "Cattedra",
-      "hint": "Voce più alta",
+      "hint": "Professore",
       "difficulty": "easy"
     },
     {
       "word": "Interrogazione",
-      "hint": "Nome a sorpresa",
+      "hint": "Domande",
       "difficulty": "easy"
     },
     {
       "word": "Bigliettino",
-      "hint": "Inviato di nascosto",
+      "hint": "Copiare",
       "difficulty": "easy"
     },
     {
       "word": "Quaderno",
-      "hint": "Disegni sul margine",
+      "hint": "Righe",
       "difficulty": "easy"
     },
     {
       "word": "Astuccio",
-      "hint": "Penna di riserva",
+      "hint": "Penne",
       "difficulty": "easy"
     },
     {
       "word": "Compito in classe",
-      "hint": "Ultimi dieci minuti",
+      "hint": "Verifica",
       "difficulty": "easy"
     },
     {
       "word": "Gita scolastica",
-      "hint": "Notte di partenza",
+      "hint": "Pullman",
       "difficulty": "easy"
     },
     {
       "word": "Cancellino",
-      "hint": "Giornata di pulizie",
+      "hint": "Polvere",
       "difficulty": "easy"
     },
     {
       "word": "Temperino",
-      "hint": "Pollice ferito",
+      "hint": "Matite",
       "difficulty": "medium"
     },
     {
       "word": "Diario",
-      "hint": "Confessioni a mezzanotte",
+      "hint": "Compiti",
       "difficulty": "medium"
     },
     {
       "word": "Righello",
-      "hint": "Righe storte",
+      "hint": "Misurare",
       "difficulty": "medium"
     },
     {
       "word": "Scuolabus",
-      "hint": "Viaggio con amici",
+      "hint": "Fermata",
       "difficulty": "medium"
     },
     {
       "word": "Altalena",
-      "hint": "Gara in altezza",
+      "hint": "Giardino",
       "difficulty": "medium"
     },
     {
       "word": "Scivolo",
-      "hint": "Coda interminabile",
+      "hint": "Scendere",
       "difficulty": "medium"
     },
     {
       "word": "Refettorio",
-      "hint": "Pasto di mezzogiorno",
+      "hint": "Mensa",
       "difficulty": "medium"
     },
     {
       "word": "Palestra",
-      "hint": "Sudore e risate",
+      "hint": "Ginnastica",
       "difficulty": "medium"
     },
     {
       "word": "Bacheca",
-      "hint": "Notizie in corridoio",
+      "hint": "Avvisi",
       "difficulty": "medium"
     },
     {
       "word": "Foto di classe",
-      "hint": "Ciuffo ribelle",
+      "hint": "Ricordo",
       "difficulty": "medium"
     },
     {
       "word": "Recita di fine anno",
-      "hint": "Palco e tremore",
+      "hint": "Palco",
       "difficulty": "medium"
     },
     {
       "word": "Festa di Carnevale",
-      "hint": "Maschera improvvisata",
+      "hint": "Maschere",
       "difficulty": "medium"
     },
     {
       "word": "Cartellone",
-      "hint": "Lavoro di squadra",
+      "hint": "Cartoncino",
       "difficulty": "medium"
     },
     {
       "word": "Colla vinilica",
-      "hint": "Pasticcio di carta",
+      "hint": "Lavoretti",
       "difficulty": "medium"
     },
     {
       "word": "Cestino della carta",
-      "hint": "Canestro improvvisato",
+      "hint": "Rifiuti",
       "difficulty": "medium"
     },
     {
       "word": "Ora di buca",
-      "hint": "Niente da fare",
+      "hint": "Ora libera",
       "difficulty": "medium"
     },
     {
       "word": "Lavoretto della festa",
-      "hint": "Lacrime di gioia",
+      "hint": "Regalo",
       "difficulty": "medium"
     },
     {
       "word": "Voto di condotta",
-      "hint": "Lettera ai genitori",
+      "hint": "Comportamento",
       "difficulty": "hard"
     },
     {
       "word": "Supplenza",
-      "hint": "Sorpresa in corridoio",
+      "hint": "Sostituto",
       "difficulty": "hard"
     },
     {
       "word": "Bocciatura",
-      "hint": "Delusione in famiglia",
+      "hint": "Insufficienze",
       "difficulty": "hard"
     },
     {
       "word": "Trasferimento",
-      "hint": "Amici da salutare",
+      "hint": "Nuova scuola",
       "difficulty": "hard"
     },
     {
       "word": "Ritardatario",
-      "hint": "Corsa sulle scale",
+      "hint": "Ritardo",
       "difficulty": "hard"
     },
     {
       "word": "Aula magna",
-      "hint": "Silenzio solenne",
+      "hint": "Assemblea",
       "difficulty": "hard"
     },
     {
       "word": "Ripetente",
-      "hint": "Ancora qui",
+      "hint": "Anno in più",
       "difficulty": "hard"
     },
     {
       "word": "Circolare",
-      "hint": "Foglio da firmare",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Verbale",
-      "hint": "Penna di riunione",
+      "hint": "Preside",
       "difficulty": "hard"
     },
     {
       "word": "Compagno di banco",
-      "hint": "Gomito contro gomito",
+      "hint": "Vicino",
       "difficulty": "easy"
     }
   ]

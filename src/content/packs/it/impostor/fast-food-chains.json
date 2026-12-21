@@ -11,7 +11,7 @@
   "items": [
     {
       "word": "McDonald's",
-      "hint": "Pomeriggio di scuola",
+      "hint": "Archi dorati",
       "difficulty": "easy"
     },
     {
@@ -21,217 +21,217 @@
     },
     {
       "word": "KFC",
-      "hint": "Cena in ritardo",
+      "hint": "Pollo fritto",
       "difficulty": "easy"
     },
     {
       "word": "Subway",
-      "hint": "Pausa pranzo sana",
+      "hint": "Panini",
       "difficulty": "easy"
     },
     {
       "word": "Domino's Pizza",
-      "hint": "Serata senza cucinare",
+      "hint": "Consegna",
       "difficulty": "easy"
     },
     {
       "word": "Big Mac",
-      "hint": "Dopo la partita",
+      "hint": "Doppio",
       "difficulty": "easy"
     },
     {
       "word": "Crocchette di patate",
-      "hint": "Aperitivo improvvisato",
+      "hint": "Fritte",
       "difficulty": "easy"
     },
     {
       "word": "Kebab",
-      "hint": "Dopo la discoteca",
+      "hint": "Spiedo",
       "difficulty": "easy"
     },
     {
       "word": "Hot dog",
-      "hint": "Pomeriggio di sport",
+      "hint": "Würstel",
       "difficulty": "easy"
     },
     {
       "word": "Hamburger",
-      "hint": "Festa in giardino",
+      "hint": "Carne macinata",
       "difficulty": "easy"
     },
     {
       "word": "Coca-Cola",
-      "hint": "Brindisi tra amici",
+      "hint": "Bollicine",
       "difficulty": "easy"
     },
     {
       "word": "Pizza al taglio",
-      "hint": "Passeggiata in centro",
+      "hint": "Teglia",
       "difficulty": "easy"
     },
     {
       "word": "Panino",
-      "hint": "Pausa veloce",
+      "hint": "Pane",
       "difficulty": "easy"
     },
     {
       "word": "Nuggets di pollo",
-      "hint": "Merenda di bambini",
+      "hint": "Salse",
       "difficulty": "easy"
     },
     {
       "word": "Wrap",
-      "hint": "Pranzo in ufficio",
+      "hint": "Arrotolato",
       "difficulty": "easy"
     },
     {
       "word": "McFlurry",
-      "hint": "Dopo il cinema",
+      "hint": "Gelato",
       "difficulty": "easy"
     },
     {
       "word": "Milkshake",
-      "hint": "Pomeriggio d'estate",
+      "hint": "Cannuccia",
       "difficulty": "easy"
     },
     {
       "word": "Toast",
-      "hint": "Colazione in fretta",
+      "hint": "Prosciutto e formaggio",
       "difficulty": "easy"
     },
     {
       "word": "Whopper",
-      "hint": "Pranzo tra amici",
+      "hint": "Panino grande",
       "difficulty": "medium"
     },
     {
       "word": "Starbucks",
-      "hint": "Pomeriggio di studio",
+      "hint": "Caffè americano",
       "difficulty": "medium"
     },
     {
       "word": "Autogrill",
-      "hint": "Viaggio estivo",
+      "hint": "Autostrada",
       "difficulty": "medium"
     },
     {
       "word": "Spizzico",
-      "hint": "Sabato sera",
+      "hint": "Pizza veloce",
       "difficulty": "medium"
     },
     {
       "word": "Old Wild West",
-      "hint": "Pranzo di lavoro",
+      "hint": "Cowboy",
       "difficulty": "medium"
     },
     {
       "word": "Telepizza",
-      "hint": "Cena pigra",
+      "hint": "Pizza a domicilio",
       "difficulty": "medium"
     },
     {
       "word": "Pizza Hut",
-      "hint": "Cena di compleanno",
+      "hint": "Americano",
       "difficulty": "medium"
     },
     {
       "word": "Chipotle",
-      "hint": "Pranzo di fretta",
+      "hint": "Burrito",
       "difficulty": "medium"
     },
     {
       "word": "Dunkin' Donuts",
-      "hint": "Pausa caffè",
+      "hint": "Ciambelle",
       "difficulty": "medium"
     },
     {
       "word": "Nachos",
-      "hint": "Partita in tv",
+      "hint": "Formaggio fuso",
       "difficulty": "medium"
     },
     {
       "word": "Chicken wings",
-      "hint": "Serata sul divano",
+      "hint": "Ali",
       "difficulty": "medium"
     },
     {
       "word": "Gyros",
-      "hint": "Cena di strada",
+      "hint": "Grecia",
       "difficulty": "medium"
     },
     {
       "word": "Panzerotto",
-      "hint": "Serata in piazza",
+      "hint": "Puglia",
       "difficulty": "medium"
     },
     {
       "word": "Fish and chips",
-      "hint": "Giornata al mare",
+      "hint": "Inghilterra",
       "difficulty": "medium"
     },
     {
       "word": "Pancake",
-      "hint": "Domenica pigra",
+      "hint": "Sciroppo",
       "difficulty": "medium"
     },
     {
       "word": "Calzone",
-      "hint": "Cena tra amici",
+      "hint": "Pizza chiusa",
       "difficulty": "medium"
     },
     {
       "word": "Popcorn",
-      "hint": "Notte d'inverno",
+      "hint": "Cinema",
       "difficulty": "medium"
     },
     {
       "word": "Crêpes",
-      "hint": "Pomeriggio di festa",
+      "hint": "Nutella",
       "difficulty": "medium"
     },
     {
       "word": "Taco Bell",
-      "hint": "Pranzo in aeroporto",
+      "hint": "Messicano",
       "difficulty": "hard"
     },
     {
       "word": "Five Guys",
-      "hint": "Cena senza regole",
+      "hint": "Arachidi",
       "difficulty": "hard"
     },
     {
       "word": "Krispy Kreme",
-      "hint": "Coda al mattino",
+      "hint": "Glassa",
       "difficulty": "hard"
     },
     {
       "word": "Piadina",
-      "hint": "Sagra d'estate",
+      "hint": "Romagna",
       "difficulty": "hard"
     },
     {
       "word": "Bagel",
-      "hint": "Sabato in città",
+      "hint": "New York",
       "difficulty": "hard"
     },
     {
       "word": "Pretzel",
-      "hint": "Mercatino d'inverno",
+      "hint": "Germania",
       "difficulty": "hard"
     },
     {
       "word": "Pollo arrosto",
-      "hint": "Pranzo della domenica",
+      "hint": "Girarrosto",
       "difficulty": "hard"
     },
     {
       "word": "Corn dog",
-      "hint": "Giro sulle giostre",
+      "hint": "Fiera",
       "difficulty": "hard"
     },
     {
       "word": "Arancini",
-      "hint": "Pranzo in piedi",
+      "hint": "Sicilia",
       "difficulty": "hard"
     }
   ]

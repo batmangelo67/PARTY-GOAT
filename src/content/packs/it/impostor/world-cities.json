@@ -11,227 +11,212 @@
   "items": [
     {
       "word": "Parigi",
-      "hint": "Weekend romantico",
+      "hint": "Torre Eiffel",
       "difficulty": "easy"
     },
     {
       "word": "Londra",
-      "hint": "Pioggia e ombrello",
+      "hint": "Big Ben",
       "difficulty": "easy"
     },
     {
       "word": "New York",
-      "hint": "Notte insonne",
+      "hint": "Grande Mela",
       "difficulty": "easy"
     },
     {
       "word": "Hong Kong",
-      "hint": "Grattacieli affollati",
+      "hint": "Grattacieli",
       "difficulty": "easy"
     },
     {
       "word": "Rio de Janeiro",
-      "hint": "Sole tutto l'anno",
+      "hint": "Carnevale",
       "difficulty": "easy"
     },
     {
       "word": "Atene",
-      "hint": "Storia millenaria",
+      "hint": "Partenone",
       "difficulty": "easy"
     },
     {
       "word": "Tokyo",
-      "hint": "Notte nei neon",
+      "hint": "Giappone",
       "difficulty": "easy"
     },
     {
       "word": "Madrid",
-      "hint": "Pranzo alle tre",
+      "hint": "Prado",
       "difficulty": "easy"
     },
     {
       "word": "Berlino",
-      "hint": "Club notturni",
+      "hint": "Muro",
       "difficulty": "easy"
     },
     {
       "word": "Amsterdam",
-      "hint": "Pedali ovunque",
+      "hint": "Canali",
       "difficulty": "easy"
     },
     {
       "word": "Vienna",
-      "hint": "Eleganza di palazzo",
+      "hint": "Valzer",
       "difficulty": "easy"
     },
     {
       "word": "Istanbul",
-      "hint": "Bazar e gatti",
+      "hint": "Bosforo",
       "difficulty": "easy"
     },
     {
       "word": "Dubai",
-      "hint": "Lusso sfrenato",
+      "hint": "Burj Khalifa",
       "difficulty": "easy"
     },
     {
       "word": "Sydney",
-      "hint": "Surf e sole",
+      "hint": "Opera House",
       "difficulty": "easy"
     },
     {
       "word": "Singapore",
-      "hint": "Multe e regole",
+      "hint": "Asia",
       "difficulty": "easy"
     },
     {
       "word": "Los Angeles",
-      "hint": "Auto e autostrada",
+      "hint": "Hollywood",
       "difficulty": "easy"
     },
     {
       "word": "Toronto",
-      "hint": "Inverno gelido",
+      "hint": "Canada",
       "difficulty": "easy"
     },
     {
       "word": "Praga",
-      "hint": "Città di favole",
+      "hint": "Ponte Carlo",
       "difficulty": "medium"
     },
     {
       "word": "Budapest",
-      "hint": "Ponti illuminati",
+      "hint": "Danubio",
       "difficulty": "medium"
     },
     {
       "word": "Mosca",
-      "hint": "Freddo da brivido",
+      "hint": "Cremlino",
       "difficulty": "medium"
     },
     {
       "word": "Il Cairo",
-      "hint": "Caos nel traffico",
+      "hint": "Piramidi",
       "difficulty": "medium"
     },
     {
       "word": "Bangkok",
-      "hint": "Traffico infinito",
+      "hint": "Templi",
       "difficulty": "medium"
     },
     {
       "word": "Buenos Aires",
-      "hint": "Cena a mezzanotte",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Lima",
-      "hint": "Nebbia sull'oceano",
+      "hint": "Tango",
       "difficulty": "medium"
     },
     {
       "word": "Melbourne",
-      "hint": "Caffè in vicolo",
+      "hint": "Australia",
       "difficulty": "medium"
     },
     {
       "word": "Marrakech",
-      "hint": "Labirinto di vicoli",
+      "hint": "Medina",
       "difficulty": "medium"
     },
     {
       "word": "Casablanca",
-      "hint": "Amore e addio",
+      "hint": "Marocco",
       "difficulty": "medium"
     },
     {
       "word": "Delhi",
-      "hint": "Caos e clacson",
+      "hint": "India",
       "difficulty": "medium"
     },
     {
       "word": "San Francisco",
-      "hint": "Salite ripidissime",
+      "hint": "Golden Gate",
       "difficulty": "medium"
     },
     {
       "word": "L'Avana",
-      "hint": "Musica nei bar",
+      "hint": "Sigari",
       "difficulty": "medium"
     },
     {
       "word": "Vancouver",
-      "hint": "Montagne e oceano",
+      "hint": "Pacifico",
       "difficulty": "medium"
     },
     {
       "word": "Stoccolma",
-      "hint": "Isole sul mare",
+      "hint": "Svezia",
       "difficulty": "medium"
     },
     {
       "word": "Seoul",
-      "hint": "Caffè notturno",
+      "hint": "K-pop",
       "difficulty": "medium"
     },
     {
       "word": "Oslo",
-      "hint": "Salto dal trampolino",
+      "hint": "Fiordi",
       "difficulty": "medium"
     },
     {
       "word": "Lisbona",
-      "hint": "Colline colorate",
+      "hint": "Tram giallo",
       "difficulty": "hard"
     },
     {
       "word": "San Pietroburgo",
-      "hint": "Canali e palazzi",
+      "hint": "Ermitage",
       "difficulty": "hard"
     },
     {
       "word": "Shanghai",
-      "hint": "Skyline di luci",
+      "hint": "Cina",
       "difficulty": "hard"
     },
     {
       "word": "Città del Messico",
-      "hint": "Altitudine e smog",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Auckland",
-      "hint": "Città di vulcani",
+      "hint": "Aztechi",
       "difficulty": "hard"
     },
     {
       "word": "Città del Capo",
-      "hint": "Pinguini in spiaggia",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Nairobi",
-      "hint": "Traffico vivace",
+      "hint": "Table Mountain",
       "difficulty": "hard"
     },
     {
       "word": "Mumbai",
-      "hint": "Folla infinita",
+      "hint": "Bollywood",
       "difficulty": "hard"
     },
     {
       "word": "Copenaghen",
-      "hint": "Porto colorato",
+      "hint": "Sirenetta",
       "difficulty": "hard"
     },
     {
       "word": "Dublino",
-      "hint": "Serate di musica",
+      "hint": "Guinness",
       "difficulty": "medium"
     },
     {
       "word": "Varsavia",
-      "hint": "Città risorta",
+      "hint": "Polonia",
       "difficulty": "hard"
     }
   ]

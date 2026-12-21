@@ -11,227 +11,207 @@
   "items": [
     {
       "word": "Time Travel",
-      "hint": "Late for dinner",
+      "hint": "Past and future",
       "difficulty": "easy"
     },
     {
       "word": "Robot",
-      "hint": "Clunky chores",
+      "hint": "Machines",
       "difficulty": "easy"
     },
     {
       "word": "Jetpack",
-      "hint": "Commute upward",
+      "hint": "Flying",
       "difficulty": "easy"
     },
     {
       "word": "Hologram",
-      "hint": "Light show",
+      "hint": "3D projection",
       "difficulty": "easy"
     },
     {
       "word": "Flying Car",
-      "hint": "Traffic jam",
+      "hint": "Sky traffic",
       "difficulty": "easy"
     },
     {
       "word": "Self-Driving Car",
-      "hint": "Nap time",
+      "hint": "Autopilot",
       "difficulty": "easy"
     },
     {
       "word": "Virtual Reality",
-      "hint": "Sweaty gamer",
+      "hint": "Headset",
       "difficulty": "easy"
     },
     {
       "word": "Smart Home",
-      "hint": "Alarm clock chaos",
+      "hint": "Voice control",
       "difficulty": "easy"
     },
     {
       "word": "Clone",
-      "hint": "Photocopy mistakes",
+      "hint": "Copy",
       "difficulty": "easy"
     },
     {
       "word": "Black Hole",
-      "hint": "Lost socks",
+      "hint": "Gravity",
       "difficulty": "easy"
     },
     {
       "word": "Space Station",
-      "hint": "Astronaut dinners",
+      "hint": "Orbit",
       "difficulty": "easy"
     },
     {
       "word": "Lightsaber",
-      "hint": "Movie marathon",
+      "hint": "Jedi",
       "difficulty": "easy"
     },
     {
       "word": "Invisibility Cloak",
-      "hint": "Hide and seek",
+      "hint": "Hidden",
       "difficulty": "easy"
     },
     {
       "word": "Hoverboard",
-      "hint": "Skate park dreams",
+      "hint": "Floating",
       "difficulty": "easy"
     },
     {
       "word": "Teleportation",
-      "hint": "Zero commute",
+      "hint": "Beam me up",
       "difficulty": "easy"
     },
     {
       "word": "Robot Butler",
-      "hint": "Lazy weekends",
+      "hint": "Servant",
       "difficulty": "easy"
     },
     {
       "word": "Alien Invasion",
-      "hint": "Blockbuster movies",
+      "hint": "Spaceships",
       "difficulty": "easy"
     },
     {
       "word": "Mars Colony",
-      "hint": "Pioneer dreams",
+      "hint": "Red planet",
       "difficulty": "easy"
     },
     {
       "word": "Warp Drive",
-      "hint": "Speeding tickets",
+      "hint": "Faster than light",
       "difficulty": "medium"
     },
     {
       "word": "Augmented Reality",
-      "hint": "Lost in town",
+      "hint": "Overlay",
       "difficulty": "medium"
     },
     {
       "word": "Artificial Intelligence",
-      "hint": "Homework cheats",
+      "hint": "Chatbots",
       "difficulty": "medium"
     },
     {
       "word": "Cyborg",
-      "hint": "Bionic grandpa",
+      "hint": "Half machine",
       "difficulty": "medium"
     },
     {
       "word": "Wormhole",
-      "hint": "Clever cheat",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Dyson Sphere",
-      "hint": "Overachieving aliens",
+      "hint": "Shortcut",
       "difficulty": "medium"
     },
     {
       "word": "Ray Gun",
-      "hint": "Cowboy duels",
+      "hint": "Laser",
       "difficulty": "medium"
     },
     {
       "word": "Multiverse",
-      "hint": "Missed chances",
+      "hint": "Parallel worlds",
       "difficulty": "medium"
     },
     {
       "word": "Antimatter",
-      "hint": "Physics homework",
+      "hint": "Particles",
       "difficulty": "medium"
     },
     {
       "word": "Nanobots",
-      "hint": "Dental checkup",
+      "hint": "Tiny robots",
       "difficulty": "medium"
     },
     {
       "word": "Terraforming",
-      "hint": "Garden redesign",
+      "hint": "Planets",
       "difficulty": "medium"
     },
     {
       "word": "Space Elevator",
-      "hint": "Lift queues",
+      "hint": "Cable",
       "difficulty": "medium"
     },
     {
       "word": "Brain-Computer Interface",
-      "hint": "Lazy typing",
+      "hint": "Implant",
       "difficulty": "medium"
     },
     {
       "word": "Android",
-      "hint": "Creepy stares",
+      "hint": "Human-like",
       "difficulty": "medium"
     },
     {
       "word": "Cryogenics",
-      "hint": "Future wake-up",
+      "hint": "Frozen sleep",
       "difficulty": "medium"
     },
     {
       "word": "Quantum Computer",
-      "hint": "Brain overload",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Solar Sail",
-      "hint": "Windy beach",
+      "hint": "Qubits",
       "difficulty": "medium"
     },
     {
       "word": "Holodeck",
-      "hint": "Video game world",
+      "hint": "Simulation",
       "difficulty": "medium"
     },
     {
       "word": "Asteroid Mining",
-      "hint": "Rocky fortunes",
+      "hint": "Space rocks",
       "difficulty": "hard"
     },
     {
       "word": "Dark Matter",
-      "hint": "Cosmic shrug",
+      "hint": "Invisible",
       "difficulty": "hard"
     },
     {
       "word": "Force Field",
-      "hint": "Protective spell",
+      "hint": "Shield",
       "difficulty": "hard"
     },
     {
       "word": "Dystopia",
-      "hint": "Grey Mondays",
+      "hint": "Oppression",
       "difficulty": "hard"
     },
     {
       "word": "Utopia",
-      "hint": "Perfect week",
+      "hint": "Perfect society",
       "difficulty": "hard"
     },
     {
       "word": "Singularity",
-      "hint": "Future shock",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Sentient Spaceship",
-      "hint": "Lonely captain",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Rogue Planet",
-      "hint": "Wandering nomad",
+      "hint": "Superintelligence",
       "difficulty": "hard"
     },
     {
       "word": "Deep Space",
-      "hint": "Silent trip",
+      "hint": "Far away",
       "difficulty": "hard"
     }
   ]

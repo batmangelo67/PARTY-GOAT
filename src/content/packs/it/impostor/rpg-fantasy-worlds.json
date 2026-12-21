@@ -11,227 +11,127 @@
   "items": [
     {
       "word": "The Witcher",
-      "hint": "Taverna di paese",
+      "hint": "Geralt",
       "difficulty": "easy"
     },
     {
       "word": "Skyrim",
-      "hint": "Freddo di gennaio",
+      "hint": "Draghi",
       "difficulty": "easy"
     },
     {
       "word": "Dungeons & Dragons",
-      "hint": "Serata in cantina",
+      "hint": "Dadi",
       "difficulty": "easy"
     },
     {
       "word": "Baldur's Gate",
-      "hint": "Pizza del venerdì",
+      "hint": "Party",
       "difficulty": "easy"
     },
     {
       "word": "Dragon Quest",
-      "hint": "Ricordi d'infanzia",
+      "hint": "Slime",
       "difficulty": "easy"
     },
     {
       "word": "Morrowind",
-      "hint": "Viaggio estivo",
+      "hint": "Elder Scrolls",
       "difficulty": "easy"
     },
     {
       "word": "Oblivion",
-      "hint": "Nebbia in testa",
+      "hint": "Portali",
       "difficulty": "easy"
     },
     {
       "word": "Mass Effect",
-      "hint": "Decisione in fretta",
+      "hint": "Spazio",
       "difficulty": "easy"
     },
     {
       "word": "Persona",
-      "hint": "Amici di classe",
+      "hint": "Liceo",
       "difficulty": "easy"
     },
     {
       "word": "Dragon Age",
-      "hint": "Festa di corte",
+      "hint": "Maghi",
       "difficulty": "easy"
     },
     {
       "word": "Elden Ring",
-      "hint": "Salita infinita",
+      "hint": "Boss difficili",
       "difficulty": "easy"
     },
     {
       "word": "Bloodborne",
-      "hint": "Vigilia di Halloween",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Ultima",
-      "hint": "Dibattito in classe",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Pillars of Eternity",
-      "hint": "Viaggio senza meta",
+      "hint": "Gotico",
       "difficulty": "easy"
     },
     {
       "word": "Divinity: Original Sin",
-      "hint": "Chiacchiere al bar",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Icewind Dale",
-      "hint": "Cioccolata calda",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Neverwinter Nights",
-      "hint": "Serata al tavolo",
+      "hint": "Turni",
       "difficulty": "easy"
     },
     {
       "word": "Fable",
-      "hint": "Cena con amici",
+      "hint": "Scelte morali",
       "difficulty": "easy"
     },
     {
-      "word": "Ragnarok Online",
-      "hint": "Cybercaffè a scuola",
-      "difficulty": "medium"
-    },
-    {
       "word": "Guild Wars",
-      "hint": "Messaggi in ritardo",
-      "difficulty": "medium"
-    },
-    {
-      "word": "EverQuest",
-      "hint": "Notti al PC",
+      "hint": "Online",
       "difficulty": "medium"
     },
     {
       "word": "RuneScape",
-      "hint": "Ore di routine",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Planescape: Torment",
-      "hint": "Crisi di mezz'età",
+      "hint": "Browser",
       "difficulty": "medium"
     },
     {
       "word": "Gothic",
-      "hint": "Estate in valle",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Risen",
-      "hint": "Estate sfortunata",
+      "hint": "Colonia",
       "difficulty": "medium"
     },
     {
       "word": "Kingdom Come: Deliverance",
-      "hint": "Festa di paese",
+      "hint": "Boemia",
       "difficulty": "medium"
     },
     {
       "word": "Dragon's Dogma",
-      "hint": "Patto difficile",
+      "hint": "Pedine",
       "difficulty": "medium"
     },
     {
       "word": "Xenoblade Chronicles",
-      "hint": "Orizzonte lontano",
+      "hint": "Giganti",
       "difficulty": "medium"
     },
     {
       "word": "Octopath Traveler",
-      "hint": "Zaino in spalla",
+      "hint": "Otto eroi",
       "difficulty": "medium"
     },
     {
       "word": "Tales of Symphonia",
-      "hint": "Balcone al tramonto",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Suikoden",
-      "hint": "Raccolta di figurine",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Ys",
-      "hint": "Avventura veloce",
+      "hint": "JRPG",
       "difficulty": "medium"
     },
     {
       "word": "Monster Hunter",
-      "hint": "Zaino pesante",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Disgaea",
-      "hint": "Ufficio del lunedì",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Lufia",
-      "hint": "Vecchia cameretta",
+      "hint": "Caccia",
       "difficulty": "medium"
     },
     {
       "word": "Star Wars: KOTOR",
-      "hint": "Lezione del maestro",
+      "hint": "Jedi",
       "difficulty": "medium"
     },
     {
-      "word": "Wizardry",
-      "hint": "Pomeriggio di studio",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Might and Magic",
-      "hint": "Festa d'autunno",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Eye of the Beholder",
-      "hint": "Foto di gruppo",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Shadowrun",
-      "hint": "Mercato nero",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Betrayal at Krondor",
-      "hint": "Sospetto in cucina",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Realms of Arkania",
-      "hint": "Gita in campagna",
-      "difficulty": "hard"
-    },
-    {
       "word": "Vampire: The Masquerade",
-      "hint": "Serata elegante",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Lands of Lore",
-      "hint": "Storia di famiglia",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Phantasy Star",
-      "hint": "Cielo di agosto",
+      "hint": "Vampiri",
       "difficulty": "hard"
     }
   ]

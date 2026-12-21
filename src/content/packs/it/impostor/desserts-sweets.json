@@ -11,227 +11,202 @@
   "items": [
     {
       "word": "Tiramisù",
-      "hint": "Fine pasto",
+      "hint": "Caffè",
       "difficulty": "easy"
     },
     {
       "word": "Panna cotta",
-      "hint": "Festa di primavera",
+      "hint": "Budino",
       "difficulty": "easy"
     },
     {
       "word": "Gelato",
-      "hint": "Sole d'estate",
+      "hint": "Cono",
       "difficulty": "easy"
     },
     {
       "word": "Brownie",
-      "hint": "Festa di compleanno",
+      "hint": "Cioccolato",
       "difficulty": "easy"
     },
     {
       "word": "Muffin",
-      "hint": "Merenda in ufficio",
+      "hint": "Pirottino",
       "difficulty": "easy"
     },
     {
       "word": "Cupcake",
-      "hint": "Festa a sorpresa",
+      "hint": "Glassa",
       "difficulty": "easy"
     },
     {
       "word": "Crème brûlée",
-      "hint": "San Valentino",
+      "hint": "Caramellata",
       "difficulty": "easy"
     },
     {
       "word": "Mousse al cioccolato",
-      "hint": "Cena romantica",
+      "hint": "Spuma",
       "difficulty": "easy"
     },
     {
       "word": "Zeppole",
-      "hint": "Marzo in piazza",
+      "hint": "San Giuseppe",
       "difficulty": "easy"
     },
     {
       "word": "Cheesecake",
-      "hint": "Pomeriggio tra amiche",
+      "hint": "Formaggio",
       "difficulty": "easy"
     },
     {
       "word": "Macarons",
-      "hint": "Regalo speciale",
+      "hint": "Pastello",
       "difficulty": "easy"
     },
     {
       "word": "Churros",
-      "hint": "Festa di paese",
+      "hint": "Fritti",
       "difficulty": "easy"
     },
     {
       "word": "Waffle",
-      "hint": "Brunch di domenica",
+      "hint": "Cialda",
       "difficulty": "easy"
     },
     {
       "word": "Torta della nonna",
-      "hint": "Ricordi d'infanzia",
+      "hint": "Pinoli",
       "difficulty": "easy"
     },
     {
       "word": "Crostata",
-      "hint": "Merenda di campagna",
+      "hint": "Marmellata",
       "difficulty": "easy"
     },
     {
       "word": "Profiteroles",
-      "hint": "Festa di nozze",
+      "hint": "Bignè",
       "difficulty": "easy"
     },
     {
       "word": "Brioche",
-      "hint": "Colazione al bar",
+      "hint": "Colazione",
       "difficulty": "easy"
     },
     {
       "word": "Sorbetto",
-      "hint": "Pausa tra portate",
+      "hint": "Limone",
       "difficulty": "easy"
     },
     {
       "word": "Cantucci",
-      "hint": "Pausa del pomeriggio",
+      "hint": "Vin santo",
       "difficulty": "medium"
     },
     {
       "word": "Pandoro",
-      "hint": "Tavola di Natale",
+      "hint": "Zucchero a velo",
       "difficulty": "medium"
     },
     {
       "word": "Panettone",
-      "hint": "Regalo di Natale",
+      "hint": "Canditi",
       "difficulty": "medium"
     },
     {
       "word": "Strudel",
-      "hint": "Pomeriggio d'autunno",
+      "hint": "Mele",
       "difficulty": "medium"
     },
     {
       "word": "Krapfen",
-      "hint": "Inverno in piazza",
+      "hint": "Ripieno",
       "difficulty": "medium"
     },
     {
       "word": "Semifreddo",
-      "hint": "Dessert veloce",
+      "hint": "Congelato",
       "difficulty": "medium"
     },
     {
       "word": "Bomboloni",
-      "hint": "Colazione in spiaggia",
+      "hint": "Crema",
       "difficulty": "medium"
     },
     {
       "word": "Millefoglie",
-      "hint": "Festa della mamma",
+      "hint": "Sfoglia",
       "difficulty": "medium"
     },
     {
       "word": "Baci di dama",
-      "hint": "Dolce da tè",
+      "hint": "Nocciole",
       "difficulty": "medium"
     },
     {
       "word": "Tarte tatin",
-      "hint": "Autunno in cucina",
+      "hint": "Rovesciata",
       "difficulty": "medium"
     },
     {
       "word": "Crème caramel",
-      "hint": "Cena in trattoria",
+      "hint": "Stampo",
       "difficulty": "medium"
     },
     {
       "word": "Torta di mele",
-      "hint": "Merenda autunnale",
+      "hint": "Autunno",
       "difficulty": "medium"
     },
     {
       "word": "Zabaione",
-      "hint": "Coccola d'inverno",
+      "hint": "Uova",
       "difficulty": "medium"
     },
     {
       "word": "Meringhe",
-      "hint": "Festa dei bambini",
+      "hint": "Albume",
       "difficulty": "medium"
     },
     {
       "word": "Cannoli",
-      "hint": "Passeggiata della domenica",
+      "hint": "Ricotta",
       "difficulty": "medium"
     },
     {
       "word": "Sfogliatella",
-      "hint": "Dolce del mattino",
+      "hint": "Napoli",
       "difficulty": "medium"
     },
     {
       "word": "Bugie",
-      "hint": "Festa di Carnevale",
+      "hint": "Carnevale",
       "difficulty": "medium"
     },
     {
       "word": "Savoiardi",
-      "hint": "Coccola di famiglia",
+      "hint": "Biscotti",
       "difficulty": "medium"
     },
     {
       "word": "Cassata",
-      "hint": "Festa d'estate",
+      "hint": "Sicilia",
       "difficulty": "hard"
     },
     {
       "word": "Pastiera",
-      "hint": "Pranzo di Pasqua",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Kaiserschmarrn",
-      "hint": "Colazione in rifugio",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Bienenstich",
-      "hint": "Pomeriggio al parco",
+      "hint": "Pasqua",
       "difficulty": "hard"
     },
     {
       "word": "Sachertorte",
-      "hint": "Pausa in caffetteria",
+      "hint": "Vienna",
       "difficulty": "hard"
     },
     {
       "word": "Pavlova",
-      "hint": "Brindisi di Capodanno",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Tarta de Santiago",
-      "hint": "Pausa sul sentiero",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Kanelbullar",
-      "hint": "Pausa caffè",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Gulab jamun",
-      "hint": "Pasto di nozze",
+      "hint": "Frutti di bosco",
       "difficulty": "hard"
     }
   ]

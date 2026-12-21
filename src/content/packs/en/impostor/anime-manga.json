@@ -11,227 +11,172 @@
   "items": [
     {
       "word": "Naruto",
-      "hint": "Underdog spirit",
+      "hint": "Ninjas",
       "difficulty": "easy"
     },
     {
       "word": "One Piece",
-      "hint": "Never-ending saga",
+      "hint": "Pirates",
       "difficulty": "easy"
     },
     {
       "word": "Dragon Ball",
-      "hint": "Training montage",
+      "hint": "Fighting",
       "difficulty": "easy"
     },
     {
       "word": "Pokémon",
-      "hint": "Playground trading",
+      "hint": "Collecting",
       "difficulty": "easy"
     },
     {
       "word": "Sailor Moon",
-      "hint": "Afterschool magic",
+      "hint": "Transformation",
       "difficulty": "easy"
     },
     {
       "word": "Death Note",
-      "hint": "Cat-and-mouse games",
+      "hint": "Mind games",
       "difficulty": "easy"
     },
     {
       "word": "Attack on Titan",
-      "hint": "Brutal survival",
+      "hint": "Survival",
       "difficulty": "easy"
     },
     {
       "word": "Doraemon",
-      "hint": "Wish fulfilment",
+      "hint": "Robot",
       "difficulty": "easy"
     },
     {
       "word": "Demon Slayer",
-      "hint": "Sibling bond",
+      "hint": "Swords",
       "difficulty": "easy"
     },
     {
       "word": "My Hero Academia",
-      "hint": "Late bloomer",
+      "hint": "Superpowers",
       "difficulty": "easy"
     },
     {
       "word": "Sword Art Online",
-      "hint": "Gamer marathon",
+      "hint": "Virtual world",
       "difficulty": "easy"
     },
     {
       "word": "Hunter x Hunter",
-      "hint": "Test of nerves",
+      "hint": "Adventure",
       "difficulty": "easy"
     },
     {
       "word": "One Punch Man",
-      "hint": "Easy victory",
+      "hint": "Superhero",
       "difficulty": "easy"
     },
     {
       "word": "My Neighbor Totoro",
-      "hint": "Cosy countryside",
+      "hint": "Ghibli",
       "difficulty": "easy"
     },
     {
       "word": "Tokyo Ghoul",
-      "hint": "Double life",
+      "hint": "Horror",
       "difficulty": "easy"
     },
     {
       "word": "Bleach",
-      "hint": "Grim reaper gig",
+      "hint": "Afterlife",
       "difficulty": "easy"
     },
     {
       "word": "Spirited Away",
-      "hint": "Oscar-winning magic",
+      "hint": "Spirits",
       "difficulty": "easy"
     },
     {
       "word": "Fairy Tail",
-      "hint": "Hot-headed buddies",
+      "hint": "Magic",
       "difficulty": "easy"
     },
     {
       "word": "Yu-Gi-Oh!",
-      "hint": "Lunchtime showdown",
+      "hint": "Card games",
       "difficulty": "medium"
     },
     {
       "word": "Digimon",
-      "hint": "Pocket pals",
+      "hint": "Monsters",
       "difficulty": "medium"
     },
     {
       "word": "Fullmetal Alchemist",
-      "hint": "Brotherly quest",
+      "hint": "Brothers",
       "difficulty": "medium"
     },
     {
       "word": "Cowboy Bebop",
-      "hint": "Laid-back space drifter",
+      "hint": "Space",
       "difficulty": "medium"
     },
     {
       "word": "Jujutsu Kaisen",
-      "hint": "Haunted school days",
+      "hint": "Demons",
       "difficulty": "medium"
     },
     {
       "word": "Haikyu!!",
-      "hint": "Team comeback",
+      "hint": "Sports",
       "difficulty": "medium"
     },
     {
       "word": "Slam Dunk",
-      "hint": "Last-second shot",
+      "hint": "High school",
       "difficulty": "medium"
     },
     {
       "word": "Neon Genesis Evangelion",
-      "hint": "Lonely teen angst",
+      "hint": "Giant robots",
       "difficulty": "medium"
     },
     {
       "word": "Chainsaw Man",
-      "hint": "Messy part-time job",
+      "hint": "Gore",
       "difficulty": "medium"
     },
     {
       "word": "Spy x Family",
-      "hint": "Undercover dinner",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Frieren",
-      "hint": "Slow-paced journey",
+      "hint": "Family",
       "difficulty": "medium"
     },
     {
       "word": "Berserk",
-      "hint": "Grim revenge saga",
+      "hint": "Dark fantasy",
       "difficulty": "medium"
     },
     {
       "word": "Inuyasha",
-      "hint": "Forever rivalry",
+      "hint": "Feudal Japan",
       "difficulty": "medium"
     },
     {
       "word": "Akira",
-      "hint": "Psychic chaos",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Ranma ½",
-      "hint": "Accidental mishap",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Cardcaptor Sakura",
-      "hint": "Pastel sparkle friendship",
+      "hint": "Cyberpunk",
       "difficulty": "medium"
     },
     {
       "word": "Astro Boy",
-      "hint": "Bright future",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Dr. Stone",
-      "hint": "Mad inventor dreams",
+      "hint": "Classic",
       "difficulty": "medium"
     },
     {
       "word": "Ghost in the Shell",
-      "hint": "Robot self-doubt",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Mob Psycho 100",
-      "hint": "Quiet power growth",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Vinland Saga",
-      "hint": "Long journey home",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Gintama",
-      "hint": "Lazy sugar addiction",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Mushishi",
-      "hint": "Forest mist mood",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Monster",
-      "hint": "Moral dilemma",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Samurai Champloo",
-      "hint": "Mismatched road trip",
+      "hint": "Cyborgs",
       "difficulty": "hard"
     },
     {
       "word": "Princess Mononoke",
-      "hint": "Nature vs progress",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Paranoia Agent",
-      "hint": "Mass hysteria",
+      "hint": "Forest",
       "difficulty": "hard"
     }
   ]

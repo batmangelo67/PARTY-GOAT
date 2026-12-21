@@ -1,28 +1,42 @@
 import { useEffect, useMemo, useState, type ReactNode } from "react";
 import { Navigate, useLocation, useNavigate, useParams } from "react-router";
-import { MAX_SPICE } from "../constants";
+import { MAX_SELECTED_PACKS, MAX_SPICE } from "../constants";
 import { useSettingsStore } from "../settings-store";
 import { GameTheme } from "../../art/game-theme";
 import { PeekingGoat } from "../../art/goat";
 import { useContentStore } from "../../content/content-store";
 import { filterPickerPacks } from "../../content/pack-filter";
-import { ALL_FOLDERS, folderChips, inFolder, pickerRows, toggleSelection, type PickerFilter, type PickerFolder } from "../../content/picker-selection";
+import { ALL_FOLDERS, folderChips, inFolder, isSelectionFull, pickerRows, surpriseSelection, toggleSelection, type PickerFolder } from "../../content/picker-selection";
 import { defaultPacks } from "../../content/resolve-packs";
 import type { Pack } from "../../content/schema";
 import { usePlayLogStore } from "../../engine/play-log-store";
-import { pick } from "../../engine/random";
 import { Button, Chip, Screen } from "../../engine/ui";
 import { findGame } from "../../games/registry";
 import { groupLabel, sectionLabel, spiceKey } from "../../i18n/labels";
 import { useT } from "../../i18n/use-t";
 
-const FILTERS: readonly PickerFilter[] = ["all", "recent", "starred"];
+interface PackRowProps {
+  pack: Pack;
+  checked: boolean;
+  locked: boolean;
+  starred: boolean;
+  onToggle: () => void;
+  onStar: () => void;
+}
 
-function PackRow({ pack, checked, starred, onToggle, onStar }: { pack: Pack; checked: boolean; starred: boolean; onToggle: () => void; onStar: () => void }) {
+// A row the player cannot tick (the limit is reached) is dimmed and ignores taps.
+function PackRow({ pack, checked, locked, starred, onToggle, onStar }: PackRowProps) {
   const t = useT();
   return (
-    <li className={`flex items-stretch rounded-2xl transition ${checked ? "bg-raised ring-2 ring-accent" : "bg-panel"}`}>
-      <button type="button" role="checkbox" aria-checked={checked} onClick={onToggle} className="flex min-h-tap min-w-0 flex-1 items-center gap-3 py-3 pl-4 text-left">
+    <li className={`flex items-stretch rounded-2xl transition ${checked ? "bg-raised ring-2 ring-accent" : "bg-panel"} ${locked ? "opacity-40" : ""}`}>
+      <button
+        type="button"
+        role="checkbox"
+        aria-checked={checked}
+        aria-disabled={locked}
+        onClick={locked ? undefined : onToggle}
+        className="flex min-h-tap min-w-0 flex-1 items-center gap-3 py-3 pl-4 text-left"
+      >
         <span
           aria-hidden
           className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-lg text-lg font-black ${checked ? "bg-accent text-accent-ink" : "border-2 border-line"}`}
@@ -84,7 +98,27 @@ function FolderChips({ chips, query, onChange }: { chips: ReturnType<typeof fold
   );
 }
 
-// One-level pack picker for a game: search first, shortcut lists, one-tap mix or surprise.
+function SelectionBar({ count, onSurprise, onClear }: { count: number; onSurprise: () => void; onClear: () => void }) {
+  const t = useT();
+  const full = isSelectionFull(count);
+  return (
+    <div className="mt-3 flex min-h-11 items-center justify-between gap-2">
+      <span aria-live="polite" className={`text-sm font-bold ${full ? "text-accent" : "uppercase tracking-widest text-muted"}`}>
+        {full ? t("picker.full", { max: MAX_SELECTED_PACKS }) : t("picker.selected", { count, max: MAX_SELECTED_PACKS })}
+      </span>
+      <span className="flex shrink-0">
+        <button type="button" onClick={onSurprise} className="min-h-11 rounded-full px-3 font-bold text-accent active:bg-raised">
+          {t("picker.surprise")}
+        </button>
+        <button type="button" disabled={count === 0} onClick={onClear} className="min-h-11 rounded-full px-3 font-bold text-accent active:bg-raised disabled:opacity-40">
+          {t("picker.clear")}
+        </button>
+      </span>
+    </div>
+  );
+}
+
+// Pack picker for a game: search, topics, tick up to the pack limit.
 export function PackPickerScreen() {
   const t = useT();
   const navigate = useNavigate();
@@ -97,7 +131,6 @@ export function PackPickerScreen() {
   const { log, favorites, toggleFavorite } = usePlayLogStore();
   const packIds = game?.packs.usePackIds() ?? null;
   const [query, setQuery] = useState("");
-  const [filter, setFilter] = useState<PickerFilter>("all");
   const [folderChoice, setFolderChoice] = useState<PickerFolder>(ALL_FOLDERS);
   const [allLanguages, setAllLanguages] = useState(() => (packIds ?? []).some((id) => allPacks.find((p) => p.id === id)?.language !== language));
 
@@ -107,13 +140,14 @@ export function PackPickerScreen() {
   const selected = new Set(packIds ?? defaultIds);
   const createdPackId = (location.state as { createdPackId?: string } | null)?.createdPackId;
 
-  // Back from "+ New pack": select the new pack, then return to the picker entry underneath.
+  // Back from "+ New pack": select the new pack (dropping the oldest choice if the limit is reached), then return to the picker entry underneath.
   useEffect(() => {
     if (!game || !createdPackId) return;
     const created = allPacks.find((p) => p.id === createdPackId);
     if (created) {
       if (created.spice > maxSpice) updateSettings({ maxSpice: created.spice });
-      game.packs.setPackIds([...new Set([...(packIds ?? defaultIds), created.id])]);
+      const others = (packIds ?? defaultIds).filter((id) => id !== created.id);
+      game.packs.setPackIds([...others, created.id].slice(-MAX_SELECTED_PACKS));
     }
     void navigate(-1);
   }, [createdPackId]);
@@ -122,16 +156,14 @@ export function PackPickerScreen() {
 
   const chips = folderChips(visible, folderChoice, { group: (id) => groupLabel(t, id), section: (id) => sectionLabel(t, id) });
   const folder = chips.active;
-  const rows = pickerRows(visible, { filter, query, recentIds: log.packs[game.id] ?? [], favoriteIds: favorites, folder });
+  const rows = pickerRows(visible, { filter: "all", query, recentIds: log.packs[game.id] ?? [], favoriteIds: favorites, folder });
   const inView = visible.filter((pack) => inFolder(pack, folder));
   const count = visible.filter((p) => selected.has(p.id)).length;
   const done = () => void navigate(-1);
+  const full = isSelectionFull(count);
   const surprise = () => {
-    if (inView.length === 0) return;
-    game.packs.setPackIds([pick(inView).id]);
-    done();
+    if (inView.length > 0) game.packs.setPackIds(surpriseSelection(inView));
   };
-  const emptyKey = query ? "picker.empty" : filter === "recent" ? "picker.noRecent" : filter === "starred" ? "picker.noStarred" : "picker.empty";
 
   return (
     <GameTheme game={game}>
@@ -140,7 +172,7 @@ export function PackPickerScreen() {
       onBack={done}
       footer={
         <Button disabled={count === 0} onClick={done}>
-          {packIds === null ? t("picker.useMix", { count }) : t("picker.use", { count })}
+          {t("picker.use", { count })}
         </Button>
       }
     >
@@ -154,43 +186,15 @@ export function PackPickerScreen() {
         enterKeyHint="search"
         className="min-h-tap w-full rounded-2xl border-2 border-line bg-ink px-4 font-bold outline-none focus:border-accent"
       />
-      <div className="mt-3 grid grid-cols-2 gap-2">
-        <Button variant={packIds === null ? "primary" : "secondary"} className="!px-3 !text-base" onClick={() => game.packs.setPackIds(null)}>
-          {t("picker.mixAll")}
-        </Button>
-        <Button variant="secondary" className="!px-3 !text-base" onClick={surprise}>
-          {t("picker.surprise")}
-        </Button>
-      </div>
-      <div className="-mx-4 mt-3 flex gap-2 overflow-x-auto px-4 pb-1">
-        {FILTERS.map((key) => (
-          <Chip key={key} label={t(`picker.filter.${key}`)} active={!query && filter === key} onClick={() => setFilter(key)} />
-        ))}
-        <Chip label={t("picker.allLanguages")} active={allLanguages} onClick={() => setAllLanguages(!allLanguages)} />
-        <Chip
-          label={t("picker.spice", { level: t(spiceKey(maxSpice)) })}
-          active={maxSpice > 0}
-          onClick={() => updateSettings({ maxSpice: (maxSpice + 1) % (MAX_SPICE + 1) })}
-        />
-      </div>
       <FolderChips chips={chips} query={query} onChange={setFolderChoice} />
-      <div className="mt-3 flex min-h-11 items-center justify-between">
-        <span className="text-sm font-bold uppercase tracking-widest text-muted">{t("picker.selected", { count })}</span>
-        <button
-          type="button"
-          disabled={count === 0}
-          onClick={() => game.packs.setPackIds([])}
-          className="min-h-11 rounded-full px-3 font-bold text-accent active:bg-raised disabled:opacity-40"
-        >
-          {t("picker.clear")}
-        </button>
-      </div>
+      <SelectionBar count={count} onSurprise={surprise} onClear={() => game.packs.setPackIds([])} />
       <ul className="mt-1 flex flex-col gap-2">
         {rows.map((pack) => (
           <PackRow
             key={pack.id}
             pack={pack}
             checked={selected.has(pack.id)}
+            locked={full && !selected.has(pack.id)}
             starred={favorites.includes(pack.id)}
             onToggle={() => game.packs.setPackIds(toggleSelection(packIds, defaultIds, pack.id))}
             onStar={() => toggleFavorite(pack.id)}
@@ -200,7 +204,7 @@ export function PackPickerScreen() {
       {rows.length === 0 && (
         <div className="mt-6">
           <PeekingGoat mood="sleepy">
-            <p className="text-muted">{t(emptyKey)}</p>
+            <p className="text-muted">{t("picker.empty")}</p>
           </PeekingGoat>
         </div>
       )}
@@ -213,6 +217,14 @@ export function PackPickerScreen() {
       >
         {t("picker.newPack")}
       </button>
+      <div className="mt-4 flex flex-wrap gap-2">
+        <Chip label={t("picker.allLanguages")} active={allLanguages} onClick={() => setAllLanguages(!allLanguages)} />
+        <Chip
+          label={t("picker.spice", { level: t(spiceKey(maxSpice)) })}
+          active={maxSpice > 0}
+          onClick={() => updateSettings({ maxSpice: (maxSpice + 1) % (MAX_SPICE + 1) })}
+        />
+      </div>
     </Screen>
     </GameTheme>
   );

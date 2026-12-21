@@ -11,227 +11,202 @@
   "items": [
     {
       "word": "Matematica",
-      "hint": "Compito a sorpresa",
+      "hint": "Numeri",
       "difficulty": "easy"
     },
     {
       "word": "Storia",
-      "hint": "Documentario in TV",
+      "hint": "Date",
       "difficulty": "easy"
     },
     {
       "word": "Geografia",
-      "hint": "Valigia in arrivo",
+      "hint": "Carte geografiche",
       "difficulty": "easy"
     },
     {
       "word": "Italiano",
-      "hint": "Parole in rosso",
+      "hint": "Grammatica",
       "difficulty": "easy"
     },
     {
       "word": "Inglese",
-      "hint": "Film senza sottotitoli",
+      "hint": "Lingua straniera",
       "difficulty": "easy"
     },
     {
       "word": "Scienze",
-      "hint": "Perché il cielo?",
+      "hint": "Esperimenti",
       "difficulty": "easy"
     },
     {
       "word": "Arte",
-      "hint": "Museo domenicale",
+      "hint": "Pittura",
       "difficulty": "easy"
     },
     {
       "word": "Musica",
-      "hint": "Concerto scolastico",
+      "hint": "Note",
       "difficulty": "easy"
     },
     {
       "word": "Ginnastica",
-      "hint": "Corsa sotto pioggia",
+      "hint": "Palestra",
       "difficulty": "easy"
     },
     {
       "word": "Latino",
-      "hint": "Versione a tradimento",
+      "hint": "Versioni",
       "difficulty": "easy"
     },
     {
       "word": "Greco",
-      "hint": "Viaggio di ritorno",
+      "hint": "Alfabeto antico",
       "difficulty": "easy"
     },
     {
       "word": "Chimica",
-      "hint": "Odore strano",
+      "hint": "Provette",
       "difficulty": "easy"
     },
     {
       "word": "Fisica",
-      "hint": "Mela sulla testa",
+      "hint": "Forze",
       "difficulty": "easy"
     },
     {
       "word": "Biologia",
-      "hint": "Mondo invisibile",
+      "hint": "Cellule",
       "difficulty": "easy"
     },
     {
       "word": "Disegno",
-      "hint": "Foglio bianco",
+      "hint": "Matita",
       "difficulty": "easy"
     },
     {
       "word": "Informatica",
-      "hint": "Schermo blu",
+      "hint": "Computer",
       "difficulty": "easy"
     },
     {
       "word": "Economia",
-      "hint": "Fine mese difficile",
+      "hint": "Soldi",
       "difficulty": "easy"
     },
     {
       "word": "Filosofia",
-      "hint": "Notte di riflessioni",
+      "hint": "Pensatori",
       "difficulty": "easy"
     },
     {
       "word": "Trigonometria",
-      "hint": "Tabelle da memorizzare",
+      "hint": "Seno e coseno",
       "difficulty": "medium"
     },
     {
       "word": "Geometria",
-      "hint": "Pazienza sul foglio",
+      "hint": "Figure",
       "difficulty": "medium"
     },
     {
       "word": "Algebra",
-      "hint": "Problema senza risposta",
+      "hint": "Equazioni",
       "difficulty": "medium"
     },
     {
       "word": "Statistica",
-      "hint": "Sondaggio al bar",
+      "hint": "Percentuali",
       "difficulty": "medium"
     },
     {
       "word": "Astronomia",
-      "hint": "Stella cadente",
+      "hint": "Stelle",
       "difficulty": "medium"
     },
     {
       "word": "Geologia",
-      "hint": "Gita in montagna",
+      "hint": "Rocce",
       "difficulty": "medium"
     },
     {
       "word": "Sociologia",
-      "hint": "Gruppi di amici",
+      "hint": "Società",
       "difficulty": "medium"
     },
     {
       "word": "Psicologia",
-      "hint": "Perché l'hai fatto?",
+      "hint": "Mente",
       "difficulty": "medium"
     },
     {
       "word": "Retorica",
-      "hint": "Venditore insistente",
+      "hint": "Discorsi",
       "difficulty": "medium"
     },
     {
       "word": "Logica",
-      "hint": "Se e ma",
+      "hint": "Ragionamento",
       "difficulty": "medium"
     },
     {
       "word": "Etica",
-      "hint": "Bugia buona",
+      "hint": "Morale",
       "difficulty": "medium"
     },
     {
       "word": "Antropologia",
-      "hint": "Cosa mangiano lì?",
+      "hint": "Culture",
       "difficulty": "medium"
     },
     {
       "word": "Letteratura",
-      "hint": "Pagine sottolineate",
+      "hint": "Romanzi",
       "difficulty": "medium"
     },
     {
       "word": "Tecnologia",
-      "hint": "Robot in panne",
+      "hint": "Laboratorio",
       "difficulty": "medium"
     },
     {
       "word": "Pedagogia",
-      "hint": "Educare i figli",
+      "hint": "Educazione",
       "difficulty": "medium"
     },
     {
       "word": "Ecologia",
-      "hint": "Foresta da salvare",
+      "hint": "Ambiente",
       "difficulty": "medium"
     },
     {
       "word": "Anatomia",
-      "hint": "Mano sul cuore",
+      "hint": "Corpo umano",
       "difficulty": "medium"
     },
     {
       "word": "Botanica",
-      "hint": "Passeggiata nel bosco",
+      "hint": "Piante",
       "difficulty": "medium"
     },
     {
-      "word": "Epigrafia",
-      "hint": "Scritte per l'eternità",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Numismatica",
-      "hint": "Collezione di famiglia",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Paleografia",
-      "hint": "Calligrafia illeggibile",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Glottologia",
-      "hint": "Lingue parenti",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Cristallografia",
-      "hint": "Neve perfetta",
-      "difficulty": "hard"
-    },
-    {
       "word": "Entomologia",
-      "hint": "Zanzare di agosto",
+      "hint": "Insetti",
       "difficulty": "hard"
     },
     {
       "word": "Ornitologia",
-      "hint": "Alba sul lago",
+      "hint": "Uccelli",
       "difficulty": "hard"
     },
     {
       "word": "Idraulica",
-      "hint": "Sciacquone rotto",
+      "hint": "Acqua",
       "difficulty": "hard"
     },
     {
       "word": "Crittografia",
-      "hint": "Biglietto segreto",
+      "hint": "Codici",
       "difficulty": "hard"
     }
   ]

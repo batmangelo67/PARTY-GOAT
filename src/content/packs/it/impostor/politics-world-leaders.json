@@ -11,227 +11,197 @@
   "items": [
     {
       "word": "Parlamento",
-      "hint": "Seduta fiume",
+      "hint": "Camera",
       "difficulty": "easy"
     },
     {
       "word": "Senato",
-      "hint": "Seconda opinione",
+      "hint": "Palazzo Madama",
       "difficulty": "easy"
     },
     {
       "word": "Costituzione",
-      "hint": "Carta di famiglia",
+      "hint": "Diritti",
       "difficulty": "easy"
     },
     {
       "word": "Elezioni",
-      "hint": "Code alla scuola",
+      "hint": "Urne",
       "difficulty": "easy"
     },
     {
       "word": "Democrazia",
-      "hint": "Ogni voto conta",
+      "hint": "Popolo",
       "difficulty": "easy"
     },
     {
       "word": "Monarchia",
-      "hint": "Reggia in tv",
+      "hint": "Re",
       "difficulty": "easy"
     },
     {
       "word": "Repubblica",
-      "hint": "Scelta del dopoguerra",
+      "hint": "2 giugno",
       "difficulty": "easy"
     },
     {
       "word": "Sindaco",
-      "hint": "Inaugurazione del parco",
+      "hint": "Comune",
       "difficulty": "easy"
     },
     {
       "word": "Presidente",
-      "hint": "Discorso di Capodanno",
+      "hint": "Quirinale",
       "difficulty": "easy"
     },
     {
       "word": "Ministro",
-      "hint": "Conferenza stampa",
+      "hint": "Dicastero",
       "difficulty": "easy"
     },
     {
       "word": "Governo",
-      "hint": "Crisi estiva",
+      "hint": "Palazzo Chigi",
       "difficulty": "easy"
     },
     {
       "word": "Referendum",
-      "hint": "Voto del popolo",
+      "hint": "Sì o no",
       "difficulty": "easy"
     },
     {
       "word": "Ambasciatore",
-      "hint": "Cena di gala",
+      "hint": "Ambasciata",
       "difficulty": "easy"
     },
     {
       "word": "Votazione",
-      "hint": "Mani alzate",
+      "hint": "Scheda",
       "difficulty": "easy"
     },
     {
       "word": "Deputato",
-      "hint": "Treno del lunedì",
+      "hint": "Montecitorio",
       "difficulty": "easy"
     },
     {
       "word": "Diplomazia",
-      "hint": "Sorrisi di facciata",
+      "hint": "Trattative",
       "difficulty": "easy"
     },
     {
       "word": "Cancelliere",
-      "hint": "Abbraccio d'Europa",
+      "hint": "Germania",
       "difficulty": "easy"
     },
     {
       "word": "Campagna elettorale",
-      "hint": "Volantini nella cassetta",
+      "hint": "Manifesti",
       "difficulty": "easy"
     },
     {
       "word": "Pericle",
-      "hint": "Discorso ai funerali",
+      "hint": "Atene",
       "difficulty": "medium"
     },
     {
       "word": "Lincoln",
-      "hint": "Discorsi di guerra",
+      "hint": "Schiavitù",
       "difficulty": "medium"
     },
     {
       "word": "Mandela",
-      "hint": "Pace dalla prigione",
+      "hint": "Sudafrica",
       "difficulty": "medium"
     },
     {
       "word": "Gandhi",
-      "hint": "Passi scalzi",
+      "hint": "Non violenza",
       "difficulty": "medium"
     },
     {
       "word": "Churchill",
-      "hint": "Notte di bombe",
+      "hint": "Sigaro",
       "difficulty": "medium"
     },
     {
       "word": "Cavour",
-      "hint": "Tessere alleanze",
+      "hint": "Piemonte",
       "difficulty": "medium"
     },
     {
       "word": "Bismarck",
-      "hint": "Guerra lampo",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Metternich",
-      "hint": "Ballo a corte",
+      "hint": "Prussia",
       "difficulty": "medium"
     },
     {
       "word": "Mazzini",
-      "hint": "Lettere dall'esilio",
+      "hint": "Giovine Italia",
       "difficulty": "medium"
     },
     {
       "word": "Cesare",
-      "hint": "Ammirazione e invidia",
+      "hint": "Rubicone",
       "difficulty": "medium"
     },
     {
       "word": "Napoleone",
-      "hint": "Sogni di conquista",
+      "hint": "Waterloo",
       "difficulty": "medium"
     },
     {
       "word": "Cleopatra",
-      "hint": "Fascino da sovrana",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Solone",
-      "hint": "Saggio dei sette",
+      "hint": "Egitto",
       "difficulty": "medium"
     },
     {
       "word": "Garibaldi",
-      "hint": "Notti sul mare",
+      "hint": "Mille",
       "difficulty": "medium"
     },
     {
       "word": "Vittorio Emanuele",
-      "hint": "Corona ereditata",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Tocqueville",
-      "hint": "Osservatore straniero",
+      "hint": "Savoia",
       "difficulty": "medium"
     },
     {
       "word": "Montesquieu",
-      "hint": "Tre porte chiuse",
+      "hint": "Separazione dei poteri",
       "difficulty": "medium"
     },
     {
       "word": "Plebiscito",
-      "hint": "Tutti d'accordo",
+      "hint": "Voto popolare",
       "difficulty": "hard"
     },
     {
       "word": "Oligarchia",
-      "hint": "Club ristretto",
+      "hint": "Pochi",
       "difficulty": "hard"
     },
     {
       "word": "Triumvirato",
-      "hint": "Tre alleati",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Ostracismo",
-      "hint": "Dieci anni fuori",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Censore",
-      "hint": "Occhio sulla morale",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Tribunato",
-      "hint": "Protesta in piazza",
+      "hint": "Tre",
       "difficulty": "hard"
     },
     {
       "word": "Gerontocrazia",
-      "hint": "Pensione al potere",
+      "hint": "Anziani",
       "difficulty": "hard"
     },
     {
       "word": "Confederazione",
-      "hint": "Alleanza a metà",
+      "hint": "Svizzera",
       "difficulty": "hard"
     },
     {
       "word": "Autarchia",
-      "hint": "Tutto in casa",
+      "hint": "Autosufficienza",
       "difficulty": "hard"
     },
     {
       "word": "Costituente",
-      "hint": "Lunghe discussioni",
+      "hint": "Assemblea",
       "difficulty": "medium"
     }
   ]

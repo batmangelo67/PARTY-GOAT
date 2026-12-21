@@ -11,227 +11,212 @@
   "items": [
     {
       "word": "Calzino spaiato",
-      "hint": "Lavatrice",
+      "hint": "Bucato",
       "difficulty": "easy"
     },
     {
       "word": "Cuffie aggrovigliate",
-      "hint": "Tasca dei pantaloni",
+      "hint": "Nodi",
       "difficulty": "easy"
     },
     {
       "word": "Telecomando",
-      "hint": "Pigrizia serale",
+      "hint": "Divano",
       "difficulty": "easy"
     },
     {
       "word": "Chiave smarrita",
-      "hint": "Mattina di fretta",
+      "hint": "Serratura",
       "difficulty": "easy"
     },
     {
       "word": "Sacchetto di plastica",
-      "hint": "Spesa settimanale",
+      "hint": "Spesa",
       "difficulty": "easy"
     },
     {
       "word": "Tappo della bottiglia",
-      "hint": "Cassetto",
+      "hint": "Svitare",
       "difficulty": "easy"
     },
     {
       "word": "Scontrino",
-      "hint": "Spese pazze",
+      "hint": "Cassa",
       "difficulty": "easy"
     },
     {
       "word": "Penna senza inchiostro",
-      "hint": "Pochi appunti",
+      "hint": "Scrivere",
       "difficulty": "easy"
     },
     {
       "word": "Caricatore",
-      "hint": "Batteria al 3%",
+      "hint": "Batteria",
       "difficulty": "easy"
     },
     {
       "word": "Specchio appannato",
-      "hint": "Doccia calda",
+      "hint": "Vapore",
       "difficulty": "easy"
     },
     {
       "word": "Sveglia",
-      "hint": "Lunedì",
+      "hint": "Mattina",
       "difficulty": "easy"
     },
     {
       "word": "Carrello della spesa",
-      "hint": "Sabato mattina",
+      "hint": "Moneta",
       "difficulty": "easy"
     },
     {
       "word": "Bottone mancante",
-      "hint": "Fretta di uscire",
+      "hint": "Ago e filo",
       "difficulty": "easy"
     },
     {
       "word": "Porta del frigorifero",
-      "hint": "Aperta a lungo",
+      "hint": "Freddo",
       "difficulty": "easy"
     },
     {
       "word": "Tazza di caffè",
-      "hint": "Prima di colazione",
+      "hint": "Colazione",
       "difficulty": "easy"
     },
     {
       "word": "Pennarello",
-      "hint": "Compiti di casa",
+      "hint": "Colorare",
       "difficulty": "easy"
     },
     {
       "word": "Bolletta",
-      "hint": "Fine del mese",
+      "hint": "Pagare",
       "difficulty": "medium"
     },
     {
       "word": "Scarpa slacciata",
-      "hint": "Corsa al bus",
+      "hint": "Lacci",
       "difficulty": "medium"
     },
     {
       "word": "Coperta del divano",
-      "hint": "Pomeriggio pigro",
+      "hint": "Inverno",
       "difficulty": "medium"
     },
     {
       "word": "Pacco in ritardo",
-      "hint": "Citofono muto",
+      "hint": "Corriere",
       "difficulty": "medium"
     },
     {
       "word": "Ascensore fermo",
-      "hint": "Scale a piedi",
+      "hint": "Scale",
       "difficulty": "medium"
     },
     {
       "word": "Rubinetto che gocciola",
-      "hint": "Notte insonne",
+      "hint": "Idraulico",
       "difficulty": "medium"
     },
     {
       "word": "Tappetino del bagno",
-      "hint": "Asciugamano a terra",
+      "hint": "Doccia",
       "difficulty": "medium"
     },
     {
       "word": "Lampadina fulminata",
-      "hint": "Cena a lume",
+      "hint": "Buio",
       "difficulty": "medium"
     },
     {
       "word": "Scaffale storto",
-      "hint": "Trapano in mano",
+      "hint": "Mensola",
       "difficulty": "medium"
     },
     {
       "word": "Parcheggio stretto",
-      "hint": "Manovra difficile",
+      "hint": "Retromarcia",
       "difficulty": "medium"
     },
     {
       "word": "Biscotto sbriciolato",
-      "hint": "Pausa del mattino",
+      "hint": "Briciole",
       "difficulty": "medium"
     },
     {
       "word": "Cuscino schiacciato",
-      "hint": "Pisolino",
+      "hint": "Letto",
       "difficulty": "medium"
     },
     {
       "word": "Password dimenticata",
-      "hint": "Accesso negato",
+      "hint": "Login",
       "difficulty": "medium"
     },
     {
       "word": "Zucchero sul tavolo",
-      "hint": "Caffè amaro",
+      "hint": "Bustina",
       "difficulty": "medium"
     },
     {
       "word": "Posta indesiderata",
-      "hint": "Pile di volantini",
+      "hint": "Spam",
       "difficulty": "medium"
     },
     {
       "word": "Filo interdentale",
-      "hint": "Dopo cena",
+      "hint": "Denti",
       "difficulty": "medium"
     },
     {
       "word": "Porta che cigola",
-      "hint": "Notte di casa",
+      "hint": "Cardini",
       "difficulty": "medium"
     },
     {
       "word": "Fila alla cassa",
-      "hint": "Ultimo minuto",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Coltello da burro",
-      "hint": "Tavola apparecchiata",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Matita appuntita a metà",
-      "hint": "Compiti interrotti",
+      "hint": "Attesa",
       "difficulty": "hard"
     },
     {
       "word": "Vaschetta del ghiaccio",
-      "hint": "Bevanda estiva",
+      "hint": "Freezer",
       "difficulty": "hard"
     },
     {
       "word": "Maglione infeltrito",
-      "hint": "Inverno lontano",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Giacca appesa al contrario",
-      "hint": "Rientro serale",
+      "hint": "Lavaggio sbagliato",
       "difficulty": "hard"
     },
     {
       "word": "Occhiali sulla fronte",
-      "hint": "Ricerca inutile",
+      "hint": "Distrazione",
       "difficulty": "hard"
     },
     {
       "word": "Lista della spesa",
-      "hint": "Corsa al negozio",
+      "hint": "Promemoria",
       "difficulty": "hard"
     },
     {
       "word": "Tovaglia macchiata",
-      "hint": "Pranzo della domenica",
+      "hint": "Sugo",
       "difficulty": "hard"
     },
     {
       "word": "Elastico per capelli",
-      "hint": "Pettinatura di fretta",
+      "hint": "Coda",
       "difficulty": "easy"
     },
     {
       "word": "Graffetta",
-      "hint": "Fogli in disordine",
+      "hint": "Ufficio",
       "difficulty": "easy"
     },
     {
       "word": "Sciacquone rotto",
-      "hint": "Ospiti in arrivo",
+      "hint": "Bagno",
       "difficulty": "medium"
     }
   ]

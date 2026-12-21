@@ -11,227 +11,227 @@
   "items": [
     {
       "word": "Superman",
-      "hint": "Saving the day",
+      "hint": "Cape",
       "difficulty": "easy"
     },
     {
       "word": "Batman",
-      "hint": "Midnight patrol",
+      "hint": "Gotham",
       "difficulty": "easy"
     },
     {
       "word": "Spider-Man",
-      "hint": "Homework and heroics",
+      "hint": "Webs",
       "difficulty": "easy"
     },
     {
       "word": "Wonder Woman",
-      "hint": "Ancient wisdom",
+      "hint": "Lasso",
       "difficulty": "easy"
     },
     {
       "word": "Iron Man",
-      "hint": "Late-night workshop",
+      "hint": "Armour",
       "difficulty": "easy"
     },
     {
       "word": "Hulk",
-      "hint": "Anger management",
+      "hint": "Green",
       "difficulty": "easy"
     },
     {
       "word": "Captain America",
-      "hint": "Woke up late",
+      "hint": "Shield",
       "difficulty": "easy"
     },
     {
       "word": "Joker",
-      "hint": "Very bad day",
+      "hint": "Clown",
       "difficulty": "easy"
     },
     {
       "word": "Wolverine",
-      "hint": "Short fuse",
+      "hint": "Claws",
       "difficulty": "easy"
     },
     {
       "word": "Deadpool",
-      "hint": "Too many jokes",
+      "hint": "Fourth wall",
       "difficulty": "easy"
     },
     {
       "word": "Aquaman",
-      "hint": "Deep-sea date",
+      "hint": "Ocean",
       "difficulty": "easy"
     },
     {
       "word": "Catwoman",
-      "hint": "Stealthy thief",
+      "hint": "Whip",
       "difficulty": "easy"
     },
     {
       "word": "Black Widow",
-      "hint": "Double agent",
+      "hint": "Spy",
       "difficulty": "easy"
     },
     {
       "word": "Venom",
-      "hint": "Clingy partner",
+      "hint": "Symbiote",
       "difficulty": "easy"
     },
     {
       "word": "Harley Quinn",
-      "hint": "Chaotic ex",
+      "hint": "Mallet",
       "difficulty": "easy"
     },
     {
       "word": "Thanos",
-      "hint": "Overwhelming power",
+      "hint": "Infinity Stones",
       "difficulty": "easy"
     },
     {
       "word": "The Flash",
-      "hint": "Running late",
+      "hint": "Speed",
       "difficulty": "medium"
     },
     {
       "word": "Lex Luthor",
-      "hint": "Corporate greed",
+      "hint": "Bald genius",
       "difficulty": "medium"
     },
     {
       "word": "Green Goblin",
-      "hint": "Halloween party",
+      "hint": "Glider",
       "difficulty": "medium"
     },
     {
       "word": "Bane",
-      "hint": "Breaking point",
+      "hint": "Mask",
       "difficulty": "medium"
     },
     {
       "word": "Magneto",
-      "hint": "Old grudges",
+      "hint": "Metal",
       "difficulty": "medium"
     },
     {
       "word": "Doctor Doom",
-      "hint": "Power-hungry ruler",
+      "hint": "Iron mask",
       "difficulty": "medium"
     },
     {
       "word": "Cyclops",
-      "hint": "Stern leader",
+      "hint": "Laser eyes",
       "difficulty": "medium"
     },
     {
       "word": "Storm",
-      "hint": "Moody sky",
+      "hint": "Weather",
       "difficulty": "medium"
     },
     {
       "word": "Hawkeye",
-      "hint": "Hit-and-miss",
+      "hint": "Bow and arrow",
       "difficulty": "medium"
     },
     {
       "word": "Black Panther",
-      "hint": "Royal succession",
+      "hint": "Wakanda",
       "difficulty": "medium"
     },
     {
       "word": "Nightcrawler",
-      "hint": "Fast disappearance",
+      "hint": "Teleporting",
       "difficulty": "medium"
     },
     {
       "word": "Green Lantern",
-      "hint": "Brave flight crew",
+      "hint": "Ring",
       "difficulty": "medium"
     },
     {
       "word": "Ultron",
-      "hint": "Update gone wrong",
+      "hint": "Evil AI",
       "difficulty": "medium"
     },
     {
       "word": "Vision",
-      "hint": "Lonely robot",
+      "hint": "Android",
       "difficulty": "medium"
     },
     {
       "word": "Supergirl",
-      "hint": "Family reunion",
+      "hint": "Cousin",
       "difficulty": "medium"
     },
     {
       "word": "Riddler",
-      "hint": "Quiz night",
+      "hint": "Question marks",
       "difficulty": "medium"
     },
     {
       "word": "Silver Surfer",
-      "hint": "Cosmic cruise",
+      "hint": "Board",
       "difficulty": "medium"
     },
     {
       "word": "Hellboy",
-      "hint": "Grumpy monster",
+      "hint": "Horns",
       "difficulty": "hard"
     },
     {
       "word": "Spawn",
-      "hint": "Gothic gloom",
+      "hint": "Hell",
       "difficulty": "hard"
     },
     {
       "word": "Blade",
-      "hint": "Nightclub brawl",
+      "hint": "Vampires",
       "difficulty": "hard"
     },
     {
       "word": "Ant-Man",
-      "hint": "Lab mishap",
+      "hint": "Shrinking",
       "difficulty": "hard"
     },
     {
       "word": "Rogue",
-      "hint": "Bittersweet hugs",
+      "hint": "Touch",
       "difficulty": "hard"
     },
     {
       "word": "Darkseid",
-      "hint": "Doomsday tyrant",
+      "hint": "Tyrant",
       "difficulty": "hard"
     },
     {
       "word": "Daredevil",
-      "hint": "Courtroom justice",
+      "hint": "Blind",
       "difficulty": "hard"
     },
     {
       "word": "Mystique",
-      "hint": "Identity crisis",
+      "hint": "Shapeshifter",
       "difficulty": "hard"
     },
     {
       "word": "Nightwing",
-      "hint": "Gymnast pride",
+      "hint": "Robin",
       "difficulty": "hard"
     },
     {
       "word": "Captain Marvel",
-      "hint": "Rising star",
+      "hint": "Cosmic",
       "difficulty": "medium"
     },
     {
       "word": "Scarlet Witch",
-      "hint": "Sitcom surprise",
+      "hint": "Chaos magic",
       "difficulty": "medium"
     },
     {
       "word": "Ghost Rider",
-      "hint": "Flaming motorbike",
+      "hint": "Flaming skull",
       "difficulty": "hard"
     }
   ]

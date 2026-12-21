@@ -11,227 +11,172 @@
   "items": [
     {
       "word": "Hogwarts",
-      "hint": "School holidays",
+      "hint": "Wizards",
       "difficulty": "easy"
     },
     {
       "word": "Narnia",
-      "hint": "Countryside house",
+      "hint": "Wardrobe",
       "difficulty": "easy"
     },
     {
       "word": "Middle-earth",
-      "hint": "Long journey",
+      "hint": "Tolkien",
       "difficulty": "easy"
     },
     {
       "word": "Westeros",
-      "hint": "Scheming nobles",
+      "hint": "Iron Throne",
       "difficulty": "easy"
     },
     {
       "word": "Neverland",
-      "hint": "Eternal youth",
+      "hint": "Pirates",
       "difficulty": "easy"
     },
     {
       "word": "Wonderland",
-      "hint": "Dream logic",
+      "hint": "Rabbit hole",
       "difficulty": "easy"
     },
     {
       "word": "Camelot",
-      "hint": "Chivalry",
+      "hint": "Round Table",
       "difficulty": "easy"
     },
     {
       "word": "Asgard",
-      "hint": "Fierce gods",
+      "hint": "Norse gods",
       "difficulty": "easy"
     },
     {
       "word": "Land of Oz",
-      "hint": "Colourful journey",
+      "hint": "Yellow brick road",
       "difficulty": "easy"
     },
     {
       "word": "Mordor",
-      "hint": "Doom and gloom",
+      "hint": "Volcano",
       "difficulty": "easy"
     },
     {
       "word": "Tatooine",
-      "hint": "Hot days",
+      "hint": "Two suns",
       "difficulty": "easy"
     },
     {
       "word": "Hobbiton",
-      "hint": "Garden picnic",
+      "hint": "Round doors",
       "difficulty": "easy"
     },
     {
       "word": "Sherwood Forest",
-      "hint": "Outlaw life",
+      "hint": "Outlaws",
       "difficulty": "easy"
     },
     {
       "word": "Olympus",
-      "hint": "Stormy peak",
+      "hint": "Greek gods",
       "difficulty": "easy"
     },
     {
       "word": "Krypton",
-      "hint": "Lost planet",
+      "hint": "Superman",
       "difficulty": "easy"
     },
     {
       "word": "Rivendell",
-      "hint": "Peaceful valley",
+      "hint": "Elves",
       "difficulty": "easy"
     },
     {
       "word": "Discworld",
-      "hint": "Funny footnotes",
+      "hint": "Turtle",
       "difficulty": "medium"
     },
     {
       "word": "Azeroth",
-      "hint": "Long nights",
+      "hint": "MMO",
       "difficulty": "medium"
     },
     {
       "word": "Tamriel",
-      "hint": "Open map",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Eorzea",
-      "hint": "Cozy fantasy",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Faerûn",
-      "hint": "Dice rolls",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Eberron",
-      "hint": "Pulp adventure",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Vvardenfell",
-      "hint": "Dusty trip",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Dunwall",
-      "hint": "Victorian mess",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Thedas",
-      "hint": "Medieval politics",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Norrath",
-      "hint": "Old-school MMO",
+      "hint": "Elder Scrolls",
       "difficulty": "medium"
     },
     {
       "word": "Gondor",
-      "hint": "Ancient kings",
+      "hint": "Kingdom of men",
       "difficulty": "medium"
     },
     {
       "word": "Lilliput",
-      "hint": "Tall tales",
+      "hint": "Tiny people",
       "difficulty": "medium"
     },
     {
       "word": "Dragonstone",
-      "hint": "Family feuds",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Tyria",
-      "hint": "Hero's journey",
+      "hint": "Targaryens",
       "difficulty": "medium"
     },
     {
       "word": "Skyrim",
-      "hint": "Long winter",
+      "hint": "Dragons",
       "difficulty": "medium"
     },
     {
       "word": "Terraria",
-      "hint": "Rainy weekend",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Ravnica",
-      "hint": "City lights",
+      "hint": "Pixel sandbox",
       "difficulty": "medium"
     },
     {
       "word": "Lothlórien",
-      "hint": "Quiet glade",
+      "hint": "Elven forest",
       "difficulty": "medium"
     },
     {
       "word": "Gallifrey",
-      "hint": "Long-running show",
+      "hint": "Time Lords",
       "difficulty": "hard"
     },
     {
       "word": "Arrakis",
-      "hint": "Desert politics",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Lordran",
-      "hint": "Tough love",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Midgar",
-      "hint": "Industrial dread",
+      "hint": "Desert",
       "difficulty": "hard"
     },
     {
       "word": "Hyrule",
-      "hint": "Hidden treasure",
+      "hint": "Zelda",
       "difficulty": "hard"
     },
     {
       "word": "Shangri-La",
-      "hint": "Mountain retreat",
+      "hint": "Paradise",
       "difficulty": "hard"
     },
     {
       "word": "El Dorado",
-      "hint": "Treasure seekers",
+      "hint": "Gold",
       "difficulty": "hard"
     },
     {
       "word": "Terabithia",
-      "hint": "Childhood imagination",
+      "hint": "Kids' kingdom",
       "difficulty": "hard"
     },
     {
       "word": "Elysium",
-      "hint": "Eternal picnic",
+      "hint": "Afterlife",
       "difficulty": "easy"
     },
     {
       "word": "Arendelle",
-      "hint": "Winter feud",
+      "hint": "Snow queen",
       "difficulty": "easy"
     },
     {
       "word": "Erebor",
-      "hint": "Long sleep",
+      "hint": "Dwarves",
       "difficulty": "hard"
     }
   ]

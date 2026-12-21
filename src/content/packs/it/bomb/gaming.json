@@ -90,16 +90,6 @@
       ]
     },
     {
-      "text": "Mostri di Minecraft",
-      "examples": [
-        "Creeper",
-        "Enderman",
-        "Zombie",
-        "Ghast",
-        "Piglin"
-      ]
-    },
-    {
       "text": "Mascotte dei videogiochi",
       "examples": [
         "Sonic",
@@ -150,16 +140,6 @@
       ]
     },
     {
-      "text": "Mosse dei picchiaduro",
-      "examples": [
-        "Hadouken",
-        "Shoryuken",
-        "Fatality",
-        "Combo",
-        "Super"
-      ]
-    },
-    {
       "text": "Giochi di simulazione",
       "examples": [
         "The Sims",
@@ -190,16 +170,6 @@
       ]
     },
     {
-      "text": "Personaggi di Zelda",
-      "examples": [
-        "Link",
-        "Zelda",
-        "Ganondorf",
-        "Navi",
-        "Impa"
-      ]
-    },
-    {
       "text": "Termini da gamer",
       "examples": [
         "Lag",
@@ -220,16 +190,6 @@
       ]
     },
     {
-      "text": "Giochi MOBA",
-      "examples": [
-        "League of Legends",
-        "Dota 2",
-        "Smite",
-        "Heroes of the Storm",
-        "Arena of Valor"
-      ]
-    },
-    {
       "text": "Franchise Nintendo",
       "examples": [
         "Donkey Kong",
@@ -237,16 +197,6 @@
         "Star Fox",
         "F-Zero",
         "Animal Crossing"
-      ]
-    },
-    {
-      "text": "Parti di un controller",
-      "examples": [
-        "Levetta analogica",
-        "Grilletto",
-        "Croce direzionale",
-        "Pulsante A",
-        "Tasto Start"
       ]
     },
     {
@@ -270,26 +220,6 @@
       ]
     },
     {
-      "text": "Franchise Ubisoft",
-      "examples": [
-        "Assassin's Creed",
-        "Far Cry",
-        "Watch Dogs",
-        "The Division",
-        "Prince of Persia"
-      ]
-    },
-    {
-      "text": "Franchise Rockstar",
-      "examples": [
-        "GTA",
-        "Red Dead Redemption",
-        "Max Payne",
-        "Bully",
-        "L.A. Noire"
-      ]
-    },
-    {
       "text": "Arcade degli anni '80",
       "examples": [
         "Pac-Man",
@@ -300,16 +230,6 @@
       ]
     },
     {
-      "text": "Giochi LEGO",
-      "examples": [
-        "LEGO Star Wars",
-        "LEGO Batman",
-        "LEGO Marvel",
-        "LEGO Harry Potter",
-        "LEGO Indiana Jones"
-      ]
-    },
-    {
       "text": "Giochi puzzle",
       "examples": [
         "Tetris",
@@ -317,16 +237,6 @@
         "Lemmings",
         "Bejeweled",
         "Monument Valley"
-      ]
-    },
-    {
-      "text": "Giochi di ritmo",
-      "examples": [
-        "Guitar Hero",
-        "Rock Band",
-        "Beat Saber",
-        "Just Dance",
-        "Osu!"
       ]
     },
     {
@@ -347,16 +257,6 @@
         "The Forest",
         "Raft",
         "Rust"
-      ]
-    },
-    {
-      "text": "Avventure grafiche",
-      "examples": [
-        "Monkey Island",
-        "Broken Sword",
-        "Grim Fandango",
-        "Machinarium",
-        "Day of the Tentacle"
       ]
     },
     {
@@ -390,16 +290,6 @@
       ]
     },
     {
-      "text": "Giochi di fisica",
-      "examples": [
-        "Kerbal Space Program",
-        "Human Fall Flat",
-        "Gang Beasts",
-        "Untitled Goose Game",
-        "Totally Accurate Battle Simulator"
-      ]
-    },
-    {
       "text": "Armi nei videogiochi",
       "examples": [
         "Spada",
@@ -420,26 +310,6 @@
       ]
     },
     {
-      "text": "Eroi di Overwatch",
-      "examples": [
-        "Tracer",
-        "Reinhardt",
-        "Mercy",
-        "Genji",
-        "Ana"
-      ]
-    },
-    {
-      "text": "Giochi roguelike",
-      "examples": [
-        "Hades",
-        "Slay the Spire",
-        "The Binding of Isaac",
-        "Dead Cells",
-        "Enter the Gungeon"
-      ]
-    },
-    {
       "text": "Cattivi dei videogiochi",
       "examples": [
         "Wario",
@@ -447,16 +317,6 @@
         "Dr. Robotnik",
         "Dr. Wily",
         "Vaas"
-      ]
-    },
-    {
-      "text": "Giochi di basket",
-      "examples": [
-        "NBA 2K",
-        "NBA Jam",
-        "NBA Live",
-        "Space Jam",
-        "Dunk Lab"
       ]
     },
     {
@@ -470,16 +330,6 @@
       ]
     },
     {
-      "text": "Giochi di ruolo da tavolo",
-      "examples": [
-        "Dungeons & Dragons",
-        "Pathfinder",
-        "Vampiri",
-        "Call of Cthulhu",
-        "Shadowrun"
-      ]
-    },
-    {
       "text": "Protagonisti dei videogiochi",
       "examples": [
         "Lara Croft",
@@ -487,36 +337,6 @@
         "Master Chief",
         "Geralt",
         "Solid Snake"
-      ]
-    },
-    {
-      "text": "Giochi con i draghi",
-      "examples": [
-        "Skyrim",
-        "Dragon Quest",
-        "Dragon's Dogma",
-        "Monster Hunter",
-        "Spyro"
-      ]
-    },
-    {
-      "text": "Giochi di sport estremi",
-      "examples": [
-        "Tony Hawk's",
-        "SSX",
-        "Skate",
-        "Wipeout",
-        "Trials"
-      ]
-    },
-    {
-      "text": "Giochi in realtà virtuale",
-      "examples": [
-        "Half-Life: Alyx",
-        "Pistol Whip",
-        "Superhot VR",
-        "Asgard's Wrath",
-        "Beat Saber"
       ]
     },
     {
@@ -550,66 +370,6 @@
       ]
     },
     {
-      "text": "Giochi di deduzione",
-      "examples": [
-        "Among Us",
-        "Outer Wilds",
-        "Return of the Obra Dinn",
-        "Phasmophobia",
-        "Gone Home"
-      ]
-    },
-    {
-      "text": "Hobby nei videogiochi",
-      "examples": [
-        "Pesca",
-        "Giardinaggio",
-        "Cucina",
-        "Pittura",
-        "Fotografia"
-      ]
-    },
-    {
-      "text": "Cose che si piantano nei giochi",
-      "examples": [
-        "Patate",
-        "Grano",
-        "Zucche",
-        "Fiori",
-        "Carote"
-      ]
-    },
-    {
-      "text": "Simulatori di guida",
-      "examples": [
-        "Euro Truck Simulator",
-        "SnowRunner",
-        "Bus Simulator",
-        "Assetto Corsa",
-        "American Truck Simulator"
-      ]
-    },
-    {
-      "text": "Piattaforme per comprare giochi",
-      "examples": [
-        "Steam",
-        "Epic Games",
-        "GOG",
-        "Origin",
-        "Battle.net"
-      ]
-    },
-    {
-      "text": "Console portatili",
-      "examples": [
-        "PSP",
-        "Nintendo DS",
-        "Steam Deck",
-        "Game Boy Advance",
-        "Neo Geo Pocket"
-      ]
-    },
-    {
       "text": "Mondi aperti famosi",
       "examples": [
         "Breath of the Wild",
@@ -617,16 +377,6 @@
         "Horizon Zero Dawn",
         "Ghost of Tsushima",
         "The Witcher 3"
-      ]
-    },
-    {
-      "text": "Tornei di esport",
-      "examples": [
-        "The International",
-        "Worlds",
-        "EVO",
-        "Major",
-        "Gamescom"
       ]
     },
     {
@@ -647,66 +397,6 @@
         "Portal 2",
         "Left 4 Dead",
         "A Way Out"
-      ]
-    },
-    {
-      "text": "Stati alterati nei giochi",
-      "examples": [
-        "Veleno",
-        "Paralisi",
-        "Fuoco",
-        "Sonno",
-        "Confusione"
-      ]
-    },
-    {
-      "text": "Giochi di Star Wars",
-      "examples": [
-        "Jedi: Fallen Order",
-        "Battlefront",
-        "Knights of the Old Republic",
-        "Squadrons",
-        "Republic Commando"
-      ]
-    },
-    {
-      "text": "Pokémon di tipo fuoco",
-      "examples": [
-        "Vulpix",
-        "Growlithe",
-        "Ponyta",
-        "Magmar",
-        "Arcanine"
-      ]
-    },
-    {
-      "text": "Franchise Bethesda",
-      "examples": [
-        "Fallout",
-        "The Elder Scrolls",
-        "Doom",
-        "Wolfenstein",
-        "Dishonored"
-      ]
-    },
-    {
-      "text": "Franchise Capcom",
-      "examples": [
-        "Devil May Cry",
-        "Mega Man",
-        "Ace Attorney",
-        "Dead Rising",
-        "Monster Hunter"
-      ]
-    },
-    {
-      "text": "Protagonisti di Final Fantasy",
-      "examples": [
-        "Cloud",
-        "Tidus",
-        "Squall",
-        "Aerith",
-        "Zidane"
       ]
     }
   ]

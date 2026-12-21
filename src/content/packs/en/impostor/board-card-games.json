@@ -11,57 +11,57 @@
   "items": [
     {
       "word": "Monopoly",
-      "hint": "Family argument",
+      "hint": "Money",
       "difficulty": "easy"
     },
     {
       "word": "Chess",
-      "hint": "Grandad's game",
+      "hint": "Strategy",
       "difficulty": "easy"
     },
     {
       "word": "Uno",
-      "hint": "Holiday camp",
+      "hint": "Colours",
       "difficulty": "easy"
     },
     {
       "word": "Poker",
-      "hint": "Smoky backroom",
+      "hint": "Bluffing",
       "difficulty": "easy"
     },
     {
       "word": "Jenga",
-      "hint": "Nervous laughter",
+      "hint": "Wobbly",
       "difficulty": "easy"
     },
     {
       "word": "Twister",
-      "hint": "Awkward fun",
+      "hint": "Party game",
       "difficulty": "easy"
     },
     {
       "word": "Connect Four",
-      "hint": "Quick match",
+      "hint": "Grid",
       "difficulty": "easy"
     },
     {
       "word": "Checkers",
-      "hint": "Park benches",
+      "hint": "Board",
       "difficulty": "easy"
     },
     {
       "word": "Dominoes",
-      "hint": "Pub table",
+      "hint": "Tiles",
       "difficulty": "easy"
     },
     {
       "word": "Battleship",
-      "hint": "Navy movie",
+      "hint": "Guessing",
       "difficulty": "easy"
     },
     {
       "word": "Blackjack",
-      "hint": "Casino night",
+      "hint": "Casino",
       "difficulty": "easy"
     },
     {
@@ -71,12 +71,12 @@
     },
     {
       "word": "Bingo",
-      "hint": "Village hall",
+      "hint": "Numbers",
       "difficulty": "easy"
     },
     {
       "word": "Yahtzee",
-      "hint": "Lucky streak",
+      "hint": "Dice",
       "difficulty": "easy"
     },
     {
@@ -86,152 +86,122 @@
     },
     {
       "word": "Go Fish",
-      "hint": "Kids' game",
+      "hint": "Card pairs",
       "difficulty": "easy"
     },
     {
       "word": "Tic-tac-toe",
-      "hint": "Bored in class",
+      "hint": "Paper and pen",
       "difficulty": "easy"
     },
     {
       "word": "Hangman",
-      "hint": "Teacher's board",
+      "hint": "Spelling",
       "difficulty": "easy"
     },
     {
       "word": "Catan",
-      "hint": "Family holiday",
+      "hint": "Trading",
       "difficulty": "medium"
     },
     {
       "word": "Risk",
-      "hint": "Long afternoon",
+      "hint": "World map",
       "difficulty": "medium"
     },
     {
       "word": "Clue",
-      "hint": "Dinner party",
+      "hint": "Mystery",
       "difficulty": "medium"
     },
     {
       "word": "Trivial Pursuit",
-      "hint": "Show-off",
+      "hint": "Questions",
       "difficulty": "medium"
     },
     {
       "word": "Ticket to Ride",
-      "hint": "Sunday trip",
+      "hint": "Trains",
       "difficulty": "medium"
     },
     {
       "word": "Pandemic",
-      "hint": "Hand sanitizer",
+      "hint": "Teamwork",
       "difficulty": "medium"
     },
     {
       "word": "Dixit",
-      "hint": "Story time",
+      "hint": "Pictures",
       "difficulty": "medium"
     },
     {
       "word": "Exploding Kittens",
-      "hint": "Ticking clock",
+      "hint": "Funny cards",
       "difficulty": "medium"
     },
     {
       "word": "Codenames",
-      "hint": "Clever clues",
+      "hint": "Clues",
       "difficulty": "medium"
     },
     {
       "word": "Pictionary",
-      "hint": "Bad drawings",
+      "hint": "Drawing",
       "difficulty": "medium"
     },
     {
       "word": "Charades",
-      "hint": "Acting class",
+      "hint": "Acting",
       "difficulty": "medium"
     },
     {
       "word": "Mastermind",
-      "hint": "Brain bending",
+      "hint": "Code breaking",
       "difficulty": "medium"
     },
     {
       "word": "Stratego",
-      "hint": "Battle plans",
+      "hint": "Army",
       "difficulty": "medium"
     },
     {
       "word": "Operation",
-      "hint": "Hospital drama",
+      "hint": "Steady hands",
       "difficulty": "medium"
     },
     {
       "word": "Hearts",
-      "hint": "Winter evenings",
+      "hint": "Trick-taking",
       "difficulty": "medium"
     },
     {
       "word": "Rummy",
-      "hint": "Sunday cards",
+      "hint": "Card sets",
       "difficulty": "medium"
     },
     {
       "word": "Scrabble",
-      "hint": "Dictionary dispute",
+      "hint": "Words",
       "difficulty": "medium"
     },
     {
       "word": "Backgammon",
-      "hint": "Ancient empires",
+      "hint": "Ancient",
       "difficulty": "medium"
     },
     {
-      "word": "Trouble",
-      "hint": "Impatient kids",
-      "difficulty": "hard"
-    },
-    {
       "word": "Mousetrap",
-      "hint": "Silly contraption",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Cranium",
-      "hint": "Party tricks",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Balderdash",
-      "hint": "Make believe",
+      "hint": "Contraption",
       "difficulty": "hard"
     },
     {
       "word": "Bridge",
-      "hint": "Old-timers",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Canasta",
-      "hint": "Retirement home",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Euchre",
-      "hint": "Farmhouse table",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Shogi",
-      "hint": "Quiet concentration",
+      "hint": "Partners",
       "difficulty": "hard"
     },
     {
       "word": "Carcassonne",
-      "hint": "Tea and biscuits",
+      "hint": "Castles",
       "difficulty": "hard"
     }
   ]

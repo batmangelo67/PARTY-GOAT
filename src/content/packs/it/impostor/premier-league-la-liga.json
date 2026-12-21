@@ -12,227 +12,217 @@
   "items": [
     {
       "word": "Arsenal",
-      "hint": "Classe e ordine",
+      "hint": "Gunners",
       "difficulty": "easy"
     },
     {
       "word": "Chelsea",
-      "hint": "Mercato stellare",
+      "hint": "Londra",
       "difficulty": "easy"
     },
     {
       "word": "Liverpool",
-      "hint": "Lacrime di gioia",
+      "hint": "Reds",
       "difficulty": "easy"
     },
     {
       "word": "Manchester United",
-      "hint": "Bacheca piena",
+      "hint": "Red Devils",
       "difficulty": "easy"
     },
     {
       "word": "Manchester City",
-      "hint": "Fine stagione",
+      "hint": "Citizens",
       "difficulty": "easy"
     },
     {
       "word": "Tottenham",
-      "hint": "Pranzo domenicale",
+      "hint": "Spurs",
       "difficulty": "easy"
     },
     {
       "word": "Everton",
-      "hint": "Vecchio pub",
+      "hint": "Merseyside",
       "difficulty": "easy"
     },
     {
       "word": "Newcastle",
-      "hint": "Vento del nord",
+      "hint": "Magpies",
       "difficulty": "easy"
     },
     {
       "word": "Leicester",
-      "hint": "Favola di primavera",
+      "hint": "Favola",
       "difficulty": "easy"
     },
     {
       "word": "Real Madrid",
-      "hint": "Lusso e trofei",
+      "hint": "Blancos",
       "difficulty": "easy"
     },
     {
       "word": "Barcellona",
-      "hint": "Bel calcio",
+      "hint": "Catalogna",
       "difficulty": "easy"
     },
     {
       "word": "Atlético Madrid",
-      "hint": "Corsa sino all'ultimo",
+      "hint": "Simeone",
       "difficulty": "easy"
     },
     {
       "word": "Siviglia",
-      "hint": "Caldo di agosto",
+      "hint": "Andalusia",
       "difficulty": "easy"
     },
     {
       "word": "Valencia",
-      "hint": "Vacanza in spiaggia",
+      "hint": "Mestalla",
       "difficulty": "easy"
     },
     {
       "word": "Villarreal",
-      "hint": "Sorpresa in Europa",
+      "hint": "Sottomarino giallo",
       "difficulty": "easy"
     },
     {
       "word": "Athletic Bilbao",
-      "hint": "Vivaio di casa",
+      "hint": "Baschi",
       "difficulty": "easy"
     },
     {
       "word": "Real Sociedad",
-      "hint": "Passeggiata in riva",
+      "hint": "San Sebastián",
       "difficulty": "easy"
     },
     {
       "word": "El Clásico",
-      "hint": "Tensione alle stelle",
+      "hint": "Rivalità",
       "difficulty": "easy"
     },
     {
       "word": "Klopp",
-      "hint": "Pressing e sorrisi",
+      "hint": "Gegenpressing",
       "difficulty": "medium"
     },
     {
       "word": "Guardiola",
-      "hint": "Mai contento",
+      "hint": "Catalano",
       "difficulty": "medium"
     },
     {
       "word": "Ancelotti",
-      "hint": "Sempre sereno",
+      "hint": "Sopracciglio",
       "difficulty": "medium"
     },
     {
       "word": "Wenger",
-      "hint": "Lezione di stile",
+      "hint": "Professore",
       "difficulty": "medium"
     },
     {
       "word": "Ferguson",
-      "hint": "Vecchio saggio",
+      "hint": "Chewing gum",
       "difficulty": "medium"
     },
     {
       "word": "Henry",
-      "hint": "Eleganza in fuga",
+      "hint": "Francia",
       "difficulty": "medium"
     },
     {
       "word": "Beckham",
-      "hint": "Moda e carriera",
+      "hint": "Punizioni",
       "difficulty": "medium"
     },
     {
       "word": "Rooney",
-      "hint": "Ragazzo di quartiere",
+      "hint": "Inglese",
       "difficulty": "medium"
     },
     {
       "word": "Salah",
-      "hint": "Sorriso sempre",
+      "hint": "Egitto",
       "difficulty": "medium"
     },
     {
       "word": "Gerrard",
-      "hint": "Cuore e grinta",
+      "hint": "Capitano",
       "difficulty": "medium"
     },
     {
       "word": "Drogba",
-      "hint": "Gigante buono",
+      "hint": "Costa d'Avorio",
       "difficulty": "medium"
     },
     {
       "word": "Modric",
-      "hint": "Eleganza senza fretta",
+      "hint": "Croazia",
       "difficulty": "medium"
     },
     {
       "word": "Iniesta",
-      "hint": "Piccolo e leggero",
+      "hint": "Centrocampista",
       "difficulty": "medium"
     },
     {
       "word": "Xavi",
-      "hint": "Un passo avanti",
+      "hint": "Regista",
       "difficulty": "medium"
     },
     {
       "word": "Puskás",
-      "hint": "Sempre al tiro",
+      "hint": "Ungheria",
       "difficulty": "medium"
     },
     {
       "word": "Cruyff",
-      "hint": "Idea rivoluzionaria",
+      "hint": "Olanda",
       "difficulty": "medium"
     },
     {
       "word": "Ronaldo",
-      "hint": "Sorriso e selfie",
+      "hint": "Portogallo",
       "difficulty": "medium"
     },
     {
       "word": "Suárez",
-      "hint": "Fame di gol",
+      "hint": "Uruguay",
       "difficulty": "medium"
     },
     {
       "word": "Stamford Bridge",
-      "hint": "Pranzo in tribuna",
+      "hint": "Stadio",
       "difficulty": "hard"
     },
     {
       "word": "Anfield",
-      "hint": "Tifo da brivido",
+      "hint": "Kop",
       "difficulty": "hard"
     },
     {
       "word": "Kompany",
-      "hint": "Mente lucida",
+      "hint": "Belgio",
       "difficulty": "hard"
     },
     {
       "word": "Dani Alves",
-      "hint": "Sempre in corsa",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Pichichi",
-      "hint": "Vecchio bomber",
+      "hint": "Brasile",
       "difficulty": "hard"
     },
     {
       "word": "Tiki-taka",
-      "hint": "Passaggio e pazienza",
+      "hint": "Possesso palla",
       "difficulty": "hard"
     },
     {
       "word": "Bernabéu",
-      "hint": "Notte di Champions",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Eusebio",
-      "hint": "Anni sessanta",
+      "hint": "Madrid",
       "difficulty": "hard"
     },
     {
       "word": "Old Trafford",
-      "hint": "Cori del pomeriggio",
+      "hint": "Teatro dei sogni",
       "difficulty": "hard"
     }
   ]

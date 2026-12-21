@@ -11,227 +11,227 @@
   "items": [
     {
       "word": "Arcobaleno",
-      "hint": "Lieto fine",
+      "hint": "Colori",
       "difficulty": "easy"
     },
     {
       "word": "Neve",
-      "hint": "Scuola chiusa",
+      "hint": "Bianco",
       "difficulty": "easy"
     },
     {
       "word": "Fulmine",
-      "hint": "Spavento improvviso",
+      "hint": "Lampo",
       "difficulty": "easy"
     },
     {
       "word": "Tuono",
-      "hint": "Cane spaventato",
+      "hint": "Rombo",
       "difficulty": "easy"
     },
     {
       "word": "Nebbia",
-      "hint": "Pendolari al freddo",
+      "hint": "Pianura padana",
       "difficulty": "easy"
     },
     {
       "word": "Grandine",
-      "hint": "Assicurazione da chiamare",
+      "hint": "Chicchi",
       "difficulty": "easy"
     },
     {
       "word": "Vento",
-      "hint": "Aquilone in volo",
+      "hint": "Raffiche",
       "difficulty": "easy"
     },
     {
       "word": "Montagna",
-      "hint": "Vacanza d'agosto",
+      "hint": "Vetta",
       "difficulty": "easy"
     },
     {
       "word": "Lago",
-      "hint": "Ferragosto in riva",
+      "hint": "Acqua dolce",
       "difficulty": "easy"
     },
     {
       "word": "Cascata",
-      "hint": "Foto in gita",
+      "hint": "Acqua che cade",
       "difficulty": "easy"
     },
     {
       "word": "Deserto",
-      "hint": "Sete infinita",
+      "hint": "Sabbia",
       "difficulty": "easy"
     },
     {
       "word": "Foresta",
-      "hint": "Passeggiata silenziosa",
+      "hint": "Alberi",
       "difficulty": "easy"
     },
     {
       "word": "Oceano",
-      "hint": "Traversata lunga",
+      "hint": "Onde",
       "difficulty": "easy"
     },
     {
       "word": "Vulcano",
-      "hint": "Zona pericolosa",
+      "hint": "Lava",
       "difficulty": "easy"
     },
     {
       "word": "Spiaggia",
-      "hint": "Ferie di luglio",
+      "hint": "Ombrellone",
       "difficulty": "easy"
     },
     {
       "word": "Isola",
-      "hint": "Tesoro sepolto",
+      "hint": "Mare intorno",
       "difficulty": "easy"
     },
     {
       "word": "Fiume",
-      "hint": "Pescatore paziente",
+      "hint": "Corrente",
       "difficulty": "easy"
     },
     {
       "word": "Prato",
-      "hint": "Calcetto tra amici",
+      "hint": "Erba",
       "difficulty": "easy"
     },
     {
       "word": "Ghiacciaio",
-      "hint": "Passo di lumaca",
+      "hint": "Ghiaccio",
       "difficulty": "medium"
     },
     {
       "word": "Caverna",
-      "hint": "Eco nel buio",
+      "hint": "Grotta",
       "difficulty": "medium"
     },
     {
       "word": "Tornado",
-      "hint": "Sirene di allarme",
+      "hint": "Vortice",
       "difficulty": "medium"
     },
     {
       "word": "Cratere",
-      "hint": "Vista dal drone",
+      "hint": "Buco",
       "difficulty": "medium"
     },
     {
       "word": "Siccità",
-      "hint": "Estate senza fine",
+      "hint": "Secco",
       "difficulty": "medium"
     },
     {
       "word": "Alluvione",
-      "hint": "Stivali di gomma",
+      "hint": "Acqua alta",
       "difficulty": "medium"
     },
     {
       "word": "Valle",
-      "hint": "Sentiero in discesa",
+      "hint": "Tra i monti",
       "difficulty": "medium"
     },
     {
       "word": "Palude",
-      "hint": "Racconto di paura",
+      "hint": "Zanzare",
       "difficulty": "medium"
     },
     {
       "word": "Scogliera",
-      "hint": "Tuffi da ragazzi",
+      "hint": "Rocce a picco",
       "difficulty": "medium"
     },
     {
       "word": "Laguna",
-      "hint": "Passeggiata al tramonto",
+      "hint": "Venezia",
       "difficulty": "medium"
     },
     {
       "word": "Canyon",
-      "hint": "Vacanza in fuoristrada",
+      "hint": "Gola",
       "difficulty": "medium"
     },
     {
       "word": "Torrente",
-      "hint": "Piedi bagnati",
+      "hint": "Sassi",
       "difficulty": "medium"
     },
     {
       "word": "Brughiera",
-      "hint": "Cammino nebbioso",
+      "hint": "Erica",
       "difficulty": "medium"
     },
     {
       "word": "Savana",
-      "hint": "Cielo infinito",
+      "hint": "Leoni",
       "difficulty": "medium"
     },
     {
       "word": "Tundra",
-      "hint": "Notti senza fine",
+      "hint": "Gelo",
       "difficulty": "medium"
     },
     {
       "word": "Geyser",
-      "hint": "Scoppio improvviso",
+      "hint": "Getto caldo",
       "difficulty": "medium"
     },
     {
       "word": "Stalattite",
-      "hint": "Ghiacciolo al contrario",
+      "hint": "Grotte",
       "difficulty": "medium"
     },
     {
       "word": "Fiordo",
-      "hint": "Gita nel nord",
+      "hint": "Norvegia",
       "difficulty": "medium"
     },
     {
       "word": "Miraggio",
-      "hint": "Inganno del caldo",
+      "hint": "Illusione",
       "difficulty": "hard"
     },
     {
       "word": "Rugiada",
-      "hint": "Scarpe bagnate",
+      "hint": "Gocce",
       "difficulty": "hard"
     },
     {
       "word": "Brina",
-      "hint": "Mattina di gennaio",
+      "hint": "Mattino",
       "difficulty": "hard"
     },
     {
       "word": "Monsone",
-      "hint": "Valigie bagnate",
+      "hint": "Pioggia",
       "difficulty": "hard"
     },
     {
       "word": "Scirocco",
-      "hint": "Caldo appiccicoso",
+      "hint": "Africa",
       "difficulty": "hard"
     },
     {
       "word": "Bora",
-      "hint": "Cappello che vola",
+      "hint": "Trieste",
       "difficulty": "hard"
     },
     {
       "word": "Tsunami",
-      "hint": "Allarme in spiaggia",
+      "hint": "Onda gigante",
       "difficulty": "hard"
     },
     {
       "word": "Iceberg",
-      "hint": "Nave in pericolo",
+      "hint": "Titanic",
       "difficulty": "hard"
     },
     {
       "word": "Frana",
-      "hint": "Viaggio rimandato",
+      "hint": "Fango",
       "difficulty": "hard"
     }
   ]

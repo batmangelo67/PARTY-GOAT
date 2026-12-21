@@ -11,227 +11,202 @@
   "items": [
     {
       "word": "Smartphone",
-      "hint": "Sveglia alle sette",
+      "hint": "Schermo",
       "difficulty": "easy"
     },
     {
       "word": "Laptop",
-      "hint": "Caffè in biblioteca",
+      "hint": "Portatile",
       "difficulty": "easy"
     },
     {
       "word": "Tablet",
-      "hint": "Mattina a letto",
+      "hint": "Touch",
       "difficulty": "easy"
     },
     {
       "word": "Smartwatch",
-      "hint": "Tempo che scorre",
+      "hint": "Polso",
       "difficulty": "easy"
     },
     {
       "word": "Auricolari",
-      "hint": "Metro affollata",
+      "hint": "Orecchie",
       "difficulty": "easy"
     },
     {
       "word": "Drone",
-      "hint": "Festa in giardino",
+      "hint": "Volo",
       "difficulty": "easy"
     },
     {
       "word": "Powerbank",
-      "hint": "Viaggio in aereo",
+      "hint": "Ricarica",
       "difficulty": "easy"
     },
     {
       "word": "Router",
-      "hint": "Notte in bianco",
+      "hint": "Internet",
       "difficulty": "easy"
     },
     {
       "word": "Stampante",
-      "hint": "Compito da consegnare",
+      "hint": "Carta",
       "difficulty": "easy"
     },
     {
       "word": "Webcam",
-      "hint": "Capelli appena lavati",
+      "hint": "Videochiamata",
       "difficulty": "easy"
     },
     {
       "word": "Joystick",
-      "hint": "Divano e cuscini",
+      "hint": "Videogiochi",
       "difficulty": "easy"
     },
     {
       "word": "Chiavetta USB",
-      "hint": "Compiti da portare",
+      "hint": "File",
       "difficulty": "easy"
     },
     {
       "word": "Caricabatterie",
-      "hint": "Comodino di sera",
+      "hint": "Presa",
       "difficulty": "easy"
     },
     {
       "word": "Smart TV",
-      "hint": "Salotto domenicale",
+      "hint": "Streaming",
       "difficulty": "easy"
     },
     {
       "word": "Fotocamera",
-      "hint": "Vacanze d'estate",
+      "hint": "Foto",
       "difficulty": "easy"
     },
     {
       "word": "Microfono",
-      "hint": "Serata di ballo",
+      "hint": "Voce",
       "difficulty": "easy"
     },
     {
       "word": "Proiettore",
-      "hint": "Serata all'aperto",
+      "hint": "Telo",
       "difficulty": "easy"
     },
     {
       "word": "Robot aspirapolvere",
-      "hint": "Gatto spaventato",
+      "hint": "Pavimenti",
       "difficulty": "easy"
     },
     {
       "word": "Kindle",
-      "hint": "Pausa lunga",
+      "hint": "Libri",
       "difficulty": "medium"
     },
     {
       "word": "Fitbit",
-      "hint": "Sfida di famiglia",
+      "hint": "Passi",
       "difficulty": "medium"
     },
     {
       "word": "Hard disk",
-      "hint": "Scaffale di nonno",
+      "hint": "Archivio",
       "difficulty": "medium"
     },
     {
       "word": "Scanner",
-      "hint": "Documenti da firmare",
+      "hint": "Documenti",
       "difficulty": "medium"
     },
     {
       "word": "Action cam",
-      "hint": "Estate avventurosa",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Smart ring",
-      "hint": "Sveglia alla luce",
+      "hint": "Sport",
       "difficulty": "medium"
     },
     {
       "word": "Alexa",
-      "hint": "Domanda improvvisa",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Plotter",
-      "hint": "Progetto di cantiere",
+      "hint": "Assistente vocale",
       "difficulty": "medium"
     },
     {
       "word": "Smart speaker",
-      "hint": "Cucina affollata",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Gimbal",
-      "hint": "Gita in bici",
+      "hint": "Cassa",
       "difficulty": "medium"
     },
     {
       "word": "Ricarica a induzione",
-      "hint": "Tavolo del bar",
+      "hint": "Senza fili",
       "difficulty": "medium"
     },
     {
       "word": "Visore VR",
-      "hint": "Viaggio immaginario",
+      "hint": "Realtà virtuale",
       "difficulty": "medium"
     },
     {
       "word": "Mouse",
-      "hint": "Scrivania ordinata",
+      "hint": "Clic",
       "difficulty": "medium"
     },
     {
       "word": "Tastiera meccanica",
-      "hint": "Vicini che bussano",
+      "hint": "Tasti rumorosi",
       "difficulty": "medium"
     },
     {
       "word": "Hub USB",
-      "hint": "Caos sul tavolo",
+      "hint": "Porte",
       "difficulty": "medium"
     },
     {
       "word": "Monitor curvo",
-      "hint": "Maratona di lavoro",
+      "hint": "Schermo largo",
       "difficulty": "medium"
     },
     {
       "word": "Cavo HDMI",
-      "hint": "Dietro al mobile",
+      "hint": "Televisore",
       "difficulty": "medium"
     },
     {
       "word": "Lettore MP3",
-      "hint": "Compilation d'estate",
+      "hint": "Musica",
       "difficulty": "medium"
     },
     {
-      "word": "Raspberry Pi",
-      "hint": "Progetto del weekend",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Arduino",
-      "hint": "Notte in garage",
-      "difficulty": "hard"
-    },
-    {
       "word": "Modem",
-      "hint": "Attesa infinita",
+      "hint": "Connessione",
       "difficulty": "hard"
     },
     {
       "word": "SSD",
-      "hint": "Tempo risparmiato",
+      "hint": "Memoria veloce",
       "difficulty": "hard"
     },
     {
       "word": "Bluetooth",
-      "hint": "Musica in tasca",
+      "hint": "Senza fili",
       "difficulty": "hard"
     },
     {
       "word": "Scheda madre",
-      "hint": "Pomeriggio di montaggio",
+      "hint": "Componenti",
       "difficulty": "hard"
     },
     {
       "word": "Termostato",
-      "hint": "Lite sul riscaldamento",
+      "hint": "Temperatura",
       "difficulty": "hard"
     },
     {
       "word": "Wi-Fi",
-      "hint": "Password dimenticata",
+      "hint": "Password",
       "difficulty": "hard"
     },
     {
       "word": "Ethernet",
-      "hint": "Ufficio d'altri tempi",
+      "hint": "Cavo",
       "difficulty": "hard"
     }
   ]

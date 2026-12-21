@@ -1,3 +1,5 @@
+import { MAX_SELECTED_PACKS } from "../app/constants";
+import { pickMany } from "../engine/random";
 import type { Pack } from "./schema";
 
 export type PickerFilter = "all" | "recent" | "starred";
@@ -13,10 +15,26 @@ export function normalizeSelection(selected: readonly string[], defaultIds: read
   return sameSet(selected, defaultIds) ? null : [...selected];
 }
 
-export function toggleSelection(packIds: readonly string[] | null, defaultIds: readonly string[], packId: string): string[] | null {
+export function isSelectionFull(count: number, max = MAX_SELECTED_PACKS): boolean {
+  return count >= max;
+}
+
+// Adding a pack when the limit is reached changes nothing: the player unticks one first.
+export function toggleSelection(
+  packIds: readonly string[] | null,
+  defaultIds: readonly string[],
+  packId: string,
+  max = MAX_SELECTED_PACKS,
+): string[] | null {
   const current = packIds ?? defaultIds;
+  if (!current.includes(packId) && isSelectionFull(current.length, max)) return packIds === null ? null : [...packIds];
   const next = current.includes(packId) ? current.filter((id) => id !== packId) : [...current, packId];
   return normalizeSelection(next, defaultIds);
+}
+
+// "Surprise me": a random handful of packs, never more than the limit.
+export function surpriseSelection(packs: readonly Pick<Pack, "id">[], max = MAX_SELECTED_PACKS): string[] {
+  return pickMany(packs, Math.min(max, packs.length)).map((pack) => pack.id);
 }
 
 function normalize(text: string): string {

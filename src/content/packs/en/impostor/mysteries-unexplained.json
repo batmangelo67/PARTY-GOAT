@@ -11,227 +11,192 @@
   "items": [
     {
       "word": "Bermuda Triangle",
-      "hint": "Lost luggage",
+      "hint": "Disappearances",
       "difficulty": "easy"
     },
     {
       "word": "Loch Ness Monster",
-      "hint": "Tourist photos",
+      "hint": "Scotland",
       "difficulty": "easy"
     },
     {
       "word": "Bigfoot",
-      "hint": "Lonely campsite",
+      "hint": "Footprints",
       "difficulty": "easy"
     },
     {
       "word": "Crop Circles",
-      "hint": "Early harvest",
+      "hint": "Fields",
       "difficulty": "easy"
     },
     {
       "word": "Yeti",
-      "hint": "Frostbite toes",
+      "hint": "Snow",
       "difficulty": "easy"
     },
     {
       "word": "Chupacabra",
-      "hint": "Empty barn",
+      "hint": "Livestock",
       "difficulty": "easy"
     },
     {
       "word": "Pyramids",
-      "hint": "Tourist sunburn",
+      "hint": "Egypt",
       "difficulty": "easy"
     },
     {
       "word": "Poltergeist",
-      "hint": "Cold draught",
+      "hint": "Moving objects",
       "difficulty": "easy"
     },
     {
       "word": "Fairy Rings",
-      "hint": "Forest picnic",
+      "hint": "Mushrooms",
       "difficulty": "easy"
     },
     {
       "word": "UFO",
-      "hint": "Night drive",
+      "hint": "Aliens",
       "difficulty": "easy"
     },
     {
       "word": "Ghost Ship",
-      "hint": "Foggy coast",
+      "hint": "Abandoned",
       "difficulty": "easy"
     },
     {
       "word": "Stonehenge",
-      "hint": "Frosty dawn",
+      "hint": "Ancient circle",
       "difficulty": "easy"
     },
     {
       "word": "Mermaid",
-      "hint": "Seaside holiday",
+      "hint": "Ocean",
       "difficulty": "easy"
     },
     {
       "word": "Vampire",
-      "hint": "Midnight cravings",
+      "hint": "Blood",
       "difficulty": "easy"
     },
     {
       "word": "Ghost",
-      "hint": "Creaky stairs",
+      "hint": "Haunting",
       "difficulty": "easy"
     },
     {
       "word": "Zombie",
-      "hint": "Morning commute",
+      "hint": "Undead",
       "difficulty": "easy"
     },
     {
       "word": "Witch",
-      "hint": "Midnight brew",
+      "hint": "Spells",
       "difficulty": "easy"
     },
     {
       "word": "Leprechaun",
-      "hint": "Trickster tales",
+      "hint": "Gold",
       "difficulty": "easy"
     },
     {
       "word": "Ouija Board",
-      "hint": "Candlelit sleepover",
+      "hint": "Spirits",
       "difficulty": "easy"
     },
     {
       "word": "Mothman",
-      "hint": "Bridge collapse",
+      "hint": "Red eyes",
       "difficulty": "medium"
     },
     {
       "word": "Kraken",
-      "hint": "Deep-sea rumble",
+      "hint": "Tentacles",
       "difficulty": "medium"
     },
     {
       "word": "Sea Serpent",
-      "hint": "Rough crossing",
+      "hint": "Sailors",
       "difficulty": "medium"
     },
     {
       "word": "Ball Lightning",
-      "hint": "Summer storms",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Fata Morgana",
-      "hint": "Lost hiker",
+      "hint": "Storms",
       "difficulty": "medium"
     },
     {
       "word": "Easter Island Statues",
-      "hint": "Ferry ride",
+      "hint": "Giant heads",
       "difficulty": "medium"
     },
     {
       "word": "Nazca Lines",
-      "hint": "Aerial view",
+      "hint": "Desert drawings",
       "difficulty": "medium"
     },
     {
       "word": "Sleep Paralysis",
-      "hint": "Stuck in bed",
+      "hint": "Night terror",
       "difficulty": "medium"
     },
     {
       "word": "Werewolf",
-      "hint": "Howling neighbours",
+      "hint": "Full moon",
       "difficulty": "medium"
     },
     {
       "word": "Mummy",
-      "hint": "Museum visit",
+      "hint": "Bandages",
       "difficulty": "medium"
     },
     {
       "word": "Atlantis",
-      "hint": "Ancient legend",
+      "hint": "Sunken city",
       "difficulty": "medium"
     },
     {
       "word": "Roswell",
-      "hint": "Top secret files",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Antikythera Mechanism",
-      "hint": "Diving treasure",
+      "hint": "Crash site",
       "difficulty": "medium"
     },
     {
       "word": "Voynich Manuscript",
-      "hint": "Old library",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Bell Witch",
-      "hint": "Creepy whispers",
+      "hint": "Code",
       "difficulty": "medium"
     },
     {
       "word": "Vanishing Hitchhiker",
-      "hint": "Late drive home",
+      "hint": "Roadside",
       "difficulty": "medium"
     },
     {
       "word": "Lucid Dream",
-      "hint": "Night adventures",
+      "hint": "Sleep",
       "difficulty": "medium"
     },
     {
       "word": "Oak Island Money Pit",
-      "hint": "Digging weekends",
+      "hint": "Treasure",
       "difficulty": "hard"
     },
     {
       "word": "Mary Celeste",
-      "hint": "Abandoned breakfast",
+      "hint": "Ship",
       "difficulty": "hard"
     },
     {
       "word": "Dyatlov Pass",
-      "hint": "Winter camping",
+      "hint": "Mountains",
       "difficulty": "hard"
     },
     {
       "word": "Tunguska Event",
-      "hint": "Distant thunder",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Hessdalen Lights",
-      "hint": "Glowing hills",
+      "hint": "Explosion",
       "difficulty": "hard"
     },
     {
       "word": "Doppelganger",
-      "hint": "Familiar stranger",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Taos Hum",
-      "hint": "Annoying neighbours",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Marfa Lights",
-      "hint": "Road trip stop",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Piri Reis Map",
-      "hint": "Pirate charts",
+      "hint": "Double",
       "difficulty": "hard"
     }
   ]

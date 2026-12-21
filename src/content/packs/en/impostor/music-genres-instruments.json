@@ -11,227 +11,197 @@
   "items": [
     {
       "word": "Piano",
-      "hint": "Wedding reception",
+      "hint": "Keys",
       "difficulty": "easy"
     },
     {
       "word": "Drums",
-      "hint": "Noisy neighbours",
+      "hint": "Sticks",
       "difficulty": "easy"
     },
     {
       "word": "Guitar",
-      "hint": "Campfire singalong",
+      "hint": "Strings",
       "difficulty": "easy"
     },
     {
       "word": "Trumpet",
-      "hint": "Parade day",
+      "hint": "Brass",
       "difficulty": "easy"
     },
     {
       "word": "Harp",
-      "hint": "Fairy tale castle",
+      "hint": "Angels",
       "difficulty": "easy"
     },
     {
       "word": "Banjo",
-      "hint": "Sunday porch",
+      "hint": "Bluegrass",
       "difficulty": "easy"
     },
     {
       "word": "Harmonica",
-      "hint": "Train station busker",
+      "hint": "Mouth",
       "difficulty": "easy"
     },
     {
       "word": "Ukulele",
-      "hint": "Beach holiday",
+      "hint": "Hawaii",
       "difficulty": "easy"
     },
     {
       "word": "Bagpipes",
-      "hint": "Ceremony moment",
+      "hint": "Scotland",
       "difficulty": "easy"
     },
     {
       "word": "Cello",
-      "hint": "Romantic film scene",
+      "hint": "Orchestra",
       "difficulty": "easy"
     },
     {
       "word": "Reggae",
-      "hint": "Chilled Sunday vibes",
+      "hint": "Jamaica",
       "difficulty": "easy"
     },
     {
       "word": "Jazz",
-      "hint": "Smoky late bar",
+      "hint": "Saxophone",
       "difficulty": "easy"
     },
     {
       "word": "Rock",
-      "hint": "Loud stadium",
+      "hint": "Electric guitar",
       "difficulty": "easy"
     },
     {
       "word": "Hip-hop",
-      "hint": "Block party",
+      "hint": "Rap",
       "difficulty": "easy"
     },
     {
       "word": "Country",
-      "hint": "Pickup truck trip",
+      "hint": "Cowboys",
       "difficulty": "easy"
     },
     {
       "word": "Disco",
-      "hint": "Roller rink night",
+      "hint": "Seventies",
       "difficulty": "easy"
     },
     {
       "word": "Opera",
-      "hint": "Dramatic tears",
+      "hint": "Singing",
       "difficulty": "easy"
     },
     {
       "word": "Techno",
-      "hint": "Warehouse rave",
+      "hint": "Electronic",
       "difficulty": "easy"
     },
     {
       "word": "Marimba",
-      "hint": "Tropical market",
+      "hint": "Percussion",
       "difficulty": "medium"
     },
     {
       "word": "Sitar",
-      "hint": "Meditation retreat",
+      "hint": "India",
       "difficulty": "medium"
     },
     {
       "word": "Mandolin",
-      "hint": "Late-night courtship",
+      "hint": "Plucked",
       "difficulty": "medium"
     },
     {
       "word": "Bassoon",
-      "hint": "Grumpy music teacher",
+      "hint": "Low notes",
       "difficulty": "medium"
     },
     {
       "word": "Oboe",
-      "hint": "Off-key moments",
+      "hint": "Reed",
       "difficulty": "medium"
     },
     {
       "word": "Clarinet",
-      "hint": "1930s ballroom",
+      "hint": "Woodwind",
       "difficulty": "medium"
     },
     {
       "word": "Trombone",
-      "hint": "Marching band practice",
+      "hint": "Slide",
       "difficulty": "medium"
     },
     {
       "word": "Synthesizer",
-      "hint": "Eighties mixtape",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Theremin",
-      "hint": "Sci-fi 1950s movie",
+      "hint": "Eighties",
       "difficulty": "medium"
     },
     {
       "word": "Blues",
-      "hint": "Rainy Sunday mood",
+      "hint": "Sad songs",
       "difficulty": "medium"
     },
     {
       "word": "Punk",
-      "hint": "Angry teenager phase",
+      "hint": "Mohawks",
       "difficulty": "medium"
     },
     {
       "word": "Salsa",
-      "hint": "Hip-swaying night",
+      "hint": "Latin dance",
       "difficulty": "medium"
     },
     {
       "word": "Funk",
-      "hint": "Sweat and sequins",
+      "hint": "Bass line",
       "difficulty": "medium"
     },
     {
       "word": "Gospel",
-      "hint": "Soul-lifting Sunday",
+      "hint": "Choir",
       "difficulty": "medium"
     },
     {
       "word": "Afrobeat",
-      "hint": "Endless groove",
+      "hint": "Africa",
       "difficulty": "medium"
     },
     {
       "word": "Bossa nova",
-      "hint": "Gentle cafe mood",
+      "hint": "Brazil",
       "difficulty": "medium"
     },
     {
       "word": "Flamenco",
-      "hint": "Fiery heartbreak",
+      "hint": "Spain",
       "difficulty": "medium"
     },
     {
       "word": "Samba",
-      "hint": "Summer street dance",
+      "hint": "Carnival",
       "difficulty": "medium"
     },
     {
-      "word": "Shoegaze",
-      "hint": "Dreamy haze",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Vaporwave",
-      "hint": "Nostalgic glitch",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Zydeco",
-      "hint": "Dance hall Saturday",
-      "difficulty": "hard"
-    },
-    {
       "word": "Dubstep",
-      "hint": "Festival wobble",
+      "hint": "Bass drops",
       "difficulty": "hard"
     },
     {
       "word": "Ambient",
-      "hint": "Sleep aid",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Hurdy-gurdy",
-      "hint": "Dusty museum visit",
+      "hint": "Background",
       "difficulty": "hard"
     },
     {
       "word": "Ocarina",
-      "hint": "Childhood whistle",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Dulcimer",
-      "hint": "Quiet hillside evening",
+      "hint": "Clay",
       "difficulty": "hard"
     },
     {
       "word": "Didgeridoo",
-      "hint": "Ancient cave echo",
+      "hint": "Australia",
       "difficulty": "hard"
     }
   ]

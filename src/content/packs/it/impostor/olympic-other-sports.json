@@ -12,227 +12,227 @@
   "items": [
     {
       "word": "Wimbledon",
-      "hint": "Pomeriggio d'estate",
+      "hint": "Erba",
       "difficulty": "easy"
     },
     {
       "word": "Roland Garros",
-      "hint": "Scarpe sporche",
+      "hint": "Terra rossa",
       "difficulty": "easy"
     },
     {
       "word": "Ferrari",
-      "hint": "Sogno di lusso",
+      "hint": "Rosso",
       "difficulty": "easy"
     },
     {
       "word": "Monza",
-      "hint": "Rombo nel parco",
+      "hint": "Autodromo",
       "difficulty": "easy"
     },
     {
       "word": "Giro d'Italia",
-      "hint": "Salite infinite",
+      "hint": "Maglia rosa",
       "difficulty": "easy"
     },
     {
       "word": "Tour de France",
-      "hint": "Vacanze in bici",
+      "hint": "Francia",
       "difficulty": "easy"
     },
     {
       "word": "Maratona",
-      "hint": "Scarpe consumate",
+      "hint": "42 km",
       "difficulty": "easy"
     },
     {
       "word": "Usain Bolt",
-      "hint": "Passo lungo",
+      "hint": "Fulmine",
       "difficulty": "easy"
     },
     {
       "word": "Michael Phelps",
-      "hint": "Spalle larghe",
+      "hint": "Nuoto",
       "difficulty": "easy"
     },
     {
       "word": "Marcell Jacobs",
-      "hint": "Scatto sorprendente",
+      "hint": "100 metri",
       "difficulty": "easy"
     },
     {
       "word": "Sara Simeoni",
-      "hint": "Anni ottanta",
+      "hint": "Salto in alto",
       "difficulty": "easy"
     },
     {
       "word": "Jannik Sinner",
-      "hint": "Nuova generazione",
+      "hint": "Tennis",
       "difficulty": "easy"
     },
     {
       "word": "Roger Federer",
-      "hint": "Carriera infinita",
+      "hint": "Svizzero",
       "difficulty": "easy"
     },
     {
       "word": "Rafael Nadal",
-      "hint": "Sempre in lotta",
+      "hint": "Spagnolo",
       "difficulty": "easy"
     },
     {
       "word": "Novak Djokovic",
-      "hint": "Infinita resistenza",
+      "hint": "Serbo",
       "difficulty": "easy"
     },
     {
       "word": "Lewis Hamilton",
-      "hint": "Pioggia in pista",
+      "hint": "Mercedes",
       "difficulty": "easy"
     },
     {
       "word": "Michael Schumacher",
-      "hint": "Anni novanta",
+      "hint": "Sette titoli",
       "difficulty": "easy"
     },
     {
       "word": "Formula 1",
-      "hint": "Caldo nell'abitacolo",
+      "hint": "Monoposto",
       "difficulty": "easy"
     },
     {
       "word": "Judo",
-      "hint": "Rispetto sopra tutto",
+      "hint": "Kimono",
       "difficulty": "medium"
     },
     {
       "word": "Scherma",
-      "hint": "Sfida in punta",
+      "hint": "Spada",
       "difficulty": "medium"
     },
     {
       "word": "Pugilato",
-      "hint": "Notte di sfida",
+      "hint": "Guantoni",
       "difficulty": "medium"
     },
     {
       "word": "Karate",
-      "hint": "Respiro profondo",
+      "hint": "Cintura nera",
       "difficulty": "medium"
     },
     {
       "word": "Tiro con l'arco",
-      "hint": "Silenzio e mira",
+      "hint": "Frecce",
       "difficulty": "medium"
     },
     {
       "word": "Canottaggio",
-      "hint": "Alba sul lago",
+      "hint": "Remi",
       "difficulty": "medium"
     },
     {
       "word": "Ginnastica artistica",
-      "hint": "Equilibrio perfetto",
+      "hint": "Trave",
       "difficulty": "medium"
     },
     {
       "word": "Salto con l'asta",
-      "hint": "Ultimo sprint",
+      "hint": "Asticella",
       "difficulty": "medium"
     },
     {
       "word": "Lancio del disco",
-      "hint": "Giravolta rapida",
+      "hint": "Atletica",
       "difficulty": "medium"
     },
     {
       "word": "Rugby",
-      "hint": "Terzo tempo",
+      "hint": "Mischia",
       "difficulty": "medium"
     },
     {
       "word": "Hockey su ghiaccio",
-      "hint": "Gelo e urla",
+      "hint": "Bastone",
       "difficulty": "medium"
     },
     {
       "word": "Cricket",
-      "hint": "Giornate lunghissime",
+      "hint": "Inghilterra",
       "difficulty": "medium"
     },
     {
       "word": "Tuffi",
-      "hint": "Entrata senza schizzi",
+      "hint": "Piscina",
       "difficulty": "medium"
     },
     {
       "word": "Baseball",
-      "hint": "Pomeriggio lento",
+      "hint": "America",
       "difficulty": "medium"
     },
     {
       "word": "Pallavolo",
-      "hint": "Spiaggia d'estate",
+      "hint": "Schiacciata",
       "difficulty": "medium"
     },
     {
       "word": "Triathlon",
-      "hint": "Fatica senza fine",
+      "hint": "Tre sport",
       "difficulty": "medium"
     },
     {
       "word": "Equitazione",
-      "hint": "Mano leggera",
+      "hint": "Cavallo",
       "difficulty": "medium"
     },
     {
       "word": "Golf",
-      "hint": "Pomeriggio tranquillo",
+      "hint": "Buca",
       "difficulty": "medium"
     },
     {
       "word": "Maglia gialla",
-      "hint": "Primo ogni giorno",
+      "hint": "Leader",
       "difficulty": "hard"
     },
     {
       "word": "Cronometro",
-      "hint": "Corsa solitaria",
+      "hint": "Tempo",
       "difficulty": "hard"
     },
     {
       "word": "Pole position",
-      "hint": "Qualifica di sabato",
+      "hint": "Prima fila",
       "difficulty": "hard"
     },
     {
       "word": "Gran Premio",
-      "hint": "Lunedì mattina",
+      "hint": "Circuito",
       "difficulty": "hard"
     },
     {
       "word": "Pentathlon moderno",
-      "hint": "Atleta tuttofare",
+      "hint": "Cinque prove",
       "difficulty": "hard"
     },
     {
       "word": "Decathlon",
-      "hint": "Fatica totale",
+      "hint": "Dieci prove",
       "difficulty": "hard"
     },
     {
       "word": "Mezzofondo",
-      "hint": "Fiato da vendere",
+      "hint": "1500 metri",
       "difficulty": "hard"
     },
     {
       "word": "Pattinaggio di figura",
-      "hint": "Ghiaccio e musica",
+      "hint": "Piroette",
       "difficulty": "hard"
     },
     {
       "word": "Curling",
-      "hint": "Lento e strategico",
+      "hint": "Scope",
       "difficulty": "hard"
     }
   ]

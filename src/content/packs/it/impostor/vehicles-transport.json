@@ -11,227 +11,222 @@
   "items": [
     {
       "word": "Automobile",
-      "hint": "Ingorgo del venerdì",
+      "hint": "Volante",
       "difficulty": "easy"
     },
     {
       "word": "Bicicletta",
-      "hint": "Aria di primavera",
+      "hint": "Pedali",
       "difficulty": "easy"
     },
     {
       "word": "Autobus",
-      "hint": "Pioggia in fermata",
+      "hint": "Fermata",
       "difficulty": "easy"
     },
     {
       "word": "Treno",
-      "hint": "Sciopero del lunedì",
+      "hint": "Binari",
       "difficulty": "easy"
     },
     {
       "word": "Aereo",
-      "hint": "Vacanza in arrivo",
+      "hint": "Ali",
       "difficulty": "easy"
     },
     {
       "word": "Taxi",
-      "hint": "Notte in città",
+      "hint": "Tassametro",
       "difficulty": "easy"
     },
     {
       "word": "Motorino",
-      "hint": "Semaforo verde",
+      "hint": "Casco",
       "difficulty": "easy"
     },
     {
       "word": "Camion",
-      "hint": "Autostrada di notte",
+      "hint": "Merci",
       "difficulty": "easy"
     },
     {
       "word": "Metropolitana",
-      "hint": "Ore di punta",
+      "hint": "Sottoterra",
       "difficulty": "easy"
     },
     {
       "word": "Traghetto",
-      "hint": "Mal di mare",
+      "hint": "Porto",
       "difficulty": "easy"
     },
     {
       "word": "Ambulanza",
-      "hint": "Corsa d'urgenza",
+      "hint": "Sirena",
       "difficulty": "easy"
     },
     {
       "word": "Elicottero",
-      "hint": "Film d'azione",
+      "hint": "Pale",
       "difficulty": "easy"
     },
     {
       "word": "Trattore",
-      "hint": "Alba di campagna",
+      "hint": "Campi",
       "difficulty": "easy"
     },
     {
       "word": "Furgone",
-      "hint": "Tour musicale",
+      "hint": "Consegne",
       "difficulty": "easy"
     },
     {
       "word": "Tram",
-      "hint": "Passeggiata in centro",
+      "hint": "Rotaie",
       "difficulty": "easy"
     },
     {
       "word": "Monopattino",
-      "hint": "Ultimo miglio",
+      "hint": "Elettrico",
       "difficulty": "easy"
     },
     {
       "word": "Mongolfiera",
-      "hint": "Sorpresa di compleanno",
+      "hint": "Pallone",
       "difficulty": "easy"
     },
     {
       "word": "Sottomarino",
-      "hint": "Silenzio profondo",
+      "hint": "Profondità",
       "difficulty": "easy"
     },
     {
       "word": "Vaporetto",
-      "hint": "Foto da cartolina",
+      "hint": "Venezia",
       "difficulty": "medium"
     },
     {
       "word": "Gondola",
-      "hint": "Proposta di matrimonio",
+      "hint": "Gondoliere",
       "difficulty": "medium"
     },
     {
       "word": "Funicolare",
-      "hint": "Salita a fatica",
+      "hint": "Pendio",
       "difficulty": "medium"
     },
     {
       "word": "Seggiovia",
-      "hint": "Freddo alle dita",
+      "hint": "Piste",
       "difficulty": "medium"
     },
     {
       "word": "Motoscafo",
-      "hint": "Weekend di lusso",
+      "hint": "Velocità",
       "difficulty": "medium"
     },
     {
       "word": "Carro attrezzi",
-      "hint": "Giornata storta",
+      "hint": "Guasto",
       "difficulty": "medium"
     },
     {
       "word": "Pullman",
-      "hint": "Canti in viaggio",
+      "hint": "Gita",
       "difficulty": "medium"
     },
     {
       "word": "Roulotte",
-      "hint": "Ferie improvvisate",
+      "hint": "Campeggio",
       "difficulty": "medium"
     },
     {
       "word": "Tandem",
-      "hint": "Sintonia perfetta",
+      "hint": "Due posti",
       "difficulty": "medium"
     },
     {
       "word": "Gommone",
-      "hint": "Brivido in acqua",
+      "hint": "Gonfiabile",
       "difficulty": "medium"
     },
     {
       "word": "Rimorchio",
-      "hint": "Carico in viaggio",
+      "hint": "Gancio",
       "difficulty": "medium"
     },
     {
       "word": "Slitta",
-      "hint": "Regali di Natale",
+      "hint": "Neve",
       "difficulty": "medium"
     },
     {
       "word": "Pedalò",
-      "hint": "Pomeriggio di sole",
+      "hint": "Spiaggia",
       "difficulty": "medium"
     },
     {
       "word": "Risciò",
-      "hint": "Passeggiata lenta",
+      "hint": "Asia",
       "difficulty": "medium"
     },
     {
       "word": "Carro armato",
-      "hint": "Parata militare",
+      "hint": "Cingoli",
       "difficulty": "medium"
     },
     {
       "word": "Idrovolante",
-      "hint": "Vacanza esclusiva",
+      "hint": "Ammaraggio",
       "difficulty": "medium"
     },
     {
       "word": "Canoa",
-      "hint": "Weekend tra amici",
+      "hint": "Pagaia",
       "difficulty": "medium"
     },
     {
       "word": "Carretto",
-      "hint": "Vecchie fotografie",
+      "hint": "Asino",
       "difficulty": "medium"
     },
     {
       "word": "Dirigibile",
-      "hint": "Cielo d'epoca",
+      "hint": "Zeppelin",
       "difficulty": "hard"
     },
     {
       "word": "Mietitrebbia",
-      "hint": "Lavoro stagionale",
+      "hint": "Grano",
       "difficulty": "hard"
     },
     {
       "word": "Navetta spaziale",
-      "hint": "Sogno di bambino",
+      "hint": "Shuttle",
       "difficulty": "hard"
     },
     {
       "word": "Bob",
-      "hint": "Discesa mozzafiato",
+      "hint": "Ghiaccio",
       "difficulty": "hard"
     },
     {
       "word": "Carrozza",
-      "hint": "Matrimonio in chiesa",
+      "hint": "Cavalli",
       "difficulty": "hard"
     },
     {
       "word": "Teleferica",
-      "hint": "Salita senza fatica",
+      "hint": "Cabina",
       "difficulty": "hard"
     },
     {
       "word": "Zattera",
-      "hint": "Fuga disperata",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Quadriga",
-      "hint": "Gara d'altri tempi",
+      "hint": "Tronchi",
       "difficulty": "hard"
     },
     {
       "word": "Deltaplano",
-      "hint": "Cielo senza motore",
+      "hint": "Planare",
       "difficulty": "hard"
     }
   ]

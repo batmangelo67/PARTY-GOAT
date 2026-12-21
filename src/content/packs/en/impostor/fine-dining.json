@@ -11,227 +11,202 @@
   "items": [
     {
       "word": "Caviar",
-      "hint": "Champagne toast",
+      "hint": "Fish eggs",
       "difficulty": "easy"
     },
     {
       "word": "Oysters",
-      "hint": "Sea breeze",
+      "hint": "Shells",
       "difficulty": "easy"
     },
     {
       "word": "Microgreens",
-      "hint": "Chef's flourish",
+      "hint": "Garnish",
       "difficulty": "easy"
     },
     {
       "word": "Soufflé",
-      "hint": "Collapse risk",
+      "hint": "Rising",
       "difficulty": "easy"
     },
     {
       "word": "Crème fraîche",
-      "hint": "Fridge staple",
+      "hint": "Cream",
       "difficulty": "easy"
     },
     {
       "word": "Scallops",
-      "hint": "Ocean treasure",
+      "hint": "Seafood",
       "difficulty": "easy"
     },
     {
       "word": "Halibut",
-      "hint": "Fishing trip",
+      "hint": "White fish",
       "difficulty": "easy"
     },
     {
       "word": "Lamb rack",
-      "hint": "Special anniversary",
+      "hint": "Roast",
       "difficulty": "easy"
     },
     {
       "word": "Venison",
-      "hint": "Hunting season",
+      "hint": "Game meat",
       "difficulty": "easy"
     },
     {
       "word": "Foie gras",
-      "hint": "Debate starter",
+      "hint": "Liver",
       "difficulty": "easy"
     },
     {
       "word": "Edible flowers",
-      "hint": "Instagram lunch",
+      "hint": "Petals",
       "difficulty": "easy"
     },
     {
       "word": "Black truffle",
-      "hint": "Forest floor",
+      "hint": "Shavings",
       "difficulty": "easy"
     },
     {
       "word": "Bisque",
-      "hint": "Winter starter",
+      "hint": "Soup",
       "difficulty": "easy"
     },
     {
       "word": "Quail",
-      "hint": "Country lunch",
+      "hint": "Small bird",
       "difficulty": "easy"
     },
     {
       "word": "Sea urchin",
-      "hint": "Brave bite",
+      "hint": "Spiky",
       "difficulty": "easy"
     },
     {
       "word": "Pâté",
-      "hint": "Picnic board",
+      "hint": "Spread",
       "difficulty": "easy"
     },
     {
       "word": "Morel mushroom",
-      "hint": "Early spring",
+      "hint": "Foraging",
       "difficulty": "easy"
     },
     {
       "word": "Wagyu",
-      "hint": "Steak splurge",
+      "hint": "Beef",
       "difficulty": "easy"
     },
     {
       "word": "Lobster thermidor",
-      "hint": "Expensive night out",
+      "hint": "Shellfish",
       "difficulty": "medium"
     },
     {
       "word": "Beef wellington",
-      "hint": "Dramatic entrance",
+      "hint": "Pastry",
       "difficulty": "medium"
     },
     {
       "word": "Bouillabaisse",
-      "hint": "Rich soup",
+      "hint": "Fish stew",
       "difficulty": "medium"
     },
     {
       "word": "Consommé",
-      "hint": "Pure flavour",
+      "hint": "Clear broth",
       "difficulty": "medium"
     },
     {
       "word": "Amuse-bouche",
-      "hint": "Free bite",
+      "hint": "Tiny bite",
       "difficulty": "medium"
     },
     {
       "word": "Escargot",
-      "hint": "Fancy bistro",
+      "hint": "Garlic butter",
       "difficulty": "medium"
     },
     {
       "word": "Sous vide",
-      "hint": "Patient chef",
+      "hint": "Water bath",
       "difficulty": "medium"
     },
     {
       "word": "Foam",
-      "hint": "Chef's trick",
+      "hint": "Molecular",
       "difficulty": "medium"
     },
     {
       "word": "Porcini",
-      "hint": "Woodland walk",
+      "hint": "Forest",
       "difficulty": "medium"
     },
     {
       "word": "Chanterelle",
-      "hint": "Golden hunt",
+      "hint": "Golden",
       "difficulty": "medium"
     },
     {
       "word": "Sweetbreads",
-      "hint": "Brave diner",
+      "hint": "Offal",
       "difficulty": "medium"
     },
     {
       "word": "Gold leaf",
-      "hint": "Showoff plate",
+      "hint": "Luxury",
       "difficulty": "medium"
     },
     {
       "word": "Mille-feuille",
-      "hint": "Pastry pride",
+      "hint": "Layers",
       "difficulty": "medium"
     },
     {
       "word": "Terrine",
-      "hint": "Buffet table",
+      "hint": "Slices",
       "difficulty": "medium"
     },
     {
       "word": "Beurre blanc",
-      "hint": "Rich sauce night",
+      "hint": "Sauce",
       "difficulty": "medium"
     },
     {
       "word": "Saffron",
-      "hint": "Expensive spice",
+      "hint": "Spice",
       "difficulty": "medium"
     },
     {
       "word": "Langoustine",
-      "hint": "Pricey platter",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Turbot",
-      "hint": "Deep sea",
+      "hint": "Prawns",
       "difficulty": "medium"
     },
     {
       "word": "Duck confit",
-      "hint": "Cosy Sunday",
+      "hint": "Slow cooked",
       "difficulty": "hard"
     },
     {
       "word": "Dover sole",
-      "hint": "Fishmonger find",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Pithivier",
-      "hint": "Festival pie",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Gastrique",
-      "hint": "Chef's secret",
+      "hint": "Flat fish",
       "difficulty": "hard"
     },
     {
       "word": "Chateaubriand",
-      "hint": "Sunday banquet",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Tournedos Rossini",
-      "hint": "Fancy night out",
+      "hint": "Steak",
       "difficulty": "hard"
     },
     {
       "word": "Carpaccio",
-      "hint": "Thin slices",
+      "hint": "Raw slices",
       "difficulty": "hard"
     },
     {
       "word": "Tartare",
-      "hint": "Raw hunger",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Quenelle",
-      "hint": "Fancy spoon",
+      "hint": "Raw",
       "difficulty": "hard"
     }
   ]

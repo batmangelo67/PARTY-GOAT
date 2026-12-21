@@ -29,8 +29,6 @@
     { "text": "Non ho mai dimenticato il quaderno di una materia il giorno dell'interrogazione." },
     { "text": "Non ho mai fatto un'assenza strategica il giorno dell'esame." },
     { "text": "Non ho mai ripetuto un esame per migliorare il voto." },
-    { "text": "Non ho mai corso per prendere il tram durante la pausa." },
-    { "text": "Non ho mai avuto un professore che mi ha fatto cambiare idea su una materia." },
     { "text": "Non ho mai usato un riassunto trovato online per preparare un esame." },
     { "text": "Non ho mai usato foglietti nascosti sotto il banco." },
     { "text": "Non ho mai pianificato una gita scolastica da zero." },
@@ -43,13 +41,10 @@
     { "text": "Non ho mai fatto più di mezz'ora di ritardo a lezione." },
     { "text": "Non ho mai preso il massimo dei voti in una materia che odiavo." },
     { "text": "Non ho mai ripetuto un anno." },
-    { "text": "Non ho mai fatto un'interrogazione con il cuore a mille." },
     { "text": "Non ho mai scelto un corso solo perché l'orario mi piaceva." },
     { "text": "Non ho mai lasciato un lavoro di gruppo a un solo compagno." },
-    { "text": "Non ho mai fatto un poster per una presentazione con il cutter in mano." },
     { "text": "Non ho mai visto un professore arrivare in ritardo di un'ora." },
     { "text": "Non ho mai avuto una lezione annullata senza saperlo." },
-    { "text": "Non ho mai ricevuto un complimento da un professore davanti alla classe." },
     { "text": "Non ho mai fatto una tesi su un argomento che non mi interessava affatto." },
     { "text": "Non ho mai preparato un esame con le flashcard." }
   ]

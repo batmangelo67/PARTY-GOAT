@@ -11,227 +11,207 @@
   "items": [
     {
       "word": "Naruto",
-      "hint": "Sfida con l'amico",
+      "hint": "Ninja",
       "difficulty": "easy"
     },
     {
       "word": "One Piece",
-      "hint": "Ciurma allegra",
+      "hint": "Pirati",
       "difficulty": "easy"
     },
     {
       "word": "Dragon Ball",
-      "hint": "Allenamento estremo",
+      "hint": "Combattimenti",
       "difficulty": "easy"
     },
     {
       "word": "Doraemon",
-      "hint": "Miracoli quotidiani",
+      "hint": "Gatto robot",
       "difficulty": "easy"
     },
     {
       "word": "Goldrake",
-      "hint": "Merenda in tv",
+      "hint": "Robot",
       "difficulty": "easy"
     },
     {
       "word": "Heidi",
-      "hint": "Estate in baita",
+      "hint": "Montagne",
       "difficulty": "easy"
     },
     {
       "word": "Candy Candy",
-      "hint": "Amore platonico",
+      "hint": "Orfana",
       "difficulty": "medium"
     },
     {
       "word": "Sailor Moon",
-      "hint": "Magia da liceale",
+      "hint": "Trasformazione",
       "difficulty": "easy"
     },
     {
       "word": "Pokémon",
-      "hint": "Avventura in campagna",
+      "hint": "Collezionare",
       "difficulty": "easy"
     },
     {
       "word": "Il mio vicino Totoro",
-      "hint": "Sorelle in campagna",
+      "hint": "Ghibli",
       "difficulty": "medium"
     },
     {
       "word": "Ken il guerriero",
-      "hint": "Fine del mondo",
+      "hint": "Arti marziali",
       "difficulty": "medium"
     },
     {
       "word": "Holly e Benji",
-      "hint": "Notti di allenamento",
+      "hint": "Calcio",
       "difficulty": "medium"
     },
     {
       "word": "Lady Oscar",
-      "hint": "Ruolo mascherato",
+      "hint": "Rivoluzione francese",
       "difficulty": "medium"
     },
     {
       "word": "La città incantata",
-      "hint": "Lavoro d'estate",
+      "hint": "Spiriti",
       "difficulty": "medium"
     },
     {
       "word": "Fullmetal Alchemist",
-      "hint": "Scambio sbagliato",
+      "hint": "Fratelli",
       "difficulty": "medium"
     },
     {
       "word": "Haikyu!!",
-      "hint": "Torneo scolastico",
+      "hint": "Pallavolo",
       "difficulty": "medium"
     },
     {
       "word": "Chainsaw Man",
-      "hint": "Lavoro sporco",
+      "hint": "Splatter",
       "difficulty": "medium"
     },
     {
       "word": "Tokyo Ghoul",
-      "hint": "Dieta insolita",
+      "hint": "Horror",
       "difficulty": "medium"
     },
     {
       "word": "Attack on Titan",
-      "hint": "Fuga disperata",
+      "hint": "Giganti",
       "difficulty": "medium"
     },
     {
       "word": "Death Note",
-      "hint": "Gatto e topo",
+      "hint": "Quaderno",
       "difficulty": "medium"
     },
     {
       "word": "Neon Genesis Evangelion",
-      "hint": "Adolescenti in crisi",
+      "hint": "Robot giganti",
       "difficulty": "medium"
     },
     {
       "word": "Sword Art Online",
-      "hint": "Gioco senza uscita",
+      "hint": "Videogioco",
       "difficulty": "medium"
     },
     {
       "word": "Berserk",
-      "hint": "Destino crudele",
+      "hint": "Fantasy oscuro",
       "difficulty": "medium"
     },
     {
       "word": "Slam Dunk",
-      "hint": "Estate di sudore",
+      "hint": "Basket",
       "difficulty": "medium"
     },
     {
       "word": "Demon Slayer",
-      "hint": "Sorella in pericolo",
+      "hint": "Demoni",
       "difficulty": "hard"
     },
     {
       "word": "Jujutsu Kaisen",
-      "hint": "Liceo strano",
+      "hint": "Maledizioni",
       "difficulty": "hard"
     },
     {
       "word": "Hunter x Hunter",
-      "hint": "Ricerca del padre",
+      "hint": "Avventura",
       "difficulty": "hard"
     },
     {
       "word": "Cowboy Bebop",
-      "hint": "Vita da nomade",
+      "hint": "Spazio",
       "difficulty": "hard"
     },
     {
       "word": "Akira",
-      "hint": "Poteri fuori controllo",
+      "hint": "Cyberpunk",
       "difficulty": "hard"
     },
     {
       "word": "Ghost in the Shell",
-      "hint": "Crisi d'identità",
+      "hint": "Cyborg",
       "difficulty": "hard"
     },
     {
       "word": "Lupin III",
-      "hint": "Fuga impeccabile",
+      "hint": "Ladro",
       "difficulty": "hard"
     },
     {
       "word": "Dr. Slump",
-      "hint": "Invenzioni strane",
+      "hint": "Bambina robot",
       "difficulty": "hard"
     },
     {
       "word": "Porco Rosso",
-      "hint": "Cielo e nostalgia",
+      "hint": "Aviatore",
       "difficulty": "medium"
     },
     {
       "word": "Yu-Gi-Oh!",
-      "hint": "Gioco nel gioco",
+      "hint": "Carte",
       "difficulty": "easy"
     },
     {
       "word": "Ranma 1/2",
-      "hint": "Trasformazioni improvvise",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Cells at Work",
-      "hint": "Dipendenti dell'organismo",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Vagabond",
-      "hint": "Cammino solitario",
+      "hint": "Acqua fredda",
       "difficulty": "hard"
     },
     {
       "word": "Il castello errante di Howl",
-      "hint": "Sogno di fumo",
+      "hint": "Magia",
       "difficulty": "hard"
     },
     {
       "word": "Bleach",
-      "hint": "Dopo la scuola",
+      "hint": "Shinigami",
       "difficulty": "hard"
     },
     {
       "word": "Mazinga Z",
-      "hint": "Pomeriggio in tv",
+      "hint": "Anni Settanta",
       "difficulty": "easy"
     },
     {
-      "word": "Rurouni Kenshin",
-      "hint": "Vagabondo pentito",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Monster",
-      "hint": "Dilemma morale",
-      "difficulty": "hard"
-    },
-    {
       "word": "Kiki - Consegne a domicilio",
-      "hint": "Prima vita adulta",
+      "hint": "Streghetta",
       "difficulty": "easy"
     },
     {
       "word": "Detective Conan",
-      "hint": "Delitti in gita",
+      "hint": "Gialli",
       "difficulty": "medium"
     },
     {
       "word": "Astro Boy",
-      "hint": "Cartoni d'epoca",
+      "hint": "Classico",
       "difficulty": "easy"
     }
   ]

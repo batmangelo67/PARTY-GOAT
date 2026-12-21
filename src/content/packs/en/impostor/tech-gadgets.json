@@ -11,227 +11,212 @@
   "items": [
     {
       "word": "iPhone",
-      "hint": "Teen gift",
+      "hint": "Apple",
       "difficulty": "easy"
     },
     {
       "word": "Laptop",
-      "hint": "Coffee shop",
+      "hint": "Portable",
       "difficulty": "easy"
     },
     {
       "word": "Smartwatch",
-      "hint": "Gym goals",
+      "hint": "Wrist",
       "difficulty": "easy"
     },
     {
       "word": "Drone",
-      "hint": "Holiday videos",
+      "hint": "Flying camera",
       "difficulty": "easy"
     },
     {
       "word": "Printer",
-      "hint": "Office panic",
+      "hint": "Ink",
       "difficulty": "easy"
     },
     {
       "word": "Keyboard",
-      "hint": "Typing tests",
+      "hint": "Typing",
       "difficulty": "easy"
     },
     {
       "word": "Computer mouse",
-      "hint": "Desk clutter",
+      "hint": "Clicking",
       "difficulty": "easy"
     },
     {
       "word": "Headphones",
-      "hint": "Quiet place",
+      "hint": "Music",
       "difficulty": "easy"
     },
     {
       "word": "Kindle",
-      "hint": "Beach holiday",
+      "hint": "E-books",
       "difficulty": "easy"
     },
     {
       "word": "GoPro",
-      "hint": "Extreme holiday",
+      "hint": "Action camera",
       "difficulty": "easy"
     },
     {
       "word": "Tablet",
-      "hint": "Lazy sofa",
+      "hint": "Touchscreen",
       "difficulty": "easy"
     },
     {
       "word": "Power bank",
-      "hint": "Festival panic",
+      "hint": "Charging",
       "difficulty": "easy"
     },
     {
       "word": "Fitbit",
-      "hint": "January resolutions",
+      "hint": "Steps",
       "difficulty": "easy"
     },
     {
       "word": "Alexa",
-      "hint": "Timer chaos",
+      "hint": "Smart speaker",
       "difficulty": "easy"
     },
     {
       "word": "Siri",
-      "hint": "Bad jokes",
+      "hint": "Voice assistant",
       "difficulty": "easy"
     },
     {
       "word": "Floppy disk",
-      "hint": "Dusty drawers",
+      "hint": "Save icon",
       "difficulty": "easy"
     },
     {
       "word": "Calculator",
-      "hint": "Exam hall",
+      "hint": "Sums",
       "difficulty": "easy"
     },
     {
       "word": "Walkie-talkie",
-      "hint": "Stakeout",
+      "hint": "Radio",
       "difficulty": "easy"
     },
     {
       "word": "Bluetooth",
-      "hint": "Pairing fail",
+      "hint": "Wireless",
       "difficulty": "medium"
     },
     {
       "word": "USB cable",
-      "hint": "Tangled drawer",
+      "hint": "Plug",
       "difficulty": "medium"
     },
     {
       "word": "Router",
-      "hint": "Slow internet",
+      "hint": "Wi-Fi",
       "difficulty": "medium"
     },
     {
       "word": "Webcam",
-      "hint": "Work from home",
+      "hint": "Video calls",
       "difficulty": "medium"
     },
     {
       "word": "Hard drive",
-      "hint": "Full storage",
+      "hint": "Storage",
       "difficulty": "medium"
     },
     {
       "word": "Chromebook",
-      "hint": "School project",
+      "hint": "School laptop",
       "difficulty": "medium"
     },
     {
       "word": "Motherboard",
-      "hint": "Late-night build",
+      "hint": "Circuit board",
       "difficulty": "medium"
     },
     {
       "word": "Graphics card",
-      "hint": "Upgrade dreams",
+      "hint": "Gaming PC",
       "difficulty": "medium"
     },
     {
       "word": "Modem",
-      "hint": "Nineties internet",
+      "hint": "Dial-up",
       "difficulty": "medium"
     },
     {
       "word": "Fax machine",
-      "hint": "Office relic",
+      "hint": "Office",
       "difficulty": "medium"
     },
     {
       "word": "Dashcam",
-      "hint": "Insurance claims",
+      "hint": "Car",
       "difficulty": "medium"
     },
     {
       "word": "Stylus",
-      "hint": "Art class",
+      "hint": "Pen",
       "difficulty": "medium"
     },
     {
       "word": "Smart plug",
-      "hint": "Timed lamp",
+      "hint": "Socket",
       "difficulty": "medium"
     },
     {
       "word": "Projector",
-      "hint": "Movie night",
+      "hint": "Big screen",
       "difficulty": "medium"
     },
     {
       "word": "Scanner",
-      "hint": "Tax season",
+      "hint": "Documents",
       "difficulty": "medium"
     },
     {
       "word": "Memory stick",
-      "hint": "Lost homework",
+      "hint": "Files",
       "difficulty": "medium"
     },
     {
       "word": "Ring doorbell",
-      "hint": "Neighbour gossip",
+      "hint": "Front door",
       "difficulty": "medium"
     },
     {
       "word": "Raspberry Pi",
-      "hint": "School coding",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Arduino",
-      "hint": "Hobby kits",
+      "hint": "Tiny computer",
       "difficulty": "hard"
     },
     {
       "word": "SSD",
-      "hint": "Speed upgrade",
+      "hint": "Fast storage",
       "difficulty": "hard"
     },
     {
       "word": "Joystick",
-      "hint": "Flight simulator",
+      "hint": "Controller",
       "difficulty": "hard"
     },
     {
       "word": "Robot vacuum",
-      "hint": "Lazy chores",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Gyroscope",
-      "hint": "Physics class",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Lidar",
-      "hint": "Future cars",
+      "hint": "Cleaning",
       "difficulty": "hard"
     },
     {
       "word": "QR code",
-      "hint": "Restaurant table",
+      "hint": "Scan",
       "difficulty": "hard"
     },
     {
       "word": "Digital camera",
-      "hint": "Holiday snaps",
+      "hint": "Photos",
       "difficulty": "medium"
     },
     {
       "word": "Solar panel",
-      "hint": "Eco guilt",
+      "hint": "Sunlight",
       "difficulty": "hard"
     }
   ]

@@ -12,227 +12,202 @@
   "items": [
     {
       "word": "Panathinaikos",
-      "hint": "Sunset dinner",
+      "hint": "Athens",
       "difficulty": "easy"
     },
     {
       "word": "Fenerbahçe",
-      "hint": "Afternoon ferry",
+      "hint": "Istanbul",
       "difficulty": "hard"
     },
     {
       "word": "Anadolu Efes",
-      "hint": "Street vendors",
+      "hint": "Turkish club",
       "difficulty": "medium"
     },
     {
       "word": "Žalgiris",
-      "hint": "Frosty welcome",
+      "hint": "Kaunas",
       "difficulty": "hard"
     },
     {
       "word": "Partizan",
-      "hint": "Loud derby",
+      "hint": "Belgrade",
       "difficulty": "easy"
     },
     {
       "word": "Olimpia Milano",
-      "hint": "Luxury lounge",
+      "hint": "Fashion city",
       "difficulty": "easy"
     },
     {
-      "word": "Baskonia",
-      "hint": "Wine glass",
-      "difficulty": "hard"
-    },
-    {
       "word": "Virtus Bologna",
-      "hint": "Coffee break",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Cibona",
-      "hint": "Chilly morning",
+      "hint": "Italian club",
       "difficulty": "hard"
     },
     {
       "word": "Valencia Basket",
-      "hint": "Morning stroll",
+      "hint": "Spain",
       "difficulty": "hard"
     },
     {
       "word": "Arvydas Sabonis",
-      "hint": "Hard comeback",
+      "hint": "Giant centre",
       "difficulty": "easy"
     },
     {
       "word": "Dražen Petrović",
-      "hint": "Quick release",
+      "hint": "Shooter",
       "difficulty": "easy"
     },
     {
       "word": "Manu Ginóbili",
-      "hint": "Sneaky flicks",
+      "hint": "Argentina",
       "difficulty": "hard"
     },
     {
       "word": "Tony Parker",
-      "hint": "Quick glide",
+      "hint": "France",
       "difficulty": "easy"
     },
     {
       "word": "Pau Gasol",
-      "hint": "Brother bond",
+      "hint": "Brothers",
       "difficulty": "easy"
     },
     {
       "word": "Toni Kukoč",
-      "hint": "Surprise pick",
+      "hint": "Chicago Bulls",
       "difficulty": "medium"
     },
     {
       "word": "Vlade Divac",
-      "hint": "Big heart",
+      "hint": "Lakers",
       "difficulty": "easy"
     },
     {
       "word": "Nikola Vučević",
-      "hint": "Late fourth quarter",
+      "hint": "Big man",
       "difficulty": "easy"
     },
     {
       "word": "Andrei Kirilenko",
-      "hint": "Summer league",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Hidayet Türkoğlu",
-      "hint": "Trade deadline",
+      "hint": "Russia",
       "difficulty": "medium"
     },
     {
       "word": "Luis Scola",
-      "hint": "Slick moves",
+      "hint": "Power forward",
       "difficulty": "medium"
     },
     {
       "word": "Kristaps Porziņģis",
-      "hint": "Growth spurt",
+      "hint": "Very tall",
       "difficulty": "hard"
     },
     {
-      "word": "Dino Radja",
-      "hint": "Rebound machine",
-      "difficulty": "medium"
-    },
-    {
       "word": "Rudy Fernández",
-      "hint": "Hot streak",
+      "hint": "Spanish guard",
       "difficulty": "medium"
     },
     {
       "word": "James Naismith",
-      "hint": "Gym class",
+      "hint": "Inventor",
       "difficulty": "hard"
     },
     {
-      "word": "George Mikan",
-      "hint": "Early pro league",
-      "difficulty": "medium"
-    },
-    {
       "word": "FIBA",
-      "hint": "Referee whistle",
+      "hint": "Governing body",
       "difficulty": "medium"
     },
     {
       "word": "Basketball World Cup",
-      "hint": "Summer tournament",
+      "hint": "Every four years",
       "difficulty": "easy"
     },
     {
       "word": "Final Four",
-      "hint": "Packed arena",
+      "hint": "Finals weekend",
       "difficulty": "easy"
     },
     {
       "word": "Yugoslavia",
-      "hint": "Vanished country",
+      "hint": "Former country",
       "difficulty": "medium"
     },
     {
       "word": "Lithuania",
-      "hint": "Frozen lake",
+      "hint": "Baltic",
       "difficulty": "easy"
     },
     {
       "word": "Serbia",
-      "hint": "Lazy river",
+      "hint": "Balkans",
       "difficulty": "easy"
     },
     {
       "word": "Slovenia",
-      "hint": "Mountain cabin",
+      "hint": "Alps",
       "difficulty": "medium"
     },
     {
       "word": "Latvia",
-      "hint": "Quiet forest",
+      "hint": "Riga",
       "difficulty": "medium"
     },
     {
       "word": "Georgia",
-      "hint": "Mountain toast",
+      "hint": "Caucasus",
       "difficulty": "medium"
     },
     {
       "word": "Montenegro",
-      "hint": "Adriatic coast",
+      "hint": "Adriatic",
       "difficulty": "medium"
     },
     {
       "word": "Bosnia",
-      "hint": "Mountain pass",
+      "hint": "Sarajevo",
       "difficulty": "medium"
     },
     {
       "word": "Bulgaria",
-      "hint": "Ancient ruins",
+      "hint": "Black Sea",
       "difficulty": "medium"
     },
     {
       "word": "Czech Republic",
-      "hint": "Hidden gems",
+      "hint": "Central Europe",
       "difficulty": "medium"
     },
     {
       "word": "Hungary",
-      "hint": "Old tram",
+      "hint": "Danube",
       "difficulty": "easy"
     },
     {
       "word": "Romania",
-      "hint": "Forest hike",
+      "hint": "Dracula",
       "difficulty": "easy"
     },
     {
       "word": "Finland",
-      "hint": "Snow day",
+      "hint": "Saunas",
       "difficulty": "easy"
     },
     {
       "word": "Overtime",
-      "hint": "Nail-biter",
+      "hint": "Extra time",
       "difficulty": "easy"
     },
     {
       "word": "Timeout",
-      "hint": "Quick breather",
+      "hint": "Pause",
       "difficulty": "easy"
     },
     {
       "word": "Shot clock",
-      "hint": "Ticking timer",
+      "hint": "24 seconds",
       "difficulty": "medium"
     }
   ]

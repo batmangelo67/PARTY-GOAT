@@ -11,167 +11,167 @@
   "items": [
     {
       "word": "Tent",
-      "hint": "Festival weekend",
+      "hint": "Festival",
       "difficulty": "easy"
     },
     {
       "word": "Sleeping bag",
-      "hint": "Early bedtime",
+      "hint": "Sleeping outside",
       "difficulty": "easy"
     },
     {
       "word": "Campfire",
-      "hint": "Sing-along",
+      "hint": "Flames",
       "difficulty": "easy"
     },
     {
       "word": "Backpack",
-      "hint": "School trip",
+      "hint": "Carrying",
       "difficulty": "easy"
     },
     {
       "word": "Hammock",
-      "hint": "Afternoon nap",
+      "hint": "Napping",
       "difficulty": "easy"
     },
     {
       "word": "Flashlight",
-      "hint": "Scary noise",
+      "hint": "Dark",
       "difficulty": "easy"
     },
     {
       "word": "Map",
-      "hint": "Treasure chase",
+      "hint": "Navigation",
       "difficulty": "easy"
     },
     {
       "word": "Compass",
-      "hint": "Sense of direction",
+      "hint": "North",
       "difficulty": "easy"
     },
     {
       "word": "Binoculars",
-      "hint": "Football seats",
+      "hint": "Seeing far",
       "difficulty": "easy"
     },
     {
       "word": "Lantern",
-      "hint": "Fairy lights",
+      "hint": "Light",
       "difficulty": "easy"
     },
     {
       "word": "Fishing rod",
-      "hint": "Silent dawn",
+      "hint": "Lake",
       "difficulty": "easy"
     },
     {
       "word": "Kayak",
-      "hint": "Summer splash",
+      "hint": "Paddling",
       "difficulty": "easy"
     },
     {
       "word": "Stargazing",
-      "hint": "Blanket on grass",
+      "hint": "Night sky",
       "difficulty": "easy"
     },
     {
       "word": "Cooler",
-      "hint": "Beach party",
+      "hint": "Cold drinks",
       "difficulty": "easy"
     },
     {
       "word": "Trail mix",
-      "hint": "Pocket snacks",
+      "hint": "Snacks",
       "difficulty": "easy"
     },
     {
       "word": "Hiking",
-      "hint": "Weekend walk",
+      "hint": "Walking",
       "difficulty": "easy"
     },
     {
       "word": "Headlamp",
-      "hint": "Midnight toilet trip",
+      "hint": "Hands-free light",
       "difficulty": "easy"
     },
     {
       "word": "Hiking boots",
-      "hint": "Blister repair",
+      "hint": "Blisters",
       "difficulty": "easy"
     },
     {
       "word": "S'mores",
-      "hint": "Toasting skills",
+      "hint": "Toasting",
       "difficulty": "medium"
     },
     {
       "word": "Axe",
-      "hint": "Fallen tree",
+      "hint": "Chopping",
       "difficulty": "medium"
     },
     {
       "word": "Camp stove",
-      "hint": "Morning brew",
+      "hint": "Cooking outdoors",
       "difficulty": "medium"
     },
     {
       "word": "Rope",
-      "hint": "Rescue team",
+      "hint": "Knots",
       "difficulty": "medium"
     },
     {
       "word": "Bug spray",
-      "hint": "Dusk walk",
+      "hint": "Mosquitoes",
       "difficulty": "medium"
     },
     {
       "word": "Orienteering",
-      "hint": "Team challenge",
+      "hint": "Checkpoints",
       "difficulty": "medium"
     },
     {
       "word": "Geocaching",
-      "hint": "Smartphone quest",
+      "hint": "Treasure hunt",
       "difficulty": "medium"
     },
     {
       "word": "Abseiling",
-      "hint": "Nervous laughter",
+      "hint": "Cliff",
       "difficulty": "medium"
     },
     {
       "word": "Zipline",
-      "hint": "Brave kids",
+      "hint": "Harness",
       "difficulty": "medium"
     },
     {
       "word": "Rock climbing",
-      "hint": "Mountain goat",
+      "hint": "Grip",
       "difficulty": "medium"
     },
     {
       "word": "Rafting",
-      "hint": "Waterpark",
+      "hint": "Rapids",
       "difficulty": "medium"
     },
     {
       "word": "Bird watching",
-      "hint": "Quiet morning",
+      "hint": "Patience",
       "difficulty": "medium"
     },
     {
       "word": "Gold panning",
-      "hint": "Muddy hands",
+      "hint": "River",
       "difficulty": "medium"
     },
     {
       "word": "Thermos",
-      "hint": "Frosty dawn",
+      "hint": "Hot drink",
       "difficulty": "medium"
     },
     {
       "word": "Air mattress",
-      "hint": "Sleepless night",
+      "hint": "Inflatable",
       "difficulty": "medium"
     },
     {
@@ -181,57 +181,42 @@
     },
     {
       "word": "Picnic blanket",
-      "hint": "Ants invasion",
+      "hint": "Ants",
       "difficulty": "medium"
     },
     {
       "word": "Water bottle",
-      "hint": "Gym bag",
+      "hint": "Thirst",
       "difficulty": "medium"
     },
     {
       "word": "Pocket knife",
-      "hint": "Grandad's gift",
+      "hint": "Blade",
       "difficulty": "hard"
     },
     {
       "word": "Tarpaulin",
-      "hint": "Emergency shelter",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Cairn",
-      "hint": "Foggy peak",
+      "hint": "Shelter",
       "difficulty": "hard"
     },
     {
       "word": "Trekking poles",
-      "hint": "Retired hikers",
+      "hint": "Walking aid",
       "difficulty": "hard"
     },
     {
       "word": "Dry bag",
-      "hint": "River crossing",
+      "hint": "Waterproof",
       "difficulty": "hard"
     },
     {
       "word": "Carabiner",
-      "hint": "Heavy keyring",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Lean-to",
-      "hint": "Rainy break",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Bivouac",
-      "hint": "Bare minimum",
+      "hint": "Clip",
       "difficulty": "hard"
     },
     {
       "word": "Fire starter",
-      "hint": "Dinner delay",
+      "hint": "Spark",
       "difficulty": "hard"
     }
   ]

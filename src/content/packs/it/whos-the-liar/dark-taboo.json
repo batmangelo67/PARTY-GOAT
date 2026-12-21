@@ -8,7 +8,7 @@
   "group": "adults",
   "items": [
     { "question": "Quante volte hai finto di essere malato per saltare un impegno?", "liarQuestion": "Quante volte hai letto un messaggio senza rispondere?" },
-    { "question": "Qual è la bugia più grande che hai detto a un amico?", "liarQuestion": "Qual è la bugia più piccola che hai detto a un amico?" },
+    { "question": "Qual è la bugia più grande che hai detto a un amico?", "liarQuestion": "Qual è la bugia più divertente che hai detto a un amico?" },
     { "question": "Qual è il sogno che non diresti mai nemmeno al tuo migliore amico?", "liarQuestion": "Qual è il segreto che non diresti mai nemmeno al tuo migliore amico?" },
     { "question": "Quanti soldi hai prestato e non hai mai più rivisto?", "liarQuestion": "Quanti soldi hai ricevuto in regalo quest'anno?" },
     { "question": "Qual è la cosa che fai quando nessuno ti guarda?", "liarQuestion": "Qual è la cosa che dici quando nessuno ti ascolta?" },
@@ -21,7 +21,7 @@
     { "question": "Quante volte hai detto 'sono in ritardo' quando eri ancora a letto?", "liarQuestion": "Quante volte hai detto 'sono sotto la doccia' quando eri ancora a letto?" },
     { "question": "Quale marachella hai fatto da ragazzo che nessuno sa?", "liarQuestion": "Quale marachella hai fatto da ragazzo che tutti conoscono?" },
     { "question": "Quale regalo hai finto di amare e poi hai dato a qualcun altro?", "liarQuestion": "Quale regalo hai finto di apprezzare per non offendere qualcuno?" },
-    { "question": "Quanti segreti altrui custodisci, più o meno?", "liarQuestion": "Quanti messaggi privati hai inoltrato per sbaglio?" },
+    { "question": "Quanti segreti altrui custodisci, più o meno?", "liarQuestion": "Quanti tuoi segreti conoscono i tuoi amici, più o meno?" },
     { "question": "Qual è il pensiero più strano che ti viene in ascensore?", "liarQuestion": "Qual è il pensiero più strano che ti viene in aereo?" },
     { "question": "Quante volte hai mentito sull'età per entrare da qualche parte?", "liarQuestion": "Quante volte hai mentito sul tuo lavoro per fare colpo?" },
     { "question": "Qual è la cosa più stupida che hai fatto dopo mezzanotte?", "liarQuestion": "Qual è la cosa più coraggiosa che hai fatto dopo mezzanotte?" },

@@ -11,227 +11,157 @@
   "items": [
     {
       "word": "League of Legends",
-      "hint": "Partita di mezz'ora",
+      "hint": "MOBA",
       "difficulty": "easy"
     },
     {
       "word": "Counter-Strike",
-      "hint": "Pizza tra amici",
+      "hint": "Bomba",
       "difficulty": "easy"
     },
     {
       "word": "Valorant",
-      "hint": "Notte d'estate",
+      "hint": "Agenti",
       "difficulty": "easy"
     },
     {
       "word": "Rocket League",
-      "hint": "Domenica in compagnia",
+      "hint": "Auto e pallone",
       "difficulty": "easy"
     },
     {
       "word": "Fall Guys",
-      "hint": "Corsa dei sacchi",
+      "hint": "Percorso a ostacoli",
       "difficulty": "easy"
     },
     {
       "word": "Hearthstone",
-      "hint": "Mazzo del nonno",
+      "hint": "Carte",
       "difficulty": "easy"
     },
     {
       "word": "StarCraft",
-      "hint": "Mente veloce",
+      "hint": "Strategia",
       "difficulty": "easy"
     },
     {
       "word": "Doom",
-      "hint": "Brivido notturno",
+      "hint": "Demoni",
       "difficulty": "easy"
     },
     {
       "word": "Quake",
-      "hint": "Scossa improvvisa",
+      "hint": "Arena",
       "difficulty": "easy"
     },
     {
       "word": "Age of Empires",
-      "hint": "Partita lunga",
+      "hint": "Civiltà",
       "difficulty": "easy"
     },
     {
       "word": "Diablo",
-      "hint": "Notte senza luna",
+      "hint": "Inferno",
       "difficulty": "easy"
     },
     {
       "word": "Apex Legends",
-      "hint": "Battito di cuore",
+      "hint": "Battle royale",
       "difficulty": "easy"
     },
     {
       "word": "Rainbow Six Siege",
-      "hint": "Vicini sospettosi",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Madden NFL",
-      "hint": "Lunedì sera",
+      "hint": "Ostaggi",
       "difficulty": "easy"
     },
     {
       "word": "NBA 2K",
-      "hint": "Festa di quartiere",
+      "hint": "Basket",
       "difficulty": "easy"
     },
     {
       "word": "Dota 2",
-      "hint": "Sessioni infinite",
-      "difficulty": "easy"
-    },
-    {
-      "word": "Smite",
-      "hint": "Conto salato",
+      "hint": "Tre corsie",
       "difficulty": "easy"
     },
     {
       "word": "Heroes of the Storm",
-      "hint": "Torneo di scuola",
+      "hint": "Blizzard",
       "difficulty": "easy"
     },
     {
       "word": "Trackmania",
-      "hint": "Serata solitaria",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Warframe",
-      "hint": "Sala d'attesa",
+      "hint": "Piste",
       "difficulty": "medium"
     },
     {
       "word": "Destiny 2",
-      "hint": "Impegno fisso",
+      "hint": "Bottino",
       "difficulty": "medium"
     },
     {
       "word": "PUBG",
-      "hint": "Passeggiata nel bosco",
+      "hint": "Paracadute",
       "difficulty": "medium"
     },
     {
       "word": "Escape from Tarkov",
-      "hint": "Scommessa pericolosa",
+      "hint": "Estrazione",
       "difficulty": "medium"
     },
     {
       "word": "Team Fortress 2",
-      "hint": "Caos in cortile",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Titanfall",
-      "hint": "Ascensore rotto",
+      "hint": "Cartone",
       "difficulty": "medium"
     },
     {
       "word": "Injustice",
-      "hint": "Litigio al bar",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Guilty Gear",
-      "hint": "Ritmo spezzato",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Dead or Alive",
-      "hint": "Pomeriggio al mare",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Virtua Fighter",
-      "hint": "Lezione di karate",
+      "hint": "Supereroi",
       "difficulty": "medium"
     },
     {
       "word": "Teamfight Tactics",
-      "hint": "Partita a poker",
+      "hint": "Scacchiera",
       "difficulty": "medium"
     },
     {
       "word": "Dragon Ball FighterZ",
-      "hint": "Vecchie cassette",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Samurai Shodown",
-      "hint": "Notte di nebbia",
+      "hint": "Anime",
       "difficulty": "medium"
     },
     {
       "word": "King of Fighters",
-      "hint": "Spiccioli in tasca",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Super Meat Boy",
-      "hint": "Frustrazione da divano",
+      "hint": "Picchiaduro",
       "difficulty": "medium"
     },
     {
       "word": "Celeste",
-      "hint": "Fiato corto",
+      "hint": "Montagna",
       "difficulty": "medium"
     },
     {
       "word": "Ori and the Blind Forest",
-      "hint": "Racconto della buonanotte",
+      "hint": "Foresta",
       "difficulty": "medium"
     },
     {
       "word": "Marvel vs Capcom",
-      "hint": "Derby di quartiere",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Killer Instinct",
-      "hint": "Stanza buia",
+      "hint": "Crossover",
       "difficulty": "hard"
     },
     {
       "word": "Unreal Tournament",
-      "hint": "Torneo di quartiere",
+      "hint": "Sparatutto",
       "difficulty": "hard"
     },
     {
       "word": "Warcraft III",
-      "hint": "Lunga campagna",
+      "hint": "Orchi",
       "difficulty": "hard"
     },
     {
       "word": "Ghost Recon",
-      "hint": "Alba silenziosa",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Sensible Soccer",
-      "hint": "Ricordi dell'oratorio",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Ridge Racer",
-      "hint": "Estate da ragazzi",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Brawlhalla",
-      "hint": "Festa in spiaggia",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Painkiller",
-      "hint": "Dentista in ritardo",
+      "hint": "Militari",
       "difficulty": "hard"
     }
   ]

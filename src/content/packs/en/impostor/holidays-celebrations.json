@@ -11,227 +11,202 @@
   "items": [
     {
       "word": "Christmas",
-      "hint": "Last-minute shopping",
+      "hint": "Presents",
       "difficulty": "easy"
     },
     {
       "word": "Halloween",
-      "hint": "Autumn dusk",
+      "hint": "Costumes",
       "difficulty": "easy"
     },
     {
       "word": "Birthday",
-      "hint": "Another year",
+      "hint": "Cake",
       "difficulty": "easy"
     },
     {
       "word": "Easter",
-      "hint": "Spring Sunday",
+      "hint": "Eggs",
       "difficulty": "easy"
     },
     {
       "word": "Thanksgiving",
-      "hint": "Food coma",
+      "hint": "Turkey",
       "difficulty": "easy"
     },
     {
       "word": "New Year's Eve",
-      "hint": "Late cab rides",
+      "hint": "Countdown",
       "difficulty": "easy"
     },
     {
       "word": "Valentine's Day",
-      "hint": "Dinner for two",
+      "hint": "Roses",
       "difficulty": "easy"
     },
     {
       "word": "Mother's Day",
-      "hint": "Brunch table",
+      "hint": "Flowers",
       "difficulty": "easy"
     },
     {
       "word": "Father's Day",
-      "hint": "Sunday lunch",
+      "hint": "Gifts",
       "difficulty": "easy"
     },
     {
       "word": "Fourth of July",
-      "hint": "Sunburnt backs",
+      "hint": "Fireworks",
       "difficulty": "easy"
     },
     {
       "word": "Wedding",
-      "hint": "Speeches and tears",
+      "hint": "Vows",
       "difficulty": "easy"
     },
     {
       "word": "Anniversary",
-      "hint": "Old photos",
+      "hint": "Years together",
       "difficulty": "easy"
     },
     {
       "word": "Graduation",
-      "hint": "Job offers",
+      "hint": "Caps",
       "difficulty": "easy"
     },
     {
       "word": "Groundhog Day",
-      "hint": "Repeating mornings",
+      "hint": "February",
       "difficulty": "easy"
     },
     {
       "word": "April Fools' Day",
-      "hint": "Fake news",
+      "hint": "Pranks",
       "difficulty": "easy"
     },
     {
       "word": "Carnival",
-      "hint": "Parade weather",
+      "hint": "Masks",
       "difficulty": "easy"
     },
     {
       "word": "Pancake Day",
-      "hint": "Kitchen mess",
+      "hint": "Flipping",
       "difficulty": "easy"
     },
     {
       "word": "Boxing Day",
-      "hint": "Leftovers",
+      "hint": "Sales",
       "difficulty": "easy"
     },
     {
       "word": "Bonfire Night",
-      "hint": "Cold November",
+      "hint": "Bonfires and rockets",
       "difficulty": "medium"
     },
     {
       "word": "Diwali",
-      "hint": "Sweet tooth",
+      "hint": "Lights",
       "difficulty": "medium"
     },
     {
       "word": "Chinese New Year",
-      "hint": "Lucky start",
+      "hint": "Dragons",
       "difficulty": "medium"
     },
     {
       "word": "Oktoberfest",
-      "hint": "Crowded benches",
+      "hint": "Beer",
       "difficulty": "medium"
     },
     {
       "word": "Midsummer",
-      "hint": "Sleepless sunlight",
+      "hint": "Long days",
       "difficulty": "medium"
     },
     {
       "word": "Summer Solstice",
-      "hint": "Late sunsets",
+      "hint": "Sunlight",
       "difficulty": "medium"
     },
     {
       "word": "Mardi Gras",
-      "hint": "Last big night",
+      "hint": "Parade",
       "difficulty": "medium"
     },
     {
       "word": "Hanukkah",
-      "hint": "Glowing windows",
+      "hint": "Candles",
       "difficulty": "medium"
     },
     {
       "word": "St. Patrick's Day",
-      "hint": "Morning after",
+      "hint": "Green",
       "difficulty": "medium"
     },
     {
       "word": "Cinco de Mayo",
-      "hint": "Warm patio nights",
+      "hint": "Mexico",
       "difficulty": "medium"
     },
     {
       "word": "Labor Day",
-      "hint": "Last summer weekend",
+      "hint": "Long weekend",
       "difficulty": "medium"
     },
     {
       "word": "Memorial Day",
-      "hint": "Silent moment",
+      "hint": "Remembrance",
       "difficulty": "medium"
     },
     {
       "word": "Hogmanay",
-      "hint": "Frosty dash",
+      "hint": "Scotland",
       "difficulty": "medium"
     },
     {
       "word": "Holi",
-      "hint": "Messy clothes",
+      "hint": "Colours",
       "difficulty": "medium"
     },
     {
       "word": "Spring Break",
-      "hint": "Beach trips",
+      "hint": "Students",
       "difficulty": "medium"
     },
     {
       "word": "Mid-Autumn Festival",
-      "hint": "Moonlit picnic",
-      "difficulty": "medium"
-    },
-    {
-      "word": "Pongal",
-      "hint": "Kitchen steam",
+      "hint": "Mooncakes",
       "difficulty": "medium"
     },
     {
       "word": "Juneteenth",
-      "hint": "Summer cookouts",
+      "hint": "Freedom",
       "difficulty": "medium"
     },
     {
-      "word": "Nowruz",
-      "hint": "Fresh start",
-      "difficulty": "hard"
-    },
-    {
       "word": "Day of the Dead",
-      "hint": "Remembering loved ones",
+      "hint": "Skulls",
       "difficulty": "hard"
     },
     {
       "word": "Burns Night",
-      "hint": "Cold January",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Tet",
-      "hint": "Family homecoming",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Saint Lucia Day",
-      "hint": "Dark mornings",
-      "difficulty": "hard"
-    },
-    {
-      "word": "Walpurgis Night",
-      "hint": "Late April chill",
+      "hint": "Haggis",
       "difficulty": "hard"
     },
     {
       "word": "Yule",
-      "hint": "Feast and fire",
+      "hint": "Winter",
       "difficulty": "hard"
     },
     {
       "word": "Lantern Festival",
-      "hint": "Glowing crowds",
+      "hint": "Glowing",
       "difficulty": "hard"
     },
     {
       "word": "Kwanzaa",
-      "hint": "Harvest feast",
+      "hint": "Seven days",
       "difficulty": "hard"
     }
   ]
