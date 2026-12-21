@@ -6,8 +6,12 @@ import { useSelectedPacks } from "../../content/use-selected-packs";
 import type { CardItem } from "../../content/schema";
 import { drawItem } from "../../engine/draw-item";
 import { errorMessage, logError } from "../../engine/logger";
+import { NightPoints } from "../../engine/night-points";
+import { winPoints } from "../../engine/night-scores";
+import { PlayerAvatar } from "../../engine/player-avatar";
 import { usePlayersStore } from "../../engine/players-store";
 import { ScoreList } from "../../engine/score-list";
+import { useScoreboardStore } from "../../engine/scoreboard-store";
 import { playCue } from "../../engine/sound";
 import { BigCard, Button, Notice, Screen, Section } from "../../engine/ui";
 import { useLeaveGame } from "../../engine/use-leave-game";
@@ -15,6 +19,7 @@ import { useT } from "../../i18n/use-t";
 import { useForbiddenConfig } from "./config-store";
 import { FORBIDDEN_ID } from "./constants";
 import { addTurnScore, MIN_FORBIDDEN_PLAYERS, planTurn, splitTeams, totalTurns, turnScore, winningTeam, type Scores } from "./logic";
+import { TurnRecap } from "./turn-recap";
 import { TurnPlay, type TurnTally } from "./turn-play";
 
 const SETUP_PATH = `/play/${FORBIDDEN_ID}/setup`;
@@ -33,7 +38,8 @@ export function ForbiddenPlayScreen() {
   const [phase, setPhase] = useState<Phase>("ready");
   const [turn, setTurn] = useState(0);
   const [scores, setScores] = useState<Scores>([0, 0]);
-  const [lastTurnPoints, setLastTurnPoints] = useState(0);
+  const [lastTurn, setLastTurn] = useState<TurnTally>({ correct: 0, banned: 0, cards: [] });
+  const addPoints = useScoreboardStore((state) => state.addPoints);
   const [firstCard, setFirstCard] = useState<CardItem | null>(null);
   const [failure, setFailure] = useState("");
 
@@ -44,7 +50,7 @@ export function ForbiddenPlayScreen() {
   const finishTurn = useCallback(
     (tally: TurnTally) => {
       const points = turnScore(tally.correct, tally.banned);
-      setLastTurnPoints(points);
+      setLastTurn(tally);
       setScores((current) => addTurnScore(current, planTurn(teams, turn).team, points));
       setPhase("summary");
     },
@@ -56,7 +62,13 @@ export function ForbiddenPlayScreen() {
   const nameOf = (id: string) => players.find((p) => p.id === id)?.name ?? "?";
   const teamName = (team: 0 | 1) => t(`forbidden.team.${team}`);
   const plan = planTurn(teams, turn);
+  const describer = players.find((p) => p.id === plan.describerId);
   const turnsTotal = totalTurns(config.turnsPerTeam);
+
+  const winnersOf = (final: Scores): readonly string[] => {
+    const winner = winningTeam(final);
+    return winner === null ? [] : teams[winner];
+  };
 
   const startTurn = async () => {
     try {
@@ -72,8 +84,10 @@ export function ForbiddenPlayScreen() {
 
   const nextTurn = () => {
     setTurn(turn + 1);
-    setPhase(turn + 1 >= turnsTotal ? "over" : "ready");
-    if (turn + 1 >= turnsTotal) playCue("win");
+    if (turn + 1 < turnsTotal) return setPhase("ready");
+    setPhase("over");
+    addPoints(winPoints(winnersOf(scores)));
+    playCue("win");
   };
 
   const newGame = () => {
@@ -91,14 +105,15 @@ export function ForbiddenPlayScreen() {
     const last = turn + 1 >= turnsTotal;
     return (
       <Screen footer={<Button onClick={nextTurn}>{last ? t("forbidden.turn.finish") : t("forbidden.turn.next")}</Button>}>
-        <div className="flex h-full flex-col justify-center gap-4">
+        <div className="flex min-h-full flex-col justify-center gap-4 py-2">
           <BigCard>
             <p className="text-4xl font-black">{t("forbidden.turn.over")}</p>
-            <p className="mt-3 text-xl text-muted">{t("forbidden.turn.score", { team: teamName(plan.team), points: lastTurnPoints })}</p>
+            <p className="mt-3 text-xl text-muted">{t("forbidden.turn.score", { team: teamName(plan.team), points: turnScore(lastTurn.correct, lastTurn.banned) })}</p>
             <p className="mt-4 text-2xl font-black tabular-nums text-accent">
               {scores[0]} – {scores[1]}
             </p>
           </BigCard>
+          <TurnRecap cards={lastTurn.cards} />
         </div>
       </Screen>
     );
@@ -129,6 +144,7 @@ export function ForbiddenPlayScreen() {
         <p className="mt-2 text-center text-xl font-bold text-accent">
           {winner === null ? t("forbidden.over.draw") : t("forbidden.over.winner", { team: teamName(winner) })}
         </p>
+        <NightPoints names={winnersOf(scores).map(nameOf)} />
         <Section title={t("scoreboard.title")}>
           <ScoreList
             rows={rows.map((row, index) => ({
@@ -148,8 +164,11 @@ export function ForbiddenPlayScreen() {
       <div className="flex h-full flex-col justify-center gap-4">
         {failure && <Notice tone="error">❌ {failure}</Notice>}
         <BigCard key={turn}>
-          <p className="text-sm font-bold uppercase tracking-widest text-muted">{teamName(plan.team)}</p>
-          <p className="mt-2 break-words text-5xl font-black tracking-tight text-accent">{nameOf(plan.describerId)}</p>
+          <p className="text-sm font-bold uppercase tracking-widest text-muted">
+            {teamName(plan.team)} · {t("forbidden.ready.turn", { current: turn + 1, total: turnsTotal })}
+          </p>
+          {describer && <PlayerAvatar player={describer} size={80} className="mt-4" />}
+          <p className="mt-3 max-w-full break-words text-5xl font-black tracking-tight">{nameOf(plan.describerId)}</p>
           <p className="mt-4 text-lg text-muted">{t("forbidden.ready.help", { name: nameOf(plan.describerId) })}</p>
         </BigCard>
       </div>

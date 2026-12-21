@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Goat } from "../art/goat";
 import { useT } from "../i18n/use-t";
+import { PlayerAvatar } from "./player-avatar";
 import type { Player } from "./players";
 import { playCue } from "./sound";
 import { Button, Notice, Screen } from "./ui";
@@ -49,6 +50,7 @@ export function Voting({ candidates, voterCount, onResult }: VotingProps) {
           <Goat mood={round > 1 ? "shock" : "sly"} size={56} className="shrink-0 text-accent" />
           <div className="flex-1">{round > 1 ? <Notice tone="error">{t("vote.tie")}</Notice> : <Notice>{t("vote.help")}</Notice>}</div>
         </div>
+        <p className="text-center text-sm font-bold tabular-nums text-muted">{t("vote.progress", { count: totalVotes, total: voterCount })}</p>
         {visible.map((player) => {
           const votes = counts[player.id] ?? 0;
           return (
@@ -58,11 +60,14 @@ export function Voting({ candidates, voterCount, onResult }: VotingProps) {
                 aria-label={t("vote.addFor", { name: player.name })}
                 disabled={totalVotes >= voterCount}
                 onClick={() => changeVotes(player.id, 1)}
-                className={`flex min-h-16 flex-1 items-center justify-between rounded-2xl px-5 text-left text-xl font-bold transition active:scale-[0.98] ${
+                className={`flex min-h-16 flex-1 items-center justify-between rounded-2xl px-4 text-left text-xl font-bold transition active:scale-[0.98] ${
                   votes > 0 ? "bg-danger/20 ring-2 ring-danger" : "bg-panel"
                 }`}
               >
-                <span className="truncate">{player.name}</span>
+                <span className="flex min-w-0 items-center gap-3">
+                  <PlayerAvatar player={player} />
+                  <span className="truncate">{player.name}</span>
+                </span>
                 <span className="text-2xl font-black tabular-nums" aria-label={t("vote.votes", { count: votes })}>
                   {votes}
                 </span>

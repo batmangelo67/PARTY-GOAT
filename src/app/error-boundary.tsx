@@ -1,6 +1,7 @@
 import { Component, type ErrorInfo, type ReactNode } from "react";
 import { errorMessage, logError } from "../engine/logger";
 import { translate } from "../i18n/use-t";
+import { isChunkLoadError, reloadForNewVersion } from "./chunk-reload";
 import { useSettingsStore } from "./settings-store";
 
 interface State {
@@ -15,6 +16,7 @@ export class ErrorBoundary extends Component<{ children: ReactNode }, State> {
   }
 
   componentDidCatch(error: unknown, info: ErrorInfo) {
+    if (isChunkLoadError(error) && reloadForNewVersion()) return;
     logError(`Screen crashed${info.componentStack ? ` in ${info.componentStack.split("\n")[1]?.trim()}` : ""}`, error);
   }
 

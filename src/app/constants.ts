@@ -2,6 +2,8 @@ export const APP_NAME = "PARTY GOAT";
 export const THEME_COLOR = "#0e0c13";
 
 export const MIN_PLAYERS = 3;
+// Card games without a player list only need someone to read to.
+export const MIN_CARD_PLAYERS = 2;
 export const MAX_PLAYERS = 12;
 export const MAX_PLAYER_NAME_LENGTH = 16;
 

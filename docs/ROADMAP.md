@@ -18,6 +18,7 @@ Update the Status column at the end of every stage.
 | 9 | UX audit + fixes: quick start, pack picker, exit anywhere, visual identity | done (audit harness in `tests/audit`, findings and before/after in `docs/UX-AUDIT.md`, style in `docs/DESIGN.md`) |
 | 10 | Taxonomy refactor + full content: per-game packs from `docs/TAXONOMY.md` (EN + IT) | done (schema has `group`, `section`, `difficulty`, `examples`, `format`; Bomb and Mind match use prompt packs; 343 packs, about 15,000 items; picker topic and section chips; Impostor / Forbidden words difficulty filter) |
 | 11 | Pack limit + content quality pass | done (max 5 packs per game, simpler picker; Impostor zone hints and obscure words dropped, fair Liar pairs, Bomb categories with 30+ easy answers, NHIE cards that fit part of the group; rules in `docs/TAXONOMY.md`) |
+| 12 | Polish pass: player colours, night scoreboard, rules, swipe cards, suspense, fixes | done (decisions below, look in `docs/DESIGN.md`) |
 
 ## Decisions already made
 - Single-phone, pass-the-phone play only. No realtime backend.
@@ -42,6 +43,16 @@ Update the Status column at the end of every stage.
   (in the game's folder, `icon.tsx`), the theme accent for actions and the game colour for identity. All art is code;
   app icons are rendered from the mascot's shape data with the audit's Playwright Chromium. The goat never appears on
   secret screens. Every animation is skipped with reduced motion or Settings > Animations off.
+- Polish pass (stage 12):
+  - Every player has a colour (12 fixed ones, `player-colors.ts`), given on creation and changed by tapping the avatar.
+  - One scoreboard for the night (`night-scores.ts`): it survives a reload, resets by itself after 12 hours without a point,
+    and is shown and reset on the Players screen. Games with points add them; games with only a winner give each winner 2 (`GAME_WIN_POINTS`).
+  - Every game declares `taglineKey`, `ruleKeys` and `minPlayers`. "How to play" is on setup and in the pause menu; home tiles show the tagline and the minimum players.
+  - "Let the goat pick" on home draws only from games the current group can play.
+  - Card games share one screen (`prompt-card-screen.tsx`): swipe left for next, right for back; the buttons stay.
+  - Votes in Impostor, Who's the Liar and Circa Impostor end with a short drumroll, skipped with animations off.
+  - After an app update, a missing screen file reloads the app once instead of showing an error (`chunk-reload.ts`).
+  - Backups also carry game options, recents, stars and scores (`extras`, optional, so older backups still import).
 
 ## Game specs
 
@@ -66,10 +77,8 @@ Update the Status column at the end of every stage.
 **Circa** (numeric): everyone secretly enters a number, closest wins. **Circa Impostor** (a setup toggle on the same game): one player gets the decoy question and must bluff, then the group discusses and votes; only items with a decoy are used. Needs verified answers.
 
 ## Shared engine contract
-Every game exports `{ id, nameKey, descriptionKey, icon, acceptsKinds, SetupScreen, PlayScreen }` and is registered in one registry file. Games reuse: players, PassPhone, Timer, Voting, random, history, content picker. If a game needs something new in the engine, add it generically, not per game.
+Every game exports `{ id, nameKey, descriptionKey, taglineKey, ruleKeys, minPlayers, icon, acceptsKinds, SetupScreen, PlayScreen }` and is registered in one registry file. Games reuse: players, PassPhone, Timer, Voting, random, history, content picker. If a game needs something new in the engine, add it generically, not per game.
 
 ## Next up
-All eleven stages are done. Latest content pass: the 13 sexual Adults packs per language (EN + IT) were rewritten as explicit 21+ (swearing, sex acts, toys, porn terms), with the limits listed in `docs/TAXONOMY.md`. Open items:
-- Deferred from the UX audit (details in `docs/UX-AUDIT.md`): a Done control for the iOS number keypad in Circa,
-  a message when renaming a player to a taken name, a smaller shared vendor chunk, and including remembered
-  options, recents and starred packs in backups.
+All twelve stages are done. Latest content pass: the 13 sexual Adults packs per language (EN + IT) were rewritten as explicit 21+ (swearing, sex acts, toys, porn terms), with the limits listed in `docs/TAXONOMY.md`. Open items:
+- Deferred from the UX audit (details in `docs/UX-AUDIT.md`): a smaller shared vendor chunk.

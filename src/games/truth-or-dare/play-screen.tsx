@@ -5,9 +5,14 @@ import { MIN_PLAYERS } from "../../app/constants";
 import { useSelectedPacks } from "../../content/use-selected-packs";
 import { drawItem } from "../../engine/draw-item";
 import { errorMessage, logError } from "../../engine/logger";
+import { FinalRanking, playerRow } from "../../engine/final-ranking";
+import { NightPoints } from "../../engine/night-points";
+import { winnerIds, winPoints } from "../../engine/night-scores";
+import { PlayerAvatar } from "../../engine/player-avatar";
 import { usePlayersStore } from "../../engine/players-store";
+import { pick, randomInt } from "../../engine/random";
 import { rankByScore } from "../../engine/ranking";
-import { ScoreList } from "../../engine/score-list";
+import { useScoreboardStore } from "../../engine/scoreboard-store";
 import { playCue } from "../../engine/sound";
 import { BigCard, Button, Notice, Screen, Section } from "../../engine/ui";
 import { useLeaveGame } from "../../engine/use-leave-game";
@@ -17,6 +22,9 @@ import { TOD_ID } from "./constants";
 import { braveryScores, fitsChoice, hasCardsFor, nextPlayerIndex, recordOutcome, TOD_CHOICES, type TodChoice, type TodOutcome, type TodStats } from "./logic";
 
 const SETUP_PATH = `/play/${TOD_ID}/setup`;
+
+// Two equal choices, so both are loud: truth in the action colour, dare in the game's.
+const CHOICE_CLASS: Record<TodChoice, string> = { truth: "bg-accent text-accent-ink", dare: "bg-game text-ink" };
 
 interface DrawnCard {
   id: string;
@@ -32,11 +40,12 @@ export function TodPlayScreen() {
   const packs = useSelectedPacks(TOD_ID, "prompts", config.packIds);
   const valid = packs.length > 0 && players.length >= MIN_PLAYERS;
 
-  const [turn, setTurn] = useState(0);
+  const [turn, setTurn] = useState(() => randomInt(Math.max(players.length, 1)));
   const [card, setCard] = useState<DrawnCard | null>(null);
   const [stats, setStats] = useState<TodStats>({});
   const [drawing, setDrawing] = useState(false);
   const [failure, setFailure] = useState("");
+  const addPoints = useScoreboardStore((state) => state.addPoints);
   const [ended, setEnded] = useState(false);
 
   if (!valid) return <Navigate to={SETUP_PATH} replace />;
@@ -65,20 +74,24 @@ export function TodPlayScreen() {
     setTurn(nextPlayerIndex(turn, players.length));
   };
 
+  const ranking = rankByScore(players, braveryScores(stats, players.map((p) => p.id)));
+  const winners = winnerIds(ranking);
+  const choices = TOD_CHOICES.filter((choice) => hasCardsFor(packs, choice));
+
   const endGame = () => {
     playCue("win");
+    addPoints(winPoints(winners));
     setEnded(true);
   };
 
   const newGame = () => {
     setStats({});
     setCard(null);
-    setTurn(0);
+    setTurn(randomInt(players.length));
     setEnded(false);
   };
 
   if (ended) {
-    const ranking = rankByScore(players, braveryScores(stats, players.map((p) => p.id)));
     return (
       <Screen settled
         footer={
@@ -93,11 +106,11 @@ export function TodPlayScreen() {
         <Celebration mood="party" />
         <h1 className="pt-2 text-center text-4xl font-black">{t("tod.over.title")}</h1>
         <p className="mt-2 text-center text-lg text-muted">{t("tod.over.help")}</p>
+        <NightPoints names={players.filter((p) => winners.includes(p.id)).map((p) => p.name)} />
         <Section title={t("scoreboard.title")}>
-          <ScoreList
+          <FinalRanking
             rows={ranking.map((row) => ({
-              id: row.player.id,
-              name: row.player.name,
+              ...playerRow(row.player),
               rank: row.rank,
               value: t("tod.over.record", { done: stats[row.player.id]?.done ?? 0, skipped: stats[row.player.id]?.skipped ?? 0 }),
             }))}
@@ -120,20 +133,27 @@ export function TodPlayScreen() {
           {failure && <Notice tone="error">❌ {failure}</Notice>}
           <BigCard>
             <p className="text-sm font-bold uppercase tracking-widest text-muted">{t("tod.play.turn")}</p>
-            <p className="mt-2 break-words text-5xl font-black tracking-tight text-accent">{player.name}</p>
+            <PlayerAvatar player={player} size={80} className="mt-4" />
+            <p className="mt-3 max-w-full break-words text-5xl font-black tracking-tight">{player.name}</p>
           </BigCard>
           <div className="grid grid-cols-2 gap-3">
             {TOD_CHOICES.map((choice) => (
-              <Button
+              <button
                 key={choice}
-                variant={choice === "truth" ? "primary" : "secondary"}
-                disabled={drawing || !hasCardsFor(packs, choice)}
+                type="button"
+                disabled={drawing || !choices.includes(choice)}
                 onClick={() => void choose(choice)}
+                className={`min-h-28 rounded-card text-3xl font-black tracking-tight shadow-press transition active:translate-y-[3px] active:shadow-none disabled:opacity-40 ${CHOICE_CLASS[choice]}`}
               >
                 {t(`tod.choice.${choice}`)}
-              </Button>
+              </button>
             ))}
           </div>
+          {choices.length > 1 && (
+            <Button variant="secondary" disabled={drawing} onClick={() => void choose(pick(choices))}>
+              {t("tod.choice.random")}
+            </Button>
+          )}
         </div>
       </Screen>
     );
@@ -152,7 +172,7 @@ export function TodPlayScreen() {
         </div>
       }
     >
-      <BigCard key={card.id} className="mt-2">
+      <BigCard key={card.id} className="flip-in mt-2 min-h-[46dvh]">
         <p className="text-sm font-bold uppercase tracking-widest text-accent">
           {player.name} · {t(`tod.choice.${card.choice}`)}
         </p>

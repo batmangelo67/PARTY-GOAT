@@ -51,6 +51,12 @@ Screens inside a game set the CSS variable `--game` (see `GameTheme`), so `text-
 | Circa | `#35d6cf` teal |
 
 The theme accent (Settings > Colour) is for actions; the game colour is for identity. Never use a game colour for the primary button.
+One exception: the two choice tiles in Truth or dare, where truth is the accent and dare is the game colour.
+
+### Player colours
+
+Each player has one of 12 colours (`src/engine/player-colors.ts`). It only appears on their avatar, always next to the name,
+so colour is never the only way to tell players apart.
 
 ## Components
 
@@ -62,6 +68,10 @@ The theme accent (Settings > Colour) is for actions; the game colour is for iden
 - **Game badge** (`src/art/game-badge.tsx`): the game's glyph on a rounded tile in its colour. Used on home tiles,
   the play-again card and in the header of every setup, picker and in-game screen (`GameTheme` provides it).
 - **Chips** (`Chip`, `ChipGroup`): filters and choices with more than four options; they wrap instead of squeezing.
+- **Avatars** (`PlayerAvatar`, `AvatarStack`): the initial on the player's colour. Use them wherever one player is named large or players are listed.
+- **Final ranking** (`FinalRanking`): party goat, winner line, points for the night, podium for the top three, then the list. Ties share a step height and number.
+- **Sheets** (`Sheet`, `ConfirmSheet` in `src/engine/sheet.tsx`): slide up from the bottom for rules and confirmations. Never use `window.confirm`.
+- **Prompt cards** (`PromptCardScreen`, `SwipeCard`): pack name in the game colour, text centred, the next card peeking out behind. Swiping always has a button that does the same.
 - **Pause menu** (`src/engine/game-shell.tsx`): an opaque sheet (never shows the secret behind it) with the sleepy goat.
 
 ## Mascot
@@ -99,6 +109,8 @@ Home tiles carry a light diagonal wash of their game colour. No photos, no gradi
 - Durations: 120-260 ms for UI (pop-in, sheet, fade), 1-1.4 s for celebrations. Nothing blocks input.
 - Reveal: the secret card flips in (`flip-in`, 260 ms).
 - Countdown: a ring drains around the clock; the last 10 s pulse in `danger`.
+- Count-in (`CountIn`): 3, 2, 1, go before everyone points or speaks at once.
+- Verdict (`Verdict`): a short drumroll (`suspense`) before a vote result, then the result rises in (`rise`). Skipped with animations off.
 - Win: a one-shot 3D confetti burst (`BurstOverlay` style `party`, 150 pieces, 3.4 s) plus the party goat.
 - Explosion: white flash, shock rings, 3D debris and a fireball (`BurstOverlay` style `boom`) and the shocked goat; the next action is on screen at once.
 - `prefers-reduced-motion` and Settings > Animations off disable every animation (CSS rules in `index.css`,

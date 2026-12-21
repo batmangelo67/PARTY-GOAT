@@ -4,7 +4,7 @@ import { langOf } from "./lib/i18n";
 import { instrument } from "./lib/instrument";
 import { startFromSetup } from "./lib/start";
 
-// Pack selection effort: taps to play Impostor with exactly one pack, then to go back to "everything".
+// Pack selection effort: taps to play Impostor with exactly one pack, then to go back to a full mix.
 // Works on both the old inline picker and the new picker screen.
 
 const GAME = "impostor";
@@ -45,13 +45,13 @@ test("picker effort", async ({ page }, info) => {
   await startFromSetup(session);
   const onePackTaps = session.taps - startOne;
 
-  // 2. Back to everything.
+  // 2. Back to a full mix.
   await page.goto(`./#/play/${GAME}/setup`);
   await settle(page);
   const startAll = session.taps;
   if (newPicker) {
     await session.tapSelector(`a[href="#/play/${GAME}/packs"]`, "open picker");
-    await session.tapText("picker.mixAll");
+    await session.tapText("picker.surprise");
     await session.tapSelector("footer button", "done");
   } else {
     const all = await checkboxes(page);

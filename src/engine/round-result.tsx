@@ -32,9 +32,11 @@ export function RoundResult({ headline, caught, children, roundPoints, onPlayAga
         {headline}
       </h1>
       <div className="mt-6 flex flex-col gap-4">{children}</div>
-      <Section title={t("round.scores")}>
-        <Scoreboard roundPoints={roundPoints} />
-      </Section>
+      {Object.keys(roundPoints).length > 0 && (
+        <Section title={t("round.scores")}>
+          <Scoreboard roundPoints={roundPoints} />
+        </Section>
+      )}
     </Screen>
   );
 }

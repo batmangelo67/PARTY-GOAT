@@ -3,6 +3,7 @@ import { Navigate } from "react-router";
 import { MIN_PLAYERS } from "../../app/constants";
 import { useSelectedPacks } from "../../content/use-selected-packs";
 import { drawItem } from "../../engine/draw-item";
+import { CountIn } from "../../engine/count-in";
 import { PassPhone } from "../../engine/pass-phone";
 import { usePlayersStore } from "../../engine/players-store";
 import { RoundResult } from "../../engine/round-result";
@@ -135,6 +136,7 @@ export function MindPlayScreen() {
               <PromptWords words={promptWords} />
               <p className="mt-6 text-lg text-muted">{t("mind.play.spokenHelp")}</p>
             </BigCard>
+            <CountIn goLabel={t("mind.play.go")} />
           </div>
         </Screen>
       );
@@ -147,8 +149,8 @@ export function MindPlayScreen() {
           onPlayAgain={playAgain}
           onBackToSetup={() => leave("setup")}
         >
-          <p className="text-xl text-muted">{t("mind.result.rounds", { count: round })}</p>
-          {match && <p className="text-xl font-bold">{t("mind.result.players", { names: match.playerIds.map(nameOf).join(", ") })}</p>}
+          <p className="text-center text-xl text-muted">{t("mind.result.rounds", { count: round })}</p>
+          {match && <p className="text-center text-xl font-bold">{t("mind.result.players", { names: match.playerIds.map(nameOf).join(", ") })}</p>}
         </RoundResult>
       );
   }

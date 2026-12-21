@@ -1,7 +1,7 @@
 import { useSettingsStore } from "../app/settings-store";
 import { logError } from "./logger";
 
-type Cue = "reveal" | "tap" | "tick" | "end" | "tie" | "win" | "boom" | "bleat";
+type Cue = "reveal" | "tap" | "tick" | "end" | "tie" | "win" | "boom" | "bleat" | "go" | "correct" | "drumroll";
 
 interface Note {
   frequency: number;
@@ -11,6 +11,9 @@ interface Note {
   noise?: boolean;
   gain?: number;
 }
+
+const DRUM_HITS = 26;
+const DRUM_SECONDS = 1.8;
 
 const CUES: Record<Cue, Note[]> = {
   reveal: [{ frequency: 660, start: 0, duration: 0.08 }],
@@ -37,6 +40,22 @@ const CUES: Record<Cue, Note[]> = {
     { frequency: 530, start: 0.15, duration: 0.08, type: "sawtooth", gain: 0.1 },
     { frequency: 450, start: 0.22, duration: 0.16, type: "sawtooth", gain: 0.09 },
   ],
+  go: [
+    { frequency: 784, start: 0, duration: 0.1, type: "square", gain: 0.16 },
+    { frequency: 1047, start: 0.09, duration: 0.35, type: "square", gain: 0.16 },
+  ],
+  correct: [
+    { frequency: 784, start: 0, duration: 0.07 },
+    { frequency: 1175, start: 0.07, duration: 0.14 },
+  ],
+  // Soft hits that get louder and closer together.
+  drumroll: Array.from({ length: DRUM_HITS }, (_, hit) => ({
+    frequency: 320,
+    start: DRUM_SECONDS * (1 - (1 - hit / DRUM_HITS) ** 1.4),
+    duration: 0.09,
+    noise: true,
+    gain: 0.12 + 0.35 * (hit / DRUM_HITS),
+  })),
   boom: [
     { frequency: 900, start: 0, duration: 1.4, noise: true, gain: 0.9 },
     { frequency: 55, start: 0, duration: 1.2, type: "sine", gain: 0.9 },

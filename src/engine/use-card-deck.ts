@@ -8,6 +8,7 @@ import { errorMessage, logError } from "./logger";
 export interface PromptCard {
   id: string;
   text: string;
+  packTitle: string;
 }
 
 // A back/forward stack of prompt cards drawn without repeats; draws the first card once `enabled`.
@@ -22,8 +23,8 @@ export function useCardDeck(packs: PackOf<"prompts">[], enabled: boolean) {
     if (deck.cards.length > 0 && !needsNewCard(deck)) return setDeck(deckForward(deck));
     setDrawing(true);
     try {
-      const { item } = await drawItem(packs);
-      setDeck((current) => deckForward(current, { id: item.id, text: item.text }));
+      const { item, pack } = await drawItem(packs);
+      setDeck((current) => deckForward(current, { id: item.id, text: item.text, packTitle: pack.title }));
       setFailure("");
     } catch (error) {
       logError("Drawing a card", error);

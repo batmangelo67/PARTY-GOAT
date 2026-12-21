@@ -1,4 +1,5 @@
 import type { Difficulty, PackOf } from "../../content/schema";
+import type { Player } from "../../engine/players";
 import { pick, randomInt } from "../../engine/random";
 import type { FuseRange } from "./fuse-plan";
 
@@ -79,8 +80,14 @@ export function pickCategory(packs: readonly PackOf<"prompts">[], currentItemId?
   };
 }
 
-export function explosionRanking<T extends { id: string }>(players: readonly T[], explosions: Readonly<Record<string, number>>) {
-  return players
-    .map((player) => ({ ...player, explosions: explosions[player.id] ?? 0 }))
-    .sort((a, b) => a.explosions - b.explosions);
+export interface ExplosionRank {
+  player: Player;
+  explosions: number;
+  rank: number;
+}
+
+// Fewest explosions first; equal counts share a rank.
+export function rankExplosions(players: readonly Player[], explosions: Readonly<Record<string, number>>): ExplosionRank[] {
+  const sorted = players.map((player) => ({ player, explosions: explosions[player.id] ?? 0 })).sort((a, b) => a.explosions - b.explosions);
+  return sorted.map((row) => ({ ...row, rank: sorted.findIndex((other) => other.explosions === row.explosions) + 1 }));
 }

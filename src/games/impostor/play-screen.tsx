@@ -15,6 +15,7 @@ import { StarterScreen } from "../../engine/starter-screen";
 import { Timer } from "../../engine/timer";
 import { Button, Screen } from "../../engine/ui";
 import { useRoundLoader } from "../../engine/use-round-loader";
+import { Verdict } from "../../engine/verdict";
 import { Voting } from "../../engine/voting";
 import { useLeaveGame } from "../../engine/use-leave-game";
 import { useT } from "../../i18n/use-t";
@@ -23,7 +24,7 @@ import { IMPOSTOR_ID } from "./constants";
 import { ImpostorSecret } from "./impostor-secret";
 import { buildImpostorRound } from "./logic";
 
-type Phase = "pass" | "starter" | "discussion" | "vote" | "guess" | "result";
+type Phase = "pass" | "starter" | "discussion" | "vote" | "verdict" | "guess" | "result";
 
 const SETUP_PATH = `/play/${IMPOSTOR_ID}/setup`;
 
@@ -64,8 +65,12 @@ export function ImpostorPlayScreen() {
 
   const onVote = (accused: string) => {
     setAccusedId(accused);
-    if (round.impostorIds.has(accused) && config.canGuess) setPhase("guess");
-    else finish(accused, false);
+    setPhase("verdict");
+  };
+
+  const afterVerdict = () => {
+    if (caught && config.canGuess) setPhase("guess");
+    else finish(accusedId, false);
   };
 
   const playAgain = () => {
@@ -96,6 +101,8 @@ export function ImpostorPlayScreen() {
       return <Timer seconds={config.minutes * 60} onFinish={() => setPhase("vote")} />;
     case "vote":
       return <Voting candidates={players} voterCount={players.length} onResult={onVote} />;
+    case "verdict":
+      return <Verdict player={players.find((p) => p.id === accusedId)} onDone={afterVerdict} />;
     case "guess":
       return (
         <Screen

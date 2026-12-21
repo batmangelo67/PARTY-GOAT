@@ -8,6 +8,11 @@ export interface GameDefinition {
   id: string;
   nameKey: MessageKey;
   descriptionKey: MessageKey;
+  // A few words for the home tile, and the steps shown under "How to play".
+  taglineKey: MessageKey;
+  ruleKeys: readonly MessageKey[];
+  // The smallest group the game works with.
+  minPlayers: number;
   // Accent colour and 48x48 glyph used for the game's badge, tile and in-game tint.
   accent: string;
   Glyph: ComponentType;

@@ -1,4 +1,5 @@
 import { lazy } from "react";
+import { MIN_PLAYERS } from "../../app/constants";
 import { packAccess } from "../../engine/game-config";
 import type { GameDefinition } from "../types";
 import { useCircaConfig } from "./config-store";
@@ -9,6 +10,9 @@ export const circaGame: GameDefinition = {
   id: CIRCA_ID,
   nameKey: "circa.name",
   descriptionKey: "circa.description",
+  taglineKey: "circa.tagline",
+  ruleKeys: ["circa.rules.1", "circa.rules.2", "circa.rules.3"],
+  minPlayers: MIN_PLAYERS,
   accent: CIRCA_ACCENT,
   Glyph: CircaGlyph,
   acceptsKinds: CIRCA_KINDS,
