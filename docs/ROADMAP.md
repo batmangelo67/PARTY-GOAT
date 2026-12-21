@@ -82,12 +82,12 @@ Every game exports a `GameDefinition` (`src/games/types.ts`) and is registered i
 ## Next up
 All twelve stages are done. Open work, most valuable first. Remove an item when it ships.
 
-1. **Update dependencies with known security holes.** `npm audit` (2026-12-21) reports Vite 8.3.0-8.3.6 as critical: someone on the same network can run code on the computer while `npm run dev -- --host` is running, which is how the app is tried on a phone. React Router 8.5.0 is flagged high, but only for server rendering, which this app doesn't use. Done when `npm audit` shows no critical or high entry, or the rest is explained here, and `check`, `build` and the offline audit pass.
-2. **Make `npm run audit` fail on what it finds.** It records layout, exit, wake lock, sound and offline results, but almost nothing asserts them, so it prints "passed" with problems in the data. Done when recorded issues fail the run and a deliberately broken screen has been seen failing.
-3. **Clipped text on the iPhone SE** (audit run, 2026-12-21): the Truth or dare "1 done · 0 skipped" line (EN), the title of the Amusement Park pack on its detail screen (EN), and the name "Alessandra" in Circa (IT).
-4. **Packs under their size in `docs/TAXONOMY.md`:** 32 Impostor packs under 40 items, 12 Never have I ever packs under 40, 18 Bomb packs under 60. All pass the 25-item floor. Grow them, or lower the targets.
-5. **Real iPhone checklist.** The audit can't cover the on-screen keyboard, safe areas on notched phones or the back swipe in the installed app.
-6. Split the shared vendor chunk (React, router, zod) for a faster first load. Low value: it is cached after the first visit.
+1. **Make `npm run audit` fail on what it finds.** It records layout, exit, wake lock, sound and offline results, but almost nothing asserts them, so it prints "passed" with problems in the data. Done when recorded issues fail the run and a deliberately broken screen has been seen failing.
+2. **Clipped text on the iPhone SE** (audit run, 2026-12-21): the Truth or dare "1 done · 0 skipped" line (EN), the title of the Amusement Park pack on its detail screen (EN), and the name "Alessandra" in Circa (IT).
+3. **Packs under their size in `docs/TAXONOMY.md`:** 32 Impostor packs under 40 items, 12 Never have I ever packs under 40, 18 Bomb packs under 60. All pass the 25-item floor. Grow them, or lower the targets.
+4. **Real iPhone checklist.** The audit can't cover the on-screen keyboard, safe areas on notched phones or the back swipe in the installed app.
+5. Split the shared vendor chunk (React, router, zod) for a faster first load. Low value: it is cached after the first visit.
+6. **Moderate `npm audit` warnings** in `vite-plugin-pwa` (through `workbox-build`, `glob`, `minimatch`). They only run while building, on our own files. The offered fix is a downgrade, so wait for a new release.
 
 ### Needs a decision
 - **Default spice limit.** The code, the README and the decision above say 1 ("Cheeky"). `docs/TAXONOMY.md` (sections 1 and 6) and `docs/CONTENT.md` say every level is shown by default. The code stands until this is decided; then correct the losing side.
